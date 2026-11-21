@@ -43,6 +43,7 @@ const Lexeme = z.object({
     .enum(['accent_1', 'accent_2', 'level', 'low_rising', 'high_falling'])
     .optional(),
   note: z.string().optional(), // analytical-mode only
+  gloss: z.string().optional(), // English base form, e.g. "eat" (used to build English sentences)
 });
 export type Lexeme = z.infer<typeof Lexeme>;
 
@@ -97,6 +98,8 @@ const Unit = z.object({
   title: z.string(),
   visual: z.string(),
   lexicon_ids: z.array(z.string()).default([]),
+  /** One line: what you'll be able to do after this unit (shown on Home). */
+  about: z.string().optional(),
   /** One-off tip shown once, for units without a two-form grammar contrast (e.g. word order). */
   tip: z.string().optional(),
   /** Song unit: learn a song line by line. */
@@ -154,6 +157,14 @@ export const Pack = z
     lexicon: z.array(Lexeme).min(1),
     units: z.array(Unit).min(1),
     courses: z.array(Course).min(1),
+    /**
+     * Sentence frames for the speaking sprint, filled with a unit's words. Placeholders:
+     * {tag} = that form's text (e.g. {def_sg}), {en:tag} = its English, {article}, {v} = the word's picture.
+     * A frame is used for a word only if the word has every form tag the frame needs.
+     */
+    sprint_frames: z
+      .array(z.object({ needs: z.array(z.string()), text: z.string(), visual: z.string(), en: z.string().optional() }))
+      .default([]),
     /** Recurring characters: speaker emoji → name, so the same people show up across lessons. */
     characters: z.record(z.string(), z.string()).default({}),
   })

@@ -876,7 +876,8 @@
      "text": "åt",
      "en": "ate (before)"
     }
-   ]
+   ],
+   "gloss": "eat"
   },
   {
    "id": "sv_dricka",
@@ -894,7 +895,8 @@
      "text": "drack",
      "en": "drank (before)"
     }
-   ]
+   ],
+   "gloss": "drink"
   },
   {
    "id": "sv_sova",
@@ -912,7 +914,8 @@
      "text": "sov",
      "en": "slept (before)"
     }
-   ]
+   ],
+   "gloss": "sleep"
   },
   {
    "id": "sv_dansa",
@@ -932,7 +935,8 @@
      "stem": 4,
      "en": "danced (before)"
     }
-   ]
+   ],
+   "gloss": "dance"
   },
   {
    "id": "sv_springa",
@@ -950,7 +954,8 @@
      "text": "sprang",
      "en": "ran (before)"
     }
-   ]
+   ],
+   "gloss": "run"
   },
   {
    "id": "sv_lasa",
@@ -970,7 +975,8 @@
      "stem": 3,
      "en": "read (before)"
     }
-   ]
+   ],
+   "gloss": "read"
   },
   {
    "id": "sv_simma",
@@ -990,7 +996,8 @@
      "stem": 4,
      "en": "swam (before)"
     }
-   ]
+   ],
+   "gloss": "swim"
   },
   {
    "id": "sv_sjunga",
@@ -1008,7 +1015,8 @@
      "text": "sjöng",
      "en": "sang (before)"
     }
-   ]
+   ],
+   "gloss": "sing"
   },
   {
    "id": "sv_p_tyckerom",
@@ -2143,341 +2151,439 @@
     "rule": "More than one: en-words usually add -ar, -or or -er (kopp → koppar, kaka → kakor). Many ett-words stay the same (ett glas → två glas)."
    },
    "dialogue": {
-    "scene": "You're at a café counter in Stockholm. Order something.",
+    "scene": "Fika with a friend: order for two at a busy café.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "🧑‍🍳",
-      "line": "Hej! Vad får det lov att vara?",
+      "line": "Hej hej! Vad får det lov att vara?",
+      "en": "Hi there! What can I get you?",
       "choices": [
        {
-        "text": "En kopp kaffe, tack.",
+        "text": "Två koppar kaffe, tack.",
+        "en": "Two cups of coffee, please.",
         "next": "n2",
-        "fit": "ok",
-        "en": "A cup of coffee, please."
+        "fit": "ok"
        },
        {
-        "text": "Ett kopp kaffe, tack.",
+        "text": "Två kopp kaffe, tack.",
+        "en": "Two cup of coffee, please. (wrong: koppar)",
         "next": "n2",
         "fit": "meh",
-        "feedback": "Understood! But kopp is an en-word.",
-        "recast": "En kopp kaffe? Absolut.",
-        "en": "A cup of coffee, please. (wrong: en kopp)",
-        "recast_en": "A cup of coffee? Absolutely."
+        "feedback": "More than one cup: koppar.",
+        "recast": "Två koppar kaffe? Absolut.",
+        "recast_en": "Two cups of coffee? Absolutely."
        },
        {
-        "text": "Hej då!",
+        "text": "Var är toaletten?",
+        "en": "Where's the toilet?",
         "next": "n1",
         "fit": "no",
-        "feedback": "That says goodbye before you've ordered.",
-        "en": "Bye!"
+        "feedback": "Order first!"
        }
       ],
-      "en": "Hi! What can I get you?",
-      "spoken": "Hej! Va får de lov å va?"
+      "spoken": "Hej hej! Va får de lov å va?"
      },
      {
       "id": "n2",
       "speaker": "🧑‍🍳",
-      "visual": "🥐",
-      "line": "Vill du ha en kanelbulle till?",
+      "line": "Något sött till kaffet? Vi har bullar, kakor och tårta.",
+      "en": "Something sweet with the coffee? We have buns, cookies and cake.",
       "choices": [
        {
-        "text": "Ja, gärna!",
+        "text": "Två bullar, tack!",
+        "en": "Two buns, please!",
         "next": "n3",
-        "fit": "ok",
-        "en": "Yes, gladly!"
+        "fit": "ok"
        },
        {
-        "text": "Nej tack, bara kaffe.",
+        "text": "En bit tårta och en kaka, tack.",
+        "en": "A piece of cake and a cookie, please.",
         "next": "n3",
-        "fit": "ok",
-        "en": "No thanks, just coffee."
+        "fit": "ok"
        },
        {
-        "text": "Jag är en bulle.",
-        "next": "n2",
-        "fit": "no",
-        "feedback": "You just said “I am a bun”.",
-        "en": "I am a bun."
+        "text": "Två bulle, tack!",
+        "en": "Two bun, please! (wrong: bullar)",
+        "next": "n3",
+        "fit": "meh",
+        "feedback": "More than one bun: bullar.",
+        "recast": "Två bullar, javisst!",
+        "recast_en": "Two buns, sure!"
        }
       ],
-      "en": "Would you like a cinnamon bun with that?"
+      "visual": "🥐🍪🍰"
      },
      {
       "id": "n3",
-      "speaker": "🧑‍🍳",
-      "line": "Det blir fyrtiofem kronor.",
+      "speaker": "🧑",
+      "line": "Mmm! Är bullarna goda?",
+      "en": "Mmm! Are the buns good?",
       "choices": [
        {
-        "text": "Kan jag betala med kort?",
+        "text": "Ja, de är jättegoda!",
+        "en": "Yes, they're delicious!",
         "next": "n4",
-        "fit": "ok",
-        "en": "Can I pay by card?"
+        "fit": "ok"
        },
        {
-        "text": "Varsågod.",
+        "text": "Ja, och kaffet är gott också!",
+        "en": "Yes, and the coffee is good too!",
         "next": "n4",
-        "fit": "ok",
-        "en": "Here you go."
+        "fit": "ok"
+       },
+       {
+        "text": "Nej, jag har en hund.",
+        "en": "No, I have a dog.",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "Kim asked about the buns!"
        }
       ],
-      "en": "That'll be forty-five kronor.",
-      "spoken": "De blir förtifem kronor."
+      "visual": "😋"
      },
      {
       "id": "n4",
-      "speaker": "🧑‍🍳",
-      "visual": "💳",
-      "line": "Javisst, blippa här. Ha en fin dag!",
+      "speaker": "🧑",
+      "line": "Ska vi ta en smörgås också? Jag är hungrig.",
+      "en": "Shall we get a sandwich too? I'm hungry.",
       "choices": [
        {
-        "text": "Tack, detsamma!",
-        "next": null,
-        "fit": "ok",
-        "en": "Thanks, you too!"
+        "text": "Ja, en smörgås och ett glas vatten.",
+        "en": "Yes, a sandwich and a glass of water.",
+        "next": "n5",
+        "fit": "ok"
        },
        {
-        "text": "Tack så mycket!",
-        "next": null,
-        "fit": "ok",
-        "en": "Thank you very much!"
+        "text": "Nej tack, jag är mätt.",
+        "en": "No thanks, I'm full.",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Ja, ett smörgås och en glas vatten.",
+        "en": "Yes, a sandwich and a glass of water. (en/ett swapped)",
+        "next": "n5",
+        "fit": "meh",
+        "feedback": "Swap them: en smörgås, ett glas.",
+        "recast": "En smörgås och ett glas vatten, okej!",
+        "recast_en": "A sandwich and a glass of water, okay!"
        }
       ],
-      "en": "Sure, tap your card here. Have a nice day!"
+      "visual": "🥪"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧑‍🍳",
+      "line": "Det blir hundrafemtio kronor, tack.",
+      "en": "That'll be a hundred and fifty kronor, please.",
+      "choices": [
+       {
+        "text": "Kan jag betala med kort?",
+        "en": "Can I pay by card?",
+        "next": "n6",
+        "fit": "ok"
+       },
+       {
+        "text": "Varsågod, här är pengarna.",
+        "en": "Here you are, here's the money.",
+        "next": "n6",
+        "fit": "ok"
+       },
+       {
+        "text": "God jul!",
+        "en": "Merry Christmas!",
+        "next": "n5",
+        "fit": "no",
+        "feedback": "Wrong time for that! Time to pay."
+       }
+      ]
+     },
+     {
+      "id": "n6",
+      "speaker": "🧑‍🍳",
+      "line": "Javisst! Tack, och smaklig måltid!",
+      "en": "Of course! Thanks, and enjoy your meal!",
+      "choices": [
+       {
+        "text": "Tack så mycket!",
+        "en": "Thank you very much!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Tack, detsamma!",
+        "en": "Thanks, you too!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Tack! Ha en bra dag!",
+        "en": "Thanks! Have a good day!",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "💳"
      }
     ]
    },
    "mini_dialogues": [
     {
-     "id": "fika_m1",
-     "requires": [
-      "sv_kopp",
-      "sv_bulle"
-     ],
-     "scene": "Order at the café.",
+     "scene": "Order at the café counter.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑‍🍳",
        "line": "Hej! Vad vill du ha?",
+       "en": "Hi! What would you like?",
        "choices": [
         {
          "text": "En kopp kaffe, tack.",
+         "en": "A cup of coffee, please.",
          "next": "n2",
-         "fit": "ok",
-         "en": "A cup of coffee, please."
+         "fit": "ok"
         },
         {
-         "text": "En bulle, tack.",
-         "next": "n2",
-         "fit": "ok",
-         "en": "A bun, please."
-        },
-        {
-         "text": "Ett bulle, tack.",
+         "text": "Ett kopp kaffe, tack.",
+         "en": "A cup of coffee, please. (wrong: en kopp)",
          "next": "n2",
          "fit": "meh",
-         "feedback": "Bulle is an en-word.",
-         "recast": "En bulle? Javisst.",
-         "en": "A bun, please. (wrong: en bulle)",
-         "recast_en": "A bun? Sure."
+         "feedback": "Kopp is an en-word.",
+         "recast": "En kopp kaffe? Absolut.",
+         "recast_en": "A cup of coffee? Absolutely."
+        },
+        {
+         "text": "Hej då!",
+         "en": "Bye!",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "That says goodbye before you've ordered."
         }
        ],
-       "en": "Hi! What would you like?",
        "spoken": "Hej! Va vill du ha?"
       },
       {
        "id": "n2",
        "speaker": "🧑‍🍳",
-       "line": "Varsågod!",
+       "line": "Något att äta till? En bulle eller en kaka?",
+       "en": "Something to eat with it? A bun or a cookie?",
        "choices": [
         {
-         "text": "Tack!",
+         "text": "En bulle, tack.",
+         "en": "A bun, please.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "En kaka, tack.",
+         "en": "A cookie, please.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ett kaka, tack.",
+         "en": "A cookie, please. (wrong: en kaka)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Kaka is an en-word.",
+         "recast": "En kaka? Javisst.",
+         "recast_en": "A cookie? Sure."
+        }
+       ],
+       "visual": "🥐🍪"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑‍🍳",
+       "line": "Varsågod! Det blir femtio kronor.",
+       "en": "Here you go! That's fifty kronor.",
+       "choices": [
+        {
+         "text": "Kan jag betala med kort?",
+         "en": "Can I pay by card?",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Varsågod.",
+         "en": "Here you are.",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag är en bulle.",
+         "en": "I am a bun.",
+         "next": "n3",
+         "fit": "no",
+         "feedback": "You just said \"I am a bun\"."
+        }
+       ],
+       "visual": "☕🥐"
+      },
+      {
+       "id": "n4",
+       "speaker": "🧑‍🍳",
+       "line": "Javisst, blippa här. Ha en fin dag!",
+       "en": "Sure, tap here. Have a nice day!",
+       "choices": [
+        {
+         "text": "Tack, detsamma!",
+         "en": "Thanks, you too!",
          "next": null,
-         "fit": "ok",
-         "en": "Thanks!"
+         "fit": "ok"
         },
         {
          "text": "Tack så mycket!",
+         "en": "Thank you very much!",
          "next": null,
-         "fit": "ok",
-         "en": "Thank you very much!"
+         "fit": "ok"
+        },
+        {
+         "text": "Ett glas, tack!",
+         "en": "A glass, please!",
+         "next": "n4",
+         "fit": "no",
+         "feedback": "You've already paid, time to say thanks!"
         }
        ],
-       "visual": "☕🥐",
-       "en": "Here you go!"
+       "visual": "💳"
       }
+     ],
+     "id": "fika_m1",
+     "requires": [
+      "sv_kopp",
+      "sv_bulle",
+      "sv_kaka"
      ]
     },
     {
-     "id": "fika_m2",
-     "requires": [
-      "sv_kaka",
-      "sv_bulle"
-     ],
-     "scene": "A friend offers you something sweet.",
-     "start": "n1",
-     "nodes": [
-      {
-       "id": "n1",
-       "speaker": "🧑",
-       "line": "Vill du ha en kaka eller en bulle?",
-       "choices": [
-        {
-         "text": "En kaka, tack!",
-         "next": "n2",
-         "fit": "ok",
-         "en": "A cookie, please!"
-        },
-        {
-         "text": "En bulle, tack!",
-         "next": "n2",
-         "fit": "ok",
-         "en": "A bun, please!"
-        },
-        {
-         "text": "Ett kaka, tack!",
-         "next": "n2",
-         "fit": "meh",
-         "feedback": "Kaka is an en-word.",
-         "recast": "En kaka? Här!",
-         "en": "A cookie, please! (wrong: en kaka)",
-         "recast_en": "A cookie? Here!"
-        }
-       ],
-       "visual": "🍪🥐",
-       "en": "Would you like a cookie or a bun?"
-      },
-      {
-       "id": "n2",
-       "speaker": "🧑",
-       "line": "Varsågod. Är den god?",
-       "choices": [
-        {
-         "text": "Ja, jättegod!",
-         "next": null,
-         "fit": "ok",
-         "en": "Yes, delicious!"
-        },
-        {
-         "text": "Mmm, ja!",
-         "next": null,
-         "fit": "ok",
-         "en": "Mmm, yes!"
-        }
-       ],
-       "en": "Here you go. Is it good?"
-      }
-     ]
-    },
-    {
-     "id": "fika_m3",
-     "requires": [
-      "sv_smorgas",
-      "sv_glas"
-     ],
      "scene": "Lunch at the café.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑‍🍳",
-       "line": "Något mer?",
+       "line": "Hej igen! Vad blir det idag?",
+       "en": "Hi again! What'll it be today?",
        "choices": [
         {
-         "text": "En smörgås och ett glas mjölk, tack.",
+         "text": "En smörgås, tack.",
+         "en": "A sandwich, please.",
          "next": "n2",
-         "fit": "ok",
-         "en": "A sandwich and a glass of milk, please."
+         "fit": "ok"
         },
         {
-         "text": "Ett smörgås och en glas mjölk, tack.",
+         "text": "Ett smörgås, tack.",
+         "en": "A sandwich, please. (wrong: en smörgås)",
          "next": "n2",
          "fit": "meh",
-         "feedback": "Swap them: en smörgås, ett glas.",
-         "recast": "En smörgås och ett glas mjölk, absolut.",
-         "en": "A sandwich and a glass of milk, please. (en/ett swapped)",
-         "recast_en": "A sandwich and a glass of milk, absolutely."
+         "feedback": "Smörgås is an en-word.",
+         "recast": "En smörgås, absolut.",
+         "recast_en": "A sandwich, absolutely."
+        },
+        {
+         "text": "God natt!",
+         "en": "Good night!",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "It's lunchtime, not bedtime!"
         }
        ],
-       "visual": "🥪🥛",
-       "en": "Anything else?"
+       "visual": "🥪"
       },
       {
        "id": "n2",
        "speaker": "🧑‍🍳",
-       "line": "Det blir sextio kronor.",
+       "line": "Och något att dricka?",
+       "en": "And something to drink?",
        "choices": [
         {
-         "text": "Varsågod.",
-         "next": null,
-         "fit": "ok",
-         "en": "Here you go."
+         "text": "Ett glas mjölk, tack.",
+         "en": "A glass of milk, please.",
+         "next": "n3",
+         "fit": "ok"
         },
         {
-         "text": "Kan jag betala med kort?",
-         "next": null,
-         "fit": "ok",
-         "en": "Can I pay by card?"
+         "text": "En kopp kaffe, tack.",
+         "en": "A cup of coffee, please.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "En glas mjölk, tack.",
+         "en": "A glass of milk, please. (wrong: ett glas)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Glas is an ett-word.",
+         "recast": "Ett glas mjölk, självklart.",
+         "recast_en": "A glass of milk, of course."
         }
        ],
-       "en": "That'll be sixty kronor.",
-       "spoken": "De blir sexti kronor."
-      }
-     ]
-    },
-    {
-     "id": "fika_m4",
-     "requires": [
-      "sv_tarta"
-     ],
-     "scene": "It's your friend's birthday party.",
-     "start": "n1",
-     "nodes": [
+       "visual": "🥛☕"
+      },
       {
-       "id": "n1",
-       "speaker": "🧒",
-       "line": "Vill du ha tårta?",
+       "id": "n3",
+       "speaker": "🧑‍🍳",
+       "line": "Vill du ha en bit tårta också? Den är nybakad.",
+       "en": "Would you like a piece of cake too? It's freshly baked.",
        "choices": [
         {
          "text": "Ja, gärna!",
-         "next": "n2",
-         "fit": "ok",
-         "en": "Yes, gladly!"
+         "en": "Yes, please!",
+         "next": "n4",
+         "fit": "ok"
         },
         {
          "text": "Nej tack, jag är mätt.",
-         "next": null,
-         "fit": "ok",
-         "en": "No thanks, I'm full."
-        }
-       ],
-       "visual": "🍰",
-       "en": "Would you like some cake?"
-      },
-      {
-       "id": "n2",
-       "speaker": "🧒",
-       "line": "En stor bit eller en liten bit?",
-       "choices": [
-        {
-         "text": "En stor bit, tack!",
-         "next": null,
-         "fit": "ok",
-         "en": "A big piece, please!"
+         "en": "No thanks, I'm full.",
+         "next": "n4",
+         "fit": "ok"
         },
         {
-         "text": "En liten bit, tack.",
-         "next": null,
-         "fit": "ok",
-         "en": "A small piece, please."
+         "text": "Jag ser tre koppar.",
+         "en": "I see three cups.",
+         "next": "n3",
+         "fit": "no",
+         "feedback": "True maybe, but not an answer to the cake question!"
         }
        ],
-       "en": "A big piece or a small piece?"
+       "visual": "🍰"
+      },
+      {
+       "id": "n4",
+       "speaker": "🧑‍🍳",
+       "line": "Då blir det sjuttio kronor. Varsågod!",
+       "en": "Then that's seventy kronor. Here you go!",
+       "choices": [
+        {
+         "text": "Tack! Här är mitt kort.",
+         "en": "Thanks! Here's my card.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Tack så mycket!",
+         "en": "Thank you very much!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Tack! Ha en bra dag!",
+         "en": "Thanks! Have a good day!",
+         "next": null,
+         "fit": "ok"
+        }
+       ]
       }
+     ],
+     "id": "fika_m2",
+     "requires": [
+      "sv_smorgas",
+      "sv_glas",
+      "sv_tarta"
      ]
     }
    ],
@@ -2496,7 +2602,8 @@
       "label": "short vowel + double consonant"
      }
     ]
-   ]
+   ],
+   "about": "Order coffee, buns and cake at a café"
   },
   {
    "id": "djur",
@@ -2548,293 +2655,433 @@
     ]
    ],
    "dialogue": {
-    "scene": "A child at the farm is pointing at the animals.",
+    "scene": "A child takes you around the farm and asks about every animal.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "🧒",
-      "visual": "🐎",
       "line": "Titta! Vad är det där?",
+      "en": "Look! What's that?",
       "choices": [
        {
         "text": "Det är en häst.",
+        "en": "It's a horse.",
         "next": "n2",
         "fit": "ok",
-        "en": "It's a horse.",
         "spoken": "De e en häst."
        },
        {
         "text": "Det är ett häst.",
+        "en": "It's a horse. (wrong: en häst)",
         "next": "n2",
         "fit": "meh",
         "feedback": "Häst is an en-word.",
         "recast": "En häst, ja!",
-        "en": "It's a horse. (wrong: en häst)",
         "recast_en": "A horse, yes!"
        },
        {
         "text": "Det är en katt.",
+        "en": "It's a cat.",
         "next": "n1",
         "fit": "no",
         "feedback": "Look again: it's a 🐎.",
-        "en": "It's a cat.",
         "spoken": "De e en katt."
        }
       ],
-      "en": "Look! What's that?",
+      "visual": "🐎",
       "spoken": "Titta! Va e de där?"
      },
      {
       "id": "n2",
       "speaker": "🧒",
-      "visual": "🐕🐕🐕",
       "line": "Hur många hundar ser du?",
+      "en": "How many dogs do you see?",
       "choices": [
        {
         "text": "Jag ser tre hundar.",
+        "en": "I see three dogs.",
         "next": "n3",
         "fit": "ok",
-        "en": "I see three dogs.",
         "spoken": "Ja ser tre hundar."
        },
        {
+        "text": "Tre hundar!",
+        "en": "Three dogs!",
+        "next": "n3",
+        "fit": "ok"
+       },
+       {
         "text": "Jag ser tre hund.",
+        "en": "I see three dog. (wrong: hundar)",
         "next": "n3",
         "fit": "meh",
-        "feedback": "More than one → hundar.",
+        "feedback": "More than one: hundar.",
         "recast": "Tre hundar, ja!",
-        "en": "I see three dog. (wrong: hundar)",
         "recast_en": "Three dogs, yes!"
        }
       ],
-      "en": "How many dogs do you see?",
+      "visual": "🐕🐕🐕",
       "spoken": "Hur många hundar ser ru?"
      },
      {
       "id": "n3",
       "speaker": "🧒",
-      "visual": "👉🐄",
-      "line": "Vad säger kon?",
+      "line": "Vilket djur gillar du mest?",
+      "en": "Which animal do you like most?",
+      "choices": [
+       {
+        "text": "Jag gillar katten.",
+        "en": "I like the cat.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag gillar fåren.",
+        "en": "I like the sheep.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag är trött.",
+        "en": "I'm tired.",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "Leo asked which animal you like!"
+       }
+      ],
+      "visual": "🐈🐑🐄"
+     },
+     {
+      "id": "n4",
+      "speaker": "🧒",
+      "line": "Var är fågeln? Jag ser den inte.",
+      "en": "Where's the bird? I can't see it.",
+      "choices": [
+       {
+        "text": "Där! På kon!",
+        "en": "There! On the cow!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Fågeln är på kon!",
+        "en": "The bird is on the cow!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag vill ha en kaka.",
+        "en": "I want a cookie.",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "Help Leo find the bird first!"
+       }
+      ],
+      "visual": "🐦🐄"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧒",
+      "line": "Haha! Fågeln sitter på kon! Vad säger kon?",
+      "en": "Haha! The bird is sitting on the cow! What does the cow say?",
       "choices": [
        {
         "text": "Kon säger mu!",
+        "en": "The cow says moo!",
         "next": null,
-        "fit": "ok",
-        "en": "The cow says moo!"
+        "fit": "ok"
+       },
+       {
+        "text": "Mu! Mu!",
+        "en": "Moo! Moo!",
+        "next": null,
+        "fit": "ok"
        },
        {
         "text": "Kon säger vov!",
+        "en": "The cow says woof!",
         "next": null,
         "fit": "meh",
-        "feedback": "Close, but that's the dog 🐕.",
-        "recast": "Nej, hunden säger vov. Kon säger mu!",
-        "en": "The cow says woof!",
-        "recast_en": "No, the dog says woof. The cow says moo!"
+        "feedback": "That's the dog 🐕.",
+        "recast": "Nej! Hunden säger vov, kon säger mu!",
+        "recast_en": "No! The dog says woof, the cow says moo!"
        }
       ],
-      "en": "What does the cow say?",
-      "spoken": "Va säger kon?"
+      "visual": "🐄"
      }
     ]
    },
    "mini_dialogues": [
     {
-     "id": "djur_m1",
-     "requires": [
-      "sv_hund",
-      "sv_katt"
-     ],
      "scene": "A child shows you their pets.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧒",
-       "line": "Är det en katt?",
+       "line": "Titta! Är det en katt?",
+       "en": "Look! Is it a cat?",
        "choices": [
         {
          "text": "Nej, det är en hund.",
+         "en": "No, it's a dog.",
          "next": "n2",
          "fit": "ok",
-         "en": "No, it's a dog.",
          "spoken": "Nej, de e en hund."
         },
         {
+         "text": "Nej, det är ett hund.",
+         "en": "No, it's a dog. (wrong: en hund)",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "Hund is an en-word.",
+         "recast": "En hund, ja!",
+         "recast_en": "A dog, yes!"
+        },
+        {
          "text": "Ja, det är en katt.",
+         "en": "Yes, it's a cat.",
          "next": "n1",
          "fit": "no",
-         "feedback": "Look again: it's a 🐕.",
-         "en": "Yes, it's a cat."
+         "feedback": "Look again: it's a 🐕."
         }
        ],
        "visual": "🐕",
-       "en": "Is it a cat?"
+       "spoken": "Titta! E de en katt?"
       },
       {
        "id": "n2",
        "speaker": "🧒",
-       "line": "Och den här?",
+       "line": "Och den här då?",
+       "en": "And this one?",
        "choices": [
         {
          "text": "Det är en katt.",
-         "next": null,
-         "fit": "ok",
          "en": "It's a cat.",
+         "next": "n3",
+         "fit": "ok",
          "spoken": "De e en katt."
         },
         {
          "text": "Det är ett katt.",
-         "next": null,
+         "en": "It's a cat. (wrong: en katt)",
+         "next": "n3",
          "fit": "meh",
          "feedback": "Katt is an en-word.",
-         "recast": "En katt, ja!",
-         "en": "It's a cat. (wrong: en katt)",
-         "recast_en": "A cat, yes!"
+         "recast": "En katt, precis!",
+         "recast_en": "A cat, exactly!"
+        },
+        {
+         "text": "Det är en häst.",
+         "en": "It's a horse.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Look again: it's a 🐈.",
+         "spoken": "De e en häst."
         }
        ],
-       "visual": "🐈",
-       "en": "And this one?"
-      }
-     ]
-    },
-    {
-     "id": "djur_m2",
-     "requires": [
-      "sv_hast"
-     ],
-     "scene": "You're at a riding school.",
-     "start": "n1",
-     "nodes": [
+       "visual": "🐈"
+      },
       {
-       "id": "n1",
-       "speaker": "👧",
-       "line": "Vill du rida på hästen?",
+       "id": "n3",
+       "speaker": "🧒",
+       "line": "Jag har en häst också! Vill du se hästen?",
+       "en": "I have a horse too! Do you want to see the horse?",
        "choices": [
         {
          "text": "Ja, gärna!",
-         "next": "n2",
-         "fit": "ok",
-         "en": "Yes, gladly!"
+         "en": "Yes, I'd love to!",
+         "next": "n4",
+         "fit": "ok"
         },
         {
-         "text": "Nej, jag är rädd för hästar.",
-         "next": "n2",
-         "fit": "ok",
-         "en": "No, I'm scared of horses."
+         "text": "Oj, vad roligt! Ja!",
+         "en": "Oh, how fun! Yes!",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, jag är hungrig.",
+         "en": "No, I'm hungry.",
+         "next": "n3",
+         "fit": "no",
+         "feedback": "That's a bit of a let-down for the child!"
         }
        ],
-       "visual": "🐎",
-       "en": "Do you want to ride the horse?"
+       "visual": "🐎"
       },
       {
-       "id": "n2",
-       "speaker": "👧",
-       "line": "Hästen heter Blixten.",
+       "id": "n4",
+       "speaker": "🧒",
+       "line": "Här är hästen! Han heter Blixten.",
+       "en": "Here's the horse! He's called Blixten.",
        "choices": [
-        {
-         "text": "Vilket fint namn!",
-         "next": null,
-         "fit": "ok",
-         "en": "What a lovely name!"
-        },
         {
          "text": "Hej, Blixten!",
+         "en": "Hi, Blixten!",
          "next": null,
-         "fit": "ok",
-         "en": "Hi, Blixten!"
+         "fit": "ok"
+        },
+        {
+         "text": "Vilken fin häst!",
+         "en": "What a lovely horse!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Vilket fin häst!",
+         "en": "What a lovely horse! (wrong: vilken)",
+         "next": null,
+         "fit": "meh",
+         "feedback": "Häst is an en-word: vilken fin häst.",
+         "recast": "Ja, vilken fin häst!",
+         "recast_en": "Yes, what a lovely horse!"
         }
        ],
-       "en": "The horse is called Blixten (Lightning)."
+       "visual": "👉🐎"
       }
+     ],
+     "id": "djur_m1",
+     "requires": [
+      "sv_hund",
+      "sv_katt",
+      "sv_hast"
      ]
     },
     {
-     "id": "djur_m3",
-     "requires": [
-      "sv_far",
-      "sv_ko"
-     ],
-     "scene": "A farmer shows you around.",
+     "scene": "A farmer shows you around the farm.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "👨‍🌾",
-       "line": "Vill du se fåren och korna?",
+       "line": "Välkommen till gården! Vad ser du?",
+       "en": "Welcome to the farm! What do you see?",
        "choices": [
         {
-         "text": "Ja, gärna!",
+         "text": "Jag ser en ko.",
+         "en": "I see a cow.",
          "next": "n2",
          "fit": "ok",
-         "en": "Yes, gladly!"
+         "spoken": "Ja ser en ko."
         },
         {
-         "text": "Nej tack.",
-         "next": null,
+         "text": "Jag ser ett får.",
+         "en": "I see a sheep.",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag ser en får.",
+         "en": "I see a sheep. (wrong: ett får)",
+         "next": "n2",
          "fit": "meh",
-         "feedback": "Polite, but you'd miss the farm!",
-         "en": "No thanks."
+         "feedback": "Får is an ett-word.",
+         "recast": "Ett får, ja!",
+         "recast_en": "A sheep, yes!"
         }
        ],
-       "visual": "🐑🐄",
-       "en": "Do you want to see the sheep and the cows?"
+       "visual": "🐄🐑"
       },
       {
        "id": "n2",
        "speaker": "👨‍🌾",
-       "line": "Kon heter Rosa. Hon ger mjölk.",
+       "line": "Hur många får ser du?",
+       "en": "How many sheep do you see?",
        "choices": [
         {
-         "text": "Oj, vad fint!",
-         "next": null,
+         "text": "Jag ser tre får.",
+         "en": "I see three sheep.",
+         "next": "n3",
          "fit": "ok",
-         "en": "Oh, how nice!"
+         "spoken": "Ja ser tre får."
         },
         {
-         "text": "Hej, Rosa!",
-         "next": null,
-         "fit": "ok",
-         "en": "Hi, Rosa!"
+         "text": "Tre får!",
+         "en": "Three sheep!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag ser en fågel.",
+         "en": "I see a bird.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Count the sheep: 🐑🐑🐑."
         }
        ],
-       "visual": "👉🐄",
-       "en": "The cow is called Rosa. She gives milk."
-      }
-     ]
-    },
-    {
-     "id": "djur_m4",
-     "requires": [
-      "sv_fagel"
-     ],
-     "scene": "A walk in the forest.",
-     "start": "n1",
-     "nodes": [
+       "visual": "🐑🐑🐑"
+      },
       {
-       "id": "n1",
-       "speaker": "🧒",
-       "line": "Hör du fågeln?",
+       "id": "n3",
+       "speaker": "👨‍🌾",
+       "line": "Hör du fågeln? Den sjunger varje morgon.",
+       "en": "Do you hear the bird? It sings every morning.",
        "choices": [
         {
-         "text": "Ja, den sjunger!",
-         "next": null,
-         "fit": "ok",
-         "en": "Yes, it's singing!"
+         "text": "Ja, vad fint!",
+         "en": "Yes, how lovely!",
+         "next": "n4",
+         "fit": "ok"
         },
         {
-         "text": "Nej, jag hör inget.",
-         "next": null,
+         "text": "Ja, jag hör fågeln.",
+         "en": "Yes, I hear the bird.",
+         "next": "n4",
          "fit": "ok",
-         "en": "No, I don't hear anything."
+         "spoken": "Ja, ja hör fågeln."
+        },
+        {
+         "text": "Kon säger vov!",
+         "en": "The cow says woof!",
+         "next": "n3",
+         "fit": "no",
+         "feedback": "We're talking about the bird."
         }
        ],
-       "visual": "🐦",
-       "en": "Do you hear the bird?"
+       "visual": "🐦"
+      },
+      {
+       "id": "n4",
+       "speaker": "👨‍🌾",
+       "line": "Och vad säger kon?",
+       "en": "And what does the cow say?",
+       "choices": [
+        {
+         "text": "Kon säger mu!",
+         "en": "The cow says moo!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Mu!",
+         "en": "Moo!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Kon säger vov!",
+         "en": "The cow says woof!",
+         "next": null,
+         "fit": "meh",
+         "feedback": "That's the dog 🐕.",
+         "recast": "Nej då, hunden säger vov. Kon säger mu!",
+         "recast_en": "No no, the dog says woof. The cow says moo!"
+        }
+       ],
+       "visual": "👉🐄"
       }
+     ],
+     "id": "djur_m2",
+     "requires": [
+      "sv_fagel",
+      "sv_far",
+      "sv_ko"
      ]
     }
-   ]
+   ],
+   "about": "Name animals and talk about pets"
   },
   {
    "id": "hemma",
@@ -2857,220 +3104,436 @@
     "rule": "“The” in the plural: en-words add -na (stolar → stolarna), most ett-words add -en (hus → husen)."
    },
    "dialogue": {
-    "scene": "You're visiting a friend's new home.",
+    "scene": "A friend gives you a tour of their new house.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "🧑",
-      "visual": "🏠",
-      "line": "Välkommen! Kom in.",
+      "line": "Välkommen! Kom in, kom in.",
+      "en": "Welcome! Come in, come in.",
       "choices": [
        {
         "text": "Tack! Vilket fint hus!",
+        "en": "Thanks! What a nice house!",
         "next": "n2",
-        "fit": "ok",
-        "en": "Thanks! What a nice house!"
+        "fit": "ok"
        },
        {
         "text": "Tack! Vilket fin hus!",
+        "en": "Thanks! What a nice house! (wrong: fint)",
         "next": "n2",
         "fit": "meh",
-        "feedback": "Hus is an ett-word, so the adjective takes -t: fint.",
+        "feedback": "Hus is an ett-word, so: fint.",
         "recast": "Tack! Ja, vi trivs i huset.",
-        "en": "Thanks! What a nice house! (wrong: fint)",
-        "recast_en": "Thanks! Yes, we like it here."
+        "recast_en": "Thanks! Yes, we like the house."
+       },
+       {
+        "text": "Jag är trött, hej då.",
+        "en": "I'm tired, bye.",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "Your friend wants to show you around!"
        }
       ],
-      "en": "Welcome! Come in."
+      "visual": "🏠"
      },
      {
       "id": "n2",
       "speaker": "🧑",
-      "visual": "🪑",
-      "line": "Vill du sätta dig? Där är en stol.",
+      "line": "Här är köket. Vill du sätta dig? Där är en stol.",
+      "en": "Here's the kitchen. Want to sit? There's a chair.",
       "choices": [
        {
-        "text": "Ja, tack.",
+        "text": "Ja tack.",
+        "en": "Yes, thanks.",
         "next": "n3",
-        "fit": "ok",
-        "en": "Yes, thanks."
+        "fit": "ok"
        },
        {
         "text": "Var är stolen?",
-        "next": "n3",
-        "fit": "ok",
-        "en": "Where's the chair?"
+        "en": "Where's the chair?",
+        "next": "n2b",
+        "fit": "ok"
+       },
+       {
+        "text": "Nej, jag vill ha en säng.",
+        "en": "No, I want a bed.",
+        "next": "n2",
+        "fit": "no",
+        "feedback": "Not yet, it's still daytime!"
        }
       ],
-      "en": "Would you like to sit? There's a chair."
+      "visual": "🪑"
+     },
+     {
+      "id": "n2b",
+      "speaker": "🧑",
+      "line": "Där, vid fönstret.",
+      "en": "There, by the window.",
+      "choices": [
+       {
+        "text": "Tack!",
+        "en": "Thanks!",
+        "next": "n3",
+        "fit": "ok"
+       },
+       {
+        "text": "Okej, tack!",
+        "en": "Okay, thanks!",
+        "next": "n3",
+        "fit": "ok"
+       },
+       {
+        "text": "Ah, där. Tack!",
+        "en": "Ah, there. Thanks!",
+        "next": "n3",
+        "fit": "ok"
+       }
+      ],
+      "visual": "👉🪑"
      },
      {
       "id": "n3",
       "speaker": "🧑",
-      "visual": "🥛",
       "line": "Vill du ha något att dricka?",
+      "en": "Would you like something to drink?",
       "choices": [
        {
         "text": "Ett glas vatten, tack.",
-        "next": null,
-        "fit": "ok",
-        "en": "A glass of water, please."
+        "en": "A glass of water, please.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "En kopp kaffe, tack.",
+        "en": "A cup of coffee, please.",
+        "next": "n4",
+        "fit": "ok"
        },
        {
         "text": "En glas vatten, tack.",
-        "next": null,
+        "en": "A glass of water, please. (wrong: ett glas)",
+        "next": "n4",
         "fit": "meh",
         "feedback": "Glas is an ett-word.",
         "recast": "Ett glas vatten, självklart!",
-        "en": "A glass of water, please. (wrong: ett glas)",
         "recast_en": "A glass of water, of course!"
        }
       ],
-      "en": "Would you like something to drink?"
+      "visual": "🥛"
+     },
+     {
+      "id": "n4",
+      "speaker": "🧑",
+      "line": "Och uppe finns två sovrum, med två sängar.",
+      "en": "And upstairs there are two bedrooms, with two beds.",
+      "choices": [
+       {
+        "text": "Vad bra! Hur många fönster har huset?",
+        "en": "Great! How many windows does the house have?",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Vad fint!",
+        "en": "How lovely!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Två säng? Vad bra!",
+        "en": "Two bed? Great! (wrong: sängar)",
+        "next": "n5",
+        "fit": "meh",
+        "feedback": "More than one bed: sängar.",
+        "recast": "Ja, två sängar!",
+        "recast_en": "Yes, two beds!"
+       }
+      ],
+      "visual": "🛏️🛏️"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧑",
+      "line": "Tolv fönster! Och nu är det mörkt. Ska jag tända lampan?",
+      "en": "Twelve windows! And now it's dark. Shall I turn on the lamp?",
+      "choices": [
+       {
+        "text": "Ja, gärna!",
+        "en": "Yes, please!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Ja tack, och stäng dörren!",
+        "en": "Yes please, and close the door!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Nej, jag vill ha en kaka.",
+        "en": "No, I want a cookie.",
+        "next": "n5",
+        "fit": "no",
+        "feedback": "It's about the lamp!"
+       }
+      ],
+      "visual": "💡"
      }
     ]
    },
    "mini_dialogues": [
     {
-     "id": "hemma_m1",
-     "requires": [
-      "sv_hus",
-      "sv_stol"
-     ],
-     "scene": "A friend shows you their home.",
+     "scene": "A friend shows you their new home.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑",
-       "line": "Det här är mitt hus.",
+       "line": "Välkommen! Det här är mitt nya hus.",
+       "en": "Welcome! This is my new house.",
        "choices": [
         {
          "text": "Vilket fint hus!",
+         "en": "What a nice house!",
          "next": "n2",
-         "fit": "ok",
-         "en": "What a nice house!"
+         "fit": "ok"
         },
         {
          "text": "Vilket fin hus!",
+         "en": "What a nice house! (wrong: fint)",
          "next": "n2",
          "fit": "meh",
          "feedback": "Hus is an ett-word, so: fint.",
          "recast": "Tack! Ja, huset är fint.",
-         "en": "What a nice house! (wrong: fint)",
          "recast_en": "Thanks! Yes, the house is nice."
+        },
+        {
+         "text": "Hej då!",
+         "en": "Bye!",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "You just arrived!"
         }
        ],
-       "visual": "🏠",
-       "en": "This is my house.",
-       "spoken": "De här e mitt hus."
+       "visual": "🏠"
       },
       {
        "id": "n2",
        "speaker": "🧑",
-       "line": "Sätt dig på stolen.",
+       "line": "Sätt dig! Vill du ha en stol?",
+       "en": "Sit down! Would you like a chair?",
+       "choices": [
+        {
+         "text": "Ja tack.",
+         "en": "Yes, thanks.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Var är stolen?",
+         "en": "Where's the chair?",
+         "next": "n2b",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, jag vill ha en säng.",
+         "en": "No, I want a bed.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Bit early for bed!"
+        }
+       ],
+       "visual": "🪑"
+      },
+      {
+       "id": "n2b",
+       "speaker": "🧑",
+       "line": "Där, vid fönstret.",
+       "en": "There, by the window.",
        "choices": [
         {
          "text": "Tack!",
-         "next": null,
-         "fit": "ok",
-         "en": "Thanks!"
+         "en": "Thanks!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Okej, tack!",
+         "en": "Okay, thanks!",
+         "next": "n3",
+         "fit": "ok"
         },
         {
          "text": "Tack så mycket!",
-         "next": null,
-         "fit": "ok",
-         "en": "Thank you very much!"
+         "en": "Thank you very much!",
+         "next": "n3",
+         "fit": "ok"
         }
        ],
-       "visual": "🪑",
-       "en": "Sit down on the chair."
-      }
-     ]
-    },
-    {
-     "id": "hemma_m2",
-     "requires": [
-      "sv_sang"
-     ],
-     "scene": "You're staying the night.",
-     "start": "n1",
-     "nodes": [
+       "visual": "👉🪑"
+      },
       {
-       "id": "n1",
+       "id": "n3",
        "speaker": "🧑",
-       "line": "Här sover du. Är sängen bra?",
+       "line": "Och här sover du ikväll. Är sängen bra?",
+       "en": "And here's where you sleep tonight. Is the bed OK?",
        "choices": [
         {
          "text": "Ja, den är skön!",
+         "en": "Yes, it's comfy!",
          "next": null,
-         "fit": "ok",
-         "en": "Yes, it's comfy!"
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, sängen är jättebra!",
+         "en": "Yes, the bed is great!",
+         "next": null,
+         "fit": "ok"
         },
         {
          "text": "Ja, det är skön.",
+         "en": "Yes, it's comfy. (wrong: den)",
          "next": null,
          "fit": "meh",
          "feedback": "Säng is an en-word: den, not det.",
          "recast": "Ja, den är skön, eller hur?",
-         "en": "Yes, it's comfy. (wrong: den)",
          "recast_en": "Yes, it's comfy, isn't it?"
         }
        ],
-       "visual": "🛏️",
-       "en": "You sleep here. Is the bed OK?"
+       "visual": "🛏️"
       }
+     ],
+     "id": "hemma_m1",
+     "requires": [
+      "sv_hus",
+      "sv_stol",
+      "sv_sang"
      ]
     },
     {
-     "id": "hemma_m3",
-     "requires": [
-      "sv_lampa",
-      "sv_fonster"
-     ],
-     "scene": "It's getting dark.",
+     "scene": "It's getting dark at your friend's place.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑",
-       "line": "Det är mörkt här.",
+       "line": "Oj, det är mörkt här.",
+       "en": "Oh, it's dark in here.",
        "choices": [
         {
          "text": "Kan du tända lampan?",
+         "en": "Can you turn on the lamp?",
          "next": "n2",
-         "fit": "ok",
-         "en": "Can you turn on the lamp?"
+         "fit": "ok"
         },
         {
-         "text": "Kan du öppna fönstret?",
+         "text": "Var är lampan?",
+         "en": "Where's the lamp?",
          "next": "n2",
-         "fit": "meh",
-         "feedback": "That lets in air, not light.",
-         "recast": "Fönstret? Nej, jag tänder lampan.",
-         "en": "Can you open the window?",
-         "recast_en": "The window? No, I'll turn on the lamp."
+         "fit": "ok"
+        },
+        {
+         "text": "Kan du öppna dörren?",
+         "en": "Can you open the door?",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "That won't make it lighter!"
         }
        ],
-       "visual": "🌙",
-       "en": "It's dark in here."
+       "visual": "🌙"
       },
       {
        "id": "n2",
        "speaker": "🧑",
-       "line": "Så, nu är det ljust!",
+       "line": "Så, nu är det ljust! Är det kallt?",
+       "en": "There, now it's light! Is it cold?",
        "choices": [
         {
-         "text": "Tack!",
-         "next": null,
-         "fit": "ok",
-         "en": "Thanks!"
+         "text": "Ja, lite. Kan du stänga fönstret?",
+         "en": "Yes, a bit. Can you close the window?",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, det är bra.",
+         "en": "No, it's fine.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, kan du stänga fönsteret?",
+         "en": "Yes, can you close the window? (wrong: fönstret)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "The window = fönstret (the e drops out).",
+         "recast": "Fönstret? Visst!",
+         "recast_en": "The window? Sure!"
         }
        ],
-       "visual": "💡",
-       "en": "There, now it's light!"
+       "visual": "💡"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "Någon knackar på dörren!",
+       "en": "Someone's knocking on the door!",
+       "choices": [
+        {
+         "text": "Jag öppnar dörren.",
+         "en": "I'll open the door.",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Vem är det?",
+         "en": "Who is it?",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "God natt!",
+         "en": "Good night!",
+         "next": "n3",
+         "fit": "no",
+         "feedback": "Someone's at the door!"
+        }
+       ],
+       "visual": "🚪"
+      },
+      {
+       "id": "n4",
+       "speaker": "👩",
+       "line": "Hej! Jag är grannen, Anna. Välkommen hit!",
+       "en": "Hi! I'm the neighbour, Anna. Welcome here!",
+       "choices": [
+        {
+         "text": "Hej Anna! Trevligt att träffas.",
+         "en": "Hi Anna! Nice to meet you.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Hej! Kom in!",
+         "en": "Hi! Come in!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Tack så mycket!",
+         "en": "Thank you very much!",
+         "next": null,
+         "fit": "ok"
+        }
+       ]
       }
+     ],
+     "id": "hemma_m2",
+     "requires": [
+      "sv_dorr",
+      "sv_fonster",
+      "sv_lampa"
      ]
     }
    ],
@@ -3103,7 +3566,8 @@
       "label": "short vowel + double consonant"
      }
     ]
-   ]
+   ],
+   "about": "Talk about a home: house, rooms, furniture"
   },
   {
    "id": "familj",
@@ -3132,78 +3596,181 @@
       "id": "n1",
       "speaker": "👵",
       "line": "Hej och välkommen! Jag heter Birgitta.",
+      "en": "Hi and welcome! My name is Birgitta.",
       "choices": [
        {
         "text": "Hej! Trevligt att träffas.",
+        "en": "Hi! Nice to meet you.",
         "next": "n2",
-        "fit": "ok",
-        "en": "Hi! Nice to meet you."
+        "fit": "ok"
        },
        {
         "text": "Tjena!",
+        "en": "Hiya!",
         "next": "n2",
         "fit": "meh",
         "feedback": "Understood, but a bit too casual for a first meeting.",
-        "en": "Hiya!"
+        "recast": "Tjena, tjena! Haha, välkommen!",
+        "recast_en": "Hiya, hiya! Haha, welcome!",
+        "register": "informal"
+       },
+       {
+        "text": "Hej då!",
+        "en": "Bye!",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "You've only just arrived!"
        }
-      ],
-      "en": "Hi and welcome! My name is Birgitta."
+      ]
      },
      {
       "id": "n2",
       "speaker": "👵",
-      "visual": "👧👦",
       "line": "Har du syskon?",
+      "en": "Do you have brothers or sisters?",
       "choices": [
        {
         "text": "Ja, jag har en bror och en syster.",
+        "en": "Yes, I have a brother and a sister.",
         "next": "n3",
-        "fit": "ok",
-        "en": "Yes, I have a brother and a sister."
+        "fit": "ok"
        },
        {
         "text": "Nej, jag är enda barnet.",
+        "en": "No, I'm an only child.",
         "next": "n3",
-        "fit": "ok",
-        "en": "No, I'm an only child."
+        "fit": "ok"
+       },
+       {
+        "text": "Ja, jag har en häst.",
+        "en": "Yes, I have a horse.",
+        "next": "n2",
+        "fit": "no",
+        "feedback": "A horse is not a sibling!"
        }
       ],
-      "en": "Do you have brothers or sisters?"
+      "visual": "👧👦"
      },
      {
       "id": "n3",
       "speaker": "👵",
+      "line": "Och dina föräldrar? Bor din mamma och pappa i närheten?",
+      "en": "And your parents? Do your mum and dad live nearby?",
+      "choices": [
+       {
+        "text": "Ja, mamma och pappa bor i stan.",
+        "en": "Yes, mum and dad live in town.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Nej, de bor långt bort.",
+        "en": "No, they live far away.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag vill ha en bulle.",
+        "en": "I want a bun.",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "Birgitta asked about your parents."
+       }
+      ],
+      "visual": "👩👨"
+     },
+     {
+      "id": "n4",
+      "speaker": "👵",
+      "line": "Vill du se bilder på barnen när de var små?",
+      "en": "Do you want to see photos of the children when they were small?",
+      "choices": [
+       {
+        "text": "Ja, gärna!",
+        "en": "Yes, I'd love to!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Åh, vad söta! Vem är bebisen?",
+        "en": "Oh, how cute! Who's the baby?",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Nej, jag är trött.",
+        "en": "No, I'm tired.",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "A little rude to Birgitta…"
+       }
+      ],
+      "visual": "📷👶"
+     },
+     {
+      "id": "n5",
+      "speaker": "👵",
       "line": "Och hur mår du?",
+      "en": "And how are you?",
       "choices": [
        {
         "text": "Bra, tack! Och du?",
-        "next": null,
+        "en": "Fine, thanks! And you?",
+        "next": "n6",
         "fit": "ok",
         "register": "informal",
-        "en": "Fine, thanks! And you?",
         "spoken": "Bra, tack! Å du?"
        },
        {
         "text": "Bra, tack! Och ni?",
-        "next": null,
+        "en": "Fine, thanks! And you? (formal)",
+        "next": "n6",
         "fit": "meh",
-        "feedback": "Correct, but “ni” to one person sounds old-fashioned. Since the 1970s du-reform, Swedes say “du” to almost everyone, elders included.",
-        "register": "formal",
-        "en": "Fine, thanks! And you? (formal)"
+        "feedback": "Correct, but \"ni\" to one person sounds old-fashioned. Swedes say \"du\" to almost everyone, elders included.",
+        "recast": "Du kan säga du till mig, vännen!",
+        "recast_en": "You can call me \"du\", dear!",
+        "register": "formal"
+       },
+       {
+        "text": "Jättebra, tack så mycket!",
+        "en": "Great, thanks a lot!",
+        "next": "n6",
+        "fit": "ok"
        }
       ],
-      "en": "And how are you?",
       "spoken": "Å humårru?"
+     },
+     {
+      "id": "n6",
+      "speaker": "👵",
+      "line": "Jag mår också bra, tack! Nu ska vi äta.",
+      "en": "I'm fine too, thanks! Now let's eat.",
+      "choices": [
+       {
+        "text": "Vad bra! Tack!",
+        "en": "Great! Thanks!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Mmm, vad gott det luktar!",
+        "en": "Mmm, it smells delicious!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Tack så mycket!",
+        "en": "Thank you very much!",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "🍲"
      }
     ]
    },
    "mini_dialogues": [
     {
-     "id": "familj_m1",
-     "requires": [
-      "sv_mamma",
-      "sv_pappa"
-     ],
      "scene": "Your friend introduces their parents.",
      "start": "n1",
      "nodes": [
@@ -3211,74 +3778,98 @@
        "id": "n1",
        "speaker": "👧",
        "line": "Det här är min mamma och min pappa.",
+       "en": "This is my mum and my dad.",
        "choices": [
         {
          "text": "Hej! Trevligt att träffas.",
-         "next": null,
+         "en": "Hi! Nice to meet you.",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "God dag!",
+         "en": "Good day!",
+         "next": "n2",
          "fit": "ok",
-         "en": "Hi! Nice to meet you."
+         "register": "formal"
         },
         {
          "text": "Hej då!",
+         "en": "Bye!",
          "next": "n1",
          "fit": "no",
-         "feedback": "That's goodbye. You're just meeting them.",
-         "en": "Bye!"
+         "feedback": "That's goodbye. You're just meeting them."
         }
        ],
-       "visual": "👩👨",
-       "en": "This is my mum and my dad."
-      }
-     ]
-    },
-    {
-     "id": "familj_m2",
-     "requires": [
-      "sv_barn"
-     ],
-     "scene": "Chatting with a neighbour.",
-     "start": "n1",
-     "nodes": [
+       "visual": "👩👨"
+      },
       {
-       "id": "n1",
-       "speaker": "👵",
-       "line": "Har du barn?",
+       "id": "n2",
+       "speaker": "👩",
+       "line": "Hej! Vad roligt att träffa dig. Har du barn?",
+       "en": "Hi! How nice to meet you. Do you have children?",
        "choices": [
         {
          "text": "Ja, jag har två barn.",
-         "next": null,
-         "fit": "ok",
          "en": "Yes, I have two children.",
+         "next": "n3",
+         "fit": "ok",
          "spoken": "Ja, ja har två barn."
         },
         {
          "text": "Nej, jag har inga barn.",
-         "next": null,
-         "fit": "ok",
-         "en": "No, I don't have any children."
+         "en": "No, I don't have any children.",
+         "next": "n3",
+         "fit": "ok"
         },
         {
          "text": "Ja, jag har två barnen.",
-         "next": null,
+         "en": "Yes, I have two the-children. (wrong: barn)",
+         "next": "n3",
          "fit": "meh",
-         "feedback": "No “the” after a number: två barn.",
+         "feedback": "No \"the\" after a number: två barn.",
          "recast": "Två barn, vad roligt!",
-         "en": "Yes, I have two the-children. (wrong: två barn)",
          "recast_en": "Two children, how lovely!"
         }
        ],
-       "visual": "🧒🧒",
-       "en": "Do you have children?"
+       "visual": "🧒🧒"
+      },
+      {
+       "id": "n3",
+       "speaker": "👨",
+       "line": "Vill du ha kaffe?",
+       "en": "Would you like coffee?",
+       "choices": [
+        {
+         "text": "Ja tack, gärna!",
+         "en": "Yes please, gladly!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Nej tack, jag är mätt.",
+         "en": "No thanks, I'm full.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja tack, en kopp kaffe.",
+         "en": "Yes please, a cup of coffee.",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "☕"
       }
+     ],
+     "id": "familj_m1",
+     "requires": [
+      "sv_mamma",
+      "sv_pappa",
+      "sv_barn"
      ]
     },
     {
-     "id": "familj_m3",
-     "requires": [
-      "sv_bebis",
-      "sv_flicka",
-      "sv_pojke"
-     ],
      "scene": "A friend shows you their new baby.",
      "start": "n1",
      "nodes": [
@@ -3286,44 +3877,123 @@
        "id": "n1",
        "speaker": "👩",
        "line": "Titta, vår bebis!",
+       "en": "Look, our baby!",
        "choices": [
         {
          "text": "Åh, vad söt! Är det en flicka eller en pojke?",
+         "en": "Oh, how cute! Is it a girl or a boy?",
          "next": "n2",
-         "fit": "ok",
-         "en": "Oh, how cute! Is it a girl or a boy?"
+         "fit": "ok"
         },
         {
          "text": "Åh, vad söt!",
+         "en": "Oh, how cute!",
          "next": "n2",
-         "fit": "ok",
-         "en": "Oh, how cute!"
+         "fit": "ok"
+        },
+        {
+         "text": "Är det en katt?",
+         "en": "Is it a cat?",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "That's a baby! 👶"
         }
        ],
-       "visual": "👶",
-       "en": "Look, our baby!"
+       "visual": "👶"
       },
       {
        "id": "n2",
        "speaker": "👩",
        "line": "Det är en flicka. Hon heter Ella.",
+       "en": "It's a girl. Her name is Ella.",
        "choices": [
         {
          "text": "Vilket fint namn!",
-         "next": null,
-         "fit": "ok",
-         "en": "What a lovely name!"
+         "en": "What a lovely name!",
+         "next": "n3",
+         "fit": "ok"
         },
         {
          "text": "Grattis!",
-         "next": null,
-         "fit": "ok",
-         "en": "Congratulations!"
+         "en": "Congratulations!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Vilken fin namn!",
+         "en": "What a lovely name! (wrong: vilket fint)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Namn is an ett-word: vilket fint namn.",
+         "recast": "Tack! Ja, vilket fint namn.",
+         "recast_en": "Thanks! Yes, what a lovely name."
         }
        ],
-       "visual": "👧",
-       "en": "It's a girl. Her name is Ella."
+       "visual": "👧"
+      },
+      {
+       "id": "n3",
+       "speaker": "👩",
+       "line": "Och det här är hennes bror, Leo.",
+       "en": "And this is her brother, Leo.",
+       "choices": [
+        {
+         "text": "Hej Leo! Är du en stor pojke nu?",
+         "en": "Hi Leo! Are you a big boy now?",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Hej Leo!",
+         "en": "Hi Leo!",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Hej! Är du en stor flicka?",
+         "en": "Hi! Are you a big girl?",
+         "next": "n4",
+         "fit": "meh",
+         "feedback": "Leo is a boy: pojke.",
+         "recast": "Haha, jag är en pojke!",
+         "recast_en": "Haha, I'm a boy!"
+        }
+       ],
+       "visual": "👦"
+      },
+      {
+       "id": "n4",
+       "speaker": "🧒",
+       "line": "Jag är fem år! Bebisen sover.",
+       "en": "I'm five! The baby is sleeping.",
+       "choices": [
+        {
+         "text": "Shh, vi är tysta då.",
+         "en": "Shh, let's be quiet then.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Fem år! Vad stor du är!",
+         "en": "Five! How big you are!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Vad snällt att du är tyst.",
+         "en": "How kind of you to be quiet.",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "😴👶"
       }
+     ],
+     "id": "familj_m2",
+     "requires": [
+      "sv_flicka",
+      "sv_pojke",
+      "sv_bebis"
      ]
     }
    ],
@@ -3342,7 +4012,8 @@
       "label": "short vowel + double consonant"
      }
     ]
-   ]
+   ],
+   "about": "Meet the family and say who is who"
   },
   {
    "id": "verb1",
@@ -3363,62 +4034,6 @@
    },
    "mini_dialogues": [
     {
-     "scene": "A friend asks about yesterday.",
-     "start": "n1",
-     "nodes": [
-      {
-       "id": "n1",
-       "speaker": "🧑",
-       "line": "Vad gjorde du igår?",
-       "choices": [
-        {
-         "text": "Jag dansade hela kvällen!",
-         "next": "n2",
-         "fit": "ok",
-         "en": "I danced all evening!"
-        },
-        {
-         "text": "Jag dansar hela kvällen!",
-         "next": "n2",
-         "fit": "meh",
-         "feedback": "That's now. For yesterday: dansade.",
-         "recast": "Du dansade? Vad kul!",
-         "en": "I dance all evening! (wrong: dansade)",
-         "recast_en": "You danced? How fun!"
-        }
-       ],
-       "visual": "⏪💃",
-       "en": "What did you do yesterday?",
-       "spoken": "Va gjorde ru igår?"
-      },
-      {
-       "id": "n2",
-       "speaker": "🧑",
-       "line": "Vad kul! Var du trött sen?",
-       "choices": [
-        {
-         "text": "Ja, jag sov länge idag.",
-         "next": null,
-         "fit": "ok",
-         "en": "Yes, I slept in today."
-        },
-        {
-         "text": "Nej, inte alls!",
-         "next": null,
-         "fit": "ok",
-         "en": "No, not at all!"
-        }
-       ],
-       "en": "How fun! Were you tired afterwards?"
-      }
-     ],
-     "id": "verb1_m1",
-     "requires": [
-      "sv_dansa",
-      "sv_sova"
-     ]
-    },
-    {
      "scene": "Breakfast talk.",
      "start": "n1",
      "nodes": [
@@ -3426,30 +4041,203 @@
        "id": "n1",
        "speaker": "👩",
        "line": "Åt du frukost idag?",
+       "en": "Did you have breakfast today?",
        "choices": [
         {
          "text": "Ja, jag åt gröt.",
-         "next": null,
-         "fit": "ok",
-         "en": "Yes, I had porridge."
+         "en": "Yes, I had porridge.",
+         "next": "n2",
+         "fit": "ok"
         },
         {
          "text": "Ja, jag äter gröt.",
-         "next": null,
-         "fit": "meh",
-         "feedback": "That's now. Already happened: åt.",
-         "recast": "Du åt gröt? Gott!",
          "en": "Yes, I eat porridge. (wrong: åt)",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "It already happened: åt.",
+         "recast": "Du åt gröt? Gott!",
          "recast_en": "You had porridge? Yum!"
+        },
+        {
+         "text": "Jag sover.",
+         "en": "I'm sleeping.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "You're awake and talking!"
         }
        ],
-       "visual": "🥣",
-       "en": "Did you have breakfast today?"
+       "visual": "🥣"
+      },
+      {
+       "id": "n2",
+       "speaker": "👩",
+       "line": "Och vad drack du?",
+       "en": "And what did you drink?",
+       "choices": [
+        {
+         "text": "Jag drack kaffe.",
+         "en": "I drank coffee.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag drack te.",
+         "en": "I drank tea.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag dricker kaffe.",
+         "en": "I drink coffee. (wrong: drack)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "It already happened: drack.",
+         "recast": "Du drack kaffe, ja!",
+         "recast_en": "You drank coffee, yes!"
+        }
+       ],
+       "visual": "☕🍵"
+      },
+      {
+       "id": "n3",
+       "speaker": "👩",
+       "line": "Sov du gott i natt?",
+       "en": "Did you sleep well last night?",
+       "choices": [
+        {
+         "text": "Ja, jag sov jättegott!",
+         "en": "Yes, I slept really well!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, jag sov dåligt.",
+         "en": "No, I slept badly.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, jag sover gott.",
+         "en": "Yes, I sleep well. (wrong: sov)",
+         "next": null,
+         "fit": "meh",
+         "feedback": "Last night already happened: sov.",
+         "recast": "Du sov gott? Skönt!",
+         "recast_en": "You slept well? Nice!"
+        }
+       ],
+       "visual": "😴"
+      }
+     ],
+     "id": "verb1_m1",
+     "requires": [
+      "sv_ata",
+      "sv_dricka",
+      "sv_sova"
+     ]
+    },
+    {
+     "scene": "A friend asks about yesterday's party.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "🧑",
+       "line": "Vad gjorde du igår kväll?",
+       "en": "What did you do last night?",
+       "choices": [
+        {
+         "text": "Jag dansade hela kvällen!",
+         "en": "I danced all evening!",
+         "next": "n2",
+         "fit": "ok",
+         "spoken": "Ja dansade hela kvällen!"
+        },
+        {
+         "text": "Jag dansar hela kvällen!",
+         "en": "I dance all evening! (wrong: dansade)",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "Yesterday → dansade.",
+         "recast": "Du dansade? Vad kul!",
+         "recast_en": "You danced? How fun!"
+        },
+        {
+         "text": "Jag vill ha en kaka.",
+         "en": "I want a cookie.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Kim asked about last night."
+        }
+       ],
+       "visual": "⏪💃",
+       "spoken": "Va gjorde ru igår kväll?"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑",
+       "line": "Vad kul! Åt ni något?",
+       "en": "How fun! Did you eat anything?",
+       "choices": [
+        {
+         "text": "Ja, vi åt pizza.",
+         "en": "Yes, we ate pizza.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, vi bara dansade.",
+         "en": "No, we just danced.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, vi äter pizza.",
+         "en": "Yes, we eat pizza. (wrong: åt)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Yesterday → åt.",
+         "recast": "Ni åt pizza? Gott!",
+         "recast_en": "You ate pizza? Yum!"
+        }
+       ],
+       "visual": "🍕"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "Var du trött sen?",
+       "en": "Were you tired afterwards?",
+       "choices": [
+        {
+         "text": "Ja, jag sov länge idag.",
+         "en": "Yes, I slept in today.",
+         "next": null,
+         "fit": "ok",
+         "spoken": "Ja, ja sov länge idag."
+        },
+        {
+         "text": "Nej, inte alls!",
+         "en": "No, not at all!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, jag sover länge idag.",
+         "en": "Yes, I sleep in today. (wrong: sov)",
+         "next": null,
+         "fit": "meh",
+         "feedback": "This morning already happened: sov.",
+         "recast": "Du sov länge, skönt!",
+         "recast_en": "You slept in, nice!"
+        }
+       ],
+       "visual": "🥱"
       }
      ],
      "id": "verb1_m2",
      "requires": [
-      "sv_ata"
+      "sv_dansa"
      ]
     }
    ],
@@ -3461,78 +4249,153 @@
       "id": "n1",
       "speaker": "🧑‍💼",
       "line": "Hej! Vad gjorde du i helgen?",
+      "en": "Hi! What did you do at the weekend?",
       "choices": [
        {
         "text": "Jag sov länge och åt pannkakor.",
+        "en": "I slept in and ate pancakes.",
         "next": "n2",
         "fit": "ok",
-        "en": "I slept in and ate pancakes.",
         "spoken": "Ja sov länge å åt pannkakor."
        },
        {
         "text": "Jag sover länge och äter pannkakor.",
+        "en": "I sleep in and eat pancakes. (wrong: past)",
         "next": "n2",
         "fit": "meh",
-        "feedback": "Sounds like you're doing it right now. Weekend = past: sov, åt.",
+        "feedback": "The weekend is over: sov, åt.",
         "recast": "Du sov länge och åt pannkakor? Härligt!",
-        "en": "I sleep in and eat pancakes. (wrong: past)",
         "recast_en": "You slept in and ate pancakes? Lovely!"
+       },
+       {
+        "text": "Jag vill ha en kopp.",
+        "en": "I want a cup.",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "Maja asked about your weekend."
        }
       ],
       "visual": "📅",
-      "en": "Hi! What did you do at the weekend?",
       "spoken": "Hej! Va gjorde ru i helgen?"
      },
      {
       "id": "n2",
       "speaker": "🧑‍💼",
-      "line": "Drack du kaffe också?",
+      "line": "Härligt! Drack du kaffe också?",
+      "en": "Lovely! Did you drink coffee too?",
       "choices": [
        {
         "text": "Ja, jag drack mycket kaffe!",
+        "en": "Yes, I drank lots of coffee!",
         "next": "n3",
-        "fit": "ok",
-        "en": "Yes, I drank lots of coffee!"
+        "fit": "ok"
+       },
+       {
+        "text": "Nej, jag drack te.",
+        "en": "No, I drank tea.",
+        "next": "n3",
+        "fit": "ok"
        },
        {
         "text": "Ja, jag dricker kaffe.",
+        "en": "Yes, I drink coffee. (wrong: drack)",
         "next": "n3",
         "fit": "meh",
         "feedback": "Past: drack.",
         "recast": "Du drack kaffe, ja!",
-        "en": "Yes, I drink coffee. (wrong: drack)",
         "recast_en": "You drank coffee, yes!"
        }
       ],
-      "visual": "☕",
-      "en": "Did you drink coffee too?"
+      "visual": "☕"
      },
      {
       "id": "n3",
       "speaker": "🧑‍💼",
       "line": "Och på lördagskvällen?",
+      "en": "And on Saturday evening?",
       "choices": [
        {
         "text": "Då dansade vi!",
-        "next": null,
-        "fit": "ok",
-        "en": "Then we danced!"
+        "en": "Then we danced!",
+        "next": "n4",
+        "fit": "ok"
        },
        {
         "text": "Då dansar vi!",
-        "next": null,
+        "en": "Then we dance! (wrong: dansade)",
+        "next": "n4",
         "fit": "meh",
         "feedback": "Past: dansade.",
         "recast": "Ni dansade? Kul!",
-        "en": "Then we dance! (wrong: dansade)",
         "recast_en": "You danced? Fun!"
+       },
+       {
+        "text": "Då sov jag.",
+        "en": "Then I slept.",
+        "next": "n4",
+        "fit": "ok"
        }
       ],
-      "visual": "🌙💃",
-      "en": "And on Saturday evening?"
+      "visual": "🌙💃"
+     },
+     {
+      "id": "n4",
+      "speaker": "🧑‍💼",
+      "line": "Vad kul! Vad åt ni på festen?",
+      "en": "How fun! What did you eat at the party?",
+      "choices": [
+       {
+        "text": "Vi åt tårta!",
+        "en": "We ate cake!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Vi åt pizza och drack läsk.",
+        "en": "We ate pizza and drank soda.",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag sover nu.",
+        "en": "I'm sleeping now.",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "You're at work, wide awake!"
+       }
+      ],
+      "visual": "🍰🍕"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧑‍💼",
+      "line": "Härligt. Ska vi ta en kaffe innan mötet?",
+      "en": "Lovely. Shall we grab a coffee before the meeting?",
+      "choices": [
+       {
+        "text": "Ja, gärna!",
+        "en": "Yes, gladly!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Ja, jag drack ingen kaffe i morse.",
+        "en": "Yes, I didn't have any coffee this morning.",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Nej tack, jag drack tre koppar redan.",
+        "en": "No thanks, I already drank three cups.",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "☕"
      }
     ]
-   }
+   },
+   "about": "Say what you did yesterday: åt, drack, sov"
   },
   {
    "id": "verb2",
@@ -3553,41 +4416,6 @@
    },
    "mini_dialogues": [
     {
-     "scene": "Book club.",
-     "start": "n1",
-     "nodes": [
-      {
-       "id": "n1",
-       "speaker": "👵",
-       "line": "Läste du boken?",
-       "choices": [
-        {
-         "text": "Ja, jag läste den igår.",
-         "next": null,
-         "fit": "ok",
-         "en": "Yes, I read it yesterday.",
-         "spoken": "Ja, ja läste den igår."
-        },
-        {
-         "text": "Ja, jag läser den igår.",
-         "next": null,
-         "fit": "meh",
-         "feedback": "Igår → läste.",
-         "recast": "Du läste den igår? Bra!",
-         "en": "Yes, I read it yesterday. (wrong: läste)",
-         "recast_en": "You read it yesterday? Good!"
-        }
-       ],
-       "visual": "📖",
-       "en": "Did you read the book?"
-      }
-     ],
-     "id": "verb2_m1",
-     "requires": [
-      "sv_lasa"
-     ]
-    },
-    {
      "scene": "Back from holiday.",
      "start": "n1",
      "nodes": [
@@ -3595,84 +4423,347 @@
        "id": "n1",
        "speaker": "🧑",
        "line": "Vad gjorde du på semestern?",
+       "en": "What did you do on holiday?",
        "choices": [
         {
          "text": "Jag simmade och sprang varje dag.",
-         "next": null,
-         "fit": "ok",
-         "en": "I swam and ran every day."
+         "en": "I swam and ran every day.",
+         "next": "n2",
+         "fit": "ok"
         },
         {
          "text": "Jag simmar och springer varje dag.",
-         "next": null,
-         "fit": "meh",
-         "feedback": "Holiday is over → simmade, sprang.",
-         "recast": "Du simmade och sprang? Vad duktig!",
          "en": "I swim and run every day. (wrong: past)",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "The holiday is over: simmade, sprang.",
+         "recast": "Du simmade och sprang? Vad duktig!",
          "recast_en": "You swam and ran? Well done!"
+        },
+        {
+         "text": "Jag har en säng.",
+         "en": "I have a bed.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Kim asked about your holiday."
         }
        ],
-       "visual": "🏖️",
-       "en": "What did you do on holiday?"
+       "visual": "🏖️"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑",
+       "line": "Läste du något bra?",
+       "en": "Did you read anything good?",
+       "choices": [
+        {
+         "text": "Ja, jag läste en bok varje dag.",
+         "en": "Yes, I read a book every day.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, jag läste inget.",
+         "en": "No, I didn't read anything.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, jag läser en bok.",
+         "en": "Yes, I'm reading a book. (wrong: läste)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "On holiday (already happened): läste.",
+         "recast": "Du läste en bok, bra!",
+         "recast_en": "You read a book, good!"
+        }
+       ],
+       "visual": "📖"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "Vad härligt! Var det varmt?",
+       "en": "How lovely! Was it warm?",
+       "choices": [
+        {
+         "text": "Ja, jättevarmt!",
+         "en": "Yes, really warm!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, det regnade.",
+         "en": "No, it rained.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ganska varmt.",
+         "en": "Quite warm.",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "☀️"
+      }
+     ],
+     "id": "verb2_m1",
+     "requires": [
+      "sv_springa",
+      "sv_lasa",
+      "sv_simma"
+     ]
+    },
+    {
+     "scene": "At the karaoke bar.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "👧",
+       "line": "Sjöng du på festen igår?",
+       "en": "Did you sing at the party yesterday?",
+       "choices": [
+        {
+         "text": "Ja, jag sjöng hela kvällen!",
+         "en": "Yes, I sang all evening!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, jag sjunger hela kvällen!",
+         "en": "Yes, I sing all evening! (wrong: sjöng)",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "Yesterday → sjöng.",
+         "recast": "Du sjöng hela kvällen? Haha!",
+         "recast_en": "You sang all evening? Haha!"
+        },
+        {
+         "text": "Jag simmar.",
+         "en": "I'm swimming.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Saga asked about singing."
+        }
+       ],
+       "visual": "🎤🎉"
+      },
+      {
+       "id": "n2",
+       "speaker": "👧",
+       "line": "Vad sjöng du?",
+       "en": "What did you sing?",
+       "choices": [
+        {
+         "text": "Jag sjöng ABBA, såklart!",
+         "en": "I sang ABBA, of course!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag sjöng en gammal låt.",
+         "en": "I sang an old song.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag sprang hem.",
+         "en": "I ran home.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Saga asked what you sang."
+        }
+       ],
+       "visual": "🎶"
+      },
+      {
+       "id": "n3",
+       "speaker": "👧",
+       "line": "Haha! Sjunger du ikväll också?",
+       "en": "Haha! Are you singing tonight too?",
+       "choices": [
+        {
+         "text": "Ja, absolut!",
+         "en": "Yes, absolutely!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, ikväll vilar jag.",
+         "en": "No, tonight I'm resting.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Kanske!",
+         "en": "Maybe!",
+         "next": null,
+         "fit": "ok"
+        }
+       ]
       }
      ],
      "id": "verb2_m2",
      "requires": [
-      "sv_simma",
-      "sv_springa"
+      "sv_sjunga"
      ]
     }
    ],
    "dialogue": {
-    "scene": "The morning after a party.",
+    "scene": "The morning after a party, a friend wants to hear everything.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "👧",
-      "line": "Sjöng du på festen igår?",
+      "line": "God morgon! Sjöng du på festen igår?",
+      "en": "Good morning! Did you sing at the party yesterday?",
       "choices": [
        {
         "text": "Ja, jag sjöng hela kvällen!",
+        "en": "Yes, I sang all evening!",
         "next": "n2",
-        "fit": "ok",
-        "en": "Yes, I sang all evening!"
+        "fit": "ok"
        },
        {
         "text": "Ja, jag sjunger hela kvällen!",
+        "en": "Yes, I sing all evening! (wrong: sjöng)",
         "next": "n2",
         "fit": "meh",
-        "feedback": "Igår → sjöng.",
+        "feedback": "Yesterday → sjöng.",
         "recast": "Du sjöng hela kvällen? Haha!",
-        "en": "Yes, I sing all evening! (wrong: sjöng)",
         "recast_en": "You sang all evening? Haha!"
+       },
+       {
+        "text": "Jag läser en bok.",
+        "en": "I'm reading a book.",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "Saga asked about the party."
        }
       ],
-      "visual": "🎤🎉",
-      "en": "Did you sing at the party yesterday?"
+      "visual": "🎤🎉"
      },
      {
       "id": "n2",
       "speaker": "👧",
-      "line": "Och sedan?",
+      "line": "Haha! Och sedan?",
+      "en": "Haha! And then?",
       "choices": [
        {
         "text": "Sedan sprang jag hem.",
-        "next": null,
-        "fit": "ok",
-        "en": "Then I ran home."
+        "en": "Then I ran home.",
+        "next": "n3",
+        "fit": "ok"
        },
        {
         "text": "Sedan läste jag en bok i sängen.",
-        "next": null,
-        "fit": "ok",
-        "en": "Then I read a book in bed."
+        "en": "Then I read a book in bed.",
+        "next": "n3",
+        "fit": "ok"
+       },
+       {
+        "text": "Sedan springer jag hem.",
+        "en": "Then I run home. (wrong: sprang)",
+        "next": "n3",
+        "fit": "meh",
+        "feedback": "Past: sprang.",
+        "recast": "Du sprang hem? Mitt i natten?",
+        "recast_en": "You ran home? In the middle of the night?"
+       }
+      ]
+     },
+     {
+      "id": "n3",
+      "speaker": "👧",
+      "line": "Mitt i natten? Var det kallt?",
+      "en": "In the middle of the night? Was it cold?",
+      "choices": [
+       {
+        "text": "Ja, jättekallt!",
+        "en": "Yes, freezing!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Nej, det var skönt.",
+        "en": "No, it was nice.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag simmar varje dag.",
+        "en": "I swim every day.",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "Saga asked if it was cold."
        }
       ],
-      "en": "And then?"
+      "visual": "🌙"
+     },
+     {
+      "id": "n4",
+      "speaker": "👧",
+      "line": "Ska vi simma idag? Det är varmt.",
+      "en": "Shall we go swimming today? It's warm.",
+      "choices": [
+       {
+        "text": "Ja, gärna! Jag simmade inte i går.",
+        "en": "Yes, gladly! I didn't swim yesterday.",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Nej tack, jag är trött.",
+        "en": "No thanks, I'm tired.",
+        "next": "n5",
+        "fit": "ok",
+        "spoken": "Nej tack, ja e trött."
+       },
+       {
+        "text": "Ja, vi simmade!",
+        "en": "Yes, we swam! (wrong: it's for today)",
+        "next": "n5",
+        "fit": "meh",
+        "feedback": "Today, not yesterday: vi simmar.",
+        "recast": "Ja, vi simmar idag!",
+        "recast_en": "Yes, we swim today!"
+       }
+      ],
+      "visual": "🏊"
+     },
+     {
+      "id": "n5",
+      "speaker": "👧",
+      "line": "Bra, vi ses vid sjön klockan två!",
+      "en": "Great, see you at the lake at two!",
+      "choices": [
+       {
+        "text": "Vi ses!",
+        "en": "See you!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Toppen, vi ses då!",
+        "en": "Great, see you then!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Okej, hej då!",
+        "en": "Okay, bye!",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "🏞️"
      }
     ]
-   }
+   },
+   "about": "Weekend stories: sprang, läste, sjöng"
   },
   {
    "id": "asikter",
@@ -3688,6 +4779,106 @@
    ],
    "mini_dialogues": [
     {
+     "scene": "Fika break at work.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "🧑‍💼",
+       "line": "Vill du ha kaffe?",
+       "en": "Would you like coffee?",
+       "choices": [
+        {
+         "text": "Ja tack, jag tycker om kaffe.",
+         "en": "Yes please, I like coffee.",
+         "next": "n2",
+         "fit": "ok",
+         "spoken": "Ja tack, ja tycker om kaffe."
+        },
+        {
+         "text": "Nej tack, jag är trött på kaffe.",
+         "en": "No thanks, I'm tired of coffee.",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej tack, jag gillar inte regn.",
+         "en": "No thanks, I don't like rain.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Nothing to do with rain!"
+        }
+       ],
+       "visual": "☕"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑‍💼",
+       "line": "Vilket väder idag! Det regnar igen.",
+       "en": "What weather today! It's raining again.",
+       "choices": [
+        {
+         "text": "Usch, jag gillar inte regn.",
+         "en": "Ugh, I don't like rain.",
+         "next": "n3",
+         "fit": "ok",
+         "spoken": "Usch, ja gillar inte regn."
+        },
+        {
+         "text": "Jag tycker om regn.",
+         "en": "I like rain.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag gillar inte regnet inte.",
+         "en": "I don't like the rain not. (double not)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Only one inte: Jag gillar inte regn.",
+         "recast": "Nej, ingen gillar regn!",
+         "recast_en": "No, nobody likes rain!"
+        }
+       ],
+       "visual": "🌧️"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑‍💼",
+       "line": "Du ser trött ut. Är du trött?",
+       "en": "You look tired. Are you tired?",
+       "choices": [
+        {
+         "text": "Ja, jag är trött.",
+         "en": "Yes, I'm tired.",
+         "next": null,
+         "fit": "ok",
+         "spoken": "Ja, ja e trött."
+        },
+        {
+         "text": "Nej, jag är bara hungrig.",
+         "en": "No, I'm just hungry.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Lite trött.",
+         "en": "A bit tired.",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "🥱"
+      }
+     ],
+     "id": "asikter_m1",
+     "requires": [
+      "sv_p_tyckerom",
+      "sv_p_gillarinte",
+      "sv_p_trott"
+     ]
+    },
+    {
      "scene": "A friend wants to go out.",
      "start": "n1",
      "nodes": [
@@ -3695,71 +4886,126 @@
        "id": "n1",
        "speaker": "🧑",
        "line": "Ska vi gå ut ikväll?",
+       "en": "Shall we go out tonight?",
        "choices": [
         {
-         "text": "Nej tack, jag är trött.",
-         "next": null,
-         "fit": "ok",
-         "en": "No thanks, I'm tired.",
-         "spoken": "Nej tack, ja e trött."
+         "text": "Ja! Jag är hungrig.",
+         "en": "Yes! I'm hungry.",
+         "next": "n2",
+         "fit": "ok"
         },
         {
-         "text": "Ja! Jag är hungrig.",
-         "next": null,
+         "text": "Vad tycker du?",
+         "en": "What do you think?",
+         "next": "n1b",
          "fit": "ok",
-         "en": "Yes! I'm hungry."
+         "spoken": "Va tycker du?"
         },
         {
          "text": "Det var kul!",
-         "next": null,
-         "fit": "meh",
-         "feedback": "That's past: “it was fun”. Nothing has happened yet!",
          "en": "That was fun!",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "That's past: \"it was fun\". Nothing has happened yet!",
+         "recast": "Det blir kul, menar du!",
+         "recast_en": "It will be fun, you mean!",
          "spoken": "De va kul!"
         }
        ],
-       "visual": "🌃",
-       "en": "Shall we go out tonight?"
-      }
-     ],
-     "id": "asikter_m1",
-     "requires": [
-      "sv_p_trott",
-      "sv_p_hungrig"
-     ]
-    },
-    {
-     "scene": "Fika break.",
-     "start": "n1",
-     "nodes": [
+       "visual": "🌃"
+      },
       {
-       "id": "n1",
-       "speaker": "🧑‍💼",
-       "line": "Vill du ha kaffe?",
+       "id": "n1b",
+       "speaker": "🧑",
+       "line": "Jag tycker att vi äter pizza!",
+       "en": "I think we should eat pizza!",
        "choices": [
         {
-         "text": "Ja tack, jag tycker om kaffe.",
-         "next": null,
-         "fit": "ok",
-         "en": "Yes please, I like coffee.",
-         "spoken": "Ja tack, ja tycker om kaffe."
+         "text": "Ja, gärna!",
+         "en": "Yes, gladly!",
+         "next": "n2",
+         "fit": "ok"
         },
         {
-         "text": "Nej tack, jag gillar inte regn.",
-         "next": null,
-         "fit": "no",
-         "feedback": "Nothing to do with rain!",
-         "en": "No thanks, I don't like rain."
+         "text": "Bra idé!",
+         "en": "Good idea!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Okej!",
+         "en": "Okay!",
+         "next": "n2",
+         "fit": "ok"
         }
        ],
-       "visual": "☕",
-       "en": "Would you like coffee?"
+       "visual": "🍕"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑",
+       "line": "Pizza då? Vad tycker du?",
+       "en": "Pizza then? What do you think?",
+       "choices": [
+        {
+         "text": "Jag tycker om pizza!",
+         "en": "I like pizza!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag gillar inte pizza.",
+         "en": "I don't like pizza.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag är en pizza.",
+         "en": "I am a pizza.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "You just said \"I am a pizza\"."
+        }
+       ],
+       "visual": "🍕"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "(Senare) Hur var kvällen?",
+       "en": "(Later) How was the evening?",
+       "choices": [
+        {
+         "text": "Det var kul!",
+         "en": "That was fun!",
+         "next": null,
+         "fit": "ok",
+         "spoken": "De va kul!"
+        },
+        {
+         "text": "Det var jättekul, tack!",
+         "en": "That was great fun, thanks!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Det är kul!",
+         "en": "It is fun! (it's over now: var)",
+         "next": null,
+         "fit": "meh",
+         "feedback": "The evening is over: det var kul.",
+         "recast": "Ja, det var kul!",
+         "recast_en": "Yes, it was fun!"
+        }
+       ],
+       "visual": "🎉"
       }
      ],
      "id": "asikter_m2",
      "requires": [
-      "sv_p_tyckerom",
-      "sv_p_gillarinte"
+      "sv_p_hungrig",
+      "sv_p_kul",
+      "sv_p_vadtycker"
      ]
     }
    ],
@@ -3771,51 +5017,177 @@
       "id": "n1",
       "speaker": "👵",
       "line": "Vad tycker du om Sverige?",
+      "en": "What do you think of Sweden?",
       "choices": [
        {
         "text": "Jag tycker om Sverige, men jag gillar inte regn!",
+        "en": "I like Sweden, but I don't like rain!",
         "next": "n2",
         "fit": "ok",
-        "en": "I like Sweden, but I don't like rain!",
         "spoken": "Ja tycker om Sverige, men ja gillar inte regn!"
        },
        {
+        "text": "Jag tycker om Sverige!",
+        "en": "I like Sweden!",
+        "next": "n2",
+        "fit": "ok"
+       },
+       {
         "text": "Jag är hungrig.",
+        "en": "I'm hungry.",
         "next": "n2",
         "fit": "meh",
         "feedback": "Honest, but not an answer!",
-        "en": "I'm hungry.",
+        "recast": "Haha, då ska du få en bulle. Men Sverige då?",
+        "recast_en": "Haha, then you'll get a bun. But Sweden?",
         "spoken": "Ja e hungri."
        }
       ],
       "visual": "🇸🇪",
-      "en": "What do you think of Sweden?",
       "spoken": "Va tycker ru om Sverige?"
      },
      {
       "id": "n2",
       "speaker": "👵",
       "line": "Haha, ingen gillar regn. Var midsommar kul?",
+      "en": "Haha, nobody likes rain. Was Midsummer fun?",
       "choices": [
        {
         "text": "Ja, det var kul!",
-        "next": null,
+        "en": "Yes, it was fun!",
+        "next": "n3",
         "fit": "ok",
-        "en": "Yes, it was fun!"
+        "spoken": "Ja, de va kul!"
+       },
+       {
+        "text": "Ja, jättekul!",
+        "en": "Yes, great fun!",
+        "next": "n3",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag gillar inte kaffe.",
+        "en": "I don't like coffee.",
+        "next": "n2",
+        "fit": "no",
+        "feedback": "Birgitta asked about Midsummer."
+       }
+      ],
+      "visual": "🌼"
+     },
+     {
+      "id": "n3",
+      "speaker": "👵",
+      "line": "Vad tycker du om svensk mat?",
+      "en": "What do you think of Swedish food?",
+      "choices": [
+       {
+        "text": "Jag tycker om köttbullar!",
+        "en": "I like meatballs!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Jag gillar inte sill.",
+        "en": "I don't like herring.",
+        "next": "n4",
+        "fit": "ok"
        },
        {
         "text": "Vad tycker du?",
-        "next": null,
-        "fit": "ok",
         "en": "What do you think?",
+        "next": "n3b",
+        "fit": "ok",
         "spoken": "Va tycker du?"
        }
       ],
-      "visual": "🌼",
-      "en": "Haha, nobody likes rain. Was Midsummer fun?"
+      "visual": "🍽️"
+     },
+     {
+      "id": "n3b",
+      "speaker": "👵",
+      "line": "Jag tycker om allt! Särskilt kanelbullar.",
+      "en": "I like everything! Especially cinnamon buns.",
+      "choices": [
+       {
+        "text": "Jag också!",
+        "en": "Me too!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Mmm, kanelbullar!",
+        "en": "Mmm, cinnamon buns!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Vad gott!",
+        "en": "How tasty!",
+        "next": "n4",
+        "fit": "ok"
+       }
+      ],
+      "visual": "🥐"
+     },
+     {
+      "id": "n4",
+      "speaker": "👵",
+      "line": "Du ser trött ut. Vill du ha kaffe?",
+      "en": "You look tired. Would you like coffee?",
+      "choices": [
+       {
+        "text": "Ja tack, jag är trött.",
+        "en": "Yes please, I'm tired.",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Nej tack, jag är inte trött.",
+        "en": "No thanks, I'm not tired.",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Det var kul!",
+        "en": "That was fun!",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "Birgitta offered coffee.",
+        "spoken": "De va kul!"
+       }
+      ],
+      "visual": "☕"
+     },
+     {
+      "id": "n5",
+      "speaker": "👵",
+      "line": "Varsågod. Kom och hälsa på igen!",
+      "en": "Here you go. Come and visit again!",
+      "choices": [
+       {
+        "text": "Tack, det gör jag gärna!",
+        "en": "Thanks, I'd love to!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Tack så mycket!",
+        "en": "Thank you very much!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Tack! Det var trevligt.",
+        "en": "Thanks! That was nice.",
+        "next": null,
+        "fit": "ok"
+       }
+      ]
      }
     ]
-   }
+   },
+   "about": "Say what you like, and how you feel"
   },
   {
    "id": "ordfoljd",
@@ -3831,95 +5203,371 @@
    "tip": "Swedish keeps the verb in 2nd place. Start with a time word and the subject jumps behind the verb: Jag åt fisk → Igår åt jag fisk.",
    "mini_dialogues": [
     {
-     "scene": "Planning the weekend.",
+     "scene": "Planning the weekend with a friend.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑",
        "line": "Vad gör ni på lördag?",
+       "en": "What are you doing on Saturday?",
        "choices": [
         {
          "text": "På lördag spelar vi fotboll.",
-         "next": null,
-         "fit": "ok",
-         "en": "On Saturday we play football."
+         "en": "On Saturday we play football.",
+         "next": "n2",
+         "fit": "ok"
         },
         {
          "text": "På lördag vi spelar fotboll.",
-         "next": null,
+         "en": "On Saturday we play football. (wrong word order)",
+         "next": "n2",
          "fit": "meh",
          "feedback": "Verb second: På lördag spelar vi.",
          "recast": "Ni spelar fotboll på lördag? Kul!",
-         "en": "On Saturday we play football. (wrong word order)",
          "recast_en": "You're playing football on Saturday? Fun!"
+        },
+        {
+         "text": "Jag har en hund.",
+         "en": "I have a dog.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Kim asked about Saturday."
         }
        ],
-       "visual": "📅⚽",
-       "en": "What are you doing on Saturday?"
+       "visual": "📅⚽"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑",
+       "line": "Kul! Och vad åt du igår?",
+       "en": "Fun! And what did you eat yesterday?",
+       "choices": [
+        {
+         "text": "Igår åt jag fisk.",
+         "en": "Yesterday I ate fish.",
+         "next": "n3",
+         "fit": "ok",
+         "spoken": "Igår åt ja fisk."
+        },
+        {
+         "text": "Igår jag åt fisk.",
+         "en": "Yesterday I ate fish. (wrong word order)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Verb second: Igår åt jag.",
+         "recast": "Du åt fisk igår? Gott!",
+         "recast_en": "You ate fish yesterday? Yum!"
+        },
+        {
+         "text": "Nu dricker vi kaffe.",
+         "en": "Now we're drinking coffee.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Kim asked about yesterday."
+        }
+       ],
+       "visual": "⏪🐟"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "Mmm. Ska vi ta en fika nu?",
+       "en": "Mmm. Shall we have a fika now?",
+       "choices": [
+        {
+         "text": "Ja! Nu dricker vi kaffe.",
+         "en": "Yes! Now we're drinking coffee.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, gärna!",
+         "en": "Yes, gladly!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja! Nu vi dricker kaffe.",
+         "en": "Yes! Now we're drinking coffee. (wrong word order)",
+         "next": null,
+         "fit": "meh",
+         "feedback": "Verb second: Nu dricker vi.",
+         "recast": "Ja, nu dricker vi kaffe!",
+         "recast_en": "Yes, now we're drinking coffee!"
+        }
+       ],
+       "visual": "☕"
       }
      ],
      "id": "ordfoljd_m1",
      "requires": [
-      "sv_v2_lordag"
+      "sv_v2_lordag",
+      "sv_v2_igar",
+      "sv_v2_nu"
+     ]
+    },
+    {
+     "scene": "Talking about your family's habits.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "👩",
+       "line": "Vad gör din syster i morgon?",
+       "en": "What's your sister doing tomorrow?",
+       "choices": [
+        {
+         "text": "I morgon reser hon till Malmö.",
+         "en": "Tomorrow she's travelling to Malmö.",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "I morgon hon reser till Malmö.",
+         "en": "Tomorrow she's travelling to Malmö. (wrong word order)",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "Verb second: I morgon reser hon.",
+         "recast": "Hon reser till Malmö i morgon? Trevligt!",
+         "recast_en": "She's going to Malmö tomorrow? Nice!"
+        },
+        {
+         "text": "Igår åt jag fisk.",
+         "en": "Yesterday I ate fish.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Anna asked about tomorrow.",
+         "spoken": "Igår åt ja fisk."
+        }
+       ],
+       "visual": "🌅🚆"
+      },
+      {
+       "id": "n2",
+       "speaker": "👩",
+       "line": "Och din bror? Sjunger han fortfarande?",
+       "en": "And your brother? Does he still sing?",
+       "choices": [
+        {
+         "text": "Ja, ibland sjunger han i duschen.",
+         "en": "Yes, sometimes he sings in the shower.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, ibland han sjunger i duschen.",
+         "en": "Yes, sometimes he sings in the shower. (wrong word order)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Verb second: Ibland sjunger han.",
+         "recast": "Haha, han sjunger i duschen!",
+         "recast_en": "Haha, he sings in the shower!"
+        },
+        {
+         "text": "På lördag spelar vi fotboll.",
+         "en": "On Saturday we play football.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Anna asked about your brother."
+        }
+       ],
+       "visual": "🚿🎤"
+      },
+      {
+       "id": "n3",
+       "speaker": "👩",
+       "line": "Haha! Sjunger han bra?",
+       "en": "Haha! Does he sing well?",
+       "choices": [
+        {
+         "text": "Nej, inte alls!",
+         "en": "No, not at all!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, ganska bra!",
+         "en": "Yes, quite well!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ibland!",
+         "en": "Sometimes!",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "😂"
+      }
+     ],
+     "id": "ordfoljd_m2",
+     "requires": [
+      "sv_v2_imorgon",
+      "sv_v2_ibland"
      ]
     }
    ],
    "dialogue": {
-    "scene": "Catching up with a friend.",
+    "scene": "Catching up with a friend you haven't seen for a while.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "🧑",
-      "line": "Vad åt du igår?",
+      "line": "Hej! Vad åt du igår?",
+      "en": "Hi! What did you eat yesterday?",
       "choices": [
        {
         "text": "Igår åt jag fisk.",
+        "en": "Yesterday I ate fish.",
         "next": "n2",
         "fit": "ok",
-        "en": "Yesterday I ate fish.",
         "spoken": "Igår åt ja fisk."
        },
        {
         "text": "Igår jag åt fisk.",
+        "en": "Yesterday I ate fish. (wrong word order)",
         "next": "n2",
         "fit": "meh",
         "feedback": "Verb second: Igår åt jag.",
         "recast": "Du åt fisk igår? Gott!",
-        "en": "Yesterday I ate fish. (wrong word order)",
         "recast_en": "You ate fish yesterday? Yum!"
+       },
+       {
+        "text": "I morgon reser hon till Malmö.",
+        "en": "Tomorrow she's going to Malmö.",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "Kim asked about yesterday."
        }
       ],
-      "visual": "⏪🐟",
-      "en": "What did you eat yesterday?"
+      "visual": "⏪🐟"
      },
      {
       "id": "n2",
       "speaker": "🧑",
       "line": "Och i morgon?",
+      "en": "And tomorrow?",
       "choices": [
        {
         "text": "I morgon reser jag till Malmö.",
-        "next": null,
-        "fit": "ok",
-        "en": "Tomorrow I'm going to Malmö."
+        "en": "Tomorrow I'm going to Malmö.",
+        "next": "n3",
+        "fit": "ok"
        },
        {
         "text": "I morgon jag reser till Malmö.",
-        "next": null,
+        "en": "Tomorrow I'm going to Malmö. (wrong word order)",
+        "next": "n3",
         "fit": "meh",
         "feedback": "Verb second: I morgon reser jag.",
         "recast": "Du reser till Malmö i morgon? Trevlig resa!",
-        "en": "Tomorrow I'm going to Malmö. (wrong word order)",
         "recast_en": "You're going to Malmö tomorrow? Have a nice trip!"
+       },
+       {
+        "text": "Jag har en katt.",
+        "en": "I have a cat.",
+        "next": "n2",
+        "fit": "no",
+        "feedback": "Kim asked about tomorrow."
        }
       ],
-      "visual": "🌅🚆",
-      "en": "And tomorrow?"
+      "visual": "🌅🚆"
+     },
+     {
+      "id": "n3",
+      "speaker": "🧑",
+      "line": "Spännande! Vad gör du på lördag då?",
+      "en": "Exciting! What are you doing on Saturday then?",
+      "choices": [
+       {
+        "text": "På lördag spelar vi fotboll i Malmö.",
+        "en": "On Saturday we're playing football in Malmö.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "På lördag vi spelar fotboll.",
+        "en": "On Saturday we play football. (wrong word order)",
+        "next": "n4",
+        "fit": "meh",
+        "feedback": "Verb second: På lördag spelar vi.",
+        "recast": "Ni spelar fotboll på lördag? Kul!",
+        "recast_en": "You're playing football on Saturday? Fun!"
+       },
+       {
+        "text": "Ingenting, jag är trött.",
+        "en": "Nothing, I'm tired.",
+        "next": "n4",
+        "fit": "ok"
+       }
+      ],
+      "visual": "📅⚽"
+     },
+     {
+      "id": "n4",
+      "speaker": "🧑",
+      "line": "Och din bror, sjunger han fortfarande?",
+      "en": "And your brother, does he still sing?",
+      "choices": [
+       {
+        "text": "Ja, ibland sjunger han i duschen!",
+        "en": "Yes, sometimes he sings in the shower!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Ibland han sjunger i duschen.",
+        "en": "Sometimes he sings in the shower. (wrong word order)",
+        "next": "n5",
+        "fit": "meh",
+        "feedback": "Verb second: Ibland sjunger han.",
+        "recast": "Haha, han sjunger i duschen!",
+        "recast_en": "Haha, he sings in the shower!"
+       },
+       {
+        "text": "Igår åt jag fisk.",
+        "en": "Yesterday I ate fish.",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "Kim asked about your brother.",
+        "spoken": "Igår åt ja fisk."
+       }
+      ],
+      "visual": "🚿🎤"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧑",
+      "line": "Haha! Ska vi ta en kaffe nu?",
+      "en": "Haha! Shall we have a coffee now?",
+      "choices": [
+       {
+        "text": "Ja! Nu dricker vi kaffe.",
+        "en": "Yes! Now we drink coffee.",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Ja, gärna!",
+        "en": "Yes, gladly!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Nej tack, jag måste gå.",
+        "en": "No thanks, I have to go.",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "☕"
      }
     ]
-   }
+   },
+   "about": "Start with a time word: Igår åt jag…"
   },
   {
    "id": "idiom",
@@ -3934,123 +5582,355 @@
    ],
    "mini_dialogues": [
     {
-     "scene": "A colleague panics.",
+     "scene": "A colleague panics before a deadline.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑‍💼",
        "line": "Oj, jag glömde mötet!",
+       "en": "Oops, I forgot the meeting!",
        "choices": [
         {
          "text": "Det är ingen ko på isen.",
-         "next": null,
+         "en": "No rush, it's fine.",
+         "next": "n2",
          "fit": "ok",
-         "en": "No rush, it's fine. (lit. there's no cow on the ice)",
          "spoken": "De e ingen ko på isen."
         },
         {
+         "text": "Ingen fara på taket!",
+         "en": "No problem!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
          "text": "Jag lägger rabarber på den!",
-         "next": null,
+         "en": "Dibs on it!",
+         "next": "n1",
          "fit": "no",
-         "feedback": "That means “I call dibs”. Not very helpful here!",
-         "en": "Dibs! (lit. I put rhubarb on it)",
+         "feedback": "That means \"I call dibs\". Not very helpful here!",
          "spoken": "Ja lägger rabarber på den!"
         }
        ],
-       "visual": "😱📅",
-       "en": "Oops, I forgot the meeting!"
+       "visual": "😱📅"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑‍💼",
+       "line": "Tack. Och vem tar den sista kanelbullen?",
+       "en": "Thanks. And who gets the last cinnamon bun?",
+       "choices": [
+        {
+         "text": "Jag lägger rabarber på den!",
+         "en": "Dibs on it!",
+         "next": "n3",
+         "fit": "ok",
+         "spoken": "Ja lägger rabarber på den!"
+        },
+        {
+         "text": "Du kan ta den.",
+         "en": "You can have it.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag lägger tomater på den!",
+         "en": "I put tomatoes on it!",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "The idiom is rabarber (rhubarb), not tomatoes!",
+         "recast": "Rabarber, menar du! Okej, den är din.",
+         "recast_en": "Rhubarb, you mean! Okay, it's yours."
+        }
+       ],
+       "visual": "🥐"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑‍💼",
+       "line": "Haha, okej. Mötet är i morgon istället.",
+       "en": "Haha, okay. The meeting is tomorrow instead.",
+       "choices": [
+        {
+         "text": "Ser du, ingen fara på taket!",
+         "en": "See, no problem!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Bra, det är ingen ko på isen då.",
+         "en": "Good, no rush then.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Toppen!",
+         "en": "Great!",
+         "next": null,
+         "fit": "ok"
+        }
+       ]
       }
      ],
      "id": "idiom_m1",
      "requires": [
       "sv_id_ko",
-      "sv_id_rabarber"
+      "sv_id_rabarber",
+      "sv_id_taket"
      ]
     },
     {
-     "scene": "Someone spilled coffee on your sofa.",
+     "scene": "Gossip at the office about a new colleague.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
-       "speaker": "🧑",
-       "line": "Förlåt! Jag spillde kaffe!",
+       "speaker": "🧑‍💼",
+       "line": "Den nya chefen fick jobbet utan intervju!",
+       "en": "The new boss got the job without an interview!",
        "choices": [
         {
-         "text": "Ingen fara på taket!",
-         "next": null,
-         "fit": "ok",
-         "en": "No problem! (lit. no danger on the roof)"
+         "text": "Han gled in på en räkmacka.",
+         "en": "He had it easy.",
+         "next": "n2",
+         "fit": "ok"
         },
         {
-         "text": "Tala är silver, tystnad är guld.",
-         "next": null,
-         "fit": "meh",
-         "feedback": "That means “better to stay quiet”, a bit cold here.",
-         "en": "Speech is silver, silence is golden."
+         "text": "Wow, vilken tur!",
+         "en": "Wow, what luck!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Det är ingen ko på isen.",
+         "en": "No rush, it's fine.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Means \"no hurry\", but she's gossiping!",
+         "spoken": "De e ingen ko på isen."
         }
        ],
-       "visual": "☕🛋️",
-       "en": "Sorry! I spilled coffee!"
+       "visual": "🧑‍💼🦐"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑‍💼",
+       "line": "Ska vi säga något till honom?",
+       "en": "Should we say something to him?",
+       "choices": [
+        {
+         "text": "Nej. Tala är silver, tystnad är guld.",
+         "en": "No. Speech is silver, silence is golden.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej, vi säger ingenting.",
+         "en": "No, we say nothing.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Tala är guld, tystnad är silver.",
+         "en": "Speech is gold, silence is silver. (mixed up)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Other way round: tala är silver, tystnad är guld.",
+         "recast": "Tystnad är guld, ja. Vi säger inget!",
+         "recast_en": "Silence is golden, yes. We say nothing!"
+        }
+       ],
+       "visual": "🤫"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑‍💼",
+       "line": "Du har rätt. Fika?",
+       "en": "You're right. Fika?",
+       "choices": [
+        {
+         "text": "Ja, gärna!",
+         "en": "Yes, gladly!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Alltid!",
+         "en": "Always!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, nu!",
+         "en": "Yes, now!",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "☕"
       }
      ],
      "id": "idiom_m2",
      "requires": [
-      "sv_id_taket",
-      "sv_id_tystnad"
+      "sv_id_tystnad",
+      "sv_id_rakmacka"
      ]
     }
    ],
    "dialogue": {
-    "scene": "Gossip at the office about a new boss.",
+    "scene": "Office gossip over fika.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "🧑‍💼",
       "line": "Den nya chefen fick jobbet utan intervju!",
+      "en": "The new boss got the job without an interview!",
       "choices": [
        {
         "text": "Han gled in på en räkmacka.",
+        "en": "He had it easy.",
         "next": "n2",
-        "fit": "ok",
-        "en": "He had it easy. (lit. he slid in on a shrimp sandwich)"
+        "fit": "ok"
        },
        {
         "text": "Ingen fara på taket!",
+        "en": "No problem!",
         "next": "n2",
         "fit": "meh",
-        "feedback": "Means “no problem”, but you're supposed to be gossiping!",
-        "en": "No problem! (lit. no danger on the roof)"
+        "feedback": "Means \"no problem\", but you're supposed to be gossiping!",
+        "recast": "Hm, nej, men han gled in på en räkmacka!",
+        "recast_en": "Hm, no, but he had it easy!"
+       },
+       {
+        "text": "Jag lägger rabarber på den!",
+        "en": "Dibs on it!",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "That means \"I call dibs\".",
+        "spoken": "Ja lägger rabarber på den!"
        }
       ],
-      "visual": "🧑‍💼🦐",
-      "en": "The new boss got the job without an interview!"
+      "visual": "🧑‍💼🦐"
      },
      {
       "id": "n2",
       "speaker": "🧑‍💼",
       "line": "Och nu vill han ha hörnkontoret.",
+      "en": "And now he wants the corner office.",
       "choices": [
        {
         "text": "Jag lägger rabarber på det först!",
-        "next": null,
-        "fit": "ok",
-        "en": "I call dibs on it first!"
+        "en": "I call dibs on it first!",
+        "next": "n3",
+        "fit": "ok"
        },
        {
         "text": "Tala är silver, tystnad är guld.",
-        "next": null,
-        "fit": "ok",
-        "en": "Speech is silver, silence is golden."
+        "en": "Speech is silver, silence is golden.",
+        "next": "n3",
+        "fit": "ok"
+       },
+       {
+        "text": "Det är ingen ko på isen.",
+        "en": "No rush, it's fine.",
+        "next": "n2",
+        "fit": "no",
+        "feedback": "It's urgent, he wants the office!",
+        "spoken": "De e ingen ko på isen."
        }
       ],
-      "visual": "🏢",
-      "en": "And now he wants the corner office."
+      "visual": "🏢"
+     },
+     {
+      "id": "n3",
+      "speaker": "🧑‍💼",
+      "line": "Oj! Där kommer han. Vad gör vi?",
+      "en": "Oops! Here he comes. What do we do?",
+      "choices": [
+       {
+        "text": "Tystnad är guld!",
+        "en": "Silence is golden!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Vi dricker kaffe och säger inget.",
+        "en": "We drink coffee and say nothing.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Vi gled in på en räkmacka.",
+        "en": "We had it easy.",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "Doesn't fit: he's coming!"
+       }
+      ],
+      "visual": "🚶‍♂️"
+     },
+     {
+      "id": "n4",
+      "speaker": "🧑‍💼",
+      "line": "Phew, han gick förbi. Jag spillde kaffe på bordet!",
+      "en": "Phew, he walked past. I spilled coffee on the table!",
+      "choices": [
+       {
+        "text": "Ingen fara på taket!",
+        "en": "No problem!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Det är ingen ko på isen.",
+        "en": "No rush, it's fine.",
+        "next": "n5",
+        "fit": "ok",
+        "spoken": "De e ingen ko på isen."
+       },
+       {
+        "text": "Ingen fara på golvet!",
+        "en": "No danger on the floor!",
+        "next": "n5",
+        "fit": "meh",
+        "feedback": "The idiom is på taket (on the roof)!",
+        "recast": "Haha, på taket, menar du!",
+        "recast_en": "Haha, on the roof, you mean!"
+       }
+      ],
+      "visual": "☕💦"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧑‍💼",
+      "line": "Haha, tack. Du är bra på idiom nu!",
+      "en": "Haha, thanks. You're good at idioms now!",
+      "choices": [
+       {
+        "text": "Tack! Jag gled inte in på en räkmacka.",
+        "en": "Thanks! I didn't have it easy.",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Tack så mycket!",
+        "en": "Thank you very much!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Tack, det var kul!",
+        "en": "Thanks, that was fun!",
+        "next": null,
+        "fit": "ok"
+       }
+      ]
      }
     ]
-   }
+   },
+   "about": "Swedish idioms: ingen ko på isen"
   },
   {
    "id": "vardag",
@@ -4066,112 +5946,355 @@
    "tip": "Real spoken Swedish is short and casual. These phrases are for friends, not job interviews.",
    "mini_dialogues": [
     {
-     "scene": "Running into a friend.",
+     "scene": "Running into a friend in town.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑",
        "line": "Tjena! Läget?",
+       "en": "Hiya! What's up?",
        "choices": [
         {
          "text": "Schysst! Och du?",
-         "next": null,
+         "en": "Good! And you?",
+         "next": "n2",
          "fit": "ok",
-         "register": "informal",
-         "en": "Good! And you?"
+         "register": "informal"
         },
         {
          "text": "God dag, hur står det till?",
-         "next": null,
+         "en": "Good day, how do you do?",
+         "next": "n2",
          "fit": "meh",
          "feedback": "Very formal for a friend, like a 1950s radio host.",
-         "register": "formal",
-         "en": "Good day, how do you do?"
+         "recast": "Haha, så formell! Läget är bra!",
+         "recast_en": "Haha, so formal! Things are good!",
+         "register": "formal"
+        },
+        {
+         "text": "Hej då!",
+         "en": "Bye!",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "You just met!"
         }
        ],
-       "visual": "👋",
-       "en": "Hiya! What's up?"
+       "visual": "👋"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑",
+       "line": "Bra! Men jag har för mycket jobb.",
+       "en": "Good! But I have too much work.",
+       "choices": [
+        {
+         "text": "Det löser sig.",
+         "en": "It'll work out.",
+         "next": "n3",
+         "fit": "ok",
+         "spoken": "De löser sej."
+        },
+        {
+         "text": "Åh nej. Det löser sig!",
+         "en": "Oh no. It'll work out!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Schysst!",
+         "en": "Nice!",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "That's a bit mean when Kim is stressed!"
+        }
+       ],
+       "visual": "😩💻"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "Tack. Ses vi på fredag?",
+       "en": "Thanks. See you on Friday?",
+       "choices": [
+        {
+         "text": "Schysst, vi ses!",
+         "en": "Cool, see you!",
+         "next": null,
+         "fit": "ok",
+         "register": "informal"
+        },
+        {
+         "text": "Ja, vi ses på fredag!",
+         "en": "Yes, see you on Friday!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Absolut!",
+         "en": "Absolutely!",
+         "next": null,
+         "fit": "ok"
+        }
+       ]
       }
      ],
      "id": "vardag_m1",
      "requires": [
       "sv_c_laget",
-      "sv_c_schysst"
+      "sv_c_schysst",
+      "sv_c_loser"
+     ]
+    },
+    {
+     "scene": "Your flatmate wants to clean.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "🧑",
+       "line": "Ska vi städa idag?",
+       "en": "Shall we clean today?",
+       "choices": [
+        {
+         "text": "Orka!",
+         "en": "Can't be bothered!",
+         "next": "n2",
+         "fit": "ok",
+         "register": "informal"
+        },
+        {
+         "text": "Ja, okej.",
+         "en": "Yes, okay.",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Lagom är bäst.",
+         "en": "Just right is best.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Wise, but it's a yes/no question!"
+        }
+       ],
+       "visual": "🧹"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑",
+       "line": "Kom igen, bara lite.",
+       "en": "Come on, just a little.",
+       "choices": [
+        {
+         "text": "Okej, lagom mycket då.",
+         "en": "Okay, just enough then.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Lagom är bäst!",
+         "en": "Just right is best!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Orka mycket!",
+         "en": "Can't be bothered a lot! (not a phrase)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Orka! stands alone. Try: lagom mycket.",
+         "recast": "Haha, okej, vi städar lagom mycket.",
+         "recast_en": "Haha, okay, we'll clean just enough."
+        }
+       ],
+       "visual": "🧽"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "Schysst, då fikar vi sen!",
+       "en": "Cool, then we'll have fika after!",
+       "choices": [
+        {
+         "text": "Schysst!",
+         "en": "Nice!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Nu snackar vi!",
+         "en": "Now we're talking!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Okej!",
+         "en": "Okay!",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "☕"
+      }
+     ],
+     "id": "vardag_m2",
+     "requires": [
+      "sv_c_orka",
+      "sv_c_lagom"
      ]
     }
    ],
    "dialogue": {
-    "scene": "Your flatmate on a Sunday.",
+    "scene": "Sunday with your flatmate.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "🧑",
-      "line": "Ska vi städa idag?",
+      "line": "Tjena! Läget?",
+      "en": "Hiya! What's up?",
       "choices": [
        {
-        "text": "Orka!",
+        "text": "Schysst! Och du?",
+        "en": "Good! And you?",
         "next": "n2",
         "fit": "ok",
-        "register": "informal",
-        "en": "Can't be bothered!"
+        "register": "informal"
        },
        {
-        "text": "Ja, gärna! Jag älskar att städa!",
+        "text": "Bra, tack. Och du?",
+        "en": "Fine, thanks. And you?",
         "next": "n2",
-        "fit": "ok",
-        "en": "Yes, gladly! I love cleaning!"
+        "fit": "ok"
+       },
+       {
+        "text": "God natt!",
+        "en": "Good night!",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "It's the morning!"
        }
-      ],
-      "visual": "🧹",
-      "en": "Shall we clean today?"
+      ]
      },
      {
       "id": "n2",
       "speaker": "🧑",
-      "line": "Men vi har gäster i kväll…",
+      "line": "Bra! Ska vi städa idag?",
+      "en": "Good! Shall we clean today?",
       "choices": [
        {
-        "text": "Det löser sig.",
+        "text": "Orka!",
+        "en": "Can't be bothered!",
         "next": "n3",
         "fit": "ok",
-        "en": "It'll work out.",
-        "spoken": "De löser sej."
+        "register": "informal"
        },
        {
-        "text": "Lagom är bäst.",
+        "text": "Ja, gärna! Jag älskar att städa!",
+        "en": "Yes, gladly! I love cleaning!",
         "next": "n3",
-        "fit": "meh",
-        "feedback": "Wise, but not an answer to the guests problem.",
-        "en": "Just right is best."
+        "fit": "ok"
+       },
+       {
+        "text": "Det löser sig.",
+        "en": "It'll work out.",
+        "next": "n2",
+        "fit": "no",
+        "feedback": "Kim asked a yes/no question.",
+        "spoken": "De löser sej."
        }
       ],
-      "visual": "🍽️👥",
-      "en": "But we have guests tonight…"
+      "visual": "🧹"
      },
      {
       "id": "n3",
       "speaker": "🧑",
+      "line": "Men vi har gäster i kväll…",
+      "en": "But we have guests tonight…",
+      "choices": [
+       {
+        "text": "Det löser sig.",
+        "en": "It'll work out.",
+        "next": "n4",
+        "fit": "ok",
+        "spoken": "De löser sej."
+       },
+       {
+        "text": "Okej, vi städar lite.",
+        "en": "Okay, we'll clean a bit.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Lagom är bäst.",
+        "en": "Just right is best.",
+        "next": "n4",
+        "fit": "meh",
+        "feedback": "Wise, but not an answer to the guests problem.",
+        "recast": "Ja ja, men gästerna kommer klockan sju!",
+        "recast_en": "Yeah yeah, but the guests come at seven!"
+       }
+      ],
+      "visual": "🍽️👥"
+     },
+     {
+      "id": "n4",
+      "speaker": "🧑",
       "line": "Okej, vi städar lite. Lagom mycket.",
+      "en": "Okay, we'll clean a bit. Just enough.",
       "choices": [
        {
         "text": "Schysst!",
-        "next": null,
-        "fit": "ok",
-        "en": "Nice!"
+        "en": "Nice!",
+        "next": "n5",
+        "fit": "ok"
        },
        {
         "text": "Lagom är bäst!",
-        "next": null,
-        "fit": "ok",
-        "en": "Just right is best!"
+        "en": "Just right is best!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Orka!",
+        "en": "Can't be bothered!",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "You already agreed to clean!"
        }
       ],
-      "en": "Okay, we'll clean a bit. Just enough."
+      "visual": "🧽"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧑",
+      "line": "Klart! Ska vi fika nu?",
+      "en": "Done! Shall we have fika now?",
+      "choices": [
+       {
+        "text": "Schysst, nu snackar vi!",
+        "en": "Cool, now we're talking!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Ja, gärna!",
+        "en": "Yes, gladly!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Absolut!",
+        "en": "Absolutely!",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "☕"
      }
     ]
-   }
+   },
+   "about": "Casual Swedish: Läget? Orka! Schysst!"
   },
   {
    "id": "svarmor",
@@ -4194,156 +6317,482 @@
        "id": "n1",
        "speaker": "👵",
        "line": "Välkommen! Kom in, kom in!",
+       "en": "Welcome! Come in, come in!",
        "choices": [
         {
          "text": "Tack! Ska jag ta av mig skorna?",
+         "en": "Thanks! Should I take my shoes off?",
          "next": "n2",
-         "fit": "ok",
-         "en": "Thanks! Should I take my shoes off?"
+         "fit": "ok"
         },
         {
          "text": "Tack!",
+         "en": "Thanks!",
          "next": "n2",
          "fit": "meh",
          "feedback": "You walked in with your shoes on. In Sweden they come off indoors.",
          "recast": "Skorna kan du ställa här, vännen.",
-         "en": "Thanks!",
          "recast_en": "You can put your shoes here, dear."
+        },
+        {
+         "text": "Hej då!",
+         "en": "Bye!",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "You just arrived!"
         }
        ],
-       "visual": "🚪",
-       "en": "Welcome! Come in, come in!"
+       "visual": "🚪"
       },
       {
        "id": "n2",
        "speaker": "👵",
-       "line": "Här är tofflor till dig.",
+       "line": "Ja tack, här är tofflor till dig.",
+       "en": "Yes please, here are some slippers for you.",
        "choices": [
         {
          "text": "Tack! Vad fint ni har det!",
-         "next": null,
-         "fit": "ok",
-         "en": "Thanks! What a lovely home you have!"
+         "en": "Thanks! What a lovely home you have!",
+         "next": "n3",
+         "fit": "ok"
         },
         {
          "text": "Tack så mycket!",
-         "next": null,
-         "fit": "ok",
-         "en": "Thank you very much!"
+         "en": "Thank you very much!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag vill ha en kopp.",
+         "en": "I want a cup.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Say thanks for the slippers first!"
         }
        ],
-       "visual": "🥿",
-       "en": "Here are some slippers for you."
+       "visual": "🥿"
+      },
+      {
+       "id": "n3",
+       "speaker": "👵",
+       "line": "Tack, vännen! Maten är snart klar.",
+       "en": "Thanks, dear! The food is almost ready.",
+       "choices": [
+        {
+         "text": "Mmm, det luktar gott!",
+         "en": "Mmm, it smells good!",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Kan jag hjälpa till?",
+         "en": "Can I help?",
+         "next": "n3b",
+         "fit": "ok"
+        },
+        {
+         "text": "Vad trevligt!",
+         "en": "How nice!",
+         "next": "n4",
+         "fit": "ok"
+        }
+       ],
+       "visual": "🍲"
+      },
+      {
+       "id": "n3b",
+       "speaker": "👵",
+       "line": "Nej då, sätt dig och vila.",
+       "en": "No no, sit down and rest.",
+       "choices": [
+        {
+         "text": "Tack, vad snällt!",
+         "en": "Thanks, how kind!",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Okej, tack!",
+         "en": "Okay, thanks!",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Säkert?",
+         "en": "Sure?",
+         "next": "n4",
+         "fit": "ok"
+        }
+       ]
+      },
+      {
+       "id": "n4",
+       "speaker": "👵",
+       "line": "(Efter maten) Smakade det?",
+       "en": "(After the meal) Did you like it?",
+       "choices": [
+        {
+         "text": "Ja! Tack för maten!",
+         "en": "Yes! Thanks for the meal!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, det var jättegott. Tack för maten!",
+         "en": "Yes, it was delicious. Thanks for the meal!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ja!",
+         "en": "Yes!",
+         "next": null,
+         "fit": "meh",
+         "feedback": "In Sweden you always add: Tack för maten!",
+         "recast": "Vad roligt! (Säg tack för maten, vännen.)",
+         "recast_en": "How nice! (Say thanks for the meal, dear.)"
+        }
+       ],
+       "visual": "🍽️"
       }
      ],
      "id": "svarmor_m1",
      "requires": [
       "sv_sv_skorna",
-      "sv_sv_fint"
+      "sv_sv_fint",
+      "sv_sv_tack"
+     ]
+    },
+    {
+     "scene": "Sunday cake at your mother-in-law's.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "👵",
+       "line": "Här är tårta! Är den god?",
+       "en": "Here's cake! Is it good?",
+       "choices": [
+        {
+         "text": "Det var jättegott!",
+         "en": "It was delicious!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Mmm, ja!",
+         "en": "Mmm, yes!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Ska jag ta av mig skorna?",
+         "en": "Should I take my shoes off?",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "You're already inside eating cake!"
+        }
+       ],
+       "visual": "🍰"
+      },
+      {
+       "id": "n2",
+       "speaker": "👵",
+       "line": "Vill du ha mer?",
+       "en": "Would you like more?",
+       "choices": [
+        {
+         "text": "Får jag ta en bit till?",
+         "en": "May I have another piece?",
+         "next": "n2b",
+         "fit": "ok",
+         "spoken": "Får ja ta en bit till?"
+        },
+        {
+         "text": "Nej tack, jag är mätt.",
+         "en": "No thanks, I'm full.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, ge mig mer.",
+         "en": "Yes, give me more.",
+         "next": "n2b",
+         "fit": "meh",
+         "feedback": "Understood, but blunt. Try: Får jag ta en bit till?",
+         "recast": "Haha, javisst! (Får jag… är snällare, vännen.)",
+         "recast_en": "Haha, of course! (\"May I…\" is nicer, dear.)"
+        }
+       ],
+       "visual": "🍰➕"
+      },
+      {
+       "id": "n2b",
+       "speaker": "👵",
+       "line": "Javisst, ta så mycket du vill!",
+       "en": "Of course, take as much as you like!",
+       "choices": [
+        {
+         "text": "Tack!",
+         "en": "Thanks!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Tack så mycket!",
+         "en": "Thank you very much!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Vad snällt!",
+         "en": "How kind!",
+         "next": "n3",
+         "fit": "ok"
+        }
+       ]
+      },
+      {
+       "id": "n3",
+       "speaker": "👵",
+       "line": "Nu ska jag diska.",
+       "en": "Now I'll do the dishes.",
+       "choices": [
+        {
+         "text": "Kan jag hjälpa till med disken?",
+         "en": "Can I help with the dishes?",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Får jag hjälpa till?",
+         "en": "May I help?",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Tack för maten!",
+         "en": "Thanks for the meal!",
+         "next": "n3",
+         "fit": "no",
+         "feedback": "Nice, but she's about to do the dishes alone!"
+        }
+       ],
+       "visual": "🧽🍽️"
+      },
+      {
+       "id": "n4",
+       "speaker": "👵",
+       "line": "Åh, vad snäll du är!",
+       "en": "Oh, how kind you are!",
+       "choices": [
+        {
+         "text": "Det var så lite.",
+         "en": "It was nothing.",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Tack för maten!",
+         "en": "Thanks for the meal!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Ingen fara!",
+         "en": "No problem!",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "🥰"
+      }
+     ],
+     "id": "svarmor_m2",
+     "requires": [
+      "sv_sv_gott",
+      "sv_sv_disken",
+      "sv_sv_bit"
      ]
     }
    ],
    "dialogue": {
-    "scene": "Sunday dinner at your mother-in-law's.",
+    "scene": "Sunday dinner at your mother-in-law's, from door to dishes.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "👵",
-      "line": "Varsågoda, maten är klar!",
+      "line": "Välkommen! Kom in!",
+      "en": "Welcome! Come in!",
       "choices": [
        {
-        "text": "Tack! Det luktar jättegott.",
+        "text": "Tack! Ska jag ta av mig skorna?",
+        "en": "Thanks! Should I take my shoes off?",
         "next": "n2",
-        "fit": "ok",
-        "en": "Thanks! It smells delicious."
+        "fit": "ok"
        },
        {
-        "text": "Äntligen!",
+        "text": "Tack! Vad fint ni har det!",
+        "en": "Thanks! What a lovely home you have!",
         "next": "n2",
-        "fit": "meh",
-        "feedback": "A bit blunt for svärmor…",
-        "en": "Finally!"
+        "fit": "ok"
+       },
+       {
+        "text": "Varsågod!",
+        "en": "Here you go!",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "That's what the host says, not the guest."
        }
       ],
-      "visual": "🍲",
-      "en": "Come and eat, the food's ready!"
+      "visual": "🚪"
      },
      {
       "id": "n2",
       "speaker": "👵",
-      "line": "Har du ätit dig mätt?",
+      "line": "Varsågoda, maten är klar!",
+      "en": "Come and eat, the food's ready!",
       "choices": [
        {
-        "text": "Ja tack, det var jättegott!",
+        "text": "Tack! Det luktar jättegott.",
+        "en": "Thanks! It smells delicious.",
         "next": "n3",
-        "fit": "ok",
-        "en": "Yes thanks, it was delicious!"
+        "fit": "ok"
        },
        {
-        "text": "Får jag ta en bit till?",
-        "next": "n3",
-        "fit": "ok",
-        "en": "May I have another piece?",
-        "spoken": "Får ja ta en bit till?"
-       },
-       {
-        "text": "Nej.",
+        "text": "Äntligen!",
+        "en": "Finally!",
         "next": "n3",
         "fit": "meh",
-        "feedback": "Honest, but a little curt.",
-        "recast": "Nej? Då tar du lite till!",
-        "en": "No.",
-        "recast_en": "No? Then have a bit more!"
+        "feedback": "A bit blunt for svärmor…",
+        "recast": "Haha, ja, äntligen! Varsågod.",
+        "recast_en": "Haha, yes, finally! Help yourself."
+       },
+       {
+        "text": "Mmm, tack!",
+        "en": "Mmm, thanks!",
+        "next": "n3",
+        "fit": "ok"
        }
       ],
-      "visual": "🍽️",
-      "en": "Have you had enough to eat?",
-      "spoken": "Har du ätit dej mätt?"
+      "visual": "🍲"
      },
      {
       "id": "n3",
       "speaker": "👵",
-      "line": "Vill du ha kaffe och kaka?",
+      "line": "Har du ätit dig mätt?",
+      "en": "Have you had enough to eat?",
       "choices": [
        {
-        "text": "Gärna! Men först: kan jag hjälpa till med disken?",
+        "text": "Ja tack, det var jättegott!",
+        "en": "Yes thanks, it was delicious!",
         "next": "n4",
-        "fit": "ok",
-        "en": "Gladly! But first: can I help with the dishes?"
+        "fit": "ok"
        },
        {
-        "text": "Ja!",
-        "next": "n4",
+        "text": "Får jag ta en bit till?",
+        "en": "May I have another piece?",
+        "next": "n3b",
         "fit": "ok",
-        "en": "Yes!"
+        "spoken": "Får ja ta en bit till?"
+       },
+       {
+        "text": "Nej.",
+        "en": "No.",
+        "next": "n3b",
+        "fit": "meh",
+        "feedback": "Honest, but a little curt.",
+        "recast": "Nej? Då tar du lite till!",
+        "recast_en": "No? Then have a bit more!"
        }
       ],
-      "visual": "☕🍰",
-      "en": "Would you like coffee and cake?"
+      "visual": "🍽️",
+      "spoken": "Har du ätit dej mätt?"
+     },
+     {
+      "id": "n3b",
+      "speaker": "👵",
+      "line": "Javisst, ta mer!",
+      "en": "Of course, have more!",
+      "choices": [
+       {
+        "text": "Tack! Det var jättegott.",
+        "en": "Thanks! It was delicious.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Tack så mycket!",
+        "en": "Thank you very much!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Mmm, tack!",
+        "en": "Mmm, thanks!",
+        "next": "n4",
+        "fit": "ok"
+       }
+      ]
      },
      {
       "id": "n4",
       "speaker": "👵",
-      "line": "Åh, vad snäll du är!",
+      "line": "Vill du ha kaffe och kaka?",
+      "en": "Would you like coffee and cake?",
+      "choices": [
+       {
+        "text": "Gärna! Men först: kan jag hjälpa till med disken?",
+        "en": "Gladly! But first: can I help with the dishes?",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Ja tack!",
+        "en": "Yes please!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Tack för maten! Ja, gärna.",
+        "en": "Thanks for the meal! Yes, please.",
+        "next": "n5",
+        "fit": "ok"
+       }
+      ],
+      "visual": "☕🍰"
+     },
+     {
+      "id": "n5",
+      "speaker": "👵",
+      "line": "Åh, vad snäll du är! Kom gärna igen.",
+      "en": "Oh, how kind you are! Do come again.",
       "choices": [
        {
         "text": "Tack för maten!",
+        "en": "Thanks for the meal!",
         "next": null,
-        "fit": "ok",
-        "en": "Thanks for the meal!"
+        "fit": "ok"
        },
        {
-        "text": "Det var så lite.",
+        "text": "Det var så lite. Tack för idag!",
+        "en": "It was nothing. Thanks for today!",
         "next": null,
-        "fit": "ok",
-        "en": "It was nothing."
+        "fit": "ok"
+       },
+       {
+        "text": "Gärna, tack!",
+        "en": "I'd love to, thanks!",
+        "next": null,
+        "fit": "ok"
        }
       ],
-      "en": "Oh, how kind you are!"
+      "visual": "🥰"
      }
     ]
-   }
+   },
+   "about": "Charm your mother-in-law at dinner"
   },
   {
    "id": "imse",
@@ -4377,7 +6826,8 @@
       "en": "Itsy bitsy spider climbs up again."
      }
     ]
-   }
+   },
+   "about": "Sing Imse vimse spindel"
   },
   {
    "id": "baba",
@@ -4411,7 +6861,8 @@
       "en": "and two pairs of socks for little, little brother."
      }
     ]
-   }
+   },
+   "about": "Sing Bä, bä, vita lamm"
   },
   {
    "id": "karlek",
@@ -4425,142 +6876,368 @@
     "sv_k_dejt"
    ],
    "dialogue": {
-    "scene": "Your partner comes home.",
+    "scene": "Your partner comes home after a long week.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "💑",
       "line": "Hej älskling! Jag är hemma!",
+      "en": "Hi darling! I'm home!",
       "choices": [
        {
-        "text": "Hej! Jag saknar dig!",
+        "text": "Hej! Jag har saknat dig!",
+        "en": "Hi! I've missed you!",
         "next": "n2",
         "fit": "ok",
-        "register": "intimate",
-        "en": "Hi! I miss you!"
+        "register": "intimate"
        },
        {
         "text": "Hej. Läget?",
+        "en": "Hi. What's up?",
         "next": "n2",
         "fit": "meh",
         "feedback": "Pretty casual for a sweetheart…",
-        "register": "informal",
-        "en": "Hi. What's up?"
+        "recast": "Läget? Ge mig en kram först!",
+        "recast_en": "What's up? Give me a hug first!",
+        "register": "informal"
+       },
+       {
+        "text": "God natt.",
+        "en": "Good night.",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "They just walked in!"
        }
       ],
-      "visual": "🏠",
-      "en": "Hi darling! I'm home!"
+      "visual": "🏠"
      },
      {
       "id": "n2",
       "speaker": "💑",
       "line": "Jag har saknat dig också. Ska vi gå på dejt ikväll?",
+      "en": "I've missed you too. Shall we go on a date tonight?",
       "choices": [
        {
         "text": "Ja! Du är så fin.",
+        "en": "Yes! You're so lovely.",
         "next": "n3",
-        "fit": "ok",
-        "en": "Yes! You're so lovely."
+        "fit": "ok"
+       },
+       {
+        "text": "Ja, gärna!",
+        "en": "Yes, gladly!",
+        "next": "n3",
+        "fit": "ok"
        },
        {
         "text": "Orka…",
+        "en": "Can't be bothered…",
         "next": "n3",
-        "fit": "no",
-        "feedback": "Ouch. Maybe try again?",
-        "en": "Can't be bothered…"
+        "fit": "meh",
+        "feedback": "Ouch. That's not very romantic!",
+        "recast": "Orka? Kom igen, bara en liten dejt!",
+        "recast_en": "Can't be bothered? Come on, just a little date!"
        }
       ],
-      "visual": "🍷🕯️",
-      "en": "I've missed you too. Shall we go on a date tonight?"
+      "visual": "🍷🕯️"
      },
      {
       "id": "n3",
       "speaker": "💑",
+      "line": "Vart vill du gå?",
+      "en": "Where do you want to go?",
+      "choices": [
+       {
+        "text": "Till vår gamla restaurang.",
+        "en": "To our old restaurant.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Du får välja, älskling.",
+        "en": "You choose, darling.",
+        "next": "n4",
+        "fit": "ok",
+        "register": "intimate"
+       },
+       {
+        "text": "Jag saknar dig.",
+        "en": "I miss you.",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "They're right here!"
+       }
+      ],
+      "visual": "🍝"
+     },
+     {
+      "id": "n4",
+      "speaker": "💑",
+      "line": "(På restaurangen) Vad tycker du om maten?",
+      "en": "(At the restaurant) What do you think of the food?",
+      "choices": [
+       {
+        "text": "Jättegod! Och du är så fin ikväll.",
+        "en": "Delicious! And you look so lovely tonight.",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "God! Tack för att vi gick hit.",
+        "en": "Good! Thanks for coming here.",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "God natt, älskling.",
+        "en": "Good night, darling.",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "The night is still young!"
+       }
+      ],
+      "visual": "🍷"
+     },
+     {
+      "id": "n5",
+      "speaker": "💑",
       "line": "Och sen hem och sova…",
+      "en": "And then home to sleep…",
       "choices": [
        {
         "text": "God natt, älskling.",
+        "en": "Good night, darling.",
         "next": null,
         "fit": "ok",
-        "register": "intimate",
-        "en": "Good night, darling."
+        "register": "intimate"
        },
        {
         "text": "Jag älskar dig.",
+        "en": "I love you.",
         "next": null,
         "fit": "ok",
         "register": "intimate",
-        "en": "I love you.",
         "spoken": "Ja älskar dej."
+       },
+       {
+        "text": "Tack för en fin kväll.",
+        "en": "Thanks for a lovely evening.",
+        "next": null,
+        "fit": "ok"
        }
       ],
-      "visual": "🌙",
-      "en": "And then home to sleep…"
+      "visual": "🌙"
      }
     ]
    },
    "mini_dialogues": [
     {
-     "id": "karlek_m1",
-     "requires": [
-      "sv_k_alskar",
-      "sv_k_saknar"
-     ],
      "scene": "A phone call with your sweetheart who's away.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "💑",
-       "visual": "📱",
        "line": "Hej! Jag är i Göteborg till fredag.",
+       "en": "Hi! I'm in Gothenburg until Friday.",
        "choices": [
         {
          "text": "Åh, jag saknar dig!",
+         "en": "Oh, I miss you!",
          "next": "n2",
          "fit": "ok",
          "register": "intimate",
-         "en": "Oh, I miss you!"
+         "spoken": "Åh, ja saknar dej!"
+        },
+        {
+         "text": "Okej.",
+         "en": "Okay.",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "A bit cold for a sweetheart…",
+         "recast": "Okej? Saknar du mig inte?",
+         "recast_en": "Okay? Don't you miss me?"
         },
         {
          "text": "Jag är hungrig.",
-         "next": "n2",
-         "fit": "meh",
-         "feedback": "Romantic it is not…",
          "en": "I'm hungry.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Romantic it is not…",
          "spoken": "Ja e hungri."
         }
        ],
-       "en": "Hi! I'm in Gothenburg until Friday."
+       "visual": "📱"
       },
       {
        "id": "n2",
        "speaker": "💑",
-       "visual": "💕",
        "line": "Jag saknar dig också!",
+       "en": "I miss you too!",
        "choices": [
         {
          "text": "Jag älskar dig.",
-         "next": null,
+         "en": "I love you.",
+         "next": "n3",
          "fit": "ok",
          "register": "intimate",
-         "en": "I love you.",
          "spoken": "Ja älskar dej."
         },
         {
+         "text": "Du är så fin.",
+         "en": "You're so lovely.",
+         "next": "n3",
+         "fit": "ok",
+         "register": "intimate"
+        },
+        {
          "text": "Hej då!",
-         "next": null,
-         "fit": "meh",
-         "feedback": "A bit abrupt after that!",
-         "en": "Bye!"
+         "en": "Bye!",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "A bit abrupt after that!"
         }
        ],
-       "en": "I miss you too!"
+       "visual": "💕"
+      },
+      {
+       "id": "n3",
+       "speaker": "💑",
+       "line": "Jag älskar dig också. Vi ses på fredag!",
+       "en": "I love you too. See you on Friday!",
+       "choices": [
+        {
+         "text": "Vi ses! Puss!",
+         "en": "See you! Kiss!",
+         "next": null,
+         "fit": "ok",
+         "register": "intimate"
+        },
+        {
+         "text": "Jag längtar!",
+         "en": "I can't wait!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Vi ses på fredag!",
+         "en": "See you on Friday!",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "😘"
       }
+     ],
+     "id": "karlek_m1",
+     "requires": [
+      "sv_k_alskar",
+      "sv_k_saknar",
+      "sv_k_fin"
+     ]
+    },
+    {
+     "scene": "Making plans with your sweetheart.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "💑",
+       "line": "Vad ska vi göra ikväll?",
+       "en": "What shall we do tonight?",
+       "choices": [
+        {
+         "text": "Ska vi gå på dejt?",
+         "en": "Shall we go on a date?",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Ska vi gå på restaurang?",
+         "en": "Shall we go to a restaurant?",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "God natt, älskling.",
+         "en": "Good night, darling.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "It's still early!"
+        }
+       ],
+       "visual": "🌆"
+      },
+      {
+       "id": "n2",
+       "speaker": "💑",
+       "line": "Ja! Var då?",
+       "en": "Yes! Where?",
+       "choices": [
+        {
+         "text": "På den italienska restaurangen.",
+         "en": "At the Italian restaurant.",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Du får välja!",
+         "en": "You get to choose!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Jag saknar dig.",
+         "en": "I miss you.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "You're right there together!"
+        }
+       ],
+       "visual": "🍝"
+      },
+      {
+       "id": "n3",
+       "speaker": "💑",
+       "line": "(Senare) Tack för en fin kväll.",
+       "en": "(Later) Thanks for a lovely evening.",
+       "choices": [
+        {
+         "text": "God natt, älskling.",
+         "en": "Good night, darling.",
+         "next": null,
+         "fit": "ok",
+         "register": "intimate"
+        },
+        {
+         "text": "Tack själv! Jag älskar dig.",
+         "en": "Thank you! I love you.",
+         "next": null,
+         "fit": "ok",
+         "register": "intimate"
+        },
+        {
+         "text": "God dag, älskling.",
+         "en": "Good day, darling.",
+         "next": null,
+         "fit": "meh",
+         "feedback": "It's night-time: god natt.",
+         "recast": "God natt, menar du! Sov gott.",
+         "recast_en": "Good night, you mean! Sleep well."
+        }
+       ],
+       "visual": "🌙"
+      }
+     ],
+     "id": "karlek_m2",
+     "requires": [
+      "sv_k_godnatt",
+      "sv_k_dejt"
      ]
     }
-   ]
+   ],
+   "about": "Sweet words for your sweetheart"
   },
   {
    "id": "roliga",
@@ -4581,110 +7258,348 @@
       "id": "n1",
       "speaker": "🧑",
       "line": "Det är så varmt! Vill du ha en glass?",
+      "en": "It's so hot! Do you want an ice cream?",
       "choices": [
        {
         "text": "Ja! En glass, tack!",
+        "en": "Yes! An ice cream, please!",
         "next": "n2",
-        "fit": "ok",
-        "en": "Yes! An ice cream, please!"
+        "fit": "ok"
        },
        {
         "text": "Ett glas, tack!",
+        "en": "A glass, please!",
         "next": "n2",
         "fit": "meh",
-        "feedback": "That's a drinking glass. Ice cream is “en glass”.",
+        "feedback": "That's a drinking glass. Ice cream is \"en glass\".",
         "recast": "Ett glas vatten? Okej… och en glass!",
-        "en": "A glass, please! (you meant ice cream?)",
         "recast_en": "A glass of water? Okay… and an ice cream!"
+       },
+       {
+        "text": "Fartkontroll!",
+        "en": "Speed camera!",
+        "next": "n1",
+        "fit": "no",
+        "feedback": "You're not even driving!"
        }
       ],
-      "visual": "☀️🍦",
-      "en": "It's so hot! Do you want an ice cream?"
+      "visual": "☀️🍦"
      },
      {
       "id": "n2",
       "speaker": "🧑",
       "line": "Titta, min kompis ska gifta sig! Hon blir gift i juni.",
+      "en": "Look, my friend is getting married! She'll be married in June.",
       "choices": [
        {
         "text": "Vad roligt!",
-        "next": null,
-        "fit": "ok",
         "en": "How fun!",
+        "next": "n3",
+        "fit": "ok",
         "spoken": "Va roligt!"
        },
        {
+        "text": "Grattis till henne!",
+        "en": "Congratulations to her!",
+        "next": "n3",
+        "fit": "ok"
+       },
+       {
         "text": "Fartkontroll!",
-        "next": null,
+        "en": "Speed camera!",
+        "next": "n2",
         "fit": "no",
-        "feedback": "That's a speed camera warning. 🚓",
-        "en": "Speed camera!"
+        "feedback": "That's a speed camera warning. 🚓"
        }
       ],
-      "visual": "💍",
-      "en": "Look, my friend is getting married! She'll be married in June."
+      "visual": "💍"
+     },
+     {
+      "id": "n3",
+      "speaker": "🧑",
+      "line": "Vi kör till bröllopet. Kör inte för fort!",
+      "en": "We'll drive to the wedding. Don't drive too fast!",
+      "choices": [
+       {
+        "text": "Nej, det är fartkontroll där.",
+        "en": "No, there's a speed camera there.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Okej, jag kör lugnt.",
+        "en": "Okay, I'll drive calmly.",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "En glass, tack!",
+        "en": "An ice cream, please!",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "You've already got one!"
+       }
+      ],
+      "visual": "🚗"
+     },
+     {
+      "id": "n4",
+      "speaker": "🧑",
+      "line": "Bra. Och nu: sista biten till kiosken!",
+      "en": "Good. And now: the last bit to the kiosk!",
+      "choices": [
+       {
+        "text": "Slutspurt!",
+        "en": "Final sprint!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Spring!",
+        "en": "Run!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Gift!",
+        "en": "Poison!",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "Not the moment for that word!"
+       }
+      ],
+      "visual": "🏃🏁"
+     },
+     {
+      "id": "n5",
+      "speaker": "🧑",
+      "line": "Vi hann! Vad roligt!",
+      "en": "We made it! How fun!",
+      "choices": [
+       {
+        "text": "Vad roligt! Två glass, tack!",
+        "en": "How fun! Two ice creams, please!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Ja! Nu tar vi en glass till!",
+        "en": "Yes! Now let's have another ice cream!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Toppen!",
+        "en": "Great!",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "🍦🍦"
      }
     ]
    },
    "mini_dialogues": [
     {
-     "id": "roliga_m1",
-     "requires": [
-      "sv_r_glass",
-      "sv_r_rolig"
-     ],
      "scene": "At the ice-cream kiosk.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "🧑‍🍳",
-       "visual": "🍦",
        "line": "Hej! Vad får det vara?",
+       "en": "Hi! What would you like?",
        "choices": [
         {
          "text": "En glass, tack!",
+         "en": "An ice cream, please!",
          "next": "n2",
-         "fit": "ok",
-         "en": "An ice cream, please!"
+         "fit": "ok"
         },
         {
          "text": "Ett glas, tack!",
+         "en": "A glass, please!",
          "next": "n2",
          "fit": "meh",
-         "feedback": "That's a drinking glass. Ice cream is “en glass”.",
+         "feedback": "That's a drinking glass. Ice cream is \"en glass\".",
          "recast": "Ett glas? Vi har bara glass här!",
-         "en": "A glass, please! (you meant ice cream?)",
          "recast_en": "A glass? We only have ice cream here!"
+        },
+        {
+         "text": "Fartkontroll!",
+         "en": "Speed camera!",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "There's no speed camera at the kiosk!"
         }
        ],
-       "en": "Hi! What would you like?",
+       "visual": "🍦",
        "spoken": "Hej! Va får de va?"
       },
       {
        "id": "n2",
        "speaker": "🧑‍🍳",
        "line": "Varsågod! Den är gratis idag.",
+       "en": "Here you go! It's free today.",
        "choices": [
         {
          "text": "Vad roligt!",
-         "next": null,
-         "fit": "ok",
          "en": "How fun!",
+         "next": "n3",
+         "fit": "ok",
          "spoken": "Va roligt!"
         },
         {
          "text": "Tack så mycket!",
+         "en": "Thank you very much!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Vad rolig!",
+         "en": "How fun! (wrong: roligt)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "Vad roligt! (with -t)",
+         "recast": "Ja, vad roligt!",
+         "recast_en": "Yes, how fun!"
+        }
+       ]
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑‍🍳",
+       "line": "Kör försiktigt hem! Det är fartkontroll på vägen.",
+       "en": "Drive carefully home! There's a speed camera on the road.",
+       "choices": [
+        {
+         "text": "Tack för tipset!",
+         "en": "Thanks for the tip!",
          "next": null,
-         "fit": "ok",
-         "en": "Thank you very much!"
+         "fit": "ok"
+        },
+        {
+         "text": "Fartkontroll? Okej, tack!",
+         "en": "Speed camera? Okay, thanks!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Haha, okej!",
+         "en": "Haha, okay!",
+         "next": null,
+         "fit": "ok"
         }
        ],
-       "en": "Here you go! It's free today."
+       "visual": "🚓📸"
       }
+     ],
+     "id": "roliga_m1",
+     "requires": [
+      "sv_r_glass",
+      "sv_r_rolig",
+      "sv_r_fart"
+     ]
+    },
+    {
+     "scene": "A friend shares news at a race.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "🧑",
+       "line": "Titta, min kompis ska gifta sig! Hon blir gift i juni.",
+       "en": "Look, my friend is getting married! She'll be married in June.",
+       "choices": [
+        {
+         "text": "Vad roligt! Grattis till henne!",
+         "en": "How fun! Congratulations to her!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Gift? Som gift i maten?",
+         "en": "Married? Like poison in food?",
+         "next": "n2",
+         "fit": "meh",
+         "feedback": "Ha! Gift means both married and poison, but here it's married.",
+         "recast": "Haha, nej! Gift som i bröllop!",
+         "recast_en": "Haha, no! Married as in a wedding!"
+        },
+        {
+         "text": "Slutspurt!",
+         "en": "Final sprint!",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Wrong moment for that!"
+        }
+       ],
+       "visual": "💍"
+      },
+      {
+       "id": "n2",
+       "speaker": "🧑",
+       "line": "Och nu: loppet! Spring!",
+       "en": "And now: the race! Run!",
+       "choices": [
+        {
+         "text": "Slutspurt!",
+         "en": "Final sprint!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Kom igen!",
+         "en": "Come on!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "God natt.",
+         "en": "Good night.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "You're in a race!"
+        }
+       ],
+       "visual": "🏃🏁"
+      },
+      {
+       "id": "n3",
+       "speaker": "🧑",
+       "line": "Vi vann! Vad roligt!",
+       "en": "We won! How fun!",
+       "choices": [
+        {
+         "text": "Ja, vad roligt!",
+         "en": "Yes, how fun!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Grattis till oss!",
+         "en": "Congratulations to us!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Toppen!",
+         "en": "Great!",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "🏆"
+      }
+     ],
+     "id": "roliga_m2",
+     "requires": [
+      "sv_r_gift",
+      "sv_r_slutspurt"
      ]
     }
-   ]
+   ],
+   "about": "Funny false friends: fart, gift, glass"
   },
   {
    "id": "midsommar",
@@ -4698,110 +7613,400 @@
     "sv_m_blommor"
    ],
    "dialogue": {
-    "scene": "Midsummer party in the countryside.",
+    "scene": "Midsummer party in the countryside, from welcome to dancing.",
     "start": "n1",
     "nodes": [
      {
       "id": "n1",
       "speaker": "👨‍🌾",
       "line": "Glad midsommar! Välkommen!",
+      "en": "Happy Midsummer! Welcome!",
       "choices": [
        {
         "text": "Glad midsommar!",
+        "en": "Happy Midsummer!",
         "next": "n2",
-        "fit": "ok",
-        "en": "Happy Midsummer!"
+        "fit": "ok"
+       },
+       {
+        "text": "Tack, glad midsommar!",
+        "en": "Thanks, happy Midsummer!",
+        "next": "n2",
+        "fit": "ok"
        },
        {
         "text": "God jul!",
-        "next": "n2",
+        "en": "Merry Christmas!",
+        "next": "n1",
         "fit": "no",
-        "feedback": "Wrong holiday, that's Christmas! 🎄",
-        "en": "Merry Christmas!"
+        "feedback": "Wrong holiday, that's Christmas! 🎄"
        }
       ],
-      "visual": "🌼",
-      "en": "Happy Midsummer! Welcome!"
+      "visual": "🌼"
      },
      {
       "id": "n2",
       "speaker": "👨‍🌾",
       "line": "Vill du ha sill och potatis?",
+      "en": "Would you like herring and potatoes?",
       "choices": [
        {
         "text": "Ja tack, gärna!",
+        "en": "Yes please, gladly!",
         "next": "n3",
-        "fit": "ok",
-        "en": "Yes please, gladly!"
+        "fit": "ok"
        },
        {
         "text": "Nej tack, men jordgubbar med grädde, tack!",
+        "en": "No thanks, but strawberries and cream, please!",
         "next": "n3",
-        "fit": "ok",
-        "en": "No thanks, but strawberries and cream, please!"
+        "fit": "ok"
+       },
+       {
+        "text": "Vi plockar blommor.",
+        "en": "We're picking flowers.",
+        "next": "n2",
+        "fit": "no",
+        "feedback": "Lars asked about food."
        }
       ],
-      "visual": "🐟🥔",
-      "en": "Would you like herring and potatoes?"
+      "visual": "🐟🥔"
      },
      {
       "id": "n3",
       "speaker": "👨‍🌾",
+      "line": "Och till efterrätt: jordgubbar!",
+      "en": "And for dessert: strawberries!",
+      "choices": [
+       {
+        "text": "Mmm, jordgubbar med grädde!",
+        "en": "Mmm, strawberries and cream!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Vad gott!",
+        "en": "How tasty!",
+        "next": "n4",
+        "fit": "ok"
+       },
+       {
+        "text": "Sill, tack!",
+        "en": "Herring, please!",
+        "next": "n3",
+        "fit": "no",
+        "feedback": "Herring for dessert? 🐟🍓"
+       }
+      ],
+      "visual": "🍓"
+     },
+     {
+      "id": "n4",
+      "speaker": "👨‍🌾",
       "line": "Nu ska alla dansa runt stången!",
+      "en": "Now everyone dances round the maypole!",
       "choices": [
        {
         "text": "Ska vi dansa små grodorna?",
-        "next": null,
-        "fit": "ok",
-        "en": "Shall we dance the Little Frogs?"
+        "en": "Shall we dance the Little Frogs?",
+        "next": "n5",
+        "fit": "ok"
        },
        {
         "text": "Vi plockar blommor först!",
-        "next": null,
-        "fit": "ok",
-        "en": "Let's pick flowers first!"
+        "en": "Let's pick flowers first!",
+        "next": "n4b",
+        "fit": "ok"
+       },
+       {
+        "text": "God natt!",
+        "en": "Good night!",
+        "next": "n4",
+        "fit": "no",
+        "feedback": "The party has only just begun!"
        }
       ],
-      "visual": "🎋💃",
-      "en": "Now everyone dances round the maypole!"
+      "visual": "🎋💃"
+     },
+     {
+      "id": "n4b",
+      "speaker": "👨‍🌾",
+      "line": "Okej, blommor till kransen först!",
+      "en": "Okay, flowers for the wreath first!",
+      "choices": [
+       {
+        "text": "Här är blommorna!",
+        "en": "Here are the flowers!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Vad fina blommor!",
+        "en": "What lovely flowers!",
+        "next": "n5",
+        "fit": "ok"
+       },
+       {
+        "text": "Klart!",
+        "en": "Done!",
+        "next": "n5",
+        "fit": "ok"
+       }
+      ],
+      "visual": "💐"
+     },
+     {
+      "id": "n5",
+      "speaker": "👨‍🌾",
+      "line": "Små grodorna, små grodorna är lustiga att se!",
+      "en": "Little frogs, little frogs are funny to see!",
+      "choices": [
+       {
+        "text": "Kou ack ack ack!",
+        "en": "(the frog sound from the song)",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Glad midsommar!",
+        "en": "Happy Midsummer!",
+        "next": null,
+        "fit": "ok"
+       },
+       {
+        "text": "Vad roligt det här är!",
+        "en": "How fun this is!",
+        "next": null,
+        "fit": "ok"
+       }
+      ],
+      "visual": "🐸"
      }
     ]
    },
    "mini_dialogues": [
     {
-     "id": "midsommar_m1",
-     "requires": [
-      "sv_m_glad",
-      "sv_m_jordgubbar"
-     ],
      "scene": "Your neighbour waves over the fence on Midsummer Eve.",
      "start": "n1",
      "nodes": [
       {
        "id": "n1",
        "speaker": "👩",
-       "visual": "🌼",
-       "line": "Glad midsommar! Vill du ha något gott?",
+       "line": "Glad midsommar!",
+       "en": "Happy Midsummer!",
        "choices": [
         {
-         "text": "Glad midsommar! Jordgubbar med grädde, tack!",
-         "next": null,
-         "fit": "ok",
-         "en": "Happy Midsummer! Strawberries and cream, please!"
+         "text": "Glad midsommar!",
+         "en": "Happy Midsummer!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Glad midsommar, Anna!",
+         "en": "Happy Midsummer, Anna!",
+         "next": "n2",
+         "fit": "ok"
         },
         {
          "text": "God jul!",
-         "next": null,
+         "en": "Merry Christmas!",
+         "next": "n1",
          "fit": "no",
-         "feedback": "Wrong holiday, that's Christmas! 🎄",
-         "en": "Merry Christmas!"
+         "feedback": "Wrong holiday, that's Christmas! 🎄"
         }
        ],
-       "en": "Happy Midsummer! Would you like something nice?"
+       "visual": "🌼"
+      },
+      {
+       "id": "n2",
+       "speaker": "👩",
+       "line": "Vill du ha något gott?",
+       "en": "Would you like something nice?",
+       "choices": [
+        {
+         "text": "Jordgubbar med grädde, tack!",
+         "en": "Strawberries with cream, please!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, gärna!",
+         "en": "Yes, please!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Sill och potatis med glass.",
+         "en": "Herring and potatoes with ice cream.",
+         "next": "n2",
+         "fit": "no",
+         "feedback": "Interesting combination…"
+        }
+       ],
+       "visual": "🍓🥛"
+      },
+      {
+       "id": "n3",
+       "speaker": "👩",
+       "line": "Nu ska alla dansa! Kommer du?",
+       "en": "Now everyone's dancing! Are you coming?",
+       "choices": [
+        {
+         "text": "Ska vi dansa små grodorna?",
+         "en": "Shall we dance the Little Frogs?",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, jag kommer!",
+         "en": "Yes, I'm coming!",
+         "next": "n4",
+         "fit": "ok"
+        },
+        {
+         "text": "God natt!",
+         "en": "Good night!",
+         "next": "n3",
+         "fit": "no",
+         "feedback": "The party's just starting!"
+        }
+       ],
+       "visual": "💃"
+      },
+      {
+       "id": "n4",
+       "speaker": "👩",
+       "line": "Ja! Små grodorna, små grodorna…",
+       "en": "Yes! Little frogs, little frogs…",
+       "choices": [
+        {
+         "text": "…är lustiga att se!",
+         "en": "…are funny to see!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Kou ack ack ack!",
+         "en": "(the frog sound from the song)",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Haha, kom!",
+         "en": "Haha, come on!",
+         "next": null,
+         "fit": "ok"
+        }
+       ],
+       "visual": "🐸"
       }
+     ],
+     "id": "midsommar_m1",
+     "requires": [
+      "sv_m_glad",
+      "sv_m_jordgubbar",
+      "sv_m_grodorna"
+     ]
+    },
+    {
+     "scene": "Lunch at a Midsummer party.",
+     "start": "n1",
+     "nodes": [
+      {
+       "id": "n1",
+       "speaker": "👨‍🌾",
+       "line": "Vill du ha sill och potatis?",
+       "en": "Would you like herring and potatoes?",
+       "choices": [
+        {
+         "text": "Ja tack, gärna!",
+         "en": "Yes please, gladly!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Nej tack, men potatis, tack!",
+         "en": "No thanks, but potatoes, please!",
+         "next": "n2",
+         "fit": "ok"
+        },
+        {
+         "text": "Vi plockar blommor.",
+         "en": "We're picking flowers.",
+         "next": "n1",
+         "fit": "no",
+         "feedback": "Lars asked about food."
+        }
+       ],
+       "visual": "🐟🥔"
+      },
+      {
+       "id": "n2",
+       "speaker": "👨‍🌾",
+       "line": "Efter maten plockar barnen blommor. Vill du följa med?",
+       "en": "After lunch the children pick flowers. Do you want to come?",
+       "choices": [
+        {
+         "text": "Ja, vi plockar blommor!",
+         "en": "Yes, we'll pick flowers!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, gärna!",
+         "en": "Yes, gladly!",
+         "next": "n3",
+         "fit": "ok"
+        },
+        {
+         "text": "Ja, vi plockade blommor.",
+         "en": "Yes, we picked flowers. (wrong: past)",
+         "next": "n3",
+         "fit": "meh",
+         "feedback": "It's later today: vi plockar.",
+         "recast": "Snart plockar vi blommor, ja!",
+         "recast_en": "Soon we'll pick flowers, yes!"
+        }
+       ],
+       "visual": "💐"
+      },
+      {
+       "id": "n3",
+       "speaker": "👨‍🌾",
+       "line": "Sju sorters blommor under kudden, så drömmer du om din kärlek!",
+       "en": "Seven kinds of flowers under your pillow, and you'll dream of your love!",
+       "choices": [
+        {
+         "text": "Vad fint!",
+         "en": "How lovely!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Haha, okej!",
+         "en": "Haha, okay!",
+         "next": null,
+         "fit": "ok"
+        },
+        {
+         "text": "Vad roligt!",
+         "en": "How fun!",
+         "next": null,
+         "fit": "ok",
+         "spoken": "Va roligt!"
+        }
+       ],
+       "visual": "🌸🛏️"
+      }
+     ],
+     "id": "midsommar_m2",
+     "requires": [
+      "sv_m_sill",
+      "sv_m_blommor"
      ]
     }
-   ]
+   ],
+   "about": "Midsummer: herring, strawberries, frogs"
   }
  ],
  "courses": [
@@ -4925,5 +8130,55 @@
   "👨‍🌾": "Lars",
   "🧑‍💼": "Maja",
   "💑": "Älsklingen"
- }
+ },
+ "sprint_frames": [
+  {
+   "needs": [
+    "indef_sg"
+   ],
+   "text": "Jag vill ha {article} {indef_sg}.",
+   "visual": "🙋👉{v}",
+   "en": "I want {en:indef_sg}."
+  },
+  {
+   "needs": [
+    "def_sg"
+   ],
+   "text": "Här är {def_sg}.",
+   "visual": "👇{v}",
+   "en": "Here is {en:def_sg}."
+  },
+  {
+   "needs": [
+    "indef_pl"
+   ],
+   "text": "Jag ser tre {indef_pl}.",
+   "visual": "👀{v}{v}{v}",
+   "en": "I see three {en:indef_pl}."
+  },
+  {
+   "needs": [
+    "def_sg"
+   ],
+   "text": "Var är {def_sg}?",
+   "visual": "❓{v}",
+   "en": "Where is {en:def_sg}?"
+  },
+  {
+   "needs": [
+    "present"
+   ],
+   "text": "Nu {present} jag.",
+   "visual": "▶️{v}🙋",
+   "en": "Now I {gloss}."
+  },
+  {
+   "needs": [
+    "past"
+   ],
+   "text": "Igår {past} jag.",
+   "visual": "⏪{v}🙋",
+   "en": "Yesterday I {en:past}."
+  }
+ ]
 }

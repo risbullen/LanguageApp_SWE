@@ -62,6 +62,55 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
   const coins = useRef(0);
   const bestCombo = useRef(0);
   const dialoguesDone = useRef<string[]>([]);
+  const sprintBest = useRef<number | null>(null);
+
+  // Go back: a snapshot of everything a step changes, taken just before its result is applied.
+  // Coins and XP are only saved when the lesson ends, so restoring a snapshot fully undoes a step.
+  interface Snapshot {
+    queue: Step[];
+    i: number;
+    combo: number;
+    outcomes: Record<string, ItemOutcome>;
+    recent: boolean[];
+    stats: { firstTry: number; scored: number };
+    xp: number;
+    coins: number;
+    bestCombo: number;
+    dialoguesDone: string[];
+    sprintBest: number | null;
+  }
+  const history = useRef<Snapshot[]>([]);
+  const [canGoBack, setCanGoBack] = useState(false);
+  const snapshot = (): Snapshot => ({
+    queue,
+    i,
+    combo,
+    outcomes: JSON.parse(JSON.stringify(outcomes.current)) as Record<string, ItemOutcome>,
+    recent: [...recent.current],
+    stats: { ...stats.current },
+    xp: xp.current,
+    coins: coins.current,
+    bestCombo: bestCombo.current,
+    dialoguesDone: [...dialoguesDone.current],
+    sprintBest: sprintBest.current,
+  });
+  const goBack = () => {
+    const s = history.current.pop();
+    if (!s) return;
+    outcomes.current = s.outcomes;
+    recent.current = s.recent;
+    stats.current = s.stats;
+    xp.current = s.xp;
+    coins.current = s.coins;
+    bestCombo.current = s.bestCombo;
+    dialoguesDone.current = s.dialoguesDone;
+    sprintBest.current = s.sprintBest;
+    setQueue(s.queue);
+    setCombo(s.combo);
+    setI(s.i);
+    shownAt.current = Date.now();
+    setCanGoBack(history.current.length > 0);
+  };
 
   useEffect(() => {
     if (summary) celebrate();
@@ -93,6 +142,8 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
       daily: { day: dayKey(now), xp: dailyBefore + gained },
     };
     for (const d of dialoguesDone.current) next.dialogues[d] = (next.dialogues[d] ?? 0) + 1;
+    if (sprintBest.current !== null)
+      next.sprintBest = { ...(progress.sprintBest ?? {}), [unitId]: Math.max(progress.sprintBest?.[unitId] ?? 0, sprintBest.current) };
     saveProgress(pack.pack_id, next);
     setProgress(next);
     setSummary({
@@ -108,7 +159,9 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
     sfx.done();
   };
 
-  const onDone: Done = (correct) => {
+  const onDone: Done = (correct, extra) => {
+    history.current.push(snapshot());
+    setCanGoBack(true);
     let q = queue;
     const lexId = lexOf(step);
     if (correct !== null) {
@@ -142,8 +195,10 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
       }
     }
     if (step.kind === 'fluency') {
-      xp.current += XP.dialogue;
-      coins.current += COINS.dialogue;
+      const pts = extra?.sprintPoints ?? 0;
+      xp.current += pts * 3;
+      coins.current += pts;
+      sprintBest.current = Math.max(sprintBest.current ?? 0, pts);
     }
     if (step.kind === 'dialogue') {
       dialoguesDone.current.push(step.dialogueId ?? `${step.unitId}:capstone`);
@@ -200,6 +255,9 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
     <Ctx.Provider value={ctx}>
       <div className="screen session">
         <header className="session-head">
+          <button type="button" className="icon-btn" onClick={goBack} disabled={!canGoBack} aria-label="Go back one step" title="Go back one step">
+            ↶
+          </button>
           <button type="button" className="icon-btn" onClick={onExit} aria-label="Leave session">
             ✕
           </button>

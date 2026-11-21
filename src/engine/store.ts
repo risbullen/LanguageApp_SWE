@@ -13,6 +13,7 @@ export interface Progress {
   coins: number; // earned by learning, spent on mini-courses
   owned: string[]; // bought mini-course ids
   daily: { day: string; xp: number }; // today's XP for the daily goal (no streak to lose)
+  sprintBest: Record<string, number>; // unit id → best speaking-sprint score
 }
 
 export interface Settings {
@@ -21,6 +22,7 @@ export interface Settings {
   script: string; // ScriptId for current pack
   rate: number; // TTS speaking rate
   english?: boolean; // show the English meaning after answering (default on)
+  autoMic?: boolean; // open the microphone by itself after the voice has spoken (default off)
 }
 
 const safe = {
@@ -52,6 +54,7 @@ export const emptyProgress = (): Progress => ({
   coins: 150,
   owned: [],
   daily: { day: '', xp: 0 },
+  sprintBest: {},
 });
 
 /** Light progress points (no coins, no streaks). 200 XP per level. */

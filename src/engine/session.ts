@@ -193,7 +193,9 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   const usable = (unit.minimal_pairs ?? [])
     .map((p, i) => [p, i] as const)
     .filter(([p]) => (p[0].text !== p[1].text ? true : accentAudio && p.every((side) => side.audio)));
-  if (usable.length) ex.push({ kind: 'minimal_pair', pair: usable[Math.floor(rng() * usable.length)][1], answer: rng() < 0.5 ? 0 : 1 });
+  // (not in the lesson that shows the grammar tip, to keep explicit language focus ≤ 25%)
+  if (usable.length && !ex.some((e) => e.kind === 'rule'))
+    ex.push({ kind: 'minimal_pair', pair: usable[Math.floor(rng() * usable.length)][1], answer: rng() < 0.5 ? 0 : 1 });
 
   // reviews, format chosen by memory stability + recent success
   for (const id of due) {
@@ -205,7 +207,9 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   //     (Kept small on purpose: the learner wants more talking, less tapping.)
   const shuffled = shuffle(fresh, rng);
   if (shuffled.length) ex.push({ kind: 'tiles', lexId: shuffled[0], tag: firstForm(lex.get(shuffled[0])!).tag });
-  for (const id of shuffled) {
+  // (not in the lesson that shows the grammar tip: keeps explicit grammar ≤ 25% of the time)
+  const tipShown = ex.some((e) => e.kind === 'rule');
+  for (const id of tipShown ? [] : shuffled) {
     const c = (unit.article_cloze ? article(pack, id, rng) : null) ?? cloze(pack, id, rng);
     if (c) {
       ex.push(c);
@@ -223,12 +227,13 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
     : minis.length
       ? { kind: 'dialogue', unitId: unit.id, dialogueId: minis[0].id }
       : null;
-  const midMini = capstoneReady ? minis[0] : minis[1];
-  if (midMini) ex.push({ kind: 'dialogue', unitId: unit.id, dialogueId: midMini.id });
-
-  // 4 · speaking: every new word is said out loud (or two review words)
+  // 4 · speaking: every new word is said out loud on its own first (or two review words) …
   const speakPool = fresh.length ? shuffle(fresh, rng) : sample(due, 2, rng);
   for (const id of speakPool) ex.push({ kind: 'speak', lexId: id, tag: firstForm(lex.get(id)!).tag });
+
+  // … and only then used in a conversation
+  const midMini = capstoneReady ? minis[0] : minis[1];
+  if (midMini) ex.push({ kind: 'dialogue', unitId: unit.id, dialogueId: midMini.id });
 
   // fluency: once every word of the unit is known, a timed speaking sprint (no corrections)
   if (capstoneReady && unit.lexicon_ids.length >= 4) ex.push({ kind: 'fluency' });

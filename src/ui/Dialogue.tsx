@@ -101,7 +101,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
       node!.choices.map((c) => (c.spoken ? [c.text, c.spoken] : c.text)),
       r.transcripts,
     );
-    if (!picked) return setMiss(r.transcripts[0] ? `Heard “${r.transcripts[0]}”, which doesn’t match an answer. Try again or tap one.` : 'Didn’t catch that. Try again or tap an answer.');
+    if (!picked) return setMiss(r.transcripts[0] ? `Heard “${r.transcripts[0]}”. That's not one of the answers. Try again, or tap one.` : 'Didn’t catch that. Try again, or tap an answer.');
     choose(picked.index, picked.match.heard);
   };
 
@@ -146,8 +146,12 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
       </div>
       {node && !busy && (
         <div className="choices">
-          {canTalk && <PushToTalk onResult={onSpoken} label="Hold and say your answer" />}
-          {miss && <p className="hint">{miss}</p>}
+          {canTalk && <PushToTalk key={`${nodeId}-${turn}-${log.length}`} onResult={onSpoken} label="Hold and say your answer" autoStart />}
+          {miss && (
+            <p className="mismatch" role="alert" key={miss + turn + log.length}>
+              <span aria-hidden="true">✋</span> {miss}
+            </p>
+          )}
           <p className="choices-label">{canTalk ? 'Say one of these, or tap it:' : 'Tap your answer:'}</p>
           {node.choices.map((c, i) => (
             <div key={i} className="choice-row">

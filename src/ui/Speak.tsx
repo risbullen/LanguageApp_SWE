@@ -86,7 +86,7 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
         </>
       ) : (
         <>
-          {ok === null && <PushToTalk onResult={onResult} />}
+          {ok === null && <PushToTalk onResult={onResult} autoStart />}
           {problem && <p className="banner">{problem}</p>}
           {match && (
             <div className={`reveal ${ok ? 'good' : 'fix'}`} role="status">

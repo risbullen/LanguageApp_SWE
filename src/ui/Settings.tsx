@@ -88,6 +88,14 @@ export function SettingsScreen() {
         </label>
       )}
 
+      <label className="radio">
+        <input type="checkbox" checked={!!settings.autoMic} onChange={(e) => setSettings({ ...settings, autoMic: e.target.checked })} />
+        <span>
+          <strong>Start the microphone automatically</strong>
+          <small>After the voice has spoken, the mic opens by itself and stops when you go quiet. Off: hold or tap the mic button.</small>
+        </span>
+      </label>
+
       <label className="field">
         <span>Speech speed: {settings.rate.toFixed(2)}×</span>
         <input type="range" min="0.6" max="1.1" step="0.05" value={settings.rate} onChange={(e) => setSettings({ ...settings, rate: Number(e.target.value) })} />

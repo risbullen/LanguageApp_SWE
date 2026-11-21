@@ -41,3 +41,23 @@ describe('version label', () => {
     expect(versionLabel('2026-11-17T13:05:00Z', '0.4.0')).toBe('v0.4.0 · built 17 Nov 2026, 14:05');
   });
 });
+
+describe('v0.7 conversations', () => {
+  const all = sv.units.flatMap((u) => [
+    ...(u.dialogue ? [{ u: u.id, id: 'finale', d: u.dialogue, finale: true }] : []),
+    ...(u.mini_dialogues ?? []).map((d) => ({ u: u.id, id: d.id, d, finale: false })),
+  ]);
+  it('three replies to choose from in every turn (no 50/50 guessing)', () => {
+    for (const { u, id, d } of all) for (const n of d.nodes) expect(n.choices.length, `${u}/${id}/${n.id}`).toBeGreaterThanOrEqual(3);
+  });
+  it('short conversations have at least 3 turns, unit finales at least 4', () => {
+    for (const { u, id, d, finale } of all) {
+      const turns = d.nodes.filter((n) => !n.id.endsWith('b')).length; // "b" nodes are small side-branches
+      expect(turns, `${u}/${id}`).toBeGreaterThanOrEqual(finale ? 4 : 3);
+    }
+  });
+  it('no conversation ends on your question without an answer', () => {
+    for (const { u, id, d } of all)
+      for (const n of d.nodes) for (const c of n.choices) if (c.next === null) expect(c.text.trim().endsWith('?'), `${u}/${id}: ${c.text}`).toBe(false);
+  });
+});

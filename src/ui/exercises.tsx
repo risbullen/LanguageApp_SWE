@@ -6,7 +6,7 @@ import { useApp } from '../ctx';
 import { sfx } from '../audio/sfx';
 import { Continue, Details, English, FaintText, Inflected, PictureSentence, ScriptText, SpeakerButton, Visual, usePlayer, useText, visualClass } from './common';
 
-export type Done = (correct: boolean | null) => void;
+export type Done = (correct: boolean | null, extra?: { sprintPoints?: number }) => void;
 type P<K extends Step['kind']> = { step: Extract<Step, { kind: K }>; onDone: Done };
 
 function useLex() {

@@ -20,21 +20,6 @@ export default function App() {
   const [progress, setProgress] = useState<Progress>(() => loadProgress(pack.pack_id));
   const [tab, setTab] = useState<Tab>('home');
   const [unit, setUnit] = useState<string | null>(null);
-  const [courseId, setCourseIdState] = useState<string>(() => {
-    try {
-      return localStorage.getItem('lang:course') ?? '';
-    } catch {
-      return '';
-    }
-  });
-  const setCourseId = (id: string) => {
-    setCourseIdState(id);
-    try {
-      localStorage.setItem('lang:course', id);
-    } catch {
-      /* ignore */
-    }
-  };
 
   const [voice, setVoice] = useState<VoiceSource | null>(null);
 
@@ -81,14 +66,9 @@ export default function App() {
           <Session unitId={unit} onExit={() => setUnit(null)} />
         ) : (
           <>
-            {tab === 'home' && <Home courseId={courseId} onCourse={setCourseId} onStart={setUnit} onShop={() => setTab('shop')} />}
+            {tab === 'home' && <Home onStart={setUnit} onShop={() => setTab('shop')} />}
             {tab === 'shop' && (
-              <Shop
-                onOpen={(id) => {
-                  setCourseId(id);
-                  setTab('home');
-                }}
-              />
+              <Shop onOpen={() => setTab('home')} />
             )}
             {tab === 'settings' && <SettingsScreen />}
             <nav className="tabs">

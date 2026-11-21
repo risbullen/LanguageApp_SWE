@@ -14,7 +14,14 @@ const SECONDS: Record<string, number> = {
 };
 const NOT_AUDIO = new Set(['tiles', 'cloze', 'article']); // reading/spelling tasks
 const LANGUAGE_FOCUS = new Set(['rule', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article']);
-const seconds = (s: Step) => (s.kind === 'prime' ? SECONDS.prime * s.lexIds.length : SECONDS[s.kind]);
+/** ~20 s per conversation turn (listen, think, answer, hear the reply) */
+function dialogueSeconds(s: Extract<Step, { kind: 'dialogue' }>) {
+  const u = sv.units.find((x) => x.id === s.unitId)!;
+  const d = s.dialogueId ? u.mini_dialogues!.find((m) => m.id === s.dialogueId)! : u.dialogue!;
+  return d.nodes.filter((n) => !n.id.endsWith('b')).length * 20;
+}
+const seconds = (s: Step) =>
+  s.kind === 'prime' ? SECONDS.prime * s.lexIds.length : s.kind === 'dialogue' ? dialogueSeconds(s) : SECONDS[s.kind];
 function budget(steps: Step[]) {
   const total = steps.reduce((a, s) => a + seconds(s), 0);
   const audio = steps.filter((s) => !NOT_AUDIO.has(s.kind)).reduce((a, s) => a + seconds(s), 0);
@@ -47,7 +54,7 @@ describe('speaking sprint (4-3-2)', () => {
 
 describe('sound pairs', () => {
   it('pairs spelled differently (väg/vägg) run with text-to-speech; identical ones (anden) do not', () => {
-    const hemma = buildSession(sv, 'hemma', emptyProgress(), { rng: seeded(3) });
+    const hemma = buildSession(sv, 'hemma', { ...emptyProgress(), rulesSeen: ['hemma'] }, { rng: seeded(3) });
     expect(hemma.some((s) => s.kind === 'minimal_pair')).toBe(true);
     const djur = buildSession(sv, 'djur', emptyProgress(), { rng: seeded(3) });
     expect(djur.some((s) => s.kind === 'minimal_pair')).toBe(false);
@@ -62,5 +69,40 @@ describe('spoken Swedish', () => {
   it('the content has casual forms for common lines', () => {
     const n = sv.lexicon.flatMap((l) => l.forms).filter((f) => f.spoken).length;
     expect(n).toBeGreaterThanOrEqual(10);
+  });
+});
+
+describe('v0.7 lesson order', () => {
+  it('every word is said on its own before a conversation uses it', () => {
+    for (const u of sv.units.filter((x) => !x.song && x.lexicon_ids.length)) {
+      for (const p of [emptyProgress(), { ...emptyProgress(), introduced: u.lexicon_ids }]) {
+        const steps = buildSession(sv, u.id, p, { rng: seeded(5) });
+        const lastSpeak = steps.map((s) => s.kind).lastIndexOf('speak');
+        const firstDialogue = steps.findIndex((s) => s.kind === 'dialogue');
+        if (lastSpeak >= 0 && firstDialogue >= 0) expect(lastSpeak, u.id).toBeLessThan(firstDialogue);
+      }
+    }
+  });
+});
+
+describe('v0.7 sentence sprint', () => {
+  it('every unit with words yields at least 5 short sentences', async () => {
+    const { sprintSentences } = await import('./sprint');
+    for (const u of sv.units.filter((x) => x.lexicon_ids.length)) {
+      const s = sprintSentences(sv, u.id);
+      expect(s.length, u.id).toBeGreaterThanOrEqual(5);
+      for (const x of s) {
+        expect(x.text.split(/\s+/).length, x.text).toBeLessThanOrEqual(8);
+        expect(x.text).not.toMatch(/[{}]/);
+      }
+    }
+  });
+  it('fills frames correctly', async () => {
+    const { sprintSentences } = await import('./sprint');
+    const s = sprintSentences(sv, 'fika').map((x) => x.text);
+    expect(s).toContain('Jag vill ha en kopp.');
+    expect(s).toContain('Här är koppen.');
+    expect(s).toContain('Jag ser tre koppar.');
+    expect(sprintSentences(sv, 'verb1').map((x) => x.en)).toContain('Yesterday I ate.');
   });
 });

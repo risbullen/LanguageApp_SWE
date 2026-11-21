@@ -1,204 +1,179 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Step } from '../engine/session';
-import { FLUENCY_ROUNDS } from '../engine/session';
-import { formVisual, lexMap } from '../content/index';
-import { listenContinuous, recognitionSupported } from '../audio/listen';
+import { sprintSentences, type SprintSentence } from '../engine/sprint';
+import { matchSpeech } from '../engine/match';
+import { recognitionSupported, type ListenResult } from '../audio/listen';
 import { stopSpeaking } from '../audio/tts';
-import { normalize, levenshtein } from '../engine/match';
+import { sfx } from '../audio/sfx';
 import { useApp } from '../ctx';
-import { Continue, FaintText, useText } from './common';
+import { Continue, English, FaintText, PushToTalk, Visual } from './common';
 import type { Done } from './exercises';
 
-const AUDIENCES = ['to a friend', 'to a neighbour', 'on the phone, in a hurry'];
+/** Length of a sprint, in seconds. */
+export const SPRINT_SECONDS = 60;
+/** Share of a sentence's words that must be heard. Lenient: fast speech is harder to recognise. */
+const SPRINT_PASS = 0.6;
 
-interface Round {
-  seconds: number;
-  text: string;
+function shuffle<T>(a: T[]): T[] {
+  const b = [...a];
+  for (let i = b.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [b[i], b[j]] = [b[j], b[i]];
+  }
+  return b;
 }
 
-const close = (a: string, b: string) => 1 - levenshtein(a, b) / Math.max(a.length, b.length, 1) >= 0.8;
-
 /**
- * Speaking sprint (Paul Nation's 4-3-2, scaled for beginners): tell the same short story
- * about the pictures three times, faster each time. Only known words, no corrections
- * during the rounds; a short summary comes at the end.
+ * Speaking sprint: say short sentences built from the unit's words, as many as you can in
+ * 60 seconds. Each recognised sentence is a point. The mic opens by itself for every sentence.
  */
 export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency' }>; onDone: Done }) {
-  const { pack } = useApp();
-  const t = useText();
-  const unit = pack.units.find((u) => u.id === step.unitId)!;
-  const lex = useMemo(() => lexMap(pack), [pack]);
-  const words = unit.lexicon_ids.map((id) => lex.get(id)!).filter(Boolean);
+  const { pack, progress } = useApp();
+  const pool = useMemo(() => shuffle(sprintSentences(pack, step.unitId)), [pack, step.unitId]);
+  const best = progress.sprintBest?.[step.unitId] ?? 0;
   const canListen = recognitionSupported();
 
-  const [phase, setPhase] = useState<'intro' | 'round' | 'between' | 'summary'>('intro');
-  const [round, setRoundState] = useState(0);
-  const roundRef = useRef(0); // the timer callback must see the current round
-  const setRound = (r: number) => {
-    roundRef.current = r;
-    setRoundState(r);
+  const [phase, setPhaseState] = useState<'intro' | 'play' | 'done'>('intro');
+  const phaseRef = useRef(phase); // a late recognition result must not score after time is up
+  const setPhase = (p: typeof phase) => {
+    phaseRef.current = p;
+    setPhaseState(p);
   };
-  const [left, setLeft] = useState<number>(FLUENCY_ROUNDS[0]);
-  const [live, setLive] = useState('');
-  const [rounds, setRounds] = useState<Round[]>([]);
-  const session = useRef<ReturnType<typeof listenContinuous> | null>(null);
-  const startedAt = useRef(0);
+  const [idx, setIdx] = useState(0);
+  const [attempt, setAttempt] = useState(0); // remounts the mic for a new try
+  const [points, setPoints] = useState(0);
+  const [said, setSaid] = useState<SprintSentence[]>([]);
+  const [flash, setFlash] = useState<'hit' | 'miss' | null>(null);
+  const [heard, setHeard] = useState('');
+  const [left, setLeft] = useState(SPRINT_SECONDS);
   const timer = useRef<number | null>(null);
+  const misses = useRef(0);
 
   useEffect(
     () => () => {
       if (timer.current) clearInterval(timer.current);
-      session.current?.stop();
     },
     [],
   );
 
-  const finishRound = async () => {
-    if (timer.current) clearInterval(timer.current);
-    timer.current = null;
-    const seconds = Math.max(1, Math.round((Date.now() - startedAt.current) / 1000));
-    const text = session.current ? await session.current.stop() : '';
-    session.current = null;
-    setRounds((r) => [...r, { seconds, text }]);
-    setPhase(roundRef.current + 1 < FLUENCY_ROUNDS.length ? 'between' : 'summary');
-  };
+  const sentence = pool[idx % Math.max(1, pool.length)];
 
-  const startRound = () => {
+  const start = () => {
     stopSpeaking();
-    const total = FLUENCY_ROUNDS[roundRef.current];
-    setLeft(total);
-    setLive('');
-    setPhase('round');
-    startedAt.current = Date.now();
-    if (canListen) session.current = listenContinuous(pack.tts_lang, setLive);
+    setPhase('play');
+    const t0 = Date.now();
     timer.current = window.setInterval(() => {
-      const remaining = total - Math.floor((Date.now() - startedAt.current) / 1000);
+      const remaining = SPRINT_SECONDS - Math.floor((Date.now() - t0) / 1000);
       setLeft(Math.max(0, remaining));
-      if (remaining <= 0 && timer.current) finishRound();
+      if (remaining <= 0) {
+        if (timer.current) clearInterval(timer.current);
+        timer.current = null;
+        setPhase('done');
+        sfx.done();
+      }
     }, 250);
   };
 
-  // which unit words were used in any round (delayed feedback, not during speaking)
-  const used = useMemo(() => {
-    const tokens = new Set(rounds.flatMap((r) => normalize(r.text)));
-    return words.filter((l) => l.forms.some((f) => normalize(f.text).every((w) => [...tokens].some((x) => close(w, x)))));
-  }, [rounds, words]);
+  const next = () => {
+    misses.current = 0;
+    setHeard('');
+    setIdx((i) => i + 1);
+    setAttempt((a) => a + 1);
+  };
 
-  const pictures = (
-    <div className="sprint-pictures">
-      {words.map((l) => (
-        <span key={l.id} className="sprint-pic">
-          <span aria-hidden="true">{formVisual(pack, l, l.forms[0].tag)}</span>
-          <FaintText text={t(l.forms[0])} />
-        </span>
-      ))}
-    </div>
-  );
+  const onResult = (r: ListenResult) => {
+    if (phaseRef.current !== 'play') return;
+    if (!r.transcripts.length) {
+      // heard nothing: listen again automatically, but not forever
+      misses.current++;
+      if (misses.current < 3) setAttempt((a) => a + 1);
+      return;
+    }
+    const m = matchSpeech(sentence.text, r.transcripts);
+    setHeard(m.heard);
+    if (m.score >= SPRINT_PASS) {
+      sfx.correct();
+      setPoints((p) => p + 1);
+      setSaid((s) => [...s, sentence]);
+      setFlash('hit');
+      setTimeout(() => setFlash(null), 400);
+      next();
+    } else {
+      setFlash('miss');
+      setTimeout(() => setFlash(null), 400);
+      misses.current++;
+      if (misses.current < 3) setAttempt((a) => a + 1);
+    }
+  };
 
-  if (phase === 'intro')
+  if (!pool.length) {
     return (
       <div className="exercise">
-        <p className="instruction">Talk about these pictures, three times.</p>
-        <p className="muted">
-          Same little talk each time, a bit faster: {FLUENCY_ROUNDS.join(' → ')} seconds. Only words you know. Nobody corrects you while you talk.
-          Take a moment to plan what you'll say.
-        </p>
-        {pictures}
-        <Continue onClick={startRound} label="I'm ready: start round 1" />
-      </div>
-    );
-
-  if (phase === 'round')
-    return (
-      <div className="exercise">
-        <p className="instruction">
-          Round {round + 1}: talk {AUDIENCES[round]}
-        </p>
-        <div className={`sprint-timer ${left <= 10 ? 'low' : ''}`} role="timer" aria-live="off">
-          {left}s
-        </div>
-        {pictures}
-        {canListen ? (
-          <p className="sprint-live" aria-live="polite">
-            {live || 'Listening… start talking.'}
-          </p>
-        ) : (
-          <p className="hint">Speak out loud. (This browser can't follow along, so the timer just keeps time.)</p>
-        )}
-        <Continue onClick={finishRound} label="Done early" />
-      </div>
-    );
-
-  if (phase === 'between') {
-    const last = rounds[rounds.length - 1];
-    const n = normalize(last.text).length;
-    return (
-      <div className="exercise">
-        <p className="instruction">Nice! Round {round + 1} done.</p>
-        {canListen && (
-          <p className="sprint-stat">
-            {n} words · {Math.round((n / last.seconds) * 60)} words per minute
-          </p>
-        )}
-        <p className="muted">
-          Now the same talk again, {AUDIENCES[round + 1]}: only {FLUENCY_ROUNDS[round + 1]} seconds.
-        </p>
-        <Continue
-          onClick={() => {
-            setRound(round + 1);
-            setTimeout(startRound, 0);
-          }}
-          label={`Start round ${round + 2}`}
-        />
+        <p className="instruction">No sprint for this lesson.</p>
+        <Continue onClick={() => onDone(null)} />
       </div>
     );
   }
 
-  // summary
-  const wpm = rounds.map((r) => Math.round((normalize(r.text).length / r.seconds) * 60));
-  const faster = wpm.length === 3 && wpm[2] > wpm[0];
-  const missing = words.filter((l) => !used.includes(l));
+  if (phase === 'intro')
+    return (
+      <div className="exercise">
+        <p className="instruction">Speaking sprint: {SPRINT_SECONDS} seconds!</p>
+        <p className="muted">
+          Say each short sentence out loud. Every sentence you get right is a point, then the next one comes. The mic opens by itself.
+          {pool.length > 0 && ' Stuck? Skip it.'}
+        </p>
+        <div className="sprint-best">
+          🏆 Your best here: <strong>{best}</strong>
+        </div>
+        {!canListen && <p className="hint">This browser can't hear you, so the sprint can't count points. Use Chrome.</p>}
+        <Continue onClick={canListen ? start : () => onDone(null)} label={canListen ? 'Start!' : 'Skip the sprint'} />
+      </div>
+    );
+
+  if (phase === 'play')
+    return (
+      <div className={`exercise sprint ${flash ?? ''}`}>
+        <div className="sprint-head">
+          <span className={`sprint-timer ${left <= 10 ? 'low' : ''}`} role="timer">
+            {left}s
+          </span>
+          <span className="sprint-points" aria-live="polite">
+            ⭐ {points}
+          </span>
+        </div>
+        <div className="card sprint-card" key={idx}>
+          <Visual size="lg">{sentence.visual}</Visual>
+          <FaintText text={sentence.text} />
+        </div>
+        <PushToTalk key={`${idx}-${attempt}`} onResult={onResult} label="Say the sentence" autoStart="always" />
+        {heard && flash !== 'hit' && <p className="muted center-text">Heard: “{heard}”</p>}
+        <button type="button" className="link center-text" onClick={next}>
+          Skip →
+        </button>
+      </div>
+    );
+
+  const newBest = points > best;
   return (
     <div className="exercise">
-      <p className="instruction">Sprint done! 🏁</p>
-      {canListen ? (
-        <>
-          <table className="sprint-table">
-            <thead>
-              <tr>
-                <th>Round</th>
-                <th>Words</th>
-                <th>Per minute</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rounds.map((r, i) => (
-                <tr key={i}>
-                  <td>
-                    {i + 1} ({FLUENCY_ROUNDS[i]}s)
-                  </td>
-                  <td>{normalize(r.text).length}</td>
-                  <td>{wpm[i]}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          {faster && <p className="goal-hit">Faster each round: that's fluency growing.</p>}
-          {used.length > 0 && (
-            <p>
-              <strong>Words you used:</strong> {used.map((l) => t(l.forms[0])).join(', ')}
-            </p>
-          )}
-          {missing.length > 0 && (
-            <p className="muted">
-              Next time, try to include: {missing.map((l) => `${formVisual(pack, l, l.forms[0].tag)} ${t(l.forms[0])}`).join(', ')}
-            </p>
-          )}
-        </>
-      ) : (
-        <p className="muted">Three rounds of speaking done. Each time a little faster is the goal.</p>
+      <p className="instruction">Time! 🏁</p>
+      <div className="sprint-result">
+        <span className="sprint-score">⭐ {points}</span>
+        <span>{points === 1 ? 'sentence' : 'sentences'} in {SPRINT_SECONDS} seconds</span>
+        {newBest ? <span className="goal-hit">🏆 New personal best!</span> : <span className="muted">Your best: {best}</span>}
+      </div>
+      {said.length > 0 && (
+        <ul className="sprint-said">
+          {said.map((s, i) => (
+            <li key={i}>
+              <span aria-hidden="true">{s.visual}</span> {s.text}
+              <English text={s.en} />
+            </li>
+          ))}
+        </ul>
       )}
-      <Continue onClick={() => onDone(null)} />
+      <Continue onClick={() => onDone(null, { sprintPoints: points })} />
     </div>
   );
 }

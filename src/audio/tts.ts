@@ -216,7 +216,20 @@ export function speak(text: string, lang: string, opts: { rate?: number } = {}):
     return 'none';
   };
   stopSpeaking();
-  return run();
+  const p = run();
+  current = p;
+  return p;
+}
+
+let current: Promise<unknown> | null = null;
+/** Resolves once nothing is being spoken (used to open the mic right after the voice). */
+export async function whenQuiet(): Promise<void> {
+  let seen: Promise<unknown> | null = null;
+  // keep waiting while a new utterance started during the wait
+  while (current && current !== seen) {
+    seen = current;
+    await seen.catch(() => undefined);
+  }
 }
 
 /** Stop anything currently playing. */

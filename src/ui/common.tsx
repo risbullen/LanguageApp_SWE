@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Form, Lexeme, ScriptId } from '../content/schema';
 import { inScript } from '../content/index';
-import { speak, stopSpeaking } from '../audio/tts';
+import { speak, stopSpeaking, whenQuiet } from '../audio/tts';
 import { listen, markRecorderConflict, recognitionSupported, type ListenResult } from '../audio/listen';
 import { useApp } from '../ctx';
 
@@ -166,12 +166,15 @@ export function PushToTalk({
   onResult,
   label = 'Hold to talk',
   compact,
+  autoStart,
 }: {
   onResult: (r: ListenResult) => void;
   label?: string;
   compact?: boolean;
+  /** open the mic by itself once the voice is done: if the setting is on, or 'always' */
+  autoStart?: boolean | 'always';
 }) {
-  const { pack } = useApp();
+  const { pack, settings } = useApp();
   // starting = mic is warming up (Android takes ~½ s); listening = speak now
   const [state, setStateRaw] = useState<'idle' | 'starting' | 'listening' | 'thinking'>('idle');
   const stateRef = useRef(state);
@@ -186,6 +189,24 @@ export function PushToTalk({
   const holdMode = useRef(false);
 
   useEffect(() => () => session.current?.stop(), []);
+
+  // Auto-start: wait for the model voice to begin and finish, then listen (tap mode).
+  useEffect(() => {
+    if (!autoStart || (autoStart !== 'always' && !settings.autoMic) || !recognitionSupported()) return;
+    let cancelled = false;
+    const t = setTimeout(async () => {
+      await whenQuiet();
+      if (!cancelled && stateRef.current === 'idle') {
+        holdMode.current = false;
+        begin();
+      }
+    }, 700);
+    return () => {
+      cancelled = true;
+      clearTimeout(t);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   if (!recognitionSupported()) return null;
 

@@ -32,7 +32,8 @@ describe('buildSession', () => {
 
   it('builds a valid session for the Punjabi demo pack', () => {
     const pa = PACKS[1];
-    const steps = buildSession(pa, pa.units[0].id, emptyProgress(), { rng: seeded() });
+    // (a lesson after the first: the first one shows the grammar tip instead of a sound pair)
+    const steps = buildSession(pa, pa.units[0].id, { ...emptyProgress(), rulesSeen: [pa.units[0].id] }, { rng: seeded() });
     // ਘੋੜਾ / ਕੋੜਾ are spelled differently, so text-to-speech can voice the tone pair
     expect(steps.some((s) => s.kind === 'minimal_pair')).toBe(true);
     expect(steps.at(-1)!.kind).toBe('dialogue');
@@ -47,8 +48,10 @@ describe('sticky buffer', () => {
     const retry = mutateForRetry(sv, steps[i], seeded());
     const q = insertRetry(steps, i, retry);
     expect(q.length).toBe(steps.length + 1);
-    expect(q[i + 1 + STICKY_OFFSET].retry).toBe(true);
-    expect(q[i + 1 + STICKY_OFFSET].kind).not.toBe('tiles');
+    // OFFSET steps later, or just before the final conversation if the lesson is shorter
+    const at = Math.min(i + 1 + STICKY_OFFSET, steps.length - 1);
+    expect(q[at].retry).toBe(true);
+    expect(q[at].kind).not.toBe('tiles');
   });
 
   it('never pushes a retry past the capstone dialogue', () => {
@@ -190,8 +193,8 @@ describe('v4: more talking, less tapping', () => {
     expect(steps.filter((s) => s.kind === 'tiles').length).toBeLessThanOrEqual(1);
   });
 
-  it('two different conversations when two are possible', () => {
-    const steps = buildSession(sv, 'fika', emptyProgress(), { rng: seeded(4) });
+  it('two different conversations once all words are known', () => {
+    const steps = buildSession(sv, 'fika', { ...emptyProgress(), introduced: sv.units[0].lexicon_ids }, { rng: seeded(4) });
     const ids = steps.filter((s) => s.kind === 'dialogue').map((s) => (s as { dialogueId?: string }).dialogueId ?? 'capstone');
     expect(ids.length).toBe(2);
     expect(new Set(ids).size).toBe(2);

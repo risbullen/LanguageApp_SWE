@@ -2,6 +2,8 @@ import type { Course } from '../content/schema';
 import { DAILY_GOAL, levelOf, todayXp } from '../engine/store';
 import { courseProgress, unitProgress } from '../engine/progress';
 import { useApp } from '../ctx';
+import { lexMap } from '../content/index';
+import { useText } from './common';
 import { versionLabel } from '../version';
 
 const LEVEL_LABEL: Record<Course['level'], string> = {
@@ -27,29 +29,66 @@ function Ring({ value, size = 76, children }: { value: number; size?: number; ch
   );
 }
 
-export function Home({
-  courseId,
-  onCourse,
-  onStart,
-  onShop,
-}: {
-  courseId: string;
-  onCourse: (id: string) => void;
-  onStart: (unitId: string) => void;
-  onShop: () => void;
-}) {
+export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; onShop: () => void }) {
   const { pack, progress } = useApp();
-  const available = pack.courses.filter((c) => !c.coming_soon && (c.level !== 'mini' || progress.owned.includes(c.id)));
-  const course = available.find((c) => c.id === courseId) ?? available[0];
-  const units = course.unit_ids.map((id) => pack.units.find((u) => u.id === id)!);
+  const t = useText();
+  const lex = lexMap(pack);
   const lvl = levelOf(progress.xp);
   const today = todayXp(progress);
-  const prog = units.map((u) => unitProgress(u, progress));
-  const nextIdx = Math.max(
-    0,
-    prog.findIndex((p) => p.seen < 1),
-  );
-  const suggested = prog.every((p) => p.seen >= 1) ? prog.reduce((best, p, i) => (p.due > prog[best].due ? i : best), 0) : nextIdx;
+  const tracks = pack.courses.filter((c) => c.level !== 'mini');
+  const minis = pack.courses.filter((c) => c.level === 'mini' && progress.owned.includes(c.id));
+  // suggested next unit: the first unfinished one along the tracks, else the one with most to review
+  const trackUnits = tracks.flatMap((c) => c.unit_ids);
+  const prog = new Map(pack.units.map((u) => [u.id, unitProgress(u, progress)]));
+  const suggested =
+    trackUnits.find((id) => (prog.get(id)?.seen ?? 1) < 1) ??
+    [...trackUnits].sort((a, b) => (prog.get(b)?.due ?? 0) - (prog.get(a)?.due ?? 0))[0];
+
+  const unitRow = (uid: string) => {
+    const u = pack.units.find((x) => x.id === uid)!;
+    const p = prog.get(uid)!;
+    const words = u.lexicon_ids
+      .map((id) => lex.get(id))
+      .filter((l) => l && l.pos !== 'phrase')
+      .slice(0, 4)
+      .map((l) => t(l!.forms[0]));
+    const status = u.song
+      ? p.seen
+        ? 'Sing it again'
+        : 'Learn the song'
+      : p.seen < 1
+        ? p.seen > 0
+          ? 'New words left'
+          : 'Start'
+        : p.due
+          ? `${p.due} to review`
+          : 'Practise again';
+    const isNext = uid === suggested;
+    return (
+      <li key={uid}>
+        <button type="button" className={`unit-row ${isNext ? 'next' : ''} ${p.seen >= 1 ? 'done' : ''}`} onClick={() => onStart(uid)}>
+          <span className="unit-icon" aria-hidden="true">
+            {u.visual}
+          </span>
+          <span className="unit-text">
+            <span className="unit-title">{u.title}</span>
+            {u.about && <span className="unit-about">{u.about}</span>}
+            {words.length > 0 && (
+              <span className="unit-words">
+                {words.join(' · ')}
+                {u.lexicon_ids.length > words.length ? ' …' : ''}
+              </span>
+            )}
+            <span className="unit-bar" aria-hidden="true">
+              <span className="seen" style={{ width: `${p.seen * 100}%` }} />
+              <span className="stable" style={{ width: `${p.stable * 100}%` }} />
+            </span>
+            <span className={`unit-status ${isNext ? 'next' : ''}`}>{isNext ? `▶ ${status}` : status}</span>
+          </span>
+        </button>
+      </li>
+    );
+  };
 
   return (
     <div className="screen home">
@@ -84,57 +123,43 @@ export function Home({
         </div>
       </section>
 
-      <nav className="course-chips" aria-label="Courses">
-        {available.map((c) => (
-          <button type="button" key={c.id} className={`course-chip ${c.id === course.id ? 'on' : ''}`} onClick={() => onCourse(c.id)}>
-            <span aria-hidden="true">{c.emoji}</span> {c.title}
-          </button>
-        ))}
-        <button type="button" className="course-chip shop" onClick={onShop}>
-          🛍️ More
-        </button>
-      </nav>
+      <Journey />
 
-      <section className={`course-head level-${course.level}`}>
-        <span className="course-level">{LEVEL_LABEL[course.level]}</span>
-        <h2>
-          {course.emoji} {course.title}
-        </h2>
-        <p className="muted">{course.tagline}</p>
+      {tracks.map((c) => (
+        <section key={c.id} className={`track level-${c.level} ${c.coming_soon ? 'soon' : ''}`} aria-label={`${LEVEL_LABEL[c.level]}: ${c.title}`}>
+          <header className="track-head">
+            <span className="track-level">{c.level}</span>
+            <div>
+              <div className="track-kind">{LEVEL_LABEL[c.level].split(' · ')[1]}</div>
+              <h2>
+                {c.emoji} {c.title}
+              </h2>
+              <p className="muted">{c.coming_soon ? `Coming soon. ${c.tagline}` : c.tagline}</p>
+            </div>
+          </header>
+          {!c.coming_soon && <ol className="unit-list">{c.unit_ids.map(unitRow)}</ol>}
+        </section>
+      ))}
+
+      <section className="track level-mini" aria-label="Mini-courses">
+        <header className="track-head">
+          <span className="track-level">🛍️</span>
+          <div>
+            <div className="track-kind">Extra</div>
+            <h2>Mini-courses</h2>
+            <p className="muted">{minis.length ? 'Short, fun courses you own.' : 'Short, fun courses: buy them with coins you earn.'}</p>
+          </div>
+        </header>
+        {minis.map((c) => (
+          <ol key={c.id} className="unit-list">
+            {c.unit_ids.map(unitRow)}
+          </ol>
+        ))}
+        <button type="button" className="secondary shop-link" onClick={onShop}>
+          🛍️ {minis.length ? 'More in the shop' : 'Open the shop'}
+        </button>
       </section>
 
-      <ol className="path">
-        {units.map((u, i) => {
-          const p = prog[i];
-          const status = u.song
-            ? p.seen
-              ? 'Sing it again'
-              : 'Learn the song'
-            : p.seen < 1
-              ? p.seen > 0
-                ? 'New words left'
-                : 'Start'
-              : p.due
-                ? `${p.due} to review`
-                : 'Practise again';
-          const offset = ['0%', '22%', '0%', '-22%'][i % 4];
-          return (
-            <li key={u.id} className="path-item" style={{ transform: `translateX(${offset})` }}>
-              <button type="button" className={`path-node ${i === suggested ? 'next' : ''} ${p.seen >= 1 ? 'done' : ''}`} onClick={() => onStart(u.id)}>
-                <Ring value={p.seen}>
-                  <span className="node-emoji" aria-hidden="true">
-                    {u.visual}
-                  </span>
-                </Ring>
-                <span className="node-title">{u.title}</span>
-                <span className="node-status">{i === suggested ? `▶ ${status}` : status}</span>
-              </button>
-            </li>
-          );
-        })}
-      </ol>
-
-      <Journey />
 
       <p className="version">{versionLabel()}</p>
     </div>
