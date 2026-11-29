@@ -22,14 +22,33 @@ export type Exercise =
   | { kind: 'dialogue'; unitId: string; dialogueId?: string } // no id = the unit's capstone
   | { kind: 'song_line'; line: number; options: string[] } // hear a line, fill the missing word
   | { kind: 'song_full' } // whole song, karaoke-style
-  | { kind: 'fluency' }; // speaking sprint: same talk 3×, 60 → 45 → 30 s (Nation's 4-3-2)
+  | { kind: 'fluency' }
+  | { kind: 'read'; lexId: string; options: string[] }; // see the script, pick the phonetic spelling // speaking sprint: same talk 3×, 60 → 45 → 30 s (Nation's 4-3-2)
 
 /** Speaking-sprint round lengths for A1/A2 learners (the 4:3:2 ratio, scaled down). */
 export const FLUENCY_ROUNDS = [60, 45, 30] as const;
 
 export type Step = Exercise & { key: string; retry?: boolean; unitId: string };
 
-export const SCORED = new Set(['listen_pick', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'speak']);
+export const SCORED = new Set(['listen_pick', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'speak', 'read']);
+
+/** Phonetic (easy English) spelling of a lexeme's first form, if the pack has one. */
+export const phoneticOf = (l: Lexeme) => l.forms[0].alt?.Phonetic;
+
+/** "Read it": the word in its script, choose how it sounds among 3 phonetic spellings. */
+function readIt(pack: Pack, lexId: string, rng: Rng): Exercise | null {
+  const l = lexMap(pack).get(lexId)!;
+  const right = phoneticOf(l);
+  if (!right) return null;
+  // wrong answers from the same unit first (letters vs letters you're learning together)
+  const unit = pack.units.find((u) => u.lexicon_ids.includes(lexId));
+  const lexs = lexMap(pack);
+  const sameUnit = (unit?.lexicon_ids ?? []).map((id) => lexs.get(id)!).filter(Boolean);
+  const pool = [...sameUnit, ...pack.lexicon.filter((o) => o.pos === l.pos)];
+  const others = [...new Set(pool.filter((o) => o.id !== lexId).map(phoneticOf).filter((x): x is string => !!x && x !== right))];
+  if (others.length < 2) return null;
+  return { kind: 'read', lexId, options: shuffle([right, ...sample(others.slice(0, Math.max(2, sameUnit.length - 1)), 2, rng)], rng) };
+}
 
 /** How far back a failed item is re-inserted: far enough that it leaves working memory. */
 export const STICKY_OFFSET = 4;
@@ -149,6 +168,8 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
       line,
       options: shuffle([l.gap, ...sample(gaps.filter((g) => g !== l.gap), 2, rng)], rng),
     }));
+    // the grammar "aha" comes after the first line, once
+    if (unit.tip && !progress.rulesSeen.includes(unit.id)) steps.splice(1, 0, { kind: 'rule', unitId: unit.id });
     steps.push({ kind: 'song_full' });
     return steps.map((e, i) => ({ ...e, key: `s${i}`, unitId }));
   }
@@ -206,7 +227,15 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   // 3 · scaffolded retrieval: one word built from tiles, one ending/article cloze.
   //     (Kept small on purpose: the learner wants more talking, less tapping.)
   const shuffled = shuffle(fresh, rng);
-  if (shuffled.length) ex.push({ kind: 'tiles', lexId: shuffled[0], tag: firstForm(lex.get(shuffled[0])!).tag });
+  const isLetter = (id: string) => lex.get(id)?.pos === 'letter';
+  const tileable = shuffled.filter((id) => !isLetter(id));
+  if (tileable.length) ex.push({ kind: 'tiles', lexId: tileable[0], tag: firstForm(lex.get(tileable[0])!).tag });
+  // reading the script: for packs whose script isn't Latin, read each new word into its phonetic spelling
+  if (pack.script_metadata.primary_script !== 'Latin')
+    for (const id of shuffled) {
+      const r = readIt(pack, id, rng);
+      if (r) ex.push(r);
+    }
   // (not in the lesson that shows the grammar tip: keeps explicit grammar ≤ 25% of the time)
   const tipShown = ex.some((e) => e.kind === 'rule');
   for (const id of tipShown ? [] : shuffled) {
@@ -228,7 +257,7 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
       ? { kind: 'dialogue', unitId: unit.id, dialogueId: minis[0].id }
       : null;
   // 4 · speaking: every new word is said out loud on its own first (or two review words) …
-  const speakPool = fresh.length ? shuffle(fresh, rng) : sample(due, 2, rng);
+  const speakPool = (fresh.length ? shuffle(fresh, rng) : sample(due, 2, rng)).filter((id) => !isLetter(id));
   for (const id of speakPool) ex.push({ kind: 'speak', lexId: id, tag: firstForm(lex.get(id)!).tag });
 
   // … and only then used in a conversation
@@ -262,6 +291,8 @@ export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random):
       return listenPick(pack, e.lexId, rng);
     case 'speak':
       return { kind: 'tiles', lexId: e.lexId, tag: e.tag };
+    case 'read':
+      return listenPick(pack, e.lexId, rng);
     case 'listen_pick': {
       const l = lexMap(pack).get(e.lexId)!;
       return { kind: 'tiles', lexId: e.lexId, tag: firstForm(l).tag };

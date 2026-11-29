@@ -96,6 +96,16 @@ export function SettingsScreen() {
         </span>
       </label>
 
+      {pack.script_metadata.primary_script !== 'Latin' && (
+        <label className="radio">
+          <input type="checkbox" checked={settings.phonetic !== false} onChange={(e) => setSettings({ ...settings, phonetic: e.target.checked })} />
+          <span>
+            <strong>Show phonetic spelling</strong>
+            <small>An easy English-style spelling under the {pack.script_metadata.primary_script} script, e.g. ਘੋੜਾ → ghoraa.</small>
+          </span>
+        </label>
+      )}
+
       <label className="field">
         <span>Speech speed: {settings.rate.toFixed(2)}×</span>
         <input type="range" min="0.6" max="1.1" step="0.05" value={settings.rate} onChange={(e) => setSettings({ ...settings, rate: Number(e.target.value) })} />

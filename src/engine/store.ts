@@ -23,6 +23,7 @@ export interface Settings {
   rate: number; // TTS speaking rate
   english?: boolean; // show the English meaning after answering (default on)
   autoMic?: boolean; // open the microphone by itself after the voice has spoken (default off)
+  phonetic?: boolean; // easy English spelling under non-Latin scripts (default on)
 }
 
 const safe = {

@@ -2008,3 +2008,74 @@ mark {
   width: 100%;
   margin-top: 10px;
 }
+/* v0.8: syllabus outline, planned units as gray frames */
+.unit-row.planned {
+  border: 2px dashed var(--line);
+  background: transparent;
+  opacity: 0.45;
+  filter: grayscale(1);
+  cursor: default;
+}
+.planned-badge {
+  align-self: flex-start;
+  font-size: 0.66rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid var(--muted);
+  color: var(--muted);
+  border-radius: 6px;
+  padding: 1px 6px;
+  margin-top: 4px;
+}
+.track.soon {
+  opacity: 1;
+}
+.track-count {
+  margin: 4px 0 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+.aha p {
+  font-size: 1.05rem;
+}
+.aha-examples {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.aha-examples li {
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid var(--yellow);
+  padding-left: 10px;
+}
+.aha-examples .script-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+/* v0.8: Punjabi phonetic spelling + Read it */
+.phonetic {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-text);
+  letter-spacing: 0.01em;
+}
+.bubble-row.me .phonetic {
+  color: #d6e9ff;
+}
+.read-card {
+  text-align: center;
+  padding: 28px 16px;
+}
+.read-card .script-text.big {
+  font-size: 3rem;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, 'Noto Sans Gurmukhi', 'Noto Nastaliq Urdu', sans-serif;
+}

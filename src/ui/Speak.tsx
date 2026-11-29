@@ -5,7 +5,7 @@ import { matchSpeech, passes, type MatchResult } from '../engine/match';
 import { sfx } from '../audio/sfx';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, Details, English, FaintText, PushToTalk, ScriptText, SpeakerButton, Visual, usePlayer, useText } from './common';
+import { Continue, Details, English, FaintText, Phonetic, PushToTalk, ScriptText, SpeakerButton, Visual, usePlayer, useText } from './common';
 import type { Done } from './exercises';
 
 /** What was heard, word by word: green = understood, amber = not caught. */
@@ -70,11 +70,14 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
         <Visual size="lg">{formVisual(pack, l, f.tag)}</Visual>
         <SpeakerButton audioId={id} text={f.text} auto />
         {showWord ? (
-          <ScriptText script={script} big>
-            {t(f)}
-          </ScriptText>
+          <>
+            <ScriptText script={script} big>
+              {t(f)}
+            </ScriptText>
+            <Phonetic form={f} />
+          </>
         ) : (
-          <FaintText text={t(f)} onReveal={() => setShowWord(true)} />
+          <FaintText text={t(f)} onReveal={() => setShowWord(true)} form={f} />
         )}
         <Details lex={l} form={f} />
       </div>

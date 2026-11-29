@@ -50,14 +50,57 @@ describe('v0.7 conversations', () => {
   it('three replies to choose from in every turn (no 50/50 guessing)', () => {
     for (const { u, id, d } of all) for (const n of d.nodes) expect(n.choices.length, `${u}/${id}/${n.id}`).toBeGreaterThanOrEqual(3);
   });
-  it('short conversations have at least 3 turns, unit finales at least 4', () => {
+  it('short conversations have at least 4 turns, unit finales at least 6', () => {
     for (const { u, id, d, finale } of all) {
       const turns = d.nodes.filter((n) => !n.id.endsWith('b')).length; // "b" nodes are small side-branches
-      expect(turns, `${u}/${id}`).toBeGreaterThanOrEqual(finale ? 4 : 3);
+      expect(turns, `${u}/${id}`).toBeGreaterThanOrEqual(finale ? 6 : 4);
     }
   });
   it('no conversation ends on your question without an answer', () => {
     for (const { u, id, d } of all)
       for (const n of d.nodes) for (const c of n.choices) if (c.next === null) expect(c.text.trim().endsWith('?'), `${u}/${id}: ${c.text}`).toBe(false);
+  });
+});
+
+describe('v0.8 syllabus outline', () => {
+  it('every track lists built and planned units in order; planned ones have a title and an "about" line', () => {
+    for (const c of sv.courses.filter((x) => x.level !== 'mini')) {
+      expect(c.unit_ids.length, c.id).toBeGreaterThanOrEqual(6);
+      for (const id of c.unit_ids) {
+        const u = sv.units.find((x) => x.id === id)!;
+        expect(u, id).toBeDefined();
+        if (u.planned) {
+          expect(u.about, id).toBeTruthy();
+          expect(u.lexicon_ids.length, id).toBe(0);
+        }
+      }
+    }
+  });
+});
+
+describe('v0.8 grammar in every unit', () => {
+  it('every built unit has a grammar contrast or an "aha" tip', () => {
+    for (const p of PACKS)
+      for (const u of p.units.filter((x) => !x.planned)) expect(!!u.grammar_focus || !!u.tip, `${p.pack_id}/${u.id}`).toBe(true);
+  });
+});
+
+describe('v0.8 Punjabi: phonetic spelling and the script course', () => {
+  const pa = PACKS.find((p) => p.target_language === 'pa')!;
+  it('every Punjabi word, sound pair and conversation line has an easy phonetic spelling', () => {
+    for (const l of pa.lexicon) for (const f of l.forms) expect(f.alt?.Phonetic, f.text).toBeTruthy();
+    for (const u of pa.units) {
+      for (const pair of u.minimal_pairs ?? []) for (const s of pair) expect(s.alt?.Phonetic, s.text).toBeTruthy();
+      for (const d of [...(u.dialogue ? [u.dialogue] : []), ...(u.mini_dialogues ?? [])])
+        for (const n of d.nodes) {
+          expect(n.alt?.Phonetic, n.line).toBeTruthy();
+          for (const c of n.choices) expect(c.alt?.Phonetic, c.text).toBeTruthy();
+        }
+    }
+  });
+  it('a script course (A0) comes first, with letters, vowel signs and words', () => {
+    const a0 = pa.courses.find((c) => c.level === 'A0')!;
+    expect(a0.unit_ids).toEqual(['gur1', 'gur2', 'gur3']);
+    expect(pa.lexicon.filter((l) => l.pos === 'letter').length).toBeGreaterThanOrEqual(20);
   });
 });

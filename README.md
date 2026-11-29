@@ -52,6 +52,12 @@ Full-stack Duolingo clones (Next.js + Postgres + auth + Stripe): too heavy for a
 ## Adding or changing content
 Everything language-specific lives in `src/content/packs/*.json`, validated by `src/content/schema.ts`. `npm run build` refuses to build a pack that doesn't match the schema. To make a Punjabi course, extend `pa.json` (have a native speaker check it; the demo is **not verified**).
 
+## Syllabus
+Home shows the whole program in order: built units, and planned ones as gray dashed frames (Swedish: 12 A1, 10 A2, 8 B1 stories, 8 B2 news, 6 C1 units; Punjabi: the same skeleton plus an A0 script course). Every unit has a small grammar "💡 Aha!" with examples.
+
+## Punjabi
+Every Gurmukhi text has an easy English-style spelling underneath (ਘੋੜਾ → *ghoraa · low tone*; can be switched off). The **A0 ਗੁਰਮੁਖੀ course** teaches the script in three units (10 letters + ਅ, the vowel signs on ਕ, first real words), with a **Read it** exercise: see the script, pick how it sounds. All Punjabi content is a demo, not yet checked by a native speaker.
+
 ## Curriculum
 `docs/curriculum-prompt.md` is a ready prompt for Gemini Deep Research: a language-neutral, CEFR-anchored curriculum that each language pack fills in with its own words, grammar and culture.
 

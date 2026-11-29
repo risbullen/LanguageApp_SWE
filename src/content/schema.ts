@@ -17,6 +17,8 @@ const Form = z.object({
     .object({
       Shahmukhi: z.string().optional(),
       Latin: z.string().optional(), // pedagogical transliteration
+      /** Easy English-style spelling for reading aloud, e.g. ਘੋੜਾ → "ghoraa (low tone)" */
+      Phonetic: z.string().optional(),
     })
     .partial()
     .optional(),
@@ -35,7 +37,7 @@ export type Form = z.infer<typeof Form>;
 const Lexeme = z.object({
   id: z.string(),
   visual: z.string(), // emoji / image key — meaning comes from this, never from an L1 gloss
-  pos: z.enum(['noun', 'verb', 'adjective', 'phrase', 'particle', 'pronoun', 'adverb']),
+  pos: z.enum(['noun', 'verb', 'adjective', 'phrase', 'particle', 'pronoun', 'adverb', 'letter']),
   gender: z.string().optional(),
   article: z.string().optional(), // e.g. "en" / "ett"
   forms: z.array(Form).min(1),
@@ -98,10 +100,14 @@ const Unit = z.object({
   title: z.string(),
   visual: z.string(),
   lexicon_ids: z.array(z.string()).default([]),
+  /** Part of the syllabus but not built yet: shown as a gray frame on Home, not playable. */
+  planned: z.boolean().optional(),
   /** One line: what you'll be able to do after this unit (shown on Home). */
   about: z.string().optional(),
   /** One-off tip shown once, for units without a two-form grammar contrast (e.g. word order). */
   tip: z.string().optional(),
+  /** Examples shown big under the tip: [Swedish, English]. */
+  tip_examples: z.array(z.tuple([z.string(), z.string()])).optional(),
   /** Song unit: learn a song line by line. */
   song: z
     .object({
@@ -130,7 +136,7 @@ const Course = z.object({
   emoji: z.string(),
   tagline: z.string(),
   /** CEFR-based track (A1 spoken core → C1 nuance), or a buyable mini-course */
-  level: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'mini']),
+  level: z.enum(['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'mini']), // A0 = learning the script
   price: z.number().int().positive().optional(), // in coins; only mini-courses are bought
   unit_ids: z.array(z.string()).default([]),
   coming_soon: z.boolean().optional(), // shown on the journey bar, no lessons yet
@@ -197,7 +203,7 @@ export const Pack = z
       if (!c.coming_soon && !c.unit_ids.length) ctx.addIssue({ code: 'custom', message: `course ${c.id}: needs units or coming_soon` });
     }
     for (const u of pack.units) {
-      if (!u.lexicon_ids.length && !u.song && !u.dialogue)
+      if (!u.planned && !u.lexicon_ids.length && !u.song && !u.dialogue)
         ctx.addIssue({ code: 'custom', message: `unit ${u.id}: needs words, a song or a dialogue` });
       for (const line of u.song?.lines ?? [])
         if (!line.text.includes(line.gap)) ctx.addIssue({ code: 'custom', message: `unit ${u.id}: song gap "${line.gap}" not in line` });

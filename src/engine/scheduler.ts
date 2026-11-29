@@ -18,6 +18,7 @@ const LATENCY: Record<string, [number, number]> = {
   cloze: [2500, 8000],
   tiles: [4000, 12000],
   speak: [3000, 10000],
+  read: [2500, 8000],
 };
 
 /** Rating for one correct first attempt, from how quickly it came. No self-grading. */

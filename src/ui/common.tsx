@@ -146,6 +146,7 @@ const BADGES: Record<string, [string, string]> = {
   song_line: ['Song', 'yellow'],
   song_full: ['Sing along', 'yellow'],
   fluency: ['Speaking sprint', 'green'],
+  read: ['Read it', 'purple'],
 };
 export function Badge({ kind, retry, hard }: { kind: string; retry?: boolean; hard?: boolean }) {
   const [label, tone] = BADGES[kind] ?? [kind, 'blue'];
@@ -360,7 +361,7 @@ function graphemesCount(v: string): number {
  * The Swedish word or sentence under a picture, faint: readable with a little effort,
  * so the picture stays the main cue. Tap to see it clearly (and anything else revealed).
  */
-export function FaintText({ text, onReveal }: { text: string; onReveal?: () => void }) {
+export function FaintText({ text, onReveal, form }: { text: string; onReveal?: () => void; form?: { alt?: { Phonetic?: string } } }) {
   const { script, settings } = useApp();
   const [full, setFull] = useState(settings.mode === 'analytical');
   return (
@@ -374,6 +375,22 @@ export function FaintText({ text, onReveal }: { text: string; onReveal?: () => v
       title="Tap to see it clearly"
     >
       <ScriptText script={script}>{text}</ScriptText>
+      <Phonetic form={form} />
     </button>
+  );
+}
+
+/**
+ * Easy English spelling under Gurmukhi/Shahmukhi text (e.g. "ghoraa · low tone"), so a
+ * learner can read it aloud before they know the script. Nothing for Latin-script packs.
+ */
+export function Phonetic({ form }: { form?: { alt?: { Phonetic?: string } } }) {
+  const { pack, settings } = useApp();
+  const ph = form?.alt?.Phonetic;
+  if (!ph || pack.script_metadata.primary_script === 'Latin' || settings.phonetic === false) return null;
+  return (
+    <span className="phonetic" lang="en">
+      🗣 {ph}
+    </span>
   );
 }

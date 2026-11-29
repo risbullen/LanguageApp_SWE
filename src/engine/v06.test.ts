@@ -30,7 +30,7 @@ function budget(steps: Step[]) {
 }
 
 describe('Four Strands budget (research: ≥70% listening/speaking, ≤25% explicit language focus)', () => {
-  for (const u of sv.units.filter((x) => !x.song)) {
+  for (const u of sv.units.filter((x) => !x.song && !x.planned)) {
     it(`${u.id}: first session and a later session`, () => {
       for (const p of [emptyProgress(), { ...emptyProgress(), introduced: u.lexicon_ids, rulesSeen: [u.id] }]) {
         const b = budget(buildSession(sv, u.id, p, { rng: seeded(11) }));
@@ -104,5 +104,23 @@ describe('v0.7 sentence sprint', () => {
     expect(s).toContain('Här är koppen.');
     expect(s).toContain('Jag ser tre koppar.');
     expect(sprintSentences(sv, 'verb1').map((x) => x.en)).toContain('Yesterday I ate.');
+  });
+});
+
+describe('v0.8 "Read it" (script → phonetic)', () => {
+  it('letter lessons read each new letter, with the right spelling among the options, and skip tiles/speaking', async () => {
+    const pa = PACKS.find((p) => p.target_language === 'pa')!;
+    const steps = buildSession(pa, 'gur1', emptyProgress(), { rng: seeded(2) });
+    const reads = steps.filter((s) => s.kind === 'read') as { lexId: string; options: string[] }[];
+    expect(reads.length).toBe(3);
+    for (const r of reads) {
+      const right = pa.lexicon.find((l) => l.id === r.lexId)!.forms[0].alt!.Phonetic!;
+      expect(r.options).toContain(right);
+      expect(new Set(r.options).size).toBe(3);
+    }
+    expect(steps.some((s) => s.kind === 'tiles' || s.kind === 'speak')).toBe(false);
+  });
+  it('Swedish lessons have no "Read it" (Latin script)', () => {
+    expect(buildSession(sv, 'fika', emptyProgress(), { rng: seeded(2) }).some((s) => s.kind === 'read')).toBe(false);
   });
 });

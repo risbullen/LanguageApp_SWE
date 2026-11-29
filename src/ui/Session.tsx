@@ -7,7 +7,7 @@ import { getVoiceSource } from '../audio/tts';
 import { sfx } from '../audio/sfx';
 import { Badge } from './common';
 import { Ctx, useApp } from '../ctx';
-import { Article, Cloze, ListenPick, MinimalPair, Prime, Rule, Structured, Tiles, type Done } from './exercises';
+import { Article, Cloze, ListenPick, MinimalPair, Prime, ReadIt, Rule, Structured, Tiles, type Done } from './exercises';
 import { Speak } from './Speak';
 import { Dialogue } from './Dialogue';
 import { SongFull, SongLine } from './Song';
@@ -285,6 +285,7 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
           {step.kind === 'song_line' && <SongLine {...props} />}
           {step.kind === 'song_full' && <SongFull {...props} />}
           {step.kind === 'fluency' && <Fluency {...props} />}
+          {step.kind === 'read' && <ReadIt {...props} />}
         </main>
       </div>
     </Ctx.Provider>

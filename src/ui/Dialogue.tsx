@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, English, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, useText } from './common';
+import { Continue, English, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, useText } from './common';
 import type { Done } from './exercises';
 import { speak } from '../audio/tts';
 import { recognitionSupported, type ListenResult } from '../audio/listen';
@@ -20,6 +20,7 @@ interface Line {
   fit?: 'ok' | 'meh' | 'no';
   en?: string;
   spoken?: string;
+  phonetic?: string;
 }
 
 /* ───────────── 6 · Communicative capstone: a short branching conversation ───────────── */
@@ -45,7 +46,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
   // interlocutor speaks when a node becomes active
   useEffect(() => {
     if (!node) return;
-    setLog((l) => [...l, { who: 'them', text: node.line, shown: t({ text: node.line, alt: node.alt }), audio: nodeAudio(node.id), visual: node.visual, speaker: node.speaker, en: node.en, spoken: node.spoken }]);
+    setLog((l) => [...l, { who: 'them', text: node.line, shown: t({ text: node.line, alt: node.alt }), audio: nodeAudio(node.id), visual: node.visual, speaker: node.speaker, en: node.en, spoken: node.spoken, phonetic: node.alt?.Phonetic }]);
     setRevealed(settings.mode === 'analytical');
     const tm = setTimeout(() => play(nodeAudio(node.id), node.line), 300);
     return () => clearTimeout(tm);
@@ -71,6 +72,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
       heard,
       register: c.register,
       en: giveHint ? undefined : c.en,
+      phonetic: c.alt?.Phonetic,
     };
     setLog((l) => [...l, me]);
     if (giveHint) {
@@ -133,6 +135,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
                   </>
                 )}
                 {line.who === 'them' && <SpeakerButton audioId={line.audio} text={line.text} />}
+                {!hide && <Phonetic form={{ alt: { Phonetic: line.phonetic } }} />}
                 {line.spoken && !hide && <p className="spoken-form">🗣️ {line.spoken}</p>}
                 {/* English once that turn is over, to confirm what was said */}
                 {!isCurrent && <English text={line.en} />}
@@ -157,6 +160,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
             <div key={i} className="choice-row">
               <button type="button" className="option choice" onClick={() => choose(i)}>
                 <ScriptText script={script}>{t(c)}</ScriptText>
+                <Phonetic form={c} />
               </button>
               <SpeakerButton audioId={`${nodeAudio(node.id)}.${i}`} text={c.text} label="Hear this answer" />
             </div>

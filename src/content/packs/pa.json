@@ -17,7 +17,8 @@
  },
  "form_visuals": {
   "direct_sg": "{v}",
-  "direct_pl": "{v}{v}{v}"
+  "direct_pl": "{v}{v}{v}",
+  "letter": "{v}"
  },
  "lexicon": [
   {
@@ -33,7 +34,8 @@
      "text": "ਘੋੜਾ",
      "alt": {
       "Shahmukhi": "گھوڑا",
-      "Latin": "ghoṛā"
+      "Latin": "ghoṛā",
+      "Phonetic": "ghoraa · low tone"
      },
      "ipa": "/kòːɽaː/",
      "en": "horse"
@@ -43,7 +45,8 @@
      "text": "ਘੋੜੇ",
      "alt": {
       "Shahmukhi": "گھوڑے",
-      "Latin": "ghoṛē"
+      "Latin": "ghoṛē",
+      "Phonetic": "ghore · low tone"
      },
      "en": "horses"
     }
@@ -61,7 +64,8 @@
      "text": "ਕੋੜਾ",
      "alt": {
       "Shahmukhi": "کوڑا",
-      "Latin": "koṛā"
+      "Latin": "koṛā",
+      "Phonetic": "koraa"
      },
      "ipa": "/koːɽaː/",
      "en": "whip"
@@ -71,7 +75,8 @@
      "text": "ਕੋੜੇ",
      "alt": {
       "Shahmukhi": "کوڑے",
-      "Latin": "koṛē"
+      "Latin": "koṛē",
+      "Phonetic": "kore"
      },
      "en": "whips"
     }
@@ -88,7 +93,8 @@
      "text": "ਰੋਟੀ",
      "alt": {
       "Shahmukhi": "روٹی",
-      "Latin": "roṭī"
+      "Latin": "roṭī",
+      "Phonetic": "roti"
      },
      "ipa": "/roːʈiː/",
      "en": "flatbread"
@@ -98,7 +104,8 @@
      "text": "ਰੋਟੀਆਂ",
      "alt": {
       "Shahmukhi": "روٹیاں",
-      "Latin": "roṭīāṅ"
+      "Latin": "roṭīāṅ",
+      "Phonetic": "rotiyaan"
      },
      "en": "flatbreads"
     }
@@ -115,7 +122,8 @@
      "text": "ਪਾਣੀ",
      "alt": {
       "Shahmukhi": "پانی",
-      "Latin": "pāṇī"
+      "Latin": "pāṇī",
+      "Phonetic": "paani"
      },
      "ipa": "/paːɳiː/",
      "en": "water"
@@ -134,10 +142,402 @@
      "text": "ਚਾਹ",
      "alt": {
       "Shahmukhi": "چاہ",
-      "Latin": "chāh"
+      "Latin": "chāh",
+      "Phonetic": "chaah · high tone"
      },
      "ipa": "/t͡ʃâː/",
      "en": "tea"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_sassa",
+   "visual": "ਸ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਸ",
+     "alt": {
+      "Phonetic": "sa (sassa)",
+      "Shahmukhi": "س"
+     },
+     "en": "s, as in sun"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_haha",
+   "visual": "ਹ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਹ",
+     "alt": {
+      "Phonetic": "ha (haha)",
+      "Shahmukhi": "ہ"
+     },
+     "en": "h, as in hat"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_kakka",
+   "visual": "ਕ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕ",
+     "alt": {
+      "Phonetic": "ka (kakka)",
+      "Shahmukhi": "ک"
+     },
+     "en": "k, as in skate (no puff of air)"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_gagga",
+   "visual": "ਗ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਗ",
+     "alt": {
+      "Phonetic": "ga (gagga)",
+      "Shahmukhi": "گ"
+     },
+     "en": "g, as in go"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_tatta",
+   "visual": "ਤ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਤ",
+     "alt": {
+      "Phonetic": "ta (soft) (tatta)",
+      "Shahmukhi": "ت"
+     },
+     "en": "soft t: tongue on the teeth"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_dadda",
+   "visual": "ਦ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਦ",
+     "alt": {
+      "Phonetic": "da (soft) (dadda)",
+      "Shahmukhi": "د"
+     },
+     "en": "soft d: tongue on the teeth"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_nanna",
+   "visual": "ਨ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਨ",
+     "alt": {
+      "Phonetic": "na (nanna)",
+      "Shahmukhi": "ن"
+     },
+     "en": "n, as in no"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_mamma",
+   "visual": "ਮ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਮ",
+     "alt": {
+      "Phonetic": "ma (mamma)",
+      "Shahmukhi": "م"
+     },
+     "en": "m, as in mum"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_rarra",
+   "visual": "ਰ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਰ",
+     "alt": {
+      "Phonetic": "ra (rarra)",
+      "Shahmukhi": "ر"
+     },
+     "en": "r, tapped"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_lalla",
+   "visual": "ਲ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਲ",
+     "alt": {
+      "Phonetic": "la (lalla)",
+      "Shahmukhi": "ل"
+     },
+     "en": "l, as in love"
+    }
+   ]
+  },
+  {
+   "id": "pa_l_aira",
+   "visual": "ਅ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਅ",
+     "alt": {
+      "Phonetic": "a / aa (aira)",
+      "Shahmukhi": "ا"
+     },
+     "en": "carrier for a-vowels at the start of a word"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_0",
+   "visual": "ਕਾ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕਾ",
+     "alt": {
+      "Phonetic": "kaa"
+     },
+     "en": "long aa: ਾ comes after"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_1",
+   "visual": "ਕਿ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕਿ",
+     "alt": {
+      "Phonetic": "ki"
+     },
+     "en": "short i: ਿ is written BEFORE, said after"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_2",
+   "visual": "ਕੀ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕੀ",
+     "alt": {
+      "Phonetic": "kee"
+     },
+     "en": "long ee: ੀ after"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_3",
+   "visual": "ਕੁ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕੁ",
+     "alt": {
+      "Phonetic": "ku"
+     },
+     "en": "short u: ੁ underneath"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_4",
+   "visual": "ਕੂ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕੂ",
+     "alt": {
+      "Phonetic": "koo"
+     },
+     "en": "long oo: ੂ underneath"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_5",
+   "visual": "ਕੇ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕੇ",
+     "alt": {
+      "Phonetic": "ke"
+     },
+     "en": "e as in café: ੇ on top"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_6",
+   "visual": "ਕੈ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕੈ",
+     "alt": {
+      "Phonetic": "kai"
+     },
+     "en": "ai as in 'Kate' said open: ੈ on top"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_7",
+   "visual": "ਕੋ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕੋ",
+     "alt": {
+      "Phonetic": "ko"
+     },
+     "en": "o as in 'go': ੋ on top"
+    }
+   ]
+  },
+  {
+   "id": "pa_v_8",
+   "visual": "ਕੌ",
+   "pos": "letter",
+   "forms": [
+    {
+     "tag": "letter",
+     "text": "ਕੌ",
+     "alt": {
+      "Phonetic": "kau"
+     },
+     "en": "au as in 'caught': ੌ on top"
+    }
+   ]
+  },
+  {
+   "id": "pa_w_ghar",
+   "visual": "🏠",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "direct_sg",
+     "text": "ਘਰ",
+     "alt": {
+      "Shahmukhi": "گھر",
+      "Phonetic": "ghar · low tone"
+     },
+     "en": "house / home"
+    }
+   ]
+  },
+  {
+   "id": "pa_w_maan",
+   "visual": "👩",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "direct_sg",
+     "text": "ਮਾਂ",
+     "alt": {
+      "Shahmukhi": "ماں",
+      "Phonetic": "maan (nasal n)"
+     },
+     "en": "mother"
+    }
+   ]
+  },
+  {
+   "id": "pa_w_naam",
+   "visual": "🏷️",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "direct_sg",
+     "text": "ਨਾਮ",
+     "alt": {
+      "Shahmukhi": "نام",
+      "Phonetic": "naam"
+     },
+     "en": "name"
+    }
+   ]
+  },
+  {
+   "id": "pa_w_dil",
+   "visual": "❤️",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "direct_sg",
+     "text": "ਦਿਲ",
+     "alt": {
+      "Shahmukhi": "دل",
+      "Phonetic": "dil (soft d)"
+     },
+     "en": "heart"
+    }
+   ]
+  },
+  {
+   "id": "pa_w_kamm",
+   "visual": "💼",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "direct_sg",
+     "text": "ਕੰਮ",
+     "alt": {
+      "Shahmukhi": "کم",
+      "Phonetic": "kamm (hold the m)"
+     },
+     "en": "work"
     }
    ]
   }
@@ -170,7 +570,8 @@
       "text": "ਘੋੜਾ",
       "alt": {
        "Shahmukhi": "گھوڑا",
-       "Latin": "ghoṛā"
+       "Latin": "ghoṛā",
+       "Phonetic": "ghoraa · low tone"
       }
      },
      {
@@ -180,7 +581,8 @@
       "text": "ਕੋੜਾ",
       "alt": {
        "Shahmukhi": "کوڑا",
-       "Latin": "koṛā"
+       "Latin": "koṛā",
+       "Phonetic": "koraa"
       }
      }
     ],
@@ -190,7 +592,8 @@
       "text": "ਘਰ",
       "alt": {
        "Shahmukhi": "گھر",
-       "Latin": "ghar"
+       "Latin": "ghar",
+       "Phonetic": "ghar · low tone"
       },
       "visual": "🏠",
       "label": "low tone (ਘ)"
@@ -200,7 +603,8 @@
       "text": "ਕਰ",
       "alt": {
        "Shahmukhi": "کر",
-       "Latin": "kar"
+       "Latin": "kar",
+       "Phonetic": "kar"
       },
       "visual": "🛠️",
       "label": "level tone (ਕ)"
@@ -212,7 +616,8 @@
       "text": "ਤਾਲ",
       "alt": {
        "Shahmukhi": "تال",
-       "Latin": "tāl"
+       "Latin": "tāl",
+       "Phonetic": "taal (soft t, tongue on teeth)"
       },
       "visual": "🥁",
       "label": "dental ਤ (tongue on teeth)"
@@ -222,7 +627,8 @@
       "text": "ਟਾਲ",
       "alt": {
        "Shahmukhi": "ٹال",
-       "Latin": "ṭāl"
+       "Latin": "ṭāl",
+       "Phonetic": "Taal (hard T, tongue curled back)"
       },
       "visual": "⏳",
       "label": "retroflex ਟ (tongue curled back)"
@@ -234,7 +640,8 @@
       "text": "ਪਕਾ",
       "alt": {
        "Shahmukhi": "پکا",
-       "Latin": "pakā"
+       "Latin": "pakā",
+       "Phonetic": "pakaa"
       },
       "visual": "🍳",
       "label": "single k"
@@ -244,7 +651,8 @@
       "text": "ਪੱਕਾ",
       "alt": {
        "Shahmukhi": "پکّا",
-       "Latin": "pakkā"
+       "Latin": "pakkā",
+       "Phonetic": "pakkaa (hold the k)"
       },
       "visual": "✅",
       "label": "double k (ੱ)"
@@ -260,7 +668,8 @@
       "speaker": "👴",
       "alt": {
        "Shahmukhi": "ست سری اکال پتر!",
-       "Latin": "sat srī akāl putt!"
+       "Latin": "sat srī akāl putt!",
+       "Phonetic": "sat sri akaal putt!"
       },
       "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਪੁੱਤ!",
       "choices": [
@@ -268,7 +677,8 @@
         "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
         "alt": {
          "Shahmukhi": "ست سری اکال جی! تسیں کیویں ہو؟",
-         "Latin": "sat srī akāl jī! tusīṅ kiveṅ ho?"
+         "Latin": "sat srī akāl jī! tusīṅ kiveṅ ho?",
+         "Phonetic": "sat sri akaal ji! tusin kiven ho?"
         },
         "next": "n2",
         "fit": "ok",
@@ -279,7 +689,8 @@
         "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਤੂੰ ਕਿਵੇਂ ਹੈਂ?",
         "alt": {
          "Shahmukhi": "ست سری اکال! توں کیویں ہیں؟",
-         "Latin": "sat srī akāl! tūṅ kiveṅ haiṅ?"
+         "Latin": "sat srī akāl! tūṅ kiveṅ haiṅ?",
+         "Phonetic": "sat sri akaal! toon kiven hain?"
         },
         "next": "n2",
         "fit": "meh",
@@ -296,14 +707,16 @@
       "visual": "🍵",
       "alt": {
        "Shahmukhi": "میں ٹھیک ہاں۔ چاہ پیو گے؟",
-       "Latin": "maiṅ ṭhīk hāṅ. chāh pīoge?"
+       "Latin": "maiṅ ṭhīk hāṅ. chāh pīoge?",
+       "Phonetic": "main theek haan. chaah peeoge?"
       },
       "choices": [
        {
         "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ!",
         "alt": {
          "Shahmukhi": "ہاں جی، دھنواد!",
-         "Latin": "hāṅ jī, dhannvād!"
+         "Latin": "hāṅ jī, dhannvād!",
+         "Phonetic": "haan ji, dhannvaad!"
         },
         "next": null,
         "fit": "ok",
@@ -313,7 +726,8 @@
         "text": "ਨਹੀਂ ਜੀ, ਪਾਣੀ ਠੀਕ ਹੈ।",
         "alt": {
          "Shahmukhi": "نہیں جی، پانی ٹھیک اے۔",
-         "Latin": "nahīṅ jī, pāṇī ṭhīk hai."
+         "Latin": "nahīṅ jī, pāṇī ṭhīk hai.",
+         "Phonetic": "nahin ji, paani theek hai."
         },
         "next": null,
         "fit": "ok",
@@ -341,14 +755,16 @@
        "line": "ਰੋਟੀ ਖਾਓਗੇ?",
        "alt": {
         "Shahmukhi": "روٹی کھاؤ گے؟",
-        "Latin": "roṭī khāoge?"
+        "Latin": "roṭī khāoge?",
+        "Phonetic": "roti khaaoge?"
        },
        "choices": [
         {
          "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ!",
          "alt": {
           "Shahmukhi": "ہاں جی، دھنواد!",
-          "Latin": "hāṅ jī, dhannvād!"
+          "Latin": "hāṅ jī, dhannvād!",
+          "Phonetic": "haan ji, dhannvaad!"
          },
          "next": null,
          "fit": "ok",
@@ -358,7 +774,8 @@
          "text": "ਨਹੀਂ ਜੀ, ਧੰਨਵਾਦ।",
          "alt": {
           "Shahmukhi": "نہیں جی، دھنواد۔",
-          "Latin": "nahīṅ jī, dhannvād."
+          "Latin": "nahīṅ jī, dhannvād.",
+          "Phonetic": "nahin ji, dhannvaad."
          },
          "next": null,
          "fit": "ok",
@@ -370,19 +787,344 @@
      ]
     }
    ],
-   "about": "First words and greeting an elder"
+   "about": "First words, tones and greeting an elder"
+  },
+  {
+   "id": "gur1",
+   "title": "ਗੁਰਮੁਖੀ 1 · First letters",
+   "visual": "ਕ",
+   "about": "Ten letters and how they sound: ਸ ਹ ਕ ਗ ਤ ਦ ਨ ਮ ਰ ਲ",
+   "lexicon_ids": [
+    "pa_l_sassa",
+    "pa_l_haha",
+    "pa_l_kakka",
+    "pa_l_gagga",
+    "pa_l_tatta",
+    "pa_l_dadda",
+    "pa_l_nanna",
+    "pa_l_mamma",
+    "pa_l_rarra",
+    "pa_l_lalla",
+    "pa_l_aira"
+   ],
+   "tip": "Every Gurmukhi letter carries a built-in short \"a\": ਕ is ka, ਮ is ma. To write a different vowel you add a vowel sign.",
+   "tip_examples": [
+    [
+     "ਕ",
+     "ka"
+    ],
+    [
+     "ਮ",
+     "ma"
+    ],
+    [
+     "ਕਮ",
+     "kam (less)"
+    ]
+   ]
+  },
+  {
+   "id": "gur2",
+   "title": "ਗੁਰਮੁਖੀ 2 · Vowel signs",
+   "visual": "ਕਾ",
+   "about": "The vowel signs: ਕਾ ਕਿ ਕੀ ਕੁ ਕੂ ਕੇ ਕੈ ਕੋ ਕੌ",
+   "lexicon_ids": [
+    "pa_v_0",
+    "pa_v_1",
+    "pa_v_2",
+    "pa_v_3",
+    "pa_v_4",
+    "pa_v_5",
+    "pa_v_6",
+    "pa_v_7",
+    "pa_v_8"
+   ],
+   "tip": "Vowel signs sit around the letter, and one of them is written before it but said after: ਿ in ਕਿ (ki).",
+   "tip_examples": [
+    [
+     "ਕਾ",
+     "kaa"
+    ],
+    [
+     "ਕਿ",
+     "ki (sign before, sound after!)"
+    ],
+    [
+     "ਕੀ",
+     "kee"
+    ]
+   ]
+  },
+  {
+   "id": "gur3",
+   "title": "ਗੁਰਮੁਖੀ 3 · Reading words",
+   "visual": "ਘਰ",
+   "about": "Read real words: ਘਰ ਮਾਂ ਨਾਮ ਦਿਲ ਕੰਮ",
+   "lexicon_ids": [
+    "pa_w_ghar",
+    "pa_w_maan",
+    "pa_w_naam",
+    "pa_w_dil",
+    "pa_w_kamm"
+   ],
+   "tip": "ਘ at the start of a word is not \"gh\": say k with a low, dipping tone. ਘਰ sounds like kàr.",
+   "tip_examples": [
+    [
+     "ਘਰ",
+     "ghar → kàr (low tone)"
+    ],
+    [
+     "ਕੰਮ",
+     "kamm: ੰ adds an n/m sound"
+    ],
+    [
+     "ਮਾਂ",
+     "maan: ਂ makes the vowel nasal"
+    ]
+   ]
+  },
+  {
+   "id": "pa_p_salaam",
+   "title": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ · Greetings",
+   "visual": "👋",
+   "about": "Greet politely, say your name",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_parivaar",
+   "title": "ਪਰਿਵਾਰ · Family",
+   "visual": "👪",
+   "about": "Family words and respectful forms",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_khaana",
+   "title": "ਖਾਣਾ · Food",
+   "visual": "🍛",
+   "about": "Roti, daal, chaah: eating with family",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_ghar",
+   "title": "ਘਰ · Home",
+   "visual": "🏠",
+   "about": "Rooms and things at home",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_ginti",
+   "title": "ਗਿਣਤੀ · Numbers",
+   "visual": "🔢",
+   "about": "Numbers, prices, time",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_bazaar",
+   "title": "ਬਾਜ਼ਾਰ · Market",
+   "visual": "🛒",
+   "about": "Shopping and bargaining",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_raah",
+   "title": "ਰਾਹ · Directions",
+   "visual": "🗺️",
+   "about": "Ask the way",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_beete",
+   "title": "ਬੀਤਿਆ · Past tense",
+   "visual": "⏪",
+   "about": "What you did (and ਨੇ ne)",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_bhavikh",
+   "title": "ਭਵਿੱਖ · Future",
+   "visual": "🔮",
+   "about": "Plans and promises",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_raaye",
+   "title": "ਰਾਏ · Opinions",
+   "visual": "🤔",
+   "about": "Likes, dislikes, feelings",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_vyaah",
+   "title": "ਵਿਆਹ · Weddings",
+   "visual": "💍",
+   "about": "Wedding customs and wishes",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_gurdwara",
+   "title": "ਗੁਰਦੁਆਰਾ · Gurdwara",
+   "visual": "🛕",
+   "about": "Visiting a gurdwara respectfully",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_kahaani1",
+   "title": "ਕਹਾਣੀ · Village story",
+   "visual": "🌾",
+   "about": "A story from the village, retold",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_kahaani2",
+   "title": "ਕਹਾਣੀ · Lohri night",
+   "visual": "🔥",
+   "about": "A story about Lohri",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_kahaani3",
+   "title": "ਕਹਾਣੀ · The letter",
+   "visual": "✉️",
+   "about": "A story: a letter from abroad",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_khabar1",
+   "title": "ਖ਼ਬਰਾਂ · Easy news",
+   "visual": "📰",
+   "about": "Weather, farming and sport news",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_khabar2",
+   "title": "ਖ਼ਬਰਾਂ · Community",
+   "visual": "🏛️",
+   "about": "Community and diaspora news",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_mazaak",
+   "title": "ਮਜ਼ਾਕ · Humour",
+   "visual": "😂",
+   "about": "Punjabi jokes and banter",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_boliyaan",
+   "title": "ਬੋਲੀਆਂ · Folk verses",
+   "visual": "🎶",
+   "about": "Boliyan and proverbs",
+   "planned": true,
+   "lexicon_ids": []
+  },
+  {
+   "id": "pa_p_shahmukhi",
+   "title": "ਸ਼ਾਹਮੁਖੀ · Shahmukhi",
+   "visual": "📝",
+   "about": "Reading the Perso-Arabic script",
+   "planned": true,
+   "lexicon_ids": []
   }
  ],
  "courses": [
   {
+   "id": "a0",
+   "title": "ਗੁਰਮੁਖੀ",
+   "emoji": "✍️",
+   "tagline": "Learn to read the script, sound by sound.",
+   "level": "A0",
+   "unit_ids": [
+    "gur1",
+    "gur2",
+    "gur3"
+   ]
+  },
+  {
    "id": "a1",
    "title": "ਪਹਿਲੇ ਕਦਮ",
    "emoji": "🌱",
-   "tagline": "Demo: five first words and greeting an elder.",
+   "tagline": "Spoken core: greetings, family, food, home.",
    "level": "A1",
    "unit_ids": [
-    "pehle"
+    "pa_p_salaam",
+    "pehle",
+    "pa_p_parivaar",
+    "pa_p_khaana",
+    "pa_p_ghar",
+    "pa_p_ginti",
+    "pa_p_bazaar",
+    "pa_p_raah"
    ]
+  },
+  {
+   "id": "a2",
+   "title": "ਗੱਲਬਾਤ",
+   "emoji": "⏪",
+   "tagline": "Grammar in action: past, future, opinions.",
+   "level": "A2",
+   "unit_ids": [
+    "pa_p_beete",
+    "pa_p_bhavikh",
+    "pa_p_raaye",
+    "pa_p_vyaah",
+    "pa_p_gurdwara"
+   ]
+  },
+  {
+   "id": "b1",
+   "title": "ਕਹਾਣੀਆਂ",
+   "emoji": "📖",
+   "tagline": "Short stories to listen to and retell.",
+   "level": "B1",
+   "unit_ids": [
+    "pa_p_kahaani1",
+    "pa_p_kahaani2",
+    "pa_p_kahaani3"
+   ],
+   "coming_soon": true
+  },
+  {
+   "id": "b2",
+   "title": "ਖ਼ਬਰਾਂ",
+   "emoji": "📰",
+   "tagline": "Easy news.",
+   "level": "B2",
+   "unit_ids": [
+    "pa_p_khabar1",
+    "pa_p_khabar2"
+   ],
+   "coming_soon": true
+  },
+  {
+   "id": "c1",
+   "title": "ਬਾਰੀਕੀਆਂ",
+   "emoji": "🔥",
+   "tagline": "Humour, folk verses and Shahmukhi.",
+   "level": "C1",
+   "unit_ids": [
+    "pa_p_mazaak",
+    "pa_p_boliyaan",
+    "pa_p_shahmukhi"
+   ],
+   "coming_soon": true
   }
  ],
  "characters": {

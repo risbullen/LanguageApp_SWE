@@ -39,7 +39,7 @@ export function courseProgress(pack: Pack, p: Progress, courseId: string): Cours
   let stable = 0;
   for (const uid of course.unit_ids) {
     const u = pack.units.find((x) => x.id === uid);
-    if (!u) continue;
+    if (!u || u.planned) continue; // planned units don't count until they're built
     const weight = u.lexicon_ids.length || 1;
     const up = unitProgress(u, p);
     total += weight;

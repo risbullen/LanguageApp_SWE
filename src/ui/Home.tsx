@@ -7,6 +7,7 @@ import { useText } from './common';
 import { versionLabel } from '../version';
 
 const LEVEL_LABEL: Record<Course['level'], string> = {
+  A0: 'A0 · Script',
   A1: 'A1 · Spoken core',
   A2: 'A2 · Grammar in action',
   B1: 'B1 · Stories',
@@ -38,7 +39,8 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
   const tracks = pack.courses.filter((c) => c.level !== 'mini');
   const minis = pack.courses.filter((c) => c.level === 'mini' && progress.owned.includes(c.id));
   // suggested next unit: the first unfinished one along the tracks, else the one with most to review
-  const trackUnits = tracks.flatMap((c) => c.unit_ids);
+  const isPlanned = (id: string) => !!pack.units.find((u) => u.id === id)?.planned;
+  const trackUnits = tracks.flatMap((c) => c.unit_ids).filter((id) => !isPlanned(id));
   const prog = new Map(pack.units.map((u) => [u.id, unitProgress(u, progress)]));
   const suggested =
     trackUnits.find((id) => (prog.get(id)?.seen ?? 1) < 1) ??
@@ -46,6 +48,21 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
 
   const unitRow = (uid: string) => {
     const u = pack.units.find((x) => x.id === uid)!;
+    if (u.planned)
+      return (
+        <li key={uid}>
+          <div className="unit-row planned" aria-label={`${u.title}: planned, not built yet`}>
+            <span className="unit-icon" aria-hidden="true">
+              {u.visual}
+            </span>
+            <span className="unit-text">
+              <span className="unit-title">{u.title}</span>
+              {u.about && <span className="unit-about">{u.about}</span>}
+              <span className="planned-badge">Planned</span>
+            </span>
+          </div>
+        </li>
+      );
     const p = prog.get(uid)!;
     const words = u.lexicon_ids
       .map((id) => lex.get(id))
@@ -134,10 +151,13 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
               <h2>
                 {c.emoji} {c.title}
               </h2>
-              <p className="muted">{c.coming_soon ? `Coming soon. ${c.tagline}` : c.tagline}</p>
+              <p className="muted">{c.coming_soon ? `Coming later. ${c.tagline}` : c.tagline}</p>
+              <p className="track-count">
+                {c.unit_ids.filter((id) => !isPlanned(id)).length} of {c.unit_ids.length} units ready
+              </p>
             </div>
           </header>
-          {!c.coming_soon && <ol className="unit-list">{c.unit_ids.map(unitRow)}</ol>}
+          {c.unit_ids.length > 0 && <ol className="unit-list">{c.unit_ids.map(unitRow)}</ol>}
         </section>
       ))}
 

@@ -4,7 +4,8 @@ import { audioId, formVisual, graphemes, lexMap } from '../content/index';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { sfx } from '../audio/sfx';
-import { Continue, Details, English, FaintText, Inflected, PictureSentence, ScriptText, SpeakerButton, Visual, usePlayer, useText, visualClass } from './common';
+import { buildTiles, spells } from '../engine/tiles';
+import { Continue, Details, English, FaintText, Inflected, Phonetic, PictureSentence, ScriptText, SpeakerButton, Visual, usePlayer, useText, visualClass } from './common';
 
 export type Done = (correct: boolean | null, extra?: { sprintPoints?: number }) => void;
 type P<K extends Step['kind']> = { step: Extract<Step, { kind: K }>; onDone: Done };
@@ -42,6 +43,7 @@ function Reveal({ lex, tag, correct, onDone, extra }: { lex: Lexeme; tag: string
             <SpeakerButton audioId={audioId(lex.id, tag)} text={f.text} auto />
           </div>
         )}
+        <Phonetic form={f} />
         {f.spoken && <p className="spoken-form">🗣️ Casual: {f.spoken}</p>}
         <English text={f.en} />
         <Details lex={lex} form={f} />
@@ -77,11 +79,12 @@ export function Prime({ step, onDone }: P<'prime'>) {
                 {t(f)}
               </ScriptText>
             )}
+            <Phonetic form={f} />
             <English text={f.en} />
             <Details lex={l} form={f} />
           </>
         ) : (
-          <FaintText text={t(f)} onReveal={() => setShowText(true)} />
+          <FaintText text={t(f)} onReveal={() => setShowText(true)} form={f} />
         )}
       </div>
       <div className="dots" aria-label={`${i + 1} of ${step.lexIds.length}`}>
@@ -117,6 +120,7 @@ export function ListenPick({ step, onDone }: P<'listen_pick'>) {
               {formVisual(pack, l, l.forms[0].tag)}
               <span className={`faint ${settings.mode === 'analytical' ? 'full' : ''}`}>
                 <ScriptText script={script}>{t(l.forms[0])}</ScriptText>
+                <Phonetic form={l.forms[0]} />
               </span>
             </button>
           );
@@ -166,9 +170,19 @@ export function Rule({ step, onDone }: P<'rule'>) {
   if (!gf)
     return (
       <div className="exercise">
-        <p className="instruction">A quick tip.</p>
-        <div className="card rule">
+        <p className="instruction">💡 Aha!</p>
+        <div className="card rule aha">
           <p>{unit.tip}</p>
+          {unit.tip_examples && (
+            <ul className="aha-examples">
+              {unit.tip_examples.map(([sv, en], i) => (
+                <li key={i}>
+                  <ScriptText script={script}>{sv}</ScriptText>
+                  <span className="muted">{en}</span>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
         <Continue onClick={() => onDone(null)} label="Got it" />
       </div>
@@ -180,7 +194,7 @@ export function Rule({ step, onDone }: P<'rule'>) {
   const showStem = script === pack.script_metadata.primary_script;
   return (
     <div className="exercise">
-      <p className="instruction">You've been hearing a pattern.</p>
+      <p className="instruction">💡 Aha! You've been hearing a pattern.</p>
       <div className="card rule">
         <p>{gf.rule}</p>
         <table>
@@ -275,7 +289,7 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
       if (o.id !== l.id && (o.pos === 'phrase') === (l.pos === 'phrase'))
         for (const g of split(t(o.forms[0]))) if (!lower.has(g.toLowerCase())) pool.add(g);
     const extra = [...pool].sort(() => Math.random() - 0.5).slice(0, wordMode ? 1 : 2);
-    return [...target, ...extra].map((g, i) => ({ g, i })).sort(() => Math.random() - 0.5);
+    return buildTiles(target, extra, wordMode);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [step.key]);
   const [placed, setPlaced] = useState<number[]>([]);
@@ -285,17 +299,14 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
     if (result !== null) return;
     const next = [...placed, i];
     setPlaced(next);
-    if (next.length === target.length) {
-      const sep = wordMode ? ' ' : '';
-      const word = next.map((k) => tiles.find((x) => x.i === k)!.g).join(sep);
-      setResult(word === target.join(sep));
-    }
+    if (next.length === target.length) setResult(spells(tiles, next, target, wordMode));
   };
   const unplace = (k: number) => result === null && setPlaced(placed.filter((_, idx) => idx !== k));
 
   return (
     <div className="exercise">
       <p className="instruction">{wordMode ? 'Put the words in order.' : 'Build the word.'}</p>
+      {!wordMode && <p className="muted small">Each letter appears once. Tap it again if the word has it twice.</p>}
       <div className="center">
         <Visual size="lg">{formVisual(pack, l, step.tag)}</Visual>
         <SpeakerButton audioId={audioId(l.id, step.tag)} text={f.text} />
@@ -312,7 +323,8 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
       </div>
       <div className="tiles" dir={script === 'Shahmukhi' ? 'rtl' : 'ltr'}>
         {tiles.map(({ g, i }) => (
-          <button type="button" key={i} className="tile" disabled={placed.includes(i) || result !== null} onClick={() => tap(i)}>
+          // letter tiles never run out or gray out (tap again for a double letter); word tiles are used once
+          <button type="button" key={i} className="tile" disabled={(wordMode && placed.includes(i)) || result !== null} onClick={() => tap(i)}>
             <ScriptText script={script}>{g}</ScriptText>
           </button>
         ))}
@@ -401,6 +413,38 @@ export function Article({ step, onDone }: P<'article'>) {
           }
         />
       )}
+    </div>
+  );
+}
+
+/* ───────────── Read it: the script → how it sounds (phonetic spelling) ───────────── */
+export function ReadIt({ step, onDone }: P<'read'>) {
+  const { script } = useApp();
+  const lex = useLex();
+  const t = useText();
+  const l = lex.get(step.lexId)!;
+  const f = l.forms[0];
+  const right = f.alt?.Phonetic ?? '';
+  const [picked, setPicked] = useState<string | null>(null);
+  return (
+    <div className="exercise">
+      <p className="instruction">How do you say this?</p>
+      <div className="card read-card">
+        <ScriptText script={script} big>
+          {t(f)}
+        </ScriptText>
+      </div>
+      <div className="choices">
+        {step.options.map((o) => {
+          const state = picked && (o === right ? 'right' : o === picked ? 'wrong' : 'dim');
+          return (
+            <button type="button" key={o} className={`option choice ${state || ''}`} disabled={!!picked} onClick={() => setPicked(o)}>
+              🗣 {o}
+            </button>
+          );
+        })}
+      </div>
+      {picked && <Reveal lex={l} tag={f.tag} correct={picked === right} onDone={onDone} />}
     </div>
   );
 }

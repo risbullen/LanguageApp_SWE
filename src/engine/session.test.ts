@@ -89,7 +89,7 @@ describe('difficulty targeting (~85% success)', () => {
 
 describe('v2: shorter sessions and more conversations', () => {
   it('a first session is about half the old length (≤ 15 steps)', () => {
-    for (const id of sv.courses.find((c) => c.id === 'a1')!.unit_ids.filter((id) => id !== 'ordfoljd')) {
+    for (const id of sv.courses.find((c) => c.id === 'a1')!.unit_ids.filter((id) => id !== 'ordfoljd' && !id.startsWith('p_'))) {
       const steps = buildSession(sv, id, emptyProgress(), { rng: seeded(3) });
       expect(steps.length).toBeLessThanOrEqual(15);
       expect(steps.filter((s) => s.kind === 'prime')[0]).toMatchObject({ lexIds: expect.any(Array) });
@@ -130,7 +130,7 @@ describe('v2: shorter sessions and more conversations', () => {
 describe('v3: courses, mini-courses, songs', () => {
   it('every course and unit builds a first session of at most 15 steps', () => {
     for (const c of sv.courses)
-      for (const uid of c.unit_ids) {
+      for (const uid of c.unit_ids.filter((id) => !sv.units.find((u) => u.id === id)?.planned)) {
         const steps = buildSession(sv, uid, emptyProgress(), { rng: seeded(5) });
         expect(steps.length, uid).toBeGreaterThan(2);
         expect(steps.length, uid).toBeLessThanOrEqual(15);
@@ -177,7 +177,7 @@ describe('v3: courses, mini-courses, songs', () => {
 describe('every lesson ends in a conversation', () => {
   it('the first session of every non-song unit ends with a dialogue', () => {
     for (const u of sv.units) {
-      if (u.song) continue;
+      if (u.song || u.planned) continue;
       const steps = buildSession(sv, u.id, emptyProgress(), { rng: seeded(9) });
       expect(steps.at(-1)!.kind, u.id).toBe('dialogue');
     }
