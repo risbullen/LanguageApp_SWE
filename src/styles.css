@@ -2079,3 +2079,15 @@ mark {
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, 'Noto Sans Gurmukhi', 'Noto Nastaliq Urdu', sans-serif;
 }
+
+/* Settings → Voices */
+.voices .voice-group { margin-top: 0.6rem; }
+.voices .voice-kind { font-weight: 600; font-size: 0.85rem; margin: 0.4rem 0 0.2rem; opacity: 0.75; }
+.voice-row { display: flex; align-items: center; gap: 0.6rem; padding: 0.3rem 0.2rem; border-radius: 10px; }
+.voice-row.playing { background: rgba(88, 204, 2, 0.12); }
+.voice-row .voice-name { flex: 1; }
+.voice-row .voice-inuse { color: #58cc02; font-weight: 600; }
+.voice-play, .voice-star { min-width: 44px; min-height: 40px; border-radius: 10px; border: 1px solid var(--muted); background: transparent; font-size: 1.1rem; cursor: pointer; color: inherit; }
+.voice-star.on { border-color: #f5b400; }
+.voice-picks { margin-top: 0.6rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.voice-picks code { white-space: normal; word-break: break-word; font-size: 0.8rem; }

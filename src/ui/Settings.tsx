@@ -1,13 +1,123 @@
 import { useEffect, useState } from 'react';
 import { PACKS } from '../content/index';
 import { emptyProgress, saveProgress } from '../engine/store';
-import { deviceVoicesFor, getVoiceSource, speak, type VoiceSource } from '../audio/tts';
+import { builtInVoices, deviceVoicesFor, getVoiceSource, playClip, shortVoiceName, speak, type VoiceSource } from '../audio/tts';
 import { canRecordAlongside, recognitionSupported, type ListenResult } from '../audio/listen';
 import { PushToTalk } from './common';
 import { versionLabel } from '../version';
 import { useApp } from '../ctx';
 
 const SAMPLE: Record<string, string> = { sv: 'Hej! Välkommen.', pa: 'ਸਤ ਸ੍ਰੀ ਅਕਾਲ' };
+
+interface SampleVoice {
+  name: string;
+  kind: string;
+  gender: string;
+  file: string;
+  inUse: boolean;
+}
+type Samples = { text: Record<string, string>; voices: Record<string, SampleVoice[]> };
+let samplesP: Promise<Samples | null> | null = null;
+const loadSamples = () =>
+  (samplesP ??= fetch('./audio/samples/samples.json')
+    .then((r) => (r.ok ? (r.json() as Promise<Samples>) : null))
+    .catch(() => null));
+
+/** Settings → Voices: hear every available speaker and star favourites. */
+function VoicePicker({ lang }: { lang: string }) {
+  const { settings, setSettings } = useApp();
+  const [samples, setSamples] = useState<Samples | null>(null);
+  const [builtIn, setBuiltIn] = useState<Awaited<ReturnType<typeof builtInVoices>>>(null);
+  const [playing, setPlaying] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    loadSamples().then(setSamples);
+    builtInVoices(lang).then(setBuiltIn);
+  }, [lang]);
+  const list = samples?.voices[lang] ?? [];
+  const picks = settings.voicePicks?.[lang] ?? [];
+  const toggle = (name: string) => {
+    const next = picks.includes(name) ? picks.filter((n) => n !== name) : [...picks, name];
+    setSettings({ ...settings, voicePicks: { ...settings.voicePicks, [lang]: next } });
+  };
+  const play = async (v: SampleVoice) => {
+    setPlaying(v.name);
+    await playClip(`./audio/samples/${v.file}`, settings.rate + 0.1);
+    setPlaying((p) => (p === v.name ? null : p));
+  };
+  const pickText = picks.length ? `Voices for ${lang}: ${picks.join(', ')}` : '';
+  const kinds = [...new Set(list.map((v) => v.kind))];
+  return (
+    <div className="field voices">
+      <span>Voices</span>
+      <p className="hint left">
+        {builtIn
+          ? `Lessons use ${builtIn.engine}: ${builtIn.speakers.join(', ')} (${builtIn.speakers.length} speakers, ${builtIn.lines} lines, works offline).`
+          : 'No built-in voices for this language yet: lessons use the online voice.'}
+      </p>
+      {list.length > 0 && (
+        <>
+          <button type="button" className="secondary" onClick={() => setOpen(!open)}>
+            {open ? 'Hide speakers' : `🎧 Try all ${list.length} speakers`}
+          </button>
+          {open && (
+            <>
+              <p className="hint left">
+                Tap ▶ to hear a speaker, ⭐ your favourites (2 women + 2 men works well). Then copy your picks and send them to Claude.
+                <br />
+                <em>“{samples!.text[lang]}”</em>
+              </p>
+              {kinds.map((k) => (
+                <div key={k} className="voice-group">
+                  <p className="voice-kind">{k === 'Chirp3-HD' ? 'Chirp 3 HD (most natural)' : k}</p>
+                  {list
+                    .filter((v) => v.kind === k)
+                    .map((v) => (
+                      <div key={v.name} className={`voice-row${playing === v.name ? ' playing' : ''}`}>
+                        <button type="button" className="voice-play" onClick={() => play(v)} aria-label={`Play ${v.name}`}>
+                          {playing === v.name ? '🔊' : '▶'}
+                        </button>
+                        <span className="voice-name">
+                          {shortVoiceName(v.name)} <small>{v.gender === 'FEMALE' ? '♀' : v.gender === 'MALE' ? '♂' : ''}</small>
+                          {v.inUse && <small className="voice-inuse"> in use</small>}
+                        </span>
+                        <button
+                          type="button"
+                          className={`voice-star${picks.includes(v.name) ? ' on' : ''}`}
+                          onClick={() => toggle(v.name)}
+                          aria-label={`Favourite ${v.name}`}
+                        >
+                          {picks.includes(v.name) ? '⭐' : '☆'}
+                        </button>
+                      </div>
+                    ))}
+                </div>
+              ))}
+              {pickText && (
+                <div className="voice-picks">
+                  <code>{pickText}</code>
+                  <button
+                    type="button"
+                    className="secondary"
+                    onClick={() =>
+                      navigator.clipboard
+                        ?.writeText(pickText)
+                        .then(() => setCopied(true))
+                        .catch(() => setCopied(false))
+                    }
+                  >
+                    {copied ? '✅ Copied' : '📋 Copy my picks'}
+                  </button>
+                </div>
+              )}
+            </>
+          )}
+        </>
+      )}
+    </div>
+  );
+}
 
 export function SettingsScreen() {
   const { pack, settings, setSettings, setProgress, script } = useApp();
@@ -19,7 +129,7 @@ export function SettingsScreen() {
   }, [pack.tts_lang]);
 
   const voiceText: Record<VoiceSource, string> = {
-    file: 'Built-in voices (pre-recorded with Piper, several speakers). Works offline.',
+    file: 'Built-in voices (several speakers). Works offline.',
     google: 'Online voice (Google). Works.',
     device: `This device's ${pack.tts_lang} voice. The online voice didn't load.`,
     none: `No ${pack.tts_lang} voice found. Check your internet connection.`,
@@ -125,6 +235,8 @@ export function SettingsScreen() {
           Backup voices on this device: {deviceVoices.length ? deviceVoices.join(', ') : 'none'}
         </p>
       </div>
+
+      <VoicePicker lang={pack.target_language} />
 
       <div className="field">
         <span>Speaking</span>

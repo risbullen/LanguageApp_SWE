@@ -24,6 +24,7 @@ export interface Settings {
   english?: boolean; // show the English meaning after answering (default on)
   autoMic?: boolean; // open the microphone by itself after the voice has spoken (default off)
   phonetic?: boolean; // easy English spelling under non-Latin scripts (default on)
+  voicePicks?: Record<string, string[]>; // favourite voices per language, starred in Settings → Voices
 }
 
 const safe = {

@@ -29,7 +29,7 @@ jobs:
       - run: npm ci
       - run: npm test
 
-      # ── Pre-generated speech (Piper, free + offline). Never blocks a deploy: if any of
+      # ── Pre-generated speech (Google Cloud voices if the key exists, else Piper). Never blocks a deploy: if any of
       #    this fails, the app falls back to the live voice. ──
       - name: List texts to speak
         run: npx tsx scripts/audio-texts.ts
@@ -39,8 +39,12 @@ jobs:
           path: |
             public/audio
             voices
-          key: audio-v2-${{ env.TTS_ENGINE }}-${{ hashFiles('audio-texts.json', 'scripts/gen_audio*.py') }}
-          restore-keys: audio-v2-${{ env.TTS_ENGINE }}-
+          # a new key every run, so a run that only got part way still saves its progress for the next one
+          key: audio-v3-${{ env.TTS_ENGINE }}-${{ hashFiles('audio-texts.json', 'scripts/tts-voices.json') }}-${{ github.run_id }}
+          restore-keys: |
+            audio-v3-${{ env.TTS_ENGINE }}-${{ hashFiles('audio-texts.json', 'scripts/tts-voices.json') }}-
+            audio-v3-${{ env.TTS_ENGINE }}-
+            audio-v2-${{ env.TTS_ENGINE }}-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -48,7 +52,13 @@ jobs:
       - name: Generate audio with Google Cloud voices
         if: env.TTS_ENGINE == 'google'
         continue-on-error: true
-        run: python scripts/gen_audio_google.py audio-texts.json public/audio && du -sh public/audio
+        timeout-minutes: 40
+        run: |
+          # paced under Google's per-minute quota; stops after 25 minutes and continues next deploy
+          TTS_MAX_MINUTES=25 python -u scripts/gen_audio_google.py audio-texts.json public/audio
+          # one clip per available voice, to audition them in Settings → Voices
+          TTS_MAX_MINUTES=5 python -u scripts/gen_audio_google.py --samples public/audio/samples
+          du -sh public/audio
       # otherwise Piper (free, offline)
       - name: Generate audio with Piper
         if: env.TTS_ENGINE == 'piper'

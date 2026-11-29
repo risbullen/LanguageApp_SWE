@@ -11,13 +11,40 @@ export type VoiceSource = 'file' | 'google' | 'device' | 'none';
 
 /* ── pre-generated audio files (built by scripts/gen_audio.py with Piper) ── */
 type Manifest = Record<string, { voices: string[]; keys: string[] }>;
+let rawManifest: Promise<Manifest> | null = null;
+const fetchManifest = () =>
+  (rawManifest ??= fetch('./audio/manifest.json')
+    .then((r) => (r.ok ? (r.json() as Promise<Manifest>) : ({} as Manifest)))
+    .catch(() => ({}) as Manifest));
 let manifest: Promise<Map<string, { voices: number; keys: Set<string> }>> | null = null;
 function loadManifest() {
-  manifest ??= fetch('./audio/manifest.json')
-    .then((r) => (r.ok ? (r.json() as Promise<Manifest>) : {}))
-    .catch(() => ({}) as Manifest)
-    .then((m) => new Map(Object.entries(m).map(([lang, v]) => [lang, { voices: v.voices.length, keys: new Set(v.keys) }])));
+  manifest ??= fetchManifest().then(
+    (m) => new Map(Object.entries(m).map(([lang, v]) => [lang, { voices: v.voices.length, keys: new Set(v.keys) }])),
+  );
   return manifest;
+}
+
+/** Which engine made the built-in voices for a language, e.g. "Google Chirp 3 HD", and the speakers' short names. */
+export async function builtInVoices(lang: string): Promise<{ engine: string; speakers: string[]; lines: number } | null> {
+  const v = (await fetchManifest())[lang.split('-')[0]];
+  if (!v?.voices.length) return null;
+  return { engine: engineName(v.voices[0]), speakers: v.voices.map(shortVoiceName), lines: v.keys.length };
+}
+export function engineName(voice: string): string {
+  if (voice.includes('Chirp3-HD')) return 'Google Chirp 3 HD';
+  if (voice.includes('Chirp-HD')) return 'Google Chirp HD';
+  for (const k of ['Neural2', 'Wavenet', 'Standard']) if (voice.includes(`-${k}-`)) return `Google ${k === 'Wavenet' ? 'WaveNet' : k}`;
+  if (/^[a-z]{2}_[A-Z]{2}-/.test(voice)) return 'Piper';
+  return 'built-in';
+}
+/** "sv-SE-Chirp3-HD-Aoede" → "Aoede", "sv_SE-nst-medium" → "nst" */
+export const shortVoiceName = (voice: string) =>
+  /^[a-z]{2}_[A-Z]{2}-/.test(voice) ? voice.split('-')[1] : voice.split('-').slice(-1)[0];
+
+/** Play one audio file (voice samples in Settings). */
+export function playClip(url: string, rate = 1): Promise<boolean> {
+  stopSpeaking();
+  return playUrl(url, rate, 5000);
 }
 if (typeof window !== 'undefined') loadManifest();
 const fileTurn: Record<string, number> = {};
