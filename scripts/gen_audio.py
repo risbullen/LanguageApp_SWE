@@ -8,6 +8,7 @@ Existing files are kept, so a cached run only synthesizes new texts.
 """
 
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -17,11 +18,22 @@ from pathlib import Path
 from piper import PiperVoice
 
 
+def find_ffmpeg() -> str:
+    """System ffmpeg if installed, else the copy bundled with the imageio-ffmpeg package."""
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    import imageio_ffmpeg  # pip install imageio-ffmpeg
+
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
 def main() -> None:
     texts = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     voices_dir, out_dir = Path(sys.argv[2]), Path(sys.argv[3])
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest = {}
+    ffmpeg = find_ffmpeg()
 
     by_lang = {}
     for t in texts:
@@ -52,7 +64,7 @@ def main() -> None:
                     with wave.open(tmp.name, "wb") as wf:
                         voice.synthesize_wav(t["text"], wf)
                     subprocess.run(
-                        ["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name, "-ac", "1", "-b:a", "40k", str(mp3)],
+                        [ffmpeg, "-loglevel", "error", "-y", "-i", tmp.name, "-ac", "1", "-b:a", "40k", str(mp3)],
                         check=True,
                     )
                 made += 1

@@ -55,8 +55,9 @@ jobs:
         continue-on-error: true
         run: |
           set -e
-          sudo apt-get install -y -qq ffmpeg >/dev/null || true
-          pip install -q piper-tts
+          # ffmpeg converts the voices to mp3; fall back to a pip-installed copy if apt fails
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg) >/dev/null 2>&1 || true
+          pip install -q piper-tts imageio-ffmpeg
           mkdir -p voices
           # every medium-quality Swedish voice (different speakers = more varied listening)
           for v in $(python -m piper.download_voices | grep -E '^sv_SE-.*-medium$' | head -3); do
