@@ -2307,14 +2307,14 @@
       "en": "Of course! Thanks, and enjoy your meal!",
       "choices": [
        {
-        "text": "Tack så mycket!",
-        "en": "Thank you very much!",
+        "text": "Tack så mycket för hjälpen!",
+        "en": "Thanks a lot for the help!",
         "next": "x1",
         "fit": "ok"
        },
        {
-        "text": "Tack, detsamma!",
-        "en": "Thanks, you too!",
+        "text": "Tack, detsamma till dig!",
+        "en": "Thanks, same to you!",
         "next": "x1",
         "fit": "ok"
        },
@@ -2340,8 +2340,8 @@
         "fit": "ok"
        },
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, gladly!",
+        "text": "Ja, gärna nästa fredag!",
+        "en": "Yes, gladly, next Friday!",
         "next": null,
         "fit": "ok"
        },
@@ -2436,8 +2436,8 @@
          "fit": "ok"
         },
         {
-         "text": "Varsågod.",
-         "en": "Here you are.",
+         "text": "Varsågod, här är pengarna.",
+         "en": "Here you are, here's the money.",
          "next": "n4",
          "fit": "ok"
         },
@@ -2458,14 +2458,14 @@
        "en": "Sure, tap here. Have a nice day!",
        "choices": [
         {
-         "text": "Tack, detsamma!",
-         "en": "Thanks, you too!",
+         "text": "Tack, ha en fin dag du också!",
+         "en": "Thanks, have a nice day too!",
          "next": null,
          "fit": "ok"
         },
         {
-         "text": "Tack så mycket!",
-         "en": "Thank you very much!",
+         "text": "Tack så mycket, hej då!",
+         "en": "Thanks a lot, bye!",
          "next": null,
          "fit": "ok"
         },
@@ -2559,8 +2559,8 @@
        "en": "Would you like a piece of cake too? It's freshly baked.",
        "choices": [
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, please!",
+         "text": "Ja, gärna en liten bit!",
+         "en": "Yes, a small piece, please!",
          "next": "n4",
          "fit": "ok"
         },
@@ -2593,8 +2593,8 @@
          "fit": "ok"
         },
         {
-         "text": "Tack så mycket!",
-         "en": "Thank you very much!",
+         "text": "Här är kortet, tack.",
+         "en": "Here's my card, thanks.",
          "next": null,
          "fit": "ok"
         },
@@ -2734,8 +2734,8 @@
         "spoken": "Ja ser tre hundar."
        },
        {
-        "text": "Tre hundar!",
-        "en": "Three dogs!",
+        "text": "Jag ser tre hundar!",
+        "en": "I see three dogs!",
         "next": "n3",
         "fit": "ok"
        },
@@ -2821,8 +2821,8 @@
         "fit": "ok"
        },
        {
-        "text": "Mu! Mu!",
-        "en": "Moo! Moo!",
+        "text": "Den säger mu, mu!",
+        "en": "It says moo, moo!",
         "next": "x1",
         "fit": "ok"
        },
@@ -2873,20 +2873,20 @@
       "en": "Thanks for today! Which animal was best?",
       "choices": [
        {
-        "text": "Hästen!",
-        "en": "The horse!",
+        "text": "Hästen var bäst!",
+        "en": "The horse was the best!",
         "next": null,
         "fit": "ok"
        },
        {
-        "text": "Katten, såklart!",
-        "en": "The cat, of course!",
+        "text": "Katten, såklart, den var söt!",
+        "en": "The cat, of course, it was cute!",
         "next": null,
         "fit": "ok"
        },
        {
-        "text": "Kon!",
-        "en": "The cow!",
+        "text": "Jag tycker om kon!",
+        "en": "I like the cow!",
         "next": null,
         "fit": "ok"
        }
@@ -2972,8 +2972,8 @@
        "en": "I have a horse too! Do you want to see the horse?",
        "choices": [
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, I'd love to!",
+         "text": "Ja, jag vill se hästen!",
+         "en": "Yes, I want to see the horse!",
          "next": "n4",
          "fit": "ok"
         },
@@ -3000,8 +3000,8 @@
        "en": "Here's the horse! He's called Blixten.",
        "choices": [
         {
-         "text": "Hej, Blixten!",
-         "en": "Hi, Blixten!",
+         "text": "Hej Blixten, vad fin du är!",
+         "en": "Hi Blixten, how lovely you are!",
          "next": null,
          "fit": "ok"
         },
@@ -3080,8 +3080,8 @@
          "spoken": "Ja ser tre får."
         },
         {
-         "text": "Tre får!",
-         "en": "Three sheep!",
+         "text": "Jag ser tre får!",
+         "en": "I see three sheep!",
          "next": "n3",
          "fit": "ok"
         },
@@ -3137,8 +3137,8 @@
          "fit": "ok"
         },
         {
-         "text": "Mu!",
-         "en": "Moo!",
+         "text": "Den säger mu, mu!",
+         "en": "It says moo, moo!",
          "next": null,
          "fit": "ok"
         },
@@ -3227,8 +3227,8 @@
       "en": "Here's the kitchen. Want to sit? There's a chair.",
       "choices": [
        {
-        "text": "Ja tack.",
-        "en": "Yes, thanks.",
+        "text": "Ja tack, jag sätter mig.",
+        "en": "Yes thanks, I'll sit down.",
         "next": "n3",
         "fit": "ok"
        },
@@ -3255,14 +3255,14 @@
       "en": "There, by the window.",
       "choices": [
        {
-        "text": "Tack!",
-        "en": "Thanks!",
+        "text": "Tack, där sitter jag.",
+        "en": "Thanks, I'll sit there.",
         "next": "n3",
         "fit": "ok"
        },
        {
-        "text": "Okej, tack!",
-        "en": "Okay, thanks!",
+        "text": "Okej, vid fönstret, tack!",
+        "en": "OK, by the window, thanks!",
         "next": "n3",
         "fit": "ok"
        },
@@ -3318,8 +3318,8 @@
         "fit": "ok"
        },
        {
-        "text": "Vad fint!",
-        "en": "How lovely!",
+        "text": "Vad fint, två sovrum!",
+        "en": "How lovely, two bedrooms!",
         "next": "n5",
         "fit": "ok"
        },
@@ -3342,8 +3342,8 @@
       "en": "Twelve windows! And now it's dark. Shall I turn on the lamp?",
       "choices": [
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, please!",
+        "text": "Ja, tänd lampan, tack!",
+        "en": "Yes, turn on the lamp, please!",
         "next": "x1",
         "fit": "ok"
        },
@@ -3370,8 +3370,8 @@
       "en": "Now it's light. Do you want to see the garden tomorrow?",
       "choices": [
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, gladly!",
+        "text": "Ja, jag vill gärna se trädgården!",
+        "en": "Yes, I'd love to see the garden!",
         "next": "x2",
         "fit": "ok"
        },
@@ -3398,8 +3398,8 @@
       "en": "Good! Sleep well in the bed tonight.",
       "choices": [
        {
-        "text": "God natt!",
-        "en": "Good night!",
+        "text": "God natt och tack för idag!",
+        "en": "Good night, and thanks for today!",
         "next": null,
         "fit": "ok"
        },
@@ -3463,8 +3463,8 @@
        "en": "Sit down! Would you like a chair?",
        "choices": [
         {
-         "text": "Ja tack.",
-         "en": "Yes, thanks.",
+         "text": "Ja tack, en stol vore bra.",
+         "en": "Yes thanks, a chair would be good.",
          "next": "n3",
          "fit": "ok"
         },
@@ -3491,20 +3491,20 @@
        "en": "There, by the window.",
        "choices": [
         {
-         "text": "Tack!",
-         "en": "Thanks!",
+         "text": "Tack, jag ser den nu.",
+         "en": "Thanks, I see it now.",
          "next": "n3",
          "fit": "ok"
         },
         {
-         "text": "Okej, tack!",
-         "en": "Okay, thanks!",
+         "text": "Okej, jag tar den stolen.",
+         "en": "OK, I'll take that chair.",
          "next": "n3",
          "fit": "ok"
         },
         {
-         "text": "Tack så mycket!",
-         "en": "Thank you very much!",
+         "text": "Tack, vad snällt av dig!",
+         "en": "Thanks, how kind of you!",
          "next": "n3",
          "fit": "ok"
         }
@@ -3548,8 +3548,8 @@
        "en": "Sleep well! Would you like an extra pillow?",
        "choices": [
         {
-         "text": "Ja tack!",
-         "en": "Yes, thanks!",
+         "text": "Ja tack, en extra kudde!",
+         "en": "Yes please, an extra pillow!",
          "next": null,
          "fit": "ok"
         },
@@ -3685,8 +3685,8 @@
          "fit": "ok"
         },
         {
-         "text": "Tack så mycket!",
-         "en": "Thank you very much!",
+         "text": "Tack, vad trevligt att träffas!",
+         "en": "Thanks, nice to meet you!",
          "next": null,
          "fit": "ok"
         }
@@ -3850,8 +3850,8 @@
       "en": "Do you want to see photos of the children when they were small?",
       "choices": [
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, I'd love to!",
+        "text": "Ja, gärna, visa bilderna!",
+        "en": "Yes, please show the pictures!",
         "next": "n5",
         "fit": "ok"
        },
@@ -3981,8 +3981,8 @@
          "fit": "ok"
         },
         {
-         "text": "God dag!",
-         "en": "Good day!",
+         "text": "God dag! Jag heter Alex.",
+         "en": "Good day! My name is Alex.",
          "next": "n2",
          "fit": "ok",
          "register": "formal"
@@ -4074,8 +4074,8 @@
          "fit": "ok"
         },
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, please!",
+         "text": "Ja, lite mjölk, tack!",
+         "en": "Yes, a little milk, please!",
          "next": null,
          "fit": "ok"
         }
@@ -4135,8 +4135,8 @@
          "fit": "ok"
         },
         {
-         "text": "Grattis!",
-         "en": "Congratulations!",
+         "text": "Grattis! Vilket fint namn!",
+         "en": "Congratulations! What a lovely name!",
          "next": "n3",
          "fit": "ok"
         },
@@ -4165,8 +4165,8 @@
          "fit": "ok"
         },
         {
-         "text": "Hej Leo!",
-         "en": "Hi Leo!",
+         "text": "Hej Leo, vad stor du är!",
+         "en": "Hi Leo, how big you are!",
          "next": "n4",
          "fit": "ok"
         },
@@ -4654,8 +4654,8 @@
       "en": "Lovely. Shall we grab a coffee before the meeting?",
       "choices": [
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, gladly!",
+        "text": "Ja, gärna en snabb kaffe!",
+        "en": "Yes, a quick coffee, please!",
         "next": "x1",
         "fit": "ok"
        },
@@ -4798,8 +4798,8 @@
        "en": "How lovely! Was it warm?",
        "choices": [
         {
-         "text": "Ja, jättevarmt!",
-         "en": "Yes, really warm!",
+         "text": "Ja, det var jättevarmt!",
+         "en": "Yes, it was really warm!",
          "next": "x1",
          "fit": "ok"
         },
@@ -4810,8 +4810,8 @@
          "fit": "ok"
         },
         {
-         "text": "Ganska varmt.",
-         "en": "Quite warm.",
+         "text": "Det var ganska varmt.",
+         "en": "It was quite warm.",
          "next": "x1",
          "fit": "ok"
         }
@@ -4926,8 +4926,8 @@
        "en": "Haha! Are you singing tonight too?",
        "choices": [
         {
-         "text": "Ja, absolut!",
-         "en": "Yes, absolutely!",
+         "text": "Ja, jag sjunger igen!",
+         "en": "Yes, I'm singing again!",
          "next": "x1",
          "fit": "ok"
         },
@@ -4938,8 +4938,8 @@
          "fit": "ok"
         },
         {
-         "text": "Kanske!",
-         "en": "Maybe!",
+         "text": "Kanske, om ingen lyssnar!",
+         "en": "Maybe, if nobody's listening!",
          "next": "x1",
          "fit": "ok"
         }
@@ -5053,8 +5053,8 @@
       "en": "In the middle of the night? Was it cold?",
       "choices": [
        {
-        "text": "Ja, jättekallt!",
-        "en": "Yes, freezing!",
+        "text": "Ja, vattnet var jättekallt!",
+        "en": "Yes, the water was freezing!",
         "next": "n4",
         "fit": "ok"
        },
@@ -5112,8 +5112,8 @@
       "en": "Great, see you at the lake at two!",
       "choices": [
        {
-        "text": "Vi ses!",
-        "en": "See you!",
+        "text": "Vi ses klockan två!",
+        "en": "See you at two!",
         "next": "x1",
         "fit": "ok"
        },
@@ -5263,8 +5263,8 @@
          "fit": "ok"
         },
         {
-         "text": "Lite trött.",
-         "en": "A bit tired.",
+         "text": "Jag är lite trött.",
+         "en": "I'm a bit tired.",
          "next": "x1",
          "fit": "ok"
         }
@@ -5352,20 +5352,20 @@
        "en": "I think we should eat pizza!",
        "choices": [
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, gladly!",
+         "text": "Ja, pizza låter gott!",
+         "en": "Yes, pizza sounds good!",
          "next": "n2",
          "fit": "ok"
         },
         {
-         "text": "Bra idé!",
-         "en": "Good idea!",
+         "text": "Bra idé, jag är hungrig!",
+         "en": "Good idea, I'm hungry!",
          "next": "n2",
          "fit": "ok"
         },
         {
-         "text": "Okej!",
-         "en": "Okay!",
+         "text": "Okej, vi äter pizza!",
+         "en": "OK, let's have pizza!",
          "next": "n2",
          "fit": "ok"
         }
@@ -5519,8 +5519,8 @@
         "spoken": "Ja, de va kul!"
        },
        {
-        "text": "Ja, jättekul!",
-        "en": "Yes, great fun!",
+        "text": "Ja, det var jättekul!",
+        "en": "Yes, it was great fun!",
         "next": "n3",
         "fit": "ok"
        },
@@ -5569,20 +5569,20 @@
       "en": "I like everything! Especially cinnamon buns.",
       "choices": [
        {
-        "text": "Jag också!",
-        "en": "Me too!",
+        "text": "Jag också, de är så goda!",
+        "en": "Me too, they're so tasty!",
         "next": "n4",
         "fit": "ok"
        },
        {
-        "text": "Mmm, kanelbullar!",
-        "en": "Mmm, cinnamon buns!",
+        "text": "Mmm, jag älskar kanelbullar!",
+        "en": "Mmm, I love cinnamon buns!",
         "next": "n4",
         "fit": "ok"
        },
        {
-        "text": "Vad gott!",
-        "en": "How tasty!",
+        "text": "Vad gott, jag vill ha en nu!",
+        "en": "How tasty, I want one now!",
         "next": "n4",
         "fit": "ok"
        }
@@ -5779,8 +5779,8 @@
          "fit": "ok"
         },
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, gladly!",
+         "text": "Ja, nu fikar vi!",
+         "en": "Yes, now we have fika!",
          "next": "x1",
          "fit": "ok"
         },
@@ -5920,8 +5920,8 @@
          "fit": "ok"
         },
         {
-         "text": "Ibland!",
-         "en": "Sometimes!",
+         "text": "Ibland sjunger han fint!",
+         "en": "Sometimes he sings nicely!",
          "next": "x1",
          "fit": "ok"
         }
@@ -6108,8 +6108,8 @@
         "fit": "ok"
        },
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, gladly!",
+        "text": "Ja, nu fikar vi!",
+        "en": "Yes, now we have fika!",
         "next": "x1",
         "fit": "ok"
        },
@@ -6262,8 +6262,8 @@
          "fit": "ok"
         },
         {
-         "text": "Toppen!",
-         "en": "Great!",
+         "text": "Toppen, då har vi tid!",
+         "en": "Great, then we have time!",
          "next": "x1",
          "fit": "ok"
         }
@@ -6375,20 +6375,20 @@
        "en": "You're right. Fika?",
        "choices": [
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, gladly!",
+         "text": "Ja, gärna en fika!",
+         "en": "Yes, a fika would be lovely!",
          "next": "x1",
          "fit": "ok"
         },
         {
-         "text": "Alltid!",
-         "en": "Always!",
+         "text": "Fika passar alltid!",
+         "en": "Fika always works!",
          "next": "x1",
          "fit": "ok"
         },
         {
-         "text": "Ja, nu!",
-         "en": "Yes, now!",
+         "text": "Ja, vi fikar nu!",
+         "en": "Yes, let's have fika now!",
          "next": "x1",
          "fit": "ok"
         }
@@ -6596,8 +6596,8 @@
         "fit": "ok"
        },
        {
-        "text": "Vad roligt!",
-        "en": "How fun!",
+        "text": "Vad roligt, jag älskar tårta!",
+        "en": "How fun, I love cake!",
         "next": null,
         "fit": "ok"
        },
@@ -6725,8 +6725,8 @@
          "fit": "ok"
         },
         {
-         "text": "Absolut!",
-         "en": "Absolutely!",
+         "text": "Absolut, vi ses på fredag!",
+         "en": "Absolutely, see you on Friday!",
          "next": "x1",
          "fit": "ok"
         }
@@ -6779,15 +6779,15 @@
        "en": "Shall we clean today?",
        "choices": [
         {
-         "text": "Orka!",
-         "en": "Can't be bothered!",
+         "text": "Orka städa, jag är trött!",
+         "en": "Can't be bothered to clean, I'm tired!",
          "next": "n2",
          "fit": "ok",
          "register": "informal"
         },
         {
-         "text": "Ja, okej.",
-         "en": "Yes, okay.",
+         "text": "Ja, okej, vi städar.",
+         "en": "Yes, OK, let's clean.",
          "next": "n2",
          "fit": "ok"
         },
@@ -6838,8 +6838,8 @@
        "en": "Cool, then we'll have fika after!",
        "choices": [
         {
-         "text": "Schysst!",
-         "en": "Nice!",
+         "text": "Schysst, då fikar vi!",
+         "en": "Nice, then we'll have fika!",
          "next": "x1",
          "fit": "ok"
         },
@@ -6850,8 +6850,8 @@
          "fit": "ok"
         },
         {
-         "text": "Okej!",
-         "en": "Okay!",
+         "text": "Okej, kaffe sen!",
+         "en": "OK, coffee later!",
          "next": "x1",
          "fit": "ok"
         }
@@ -6865,8 +6865,8 @@
        "en": "(After cleaning) What did you think?",
        "choices": [
         {
-         "text": "Lagom roligt!",
-         "en": "Just about fun enough!",
+         "text": "Det var lagom roligt!",
+         "en": "It was just about fun enough!",
          "next": null,
          "fit": "ok"
         },
@@ -6877,8 +6877,8 @@
          "fit": "ok"
         },
         {
-         "text": "Orka igen!",
-         "en": "Never again!",
+         "text": "Orka göra det igen!",
+         "en": "Can't be bothered to do that again!",
          "next": null,
          "fit": "ok"
         }
@@ -6932,8 +6932,8 @@
       "en": "Good! Shall we clean today?",
       "choices": [
        {
-        "text": "Orka!",
-        "en": "Can't be bothered!",
+        "text": "Orka städa idag!",
+        "en": "Can't be bothered to clean today!",
         "next": "n3",
         "fit": "ok",
         "register": "informal"
@@ -6993,8 +6993,8 @@
       "en": "Okay, we'll clean a bit. Just enough.",
       "choices": [
        {
-        "text": "Schysst!",
-        "en": "Nice!",
+        "text": "Schysst, lagom låter bra!",
+        "en": "Nice, 'just right' sounds good!",
         "next": "n5",
         "fit": "ok"
        },
@@ -7027,14 +7027,14 @@
         "fit": "ok"
        },
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, gladly!",
+        "text": "Ja, nu fikar vi!",
+        "en": "Yes, now we have fika!",
         "next": "x1",
         "fit": "ok"
        },
        {
-        "text": "Absolut!",
-        "en": "Absolutely!",
+        "text": "Absolut, jag sätter på kaffe!",
+        "en": "Absolutely, I'll put the coffee on!",
         "next": "x1",
         "fit": "ok"
        }
@@ -7054,8 +7054,8 @@
         "fit": "ok"
        },
        {
-        "text": "Lagom klart!",
-        "en": "Ready enough!",
+        "text": "Det är lagom klart!",
+        "en": "It's ready enough!",
         "next": null,
         "fit": "ok"
        },
@@ -7144,8 +7144,8 @@
          "fit": "ok"
         },
         {
-         "text": "Tack så mycket!",
-         "en": "Thank you very much!",
+         "text": "Tack, vad sköna tofflor!",
+         "en": "Thanks, what comfy slippers!",
          "next": "n3",
          "fit": "ok"
         },
@@ -7178,8 +7178,8 @@
          "fit": "ok"
         },
         {
-         "text": "Vad trevligt!",
-         "en": "How nice!",
+         "text": "Vad trevligt, det luktar gott!",
+         "en": "How nice, it smells good!",
          "next": "n4",
          "fit": "ok"
         }
@@ -7199,14 +7199,14 @@
          "fit": "ok"
         },
         {
-         "text": "Okej, tack!",
-         "en": "Okay, thanks!",
+         "text": "Okej, jag sätter mig.",
+         "en": "OK, I'll sit down.",
          "next": "n4",
          "fit": "ok"
         },
         {
-         "text": "Säkert?",
-         "en": "Sure?",
+         "text": "Säkert? Jag hjälper gärna till.",
+         "en": "Sure? I'm happy to help.",
          "next": "n4",
          "fit": "ok"
         }
@@ -7267,8 +7267,8 @@
          "fit": "ok"
         },
         {
-         "text": "Mmm, ja!",
-         "en": "Mmm, yes!",
+         "text": "Mmm, ja, jättegod!",
+         "en": "Mmm, yes, delicious!",
          "next": "n2",
          "fit": "ok"
         },
@@ -7320,20 +7320,20 @@
        "en": "Of course, take as much as you like!",
        "choices": [
         {
-         "text": "Tack!",
-         "en": "Thanks!",
+         "text": "Tack, bara en bit till!",
+         "en": "Thanks, just one more piece!",
          "next": "n3",
          "fit": "ok"
         },
         {
-         "text": "Tack så mycket!",
-         "en": "Thank you very much!",
+         "text": "Tack, du bakar så gott!",
+         "en": "Thanks, you bake so well!",
          "next": "n3",
          "fit": "ok"
         },
         {
-         "text": "Vad snällt!",
-         "en": "How kind!",
+         "text": "Vad snällt av dig!",
+         "en": "How kind of you!",
          "next": "n3",
          "fit": "ok"
         }
@@ -7386,8 +7386,8 @@
          "fit": "ok"
         },
         {
-         "text": "Ingen fara!",
-         "en": "No problem!",
+         "text": "Ingen fara, det var roligt!",
+         "en": "No problem, it was fun!",
          "next": null,
          "fit": "ok"
         }
@@ -7457,8 +7457,8 @@
         "recast_en": "Haha, yes, finally! Help yourself."
        },
        {
-        "text": "Mmm, tack!",
-        "en": "Mmm, thanks!",
+        "text": "Mmm, det luktar gott!",
+        "en": "Mmm, it smells good!",
         "next": "n3",
         "fit": "ok"
        }
@@ -7510,14 +7510,14 @@
         "fit": "ok"
        },
        {
-        "text": "Tack så mycket!",
-        "en": "Thank you very much!",
+        "text": "Tack, den är jättegod!",
+        "en": "Thanks, it's delicious!",
         "next": "n4",
         "fit": "ok"
        },
        {
-        "text": "Mmm, tack!",
-        "en": "Mmm, thanks!",
+        "text": "Mmm, bara en liten bit!",
+        "en": "Mmm, just a small piece!",
         "next": "n4",
         "fit": "ok"
        }
@@ -7536,8 +7536,8 @@
         "fit": "ok"
        },
        {
-        "text": "Ja tack!",
-        "en": "Yes please!",
+        "text": "Ja tack, gärna kaffe!",
+        "en": "Yes please, coffee would be lovely!",
         "next": "n5",
         "fit": "ok"
        },
@@ -7569,8 +7569,8 @@
         "fit": "ok"
        },
        {
-        "text": "Gärna, tack!",
-        "en": "I'd love to, thanks!",
+        "text": "Gärna, nästa söndag kanske!",
+        "en": "I'd love to, next Sunday maybe!",
         "next": "x1",
         "fit": "ok"
        }
@@ -7783,8 +7783,8 @@
         "fit": "ok"
        },
        {
-        "text": "Ja, gärna!",
-        "en": "Yes, gladly!",
+        "text": "Ja, gärna en dejt ikväll!",
+        "en": "Yes, a date tonight would be lovely!",
         "next": "n3",
         "fit": "ok"
        },
@@ -8004,8 +8004,8 @@
          "register": "intimate"
         },
         {
-         "text": "Jag längtar!",
-         "en": "I can't wait!",
+         "text": "Jag längtar till fredag!",
+         "en": "I can't wait for Friday!",
          "next": "x1",
          "fit": "ok"
         },
@@ -8169,8 +8169,8 @@
          "fit": "ok"
         },
         {
-         "text": "God natt!",
-         "en": "Good night!",
+         "text": "God natt, vi ses i morgon!",
+         "en": "Good night, see you tomorrow!",
          "next": null,
          "fit": "ok"
         }
@@ -8255,11 +8255,10 @@
       "en": "Look, my friend is getting married! She'll be married in June.",
       "choices": [
        {
-        "text": "Vad roligt!",
-        "en": "How fun!",
+        "text": "Vad roligt, grattis till henne!",
+        "en": "How fun, congratulations to her!",
         "next": "n3",
-        "fit": "ok",
-        "spoken": "Va roligt!"
+        "fit": "ok"
        },
        {
         "text": "Grattis till henne!",
@@ -8312,14 +8311,14 @@
       "en": "Good. And now: the last bit to the kiosk!",
       "choices": [
        {
-        "text": "Slutspurt!",
-        "en": "Final sprint!",
+        "text": "Slutspurt, nu springer vi!",
+        "en": "Final sprint, now we run!",
         "next": "n5",
         "fit": "ok"
        },
        {
-        "text": "Spring!",
-        "en": "Run!",
+        "text": "Spring, vi är nästan framme!",
+        "en": "Run, we're almost there!",
         "next": "n5",
         "fit": "ok"
        },
@@ -8352,8 +8351,8 @@
         "fit": "ok"
        },
        {
-        "text": "Toppen!",
-        "en": "Great!",
+        "text": "Toppen, nu blir det glass!",
+        "en": "Great, now it's ice-cream time!",
         "next": "x1",
         "fit": "ok"
        }
@@ -8434,11 +8433,10 @@
        "en": "Here you go! It's free today.",
        "choices": [
         {
-         "text": "Vad roligt!",
-         "en": "How fun!",
+         "text": "Vad roligt, tack så mycket!",
+         "en": "How fun, thanks a lot!",
          "next": "n3",
-         "fit": "ok",
-         "spoken": "Va roligt!"
+         "fit": "ok"
         },
         {
          "text": "Tack så mycket!",
@@ -8476,8 +8474,8 @@
          "fit": "ok"
         },
         {
-         "text": "Haha, okej!",
-         "en": "Haha, okay!",
+         "text": "Haha, okej, jag kör sakta!",
+         "en": "Haha, OK, I'll drive slowly!",
          "next": "x1",
          "fit": "ok"
         }
@@ -8564,14 +8562,14 @@
        "en": "And now: the race! Run!",
        "choices": [
         {
-         "text": "Slutspurt!",
-         "en": "Final sprint!",
+         "text": "Slutspurt, kom igen nu!",
+         "en": "Final sprint, come on now!",
          "next": "n3",
          "fit": "ok"
         },
         {
-         "text": "Kom igen!",
-         "en": "Come on!",
+         "text": "Kom igen, vi kan vinna!",
+         "en": "Come on, we can win!",
          "next": "n3",
          "fit": "ok"
         },
@@ -8604,8 +8602,8 @@
          "fit": "ok"
         },
         {
-         "text": "Toppen!",
-         "en": "Great!",
+         "text": "Toppen, vi vann loppet!",
+         "en": "Great, we won the race!",
          "next": "x1",
          "fit": "ok"
         }
@@ -8625,8 +8623,8 @@
          "fit": "ok"
         },
         {
-         "text": "Slutspurt hem!",
-         "en": "Final sprint home!",
+         "text": "Nu blir det slutspurt hem!",
+         "en": "Now it's a final sprint home!",
          "next": null,
          "fit": "ok"
         },
@@ -8686,8 +8684,8 @@
       "en": "Happy Midsummer! Welcome!",
       "choices": [
        {
-        "text": "Glad midsommar!",
-        "en": "Happy Midsummer!",
+        "text": "Glad midsommar, och tack!",
+        "en": "Happy Midsummer, and thanks!",
         "next": "n2",
         "fit": "ok"
        },
@@ -8748,8 +8746,8 @@
         "fit": "ok"
        },
        {
-        "text": "Vad gott!",
-        "en": "How tasty!",
+        "text": "Vad gott, jordgubbar med grädde!",
+        "en": "How tasty, strawberries with cream!",
         "next": "n4",
         "fit": "ok"
        },
@@ -8810,8 +8808,8 @@
         "fit": "ok"
        },
        {
-        "text": "Klart!",
-        "en": "Done!",
+        "text": "Klart, här är blommorna!",
+        "en": "Done, here are the flowers!",
         "next": "n5",
         "fit": "ok"
        }
@@ -8831,8 +8829,8 @@
         "fit": "ok"
        },
        {
-        "text": "Glad midsommar!",
-        "en": "Happy Midsummer!",
+        "text": "Glad midsommar, alla!",
+        "en": "Happy Midsummer, everyone!",
         "next": "x1",
         "fit": "ok"
        },
@@ -8886,8 +8884,8 @@
        "en": "Happy Midsummer!",
        "choices": [
         {
-         "text": "Glad midsommar!",
-         "en": "Happy Midsummer!",
+         "text": "Glad midsommar på dig!",
+         "en": "Happy Midsummer to you!",
          "next": "n2",
          "fit": "ok"
         },
@@ -8920,8 +8918,8 @@
          "fit": "ok"
         },
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, please!",
+         "text": "Ja, gärna jordgubbar!",
+         "en": "Yes, strawberries, please!",
          "next": "n3",
          "fit": "ok"
         },
@@ -8982,8 +8980,8 @@
          "fit": "ok"
         },
         {
-         "text": "Haha, kom!",
-         "en": "Haha, come on!",
+         "text": "Haha, kom, vi dansar!",
+         "en": "Haha, come on, let's dance!",
          "next": null,
          "fit": "ok"
         }
@@ -9043,8 +9041,8 @@
          "fit": "ok"
         },
         {
-         "text": "Ja, gärna!",
-         "en": "Yes, gladly!",
+         "text": "Ja, jag följer gärna med!",
+         "en": "Yes, I'd love to come along!",
          "next": "n3",
          "fit": "ok"
         },
@@ -9067,23 +9065,22 @@
        "en": "Seven kinds of flowers under your pillow, and you'll dream of your love!",
        "choices": [
         {
-         "text": "Vad fint!",
-         "en": "How lovely!",
+         "text": "Vad fint, det gör jag!",
+         "en": "How lovely, I'll do that!",
          "next": "x1",
          "fit": "ok"
         },
         {
-         "text": "Haha, okej!",
-         "en": "Haha, okay!",
+         "text": "Haha, okej, sju blommor!",
+         "en": "Haha, OK, seven flowers!",
          "next": "x1",
          "fit": "ok"
         },
         {
-         "text": "Vad roligt!",
-         "en": "How fun!",
+         "text": "Vad roligt, en gammal tradition!",
+         "en": "How fun, an old tradition!",
          "next": "x1",
-         "fit": "ok",
-         "spoken": "Va roligt!"
+         "fit": "ok"
         }
        ],
        "visual": "🌸🛏️"

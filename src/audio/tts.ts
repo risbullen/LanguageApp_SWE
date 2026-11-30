@@ -10,18 +10,37 @@ import { audioKey } from './key';
 export type VoiceSource = 'file' | 'google' | 'device' | 'none';
 
 /* ── pre-generated audio files (built by scripts/gen_audio.py with Piper) ── */
-type Manifest = Record<string, { voices: string[]; keys: string[] }>;
+type Manifest = Record<string, { voices: string[]; keys: string[]; partial?: Record<string, number> }>;
 let rawManifest: Promise<Manifest> | null = null;
 const fetchManifest = () =>
   (rawManifest ??= fetch('./audio/manifest.json')
     .then((r) => (r.ok ? (r.json() as Promise<Manifest>) : ({} as Manifest)))
     .catch(() => ({}) as Manifest));
-let manifest: Promise<Map<string, { voices: number; names: string[]; keys: Set<string> }>> | null = null;
+let manifest: Promise<Map<string, { voices: number; names: string[]; keys: Set<string>; partial: Record<string, number> }>> | null = null;
 function loadManifest() {
   manifest ??= fetchManifest().then(
-    (m) => new Map(Object.entries(m).map(([lang, v]) => [lang, { voices: v.voices.length, names: v.voices, keys: new Set(v.keys) }])),
+    (m) =>
+      new Map(
+        Object.entries(m).map(([lang, v]) => [lang, { voices: v.voices.length, names: v.voices, keys: new Set(v.keys), partial: v.partial ?? {} }]),
+      ),
   );
   return manifest;
+}
+
+/** Speakers the learner switched off in Settings → Voices (full voice names). */
+let voicesOff = new Set<string>();
+export function setVoicesOff(names: string[]) {
+  voicesOff = new Set(names);
+}
+const lastIndex: Record<string, number> = {};
+
+/** A random speaker for this line, among the ones it has and that are switched on; never the same twice in a row. */
+export function pickSpeaker(names: string[], available: number, last: number | undefined, off: Set<string>, rnd = Math.random): number {
+  const all = Array.from({ length: Math.min(available, names.length) }, (_, i) => i);
+  let pool = all.filter((i) => !off.has(names[i]));
+  if (!pool.length) pool = all; // everyone switched off: better a voice than none
+  if (pool.length > 1 && last !== undefined) pool = pool.filter((i) => i !== last);
+  return pool[Math.floor(rnd() * pool.length)];
 }
 
 /** Which built-in speaker said the last line: they take turns, so each replay is a new voice. */
@@ -29,10 +48,10 @@ let lastSpeakerInfo: { index: number; total: number; name: string } | null = nul
 export const lastSpeaker = () => lastSpeakerInfo;
 
 /** Which engine made the built-in voices for a language, e.g. "Google Chirp 3 HD", and the speakers' short names. */
-export async function builtInVoices(lang: string): Promise<{ engine: string; speakers: string[]; lines: number } | null> {
+export async function builtInVoices(lang: string): Promise<{ engine: string; speakers: string[]; names: string[]; lines: number } | null> {
   const v = (await fetchManifest())[lang.split('-')[0]];
   if (!v?.voices.length) return null;
-  return { engine: engineName(v.voices[0]), speakers: v.voices.map(shortVoiceName), lines: v.keys.length };
+  return { engine: engineName(v.voices[0]), speakers: v.voices.map(shortVoiceName), names: v.voices, lines: v.keys.length };
 }
 export function engineName(voice: string): string {
   if (voice.includes('Chirp3-HD')) return 'Google Chirp 3 HD';
@@ -51,7 +70,6 @@ export function playClip(url: string, rate = 1): Promise<boolean> {
   return playUrl(url, rate, 5000);
 }
 if (typeof window !== 'undefined') loadManifest();
-const fileTurn: Record<string, number> = {};
 let fileFailures = 0;
 
 let lastSource: VoiceSource | null = null;
@@ -153,14 +171,14 @@ async function speakDevice(text: string, lang: string, rate: number): Promise<bo
   });
 }
 
-/** Play a pre-generated file, rotating between voices (different speakers = better ear). */
+/** Play a pre-generated file in a random speaker's voice (different speakers = better ear). */
 async function speakFile(text: string, lang: string, rate: number): Promise<boolean> {
   const base = lang.split('-')[0];
   const entry = (await loadManifest()).get(base);
   const key = audioKey(lang, text);
   if (!entry || !entry.keys.has(key)) return false;
-  const turn = (fileTurn[key] = (fileTurn[key] ?? -1) + 1);
-  const index = turn % entry.voices;
+  const index = pickSpeaker(entry.names, entry.partial[key] ?? entry.voices, lastIndex[base], voicesOff);
+  lastIndex[base] = index;
   const url = `./audio/${base}/${key}.${index}.mp3`;
   lastSpeakerInfo = { index, total: entry.voices, name: shortVoiceName(entry.names[index] ?? '') };
   const ok = await playUrl(url, rate, 3000);

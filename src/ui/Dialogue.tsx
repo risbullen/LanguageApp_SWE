@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { graphemes } from '../content/index';
@@ -43,6 +43,8 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
   const [busy, setBusy] = useState(false); // while your reply and their answer are playing
   const [hinted, setHinted] = useState<Set<string>>(new Set()); // nodes where a grammar hint was already given
   const canTalk = recognitionSupported();
+  // the newest bubble (or the reply buttons) glides into view by itself
+  const bottom = useRef<HTMLDivElement>(null);
   const node = nodeId ? nodes.get(nodeId) : undefined;
   const nodeAudio = (id: string) => `dlg.${dlgKey}.${id}`;
   const rowId = (nid: string, choice?: number) => `dlg:${unit.id}:${step.dialogueId ?? 'final'}:${nid}${choice === undefined ? '' : `:${choice}`}`;
@@ -113,6 +115,12 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
   };
 
   const finished = nodeId === null;
+  useEffect(() => {
+    if (log.length < 2) return; // the first line is already in view
+    const reduce = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const t = setTimeout(() => bottom.current?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'end' }), 120);
+    return () => clearTimeout(t);
+  }, [log.length, busy, finished, miss]);
   const lastMine = [...log].reverse().find((l) => l.who === 'me');
 
   return (
@@ -173,6 +181,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
           ))}
         </div>
       )}
+      <div ref={bottom} className="chat-bottom" />
       {finished && (
         <>
           <p className="center-text done-line">{lastMine?.fit === 'ok' ? 'Conversation complete 🎉' : 'Conversation complete. Nice work getting through it.'}</p>

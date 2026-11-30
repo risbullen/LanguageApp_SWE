@@ -8,7 +8,7 @@ import { Home } from './ui/Home';
 import { Session } from './ui/Session';
 import { SettingsScreen } from './ui/Settings';
 import { Shop } from './ui/Shop';
-import { onVoiceSource, unlockAudio, type VoiceSource } from './audio/tts';
+import { onVoiceSource, setVoicesOff, unlockAudio, type VoiceSource } from './audio/tts';
 import { sfx } from './audio/sfx';
 
 type Tab = 'home' | 'shop' | 'settings';
@@ -41,6 +41,7 @@ export default function App() {
     setTab('home');
   };
   useEffect(() => onVoiceSource(setVoice), []);
+  useEffect(() => setVoicesOff(settings.voicesOff?.[pack.target_language] ?? []), [settings.voicesOff, pack.target_language]);
   // phones only allow sound after a tap: unlock audio on the first one
   useEffect(() => {
     const unlock = () => {

@@ -2214,3 +2214,23 @@ body {
   .review-table tr.flagged td { background: #fee; }
   .screen { padding: 0 !important; max-width: none !important; }
 }
+.voice-row.off .voice-name { opacity: 0.45; text-decoration: line-through; }
+.voice-switch { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; min-width: 64px; }
+.voice-switch input { width: 22px; height: 22px; }
+
+/* v0.12: I don't know, spelling on answer cards */
+.dont-know { display: block; margin: 14px auto 0; color: var(--muted); }
+.skip-row { display: flex; justify-content: center; gap: 24px; }
+.skip-row .dont-know { margin: 0; }
+.option-word { display: flex; flex-direction: column; align-items: center; margin-top: 4px; font-size: 1rem; }
+.option.meaning { flex-direction: column; }
+.reveal-body .script-text { font-size: 1.5rem; font-weight: 700; }
+/* the voice couldn't start by itself: invite a tap */
+.speaker.pulse { animation: speaker-pulse 1.2s ease-in-out infinite; }
+@keyframes speaker-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+/* conversation: each new bubble fades and slides in */
+.bubble-row { animation: bubble-in 0.35s ease-out both; }
+@keyframes bubble-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.dialogue .choices { animation: bubble-in 0.3s ease-out both; }
+.chat-bottom { height: 1px; scroll-margin-bottom: 96px; }
+@media (prefers-reduced-motion: reduce) { .bubble-row, .dialogue .choices { animation: none; } }

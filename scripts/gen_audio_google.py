@@ -27,7 +27,7 @@ from pathlib import Path
 
 API = os.environ.get("TTS_API_BASE", "https://texttospeech.googleapis.com/v1")  # override only for tests
 LANG_CODES = {"sv": "sv-SE", "pa": "pa-IN"}
-VOICES_PER_LANG = 4  # two female, two male where possible: different speakers train the ear
+VOICES_PER_LANG = int(os.environ.get("TTS_VOICES", "8"))  # half women, half men: different speakers train the ear
 # Preferred Chirp 3 HD voices if available (clear, natural); otherwise picked automatically.
 PREFERRED = ["Aoede", "Kore", "Charon", "Puck", "Leda", "Fenrir", "Zephyr", "Orus"]
 CONFIG = Path(__file__).with_name("tts-voices.json")
@@ -212,13 +212,17 @@ def main() -> None:
         lang_dir.mkdir(exist_ok=True)
         # different voices than last time (e.g. switching from Piper)? start this language afresh
         marker = lang_dir / "voices.json"
-        if not marker.exists() or json.loads(marker.read_text()) != voices:
+        before = json.loads(marker.read_text()) if marker.exists() else None
+        # more voices than last time, same ones first? keep the clips we have (file names are by voice index)
+        if before != voices and not (before and voices[: len(before)] == before):
             for f in lang_dir.glob("*.mp3"):
                 f.unlink()
-            marker.write_text(json.dumps(voices))
+        marker.write_text(json.dumps(voices))
 
         # text by text (all voices of one line before the next), so a stopped run leaves whole lines ready
+        # (first every line with 4 speakers, then the extra speakers: no line waits for voice 8)
         jobs = [(i, v, t) for t in items for i, v in enumerate(voices) if not (lang_dir / f"{t['key']}.{i}.mp3").exists()]
+        jobs.sort(key=lambda j: 0 if j[0] < 4 else 1)
         errors = []
 
         def one(job) -> int:
@@ -237,8 +241,16 @@ def main() -> None:
             print(f"{lang}: {len(errors)} requests failed, e.g. {errors[0][:200]}")
         if out_of_time():
             print(f"{lang}: time budget used up; the next deploy continues from here")
-        keys = sorted({t["key"] for t in items if all((lang_dir / f"{t['key']}.{i}.mp3").exists() for i in range(len(voices)))})
-        manifest[lang] = {"voices": voices, "keys": keys}
+        # a line is playable as soon as voice 0 exists; "partial" says how many voices a line has so far
+        have = {}
+        for t in items:
+            n = 0
+            while n < len(voices) and (lang_dir / f"{t['key']}.{n}.mp3").exists():
+                n += 1
+            if n:
+                have[t["key"]] = n
+        keys = sorted(have)
+        manifest[lang] = {"voices": voices, "keys": keys, "partial": {k: n for k, n in have.items() if n < len(voices)}}
         # drop clips of lines that are no longer in the course (keeps the deploy small)
         current = {t["key"] for t in items}
         stale = [f for f in lang_dir.glob("*.mp3") if f.name.split(".")[0] not in current]
@@ -248,7 +260,7 @@ def main() -> None:
         text_of = {t["key"]: t["text"] for t in items}
         sizes = sorted((f.stat().st_size, f.name) for f in lang_dir.glob("*.mp3"))
         print(f"{lang}: {len(stale)} old clips removed; shortest: " + ", ".join(f"{text_of[name.split('.')[0]]} ({n} B)" for n, name in sizes[:6]))
-        print(f"{lang}: {chars} characters billed, {len(keys)} of {len(items)} texts ready", flush=True)
+        print(f"{lang}: {chars} characters billed, {len(keys) - len(manifest[lang]['partial'])} of {len(items)} texts ready with all {len(voices)} voices ({len(keys)} playable)", flush=True)
 
     manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
 

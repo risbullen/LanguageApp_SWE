@@ -25,6 +25,7 @@ export interface Settings {
   autoMic?: boolean; // open the microphone by itself after the voice has spoken (default off)
   phonetic?: boolean; // easy English spelling under non-Latin scripts (default on)
   voicePicks?: Record<string, string[]>; // favourite voices per language, starred in Settings → Voices
+  voicesOff?: Record<string, string[]>; // lesson speakers switched off, per language (full voice names)
 }
 
 const safe = {

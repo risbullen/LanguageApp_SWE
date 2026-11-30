@@ -35,23 +35,25 @@ export function usePlayer() {
   const { pack, settings } = useApp();
   const [playing, setPlaying] = useState(false);
   // audioId is kept as a stable key for future recorded audio packs
+  const [failed, setFailed] = useState(false);
   const play = async (_audioId: string, text: string) => {
     setPlaying(true);
     try {
-      await speak(text, pack.tts_lang, { rate: settings.rate });
+      setFailed((await speak(text, pack.tts_lang, { rate: settings.rate })) === 'none');
     } finally {
       setPlaying(false);
     }
   };
-  return { play, playing };
+  return { play, playing, failed };
 }
 
 export function SpeakerButton({ audioId, text, auto, label }: { audioId: string; text: string; auto?: boolean; label?: string }) {
-  const { play, playing } = usePlayer();
-  const done = useRef(false);
+  const { play, playing, failed } = usePlayer();
+  const done = useRef<string | null>(null);
   useEffect(() => {
-    if (auto && !done.current) {
-      done.current = true;
+    // plays by itself once per word (again when the same screen gets a new word)
+    if (auto && done.current !== audioId) {
+      done.current = audioId;
       const t = setTimeout(() => play(audioId, text), 250);
       return () => clearTimeout(t);
     }
@@ -60,7 +62,7 @@ export function SpeakerButton({ audioId, text, auto, label }: { audioId: string;
   return (
     <button
       type="button"
-      className={`speaker ${playing ? 'playing' : ''}`}
+      className={`speaker ${playing ? 'playing' : ''} ${failed ? 'pulse' : ''}`}
       onClick={() => play(audioId, text)}
       aria-label={label ?? 'Listen'}
     >
@@ -80,9 +82,9 @@ export function useText() {
 
 /** Extra layer shown only on demand: transliteration + IPA + notes (progressive disclosure). */
 export function Details({ lex, form }: { lex?: Lexeme; form: { text: string; alt?: Form['alt']; ipa?: string } }) {
-  const { settings, pack } = useApp();
-  // for a new script, how it sounds matters too much to hide behind a tap
-  const [open, setOpen] = useState(settings.mode === 'analytical' || pack.script_metadata.primary_script !== 'Latin');
+  const { pack } = useApp();
+  // how it sounds is always shown; it can be folded away
+  const [open, setOpen] = useState(true);
   const latin = pack.script_metadata.primary_script !== 'Latin' ? form.alt?.Latin : undefined;
   const ipa = form.ipa ?? lex?.forms[0].ipa;
   if (!latin && !ipa && !lex?.note && !lex?.prosodic_class) return null;
@@ -93,7 +95,7 @@ export function Details({ lex, form }: { lex?: Lexeme; form: { text: string; alt
       </button>
     );
   return (
-    <div className="details">
+    <div className="details" onClick={() => setOpen(false)} title="Tap to hide">
       {latin && <span className="translit">{latin}</span>}
       {ipa && <span className="ipa">{ipa}</span>}
       {lex?.prosodic_class && <span className="tag">{lex.prosodic_class.replace('_', ' ')}</span>}
@@ -450,6 +452,15 @@ export function FlagButton({ id, text }: { id: string; text: string }) {
       title={on ? 'Flagged' : 'Translation looks wrong?'}
     >
       {on ? '🚩 Flagged' : '⚑ Flag'}
+    </button>
+  );
+}
+
+/** "I don't know": no points, shows the answer, and the item comes back later in the lesson. */
+export function DontKnow({ onClick }: { onClick: () => void }) {
+  return (
+    <button type="button" className="link dont-know" onClick={onClick}>
+      I don’t know
     </button>
   );
 }

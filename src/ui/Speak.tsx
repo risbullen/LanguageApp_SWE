@@ -5,7 +5,7 @@ import { matchSpeech, passes, type MatchResult } from '../engine/match';
 import { sfx } from '../audio/sfx';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, Cue, Details, English, FaintText, Phonetic, PushToTalk, ScriptText, SpeakerButton, usePlayer, useText } from './common';
+import { Continue, Cue, Details, DontKnow, English, FaintText, Phonetic, PushToTalk, ScriptText, SpeakerButton, usePlayer, useText } from './common';
 import type { Done } from './exercises';
 
 /** What was heard, word by word: green = understood, amber = not caught. */
@@ -38,6 +38,7 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
   const [problem, setProblem] = useState<string | null>(null);
   const [showWord, setShowWord] = useState(settings.mode === 'analytical');
   const [fails, setFails] = useState(0); // after 2 failed listens, offer "I said it"
+  const [idk, setIdk] = useState(false); // "I don't know": show and play it, no points, comes back later
 
   const supported = recognitionSupported();
 
@@ -82,7 +83,15 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
         <Details lex={l} form={f} />
       </div>
 
-      {!supported ? (
+      {idk ? (
+        <>
+          <div className="reveal fix" role="status">
+            <div className="reveal-head">Listen, then say it with the voice:</div>
+            <English text={f.en} />
+          </div>
+          <Continue onClick={() => onDone(false)} tone="fix" />
+        </>
+      ) : !supported ? (
         <>
           <p className="hint">This browser can’t check speech (Chrome can). Say it aloud anyway and compare with the voice.</p>
           <Continue onClick={() => onDone(null)} label="I said it" />
@@ -115,9 +124,18 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
           ) : fails >= 2 ? (
             <Continue onClick={() => onDone(null)} label="I said it, continue" />
           ) : (
-            <button type="button" className="link center-text" onClick={() => onDone(null)}>
-              Can’t talk right now
-            </button>
+            <div className="skip-row">
+              <DontKnow
+                onClick={() => {
+                  setIdk(true);
+                  setShowWord(true);
+                  play(id, sayOf(f));
+                }}
+              />
+              <button type="button" className="link" onClick={() => onDone(null)}>
+                Can’t talk right now
+              </button>
+            </div>
           )}
         </>
       )}

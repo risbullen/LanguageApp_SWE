@@ -4289,11 +4289,11 @@
         "recast_en": "On the chair? Please sit!"
        },
        {
-        "text": "ਕੁਰਸੀ ਉੱਤੇ।",
+        "text": "ਕੁਰਸੀ ਉੱਤੇ ਠੀਕ ਹੈ, ਜੀ।",
         "alt": {
-         "Phonetic": "kursi utte."
+         "Phonetic": "kursi utte theek hai, ji."
         },
-        "en": "On the chair.",
+        "en": "On the chair is fine.",
         "next": "n3",
         "fit": "ok"
        },
@@ -4541,11 +4541,11 @@
          "fit": "ok"
         },
         {
-         "text": "ਕੁਰਸੀ ਉੱਤੇ?",
+         "text": "ਕੁਰਸੀ ਉੱਤੇ ਦੇਖਿਆ?",
          "alt": {
-          "Phonetic": "kursi utte?"
+          "Phonetic": "kursi utte dekhiaa?"
          },
-         "en": "On the chair?",
+         "en": "Did you look on the chair?",
          "next": "n3",
          "fit": "ok"
         },
@@ -4621,11 +4621,11 @@
          "fit": "ok"
         },
         {
-         "text": "ਸ਼ੁਕਰ ਹੈ!",
+         "text": "ਸ਼ੁਕਰ ਹੈ, ਫ਼ੋਨ ਮਿਲ ਗਿਆ!",
          "alt": {
-          "Phonetic": "shukar hai!"
+          "Phonetic": "shukar hai, fon mil giaa!"
          },
-         "en": "Thank goodness!",
+         "en": "Thank goodness, the phone's found!",
          "next": null,
          "fit": "ok"
         },
@@ -5247,11 +5247,11 @@
        "en": "What a lovely family!",
        "choices": [
         {
-         "text": "ਧੰਨਵਾਦ, ਸਿਮਰਨ!",
+         "text": "ਧੰਨਵਾਦ, ਮੈਨੂੰ ਉਹਨਾਂ ਤੇ ਮਾਣ ਹੈ।",
          "alt": {
-          "Phonetic": "dhannvaad, Simran!"
+          "Phonetic": "dhannvaad, mainu uhnaan te maan hai."
          },
-         "en": "Thanks, Simran!",
+         "en": "Thanks, I'm proud of them.",
          "next": null,
          "fit": "ok"
         },
@@ -6813,11 +6813,11 @@
       "en": "How far did you run?",
       "choices": [
        {
-        "text": "ਪੰਜ ਕਿਲੋਮੀਟਰ!",
+        "text": "ਅਸੀਂ ਪੰਜ ਕਿਲੋਮੀਟਰ ਦੌੜੇ!",
         "alt": {
-         "Phonetic": "panj kilomeetar!"
+         "Phonetic": "asin panj kilomeetar daure!"
         },
-        "en": "Five kilometres!",
+        "en": "We ran five kilometres!",
         "next": "n3",
         "fit": "ok"
        },
@@ -6895,11 +6895,11 @@
       "en": "Wow! I just slept all day.",
       "choices": [
        {
-        "text": "ਬਿਮਾਰ ਸੀ?",
+        "text": "ਕਿਉਂ, ਬਿਮਾਰ ਸੀ?",
         "alt": {
-         "Phonetic": "bimaar si?"
+         "Phonetic": "kiun, bimaar si?"
         },
-        "en": "Were you ill?",
+        "en": "Why, were you ill?",
         "next": "n5",
         "fit": "ok"
        },
@@ -8024,11 +8024,11 @@
          "feedback": "You've already eaten!"
         },
         {
-         "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+         "text": "ਫਿਰ ਮਿਲਾਂਗੇ, ਯਾਰ!",
          "alt": {
-          "Phonetic": "phir milaange!"
+          "Phonetic": "phir milaange, yaar!"
          },
-         "en": "See you!",
+         "en": "See you, mate!",
          "next": null,
          "fit": "ok"
         }
@@ -8864,14 +8864,13 @@
         "feedback": "He offered tea: say yes!"
        },
        {
-        "text": "ਬਹੁਤ ਵਧੀਆ!",
+        "text": "ਬਹੁਤ ਵਧੀਆ, ਬਣਾ ਦੇ!",
         "alt": {
-         "Phonetic": "bahut vadhiaa!"
+         "Phonetic": "bahut vadhiaa, banaa de!"
         },
-        "en": "Awesome!",
+        "en": "Awesome, make it!",
         "next": "n5",
-        "fit": "ok",
-        "spoken": "ਬੜਾ ਵਧੀਆ!"
+        "fit": "ok"
        },
        {
         "text": "ਹਾਂ, ਪਰ ਨਵੇਂ ਕੱਪ ਵਿੱਚ! ਹਾਹਾ।",
@@ -8936,11 +8935,11 @@
       "en": "OK, catch you later!",
       "choices": [
        {
-        "text": "ਬਾਏ ਯਾਰ!",
+        "text": "ਬਾਏ ਯਾਰ, ਮਜ਼ਾ ਆਇਆ!",
         "alt": {
-         "Phonetic": "baae yaar!"
+         "Phonetic": "baae yaar, mazaa aaiaa!"
         },
-        "en": "Bye, mate!",
+        "en": "Bye, mate, that was fun!",
         "next": null,
         "fit": "ok"
        },
@@ -11096,20 +11095,20 @@
       "en": "Here's the petrol! The scooter's running!",
       "choices": [
        {
-        "text": "ਜੁਗਾੜ ਜ਼ਿੰਦਾਬਾਦ!",
+        "text": "ਜੁਗਾੜ ਜ਼ਿੰਦਾਬਾਦ, ਯਾਰ!",
         "alt": {
-         "Phonetic": "jugaar zindaabaad!"
+         "Phonetic": "jugaar zindaabaad, yaar!"
         },
-        "en": "Long live jugaad!",
+        "en": "Long live jugaad, mate!",
         "next": "n6",
         "fit": "ok"
        },
        {
-        "text": "ਬੱਲੇ ਬੱਲੇ!",
+        "text": "ਬੱਲੇ ਬੱਲੇ, ਸਕੂਟਰ ਚੱਲ ਪਿਆ!",
         "alt": {
-         "Phonetic": "balle balle!"
+         "Phonetic": "balle balle, skootar chall piaa!"
         },
-        "en": "Hooray!",
+        "en": "Hooray, the scooter's running!",
         "next": "n6",
         "fit": "ok"
        },
@@ -12039,11 +12038,11 @@
        "en": "Come, sit in the row. Please have langar.",
        "choices": [
         {
-         "text": "ਧੰਨਵਾਦ ਜੀ।",
+         "text": "ਧੰਨਵਾਦ ਜੀ, ਬੈਠ ਜਾਂਦੇ ਹਾਂ।",
          "alt": {
-          "Phonetic": "dhannvaad ji."
+          "Phonetic": "dhannvaad ji, baith jaande haan."
          },
-         "en": "Thank you.",
+         "en": "Thank you, we'll sit down.",
          "next": "n2",
          "fit": "ok"
         },

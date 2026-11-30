@@ -55,9 +55,39 @@ function VoicePicker({ lang }: { lang: string }) {
       <span>Voices</span>
       <p className="hint left">
         {builtIn
-          ? `Lessons use ${builtIn.engine}: ${builtIn.speakers.join(', ')} (${builtIn.speakers.length} speakers taking turns, ${builtIn.lines} lines, works offline).`
+          ? `Lessons use ${builtIn.engine}, ${builtIn.speakers.length} speakers picked at random for each line (${builtIn.lines} lines, works offline). Switch off any you don't like:`
           : 'No built-in voices for this language yet: lessons use the online voice.'}
       </p>
+      {builtIn && (
+        <div className="voice-group">
+          {builtIn.names.map((name) => {
+            const off = (settings.voicesOff?.[lang] ?? []).includes(name);
+            const sample = list.find((v) => v.name === name);
+            return (
+              <div key={name} className={`voice-row${off ? ' off' : ''}${playing === name ? ' playing' : ''}`}>
+                <button type="button" className="voice-play" disabled={!sample} onClick={() => sample && play(sample)} aria-label={`Play ${name}`}>
+                  {playing === name ? '🔊' : '▶'}
+                </button>
+                <span className="voice-name">
+                  {shortVoiceName(name)} <small>{sample?.gender === 'FEMALE' ? '♀' : sample?.gender === 'MALE' ? '♂' : ''}</small>
+                </span>
+                <label className="voice-switch">
+                  <input
+                    type="checkbox"
+                    checked={!off}
+                    onChange={(e) => {
+                      const now = settings.voicesOff?.[lang] ?? [];
+                      const next = e.target.checked ? now.filter((n) => n !== name) : [...now, name];
+                      setSettings({ ...settings, voicesOff: { ...settings.voicesOff, [lang]: next } });
+                    }}
+                  />
+                  <span>{off ? 'off' : 'on'}</span>
+                </label>
+              </div>
+            );
+          })}
+        </div>
+      )}
       {list.length > 0 && (
         <p className="hint left voice-count">
           <strong>{list.length} voices available</strong>
@@ -67,12 +97,12 @@ function VoicePicker({ lang }: { lang: string }) {
       {list.length > 0 && (
         <>
           <button type="button" className="secondary" onClick={() => setOpen(!open)}>
-            {open ? 'Hide speakers' : `🎧 Try all ${list.length} speakers`}
+            {open ? 'Hide other speakers' : `🎧 Hear all ${list.length} available speakers`}
           </button>
           {open && (
             <>
               <p className="hint left">
-                Tap ▶ to hear a speaker, ⭐ your favourites (2 women + 2 men works well). Then copy your picks and send them to Claude.
+                Tap ▶ to hear a speaker. ⭐ any you'd like in your lessons, then copy your picks and send them to Claude: they get swapped in at the next update.
                 <br />
                 <em>“{samples!.text[lang]}”</em>
               </p>
@@ -255,7 +285,7 @@ export function SettingsScreen() {
         {tested && (
           <p className={tested === 'none' ? 'banner' : 'hint left'}>
             {tested === 'file' && lastSpeaker()
-              ? `Speaker ${lastSpeaker()!.index + 1} of ${lastSpeaker()!.total}: ${lastSpeaker()!.name}. Not random: the speakers take turns, so press again for the next one. ${voiceText.file}`
+              ? `Speaker ${lastSpeaker()!.index + 1} of ${lastSpeaker()!.total}: ${lastSpeaker()!.name}, picked at random. Press again for another. ${voiceText.file}`
               : voiceText[tested]}
           </p>
         )}

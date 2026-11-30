@@ -5,7 +5,9 @@ import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { sfx } from '../audio/sfx';
 import { buildTiles, spells } from '../engine/tiles';
-import { Continue, Cue, Details, English, FaintText, FlagButton, Inflected, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
+import { Continue, Cue, Details, DontKnow, English, FaintText, FlagButton, Inflected, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
+
+const IDK = '__idk__';
 
 export type Done = (correct: boolean | null, extra?: { sprintPoints?: number }) => void;
 type P<K extends Step['kind']> = { step: Extract<Step, { kind: K }>; onDone: Done };
@@ -127,12 +129,22 @@ export function ListenPick({ step, onDone }: P<'listen_pick'>) {
                   {t(l.forms[0])}
                 </ScriptText>
               ) : (
-                <Cue lex={l} size="md" />
+                <>
+                  <Cue lex={l} size="md" />
+                  {/* after answering: what each meaning is called */}
+                  {picked && (
+                    <span className="option-word">
+                      <ScriptText script={script}>{t(l.forms[0])}</ScriptText>
+                      <Phonetic form={l.forms[0]} />
+                    </span>
+                  )}
+                </>
               )}
             </button>
           );
         })}
       </div>
+      {!picked && <DontKnow onClick={() => setPicked(IDK)} />}
       {picked && <Reveal lex={target} tag={f.tag} correct={picked === step.lexId} onDone={onDone} />}
     </div>
   );
@@ -141,6 +153,8 @@ export function ListenPick({ step, onDone }: P<'listen_pick'>) {
 /* ───────────── 2b · Structured input: only the ending tells you ───────────── */
 export function Structured({ step, onDone }: P<'structured'>) {
   const lex = useLex();
+  const { script } = useApp();
+  const t = useText();
   const l = lex.get(step.lexId)!;
   const tag = step.tags[step.answer];
   const f = formOf(l, tag);
@@ -152,15 +166,22 @@ export function Structured({ step, onDone }: P<'structured'>) {
         <SpeakerButton audioId={audioId(l.id, tag)} text={sayOf(f)} auto />
       </div>
       <div className="grid-options two">
-        {step.tags.map((t, k) => {
+        {step.tags.map((tg, k) => {
           const state = picked !== null && (k === step.answer ? 'right' : k === picked ? 'wrong' : 'dim');
           return (
-            <button type="button" key={t} className={`option meaning ${state || ''}`} disabled={picked !== null} onClick={() => setPicked(k)}>
-              <Cue lex={l} tag={t} size="md" />
+            <button type="button" key={tg} className={`option meaning ${state || ''}`} disabled={picked !== null} onClick={() => setPicked(k)}>
+              <Cue lex={l} tag={tg} size="md" />
+              {picked !== null && (
+                <span className="option-word">
+                  <ScriptText script={script}>{t(formOf(l, tg))}</ScriptText>
+                  <Phonetic form={formOf(l, tg)} />
+                </span>
+              )}
             </button>
           );
         })}
       </div>
+      {picked === null && <DontKnow onClick={() => setPicked(-1)} />}
       {picked !== null && <Reveal lex={l} tag={tag} correct={picked === step.answer} onDone={onDone} />}
     </div>
   );
@@ -254,6 +275,7 @@ export function MinimalPair({ step, onDone }: P<'minimal_pair'>) {
         })}
       </div>
       <p className="hint">Listen closely: only the sound differs (vowel length, tone or tongue position).</p>
+      {picked === null && <DontKnow onClick={() => setPicked(-1)} />}
       {picked !== null && (
         <>
           <div className={`reveal ${picked === step.answer ? 'good' : 'fix'}`} role="status">
@@ -316,7 +338,7 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
         <Cue lex={l} tag={step.tag} />
         {/* non-Latin scripts: build the script from how it sounds */}
         <Phonetic form={f} />
-        <SpeakerButton audioId={audioId(l.id, step.tag)} text={sayOf(f)} />
+        <SpeakerButton audioId={audioId(l.id, step.tag)} text={sayOf(f)} auto />
       </div>
       <div className={`slots ${wordMode ? "words" : ""}`} data-script={script} dir={script === 'Shahmukhi' ? 'rtl' : 'ltr'}>
         {target.map((_, k) => {
@@ -336,6 +358,7 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
           </button>
         ))}
       </div>
+      {result === null && <DontKnow onClick={() => setResult(false)} />}
       {result !== null && <Reveal lex={l} tag={step.tag} correct={result} onDone={onDone} />}
     </div>
   );
@@ -355,10 +378,11 @@ export function Cloze({ step, onDone }: P<'cloze'>) {
       <p className="instruction">Finish the word.</p>
       <div className="center">
         <Cue lex={l} tag={step.tag} />
+        <SpeakerButton audioId={audioId(l.id, step.tag)} text={sayOf(f)} auto />
         <div className="cloze-line">
           <ScriptText script={script} big>
             {stem}
-            <span className="blank">{picked ?? '   '}</span>
+            <span className="blank">{picked && picked !== IDK ? picked : picked ? right : '   '}</span>
           </ScriptText>
         </div>
       </div>
@@ -372,6 +396,7 @@ export function Cloze({ step, onDone }: P<'cloze'>) {
           );
         })}
       </div>
+      {!picked && <DontKnow onClick={() => setPicked(IDK)} />}
       {picked && <Reveal lex={l} tag={step.tag} correct={picked === right} onDone={onDone} />}
     </div>
   );
@@ -389,9 +414,10 @@ export function Article({ step, onDone }: P<'article'>) {
       <p className="instruction">Which little word goes in front?</p>
       <div className="center">
         <Cue lex={l} tag={f.tag} />
+        <SpeakerButton audioId={audioId(l.id, f.tag)} text={sayOf(f)} auto />
         <div className="cloze-line">
           <ScriptText script={script} big>
-            <span className="blank">{picked ?? '   '}</span> {f.text}
+            <span className="blank">{picked && picked !== IDK ? picked : picked ? l.article : '   '}</span> {f.text}
           </ScriptText>
         </div>
       </div>
@@ -405,6 +431,7 @@ export function Article({ step, onDone }: P<'article'>) {
           );
         })}
       </div>
+      {!picked && <DontKnow onClick={() => setPicked(IDK)} />}
       {picked && (
         <Reveal
           lex={l}
@@ -451,6 +478,7 @@ export function ReadIt({ step, onDone }: P<'read'>) {
           );
         })}
       </div>
+      {!picked && <DontKnow onClick={() => setPicked(IDK)} />}
       {picked && <Reveal lex={l} tag={f.tag} correct={picked === right} onDone={onDone} />}
     </div>
   );
