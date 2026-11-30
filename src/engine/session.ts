@@ -127,6 +127,9 @@ export function reviewLevel(stability: number, recent: boolean[]): number {
 
 function reviewExercise(pack: Pack, lexId: string, level: number, rng: Rng): Exercise {
   const lex = lexMap(pack).get(lexId)!;
+  // letters: "which letter makes this sound?" or "how does this letter sound?" — never build a
+  // letter from itself, and never say a lone letter (no word to recognise)
+  if (lex.pos === 'letter') return (level > 0 ? readIt(pack, lexId, rng) : null) ?? listenPick(pack, lexId, rng);
   const kind = LADDER[level];
   if (kind === 'cloze') return cloze(pack, lexId, rng) ?? { kind: 'tiles', lexId, tag: firstForm(lex).tag };
   if (kind === 'tiles') return { kind: 'tiles', lexId, tag: firstForm(lex).tag };
@@ -283,6 +286,8 @@ export function lexOf(e: Exercise): string | null {
  * so the retry is real retrieval and not pattern-matching on the same screen.
  */
 export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random): Exercise {
+  if ('lexId' in e && lexMap(pack).get(e.lexId)?.pos === 'letter')
+    return e.kind === 'listen_pick' ? (readIt(pack, e.lexId, rng) ?? e) : listenPick(pack, e.lexId, rng);
   switch (e.kind) {
     case 'cloze':
     case 'article':

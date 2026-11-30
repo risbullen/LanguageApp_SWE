@@ -16,13 +16,17 @@ const fetchManifest = () =>
   (rawManifest ??= fetch('./audio/manifest.json')
     .then((r) => (r.ok ? (r.json() as Promise<Manifest>) : ({} as Manifest)))
     .catch(() => ({}) as Manifest));
-let manifest: Promise<Map<string, { voices: number; keys: Set<string> }>> | null = null;
+let manifest: Promise<Map<string, { voices: number; names: string[]; keys: Set<string> }>> | null = null;
 function loadManifest() {
   manifest ??= fetchManifest().then(
-    (m) => new Map(Object.entries(m).map(([lang, v]) => [lang, { voices: v.voices.length, keys: new Set(v.keys) }])),
+    (m) => new Map(Object.entries(m).map(([lang, v]) => [lang, { voices: v.voices.length, names: v.voices, keys: new Set(v.keys) }])),
   );
   return manifest;
 }
+
+/** Which built-in speaker said the last line: they take turns, so each replay is a new voice. */
+let lastSpeakerInfo: { index: number; total: number; name: string } | null = null;
+export const lastSpeaker = () => lastSpeakerInfo;
 
 /** Which engine made the built-in voices for a language, e.g. "Google Chirp 3 HD", and the speakers' short names. */
 export async function builtInVoices(lang: string): Promise<{ engine: string; speakers: string[]; lines: number } | null> {
@@ -156,7 +160,9 @@ async function speakFile(text: string, lang: string, rate: number): Promise<bool
   const key = audioKey(lang, text);
   if (!entry || !entry.keys.has(key)) return false;
   const turn = (fileTurn[key] = (fileTurn[key] ?? -1) + 1);
-  const url = `./audio/${base}/${key}.${turn % entry.voices}.mp3`;
+  const index = turn % entry.voices;
+  const url = `./audio/${base}/${key}.${index}.mp3`;
+  lastSpeakerInfo = { index, total: entry.voices, name: shortVoiceName(entry.names[index] ?? '') };
   const ok = await playUrl(url, rate, 3000);
   if (!ok) fileFailures++;
   return ok;

@@ -23,7 +23,7 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | Research principle | In the app |
 |---|---|
 | **Session loop**: priming → structured input → scaffolded retrieval → speaking → recast → capstone | `src/engine/session.ts` builds every session in that order |
-| **No translation**: meaning comes from picture + sound, not from English | Pictures and audio only. English is used just for instructions and the scene goal |
+| **Meaning first**: English prompt + one clear picture (changed in v0.10: emoji combinations were hard to read) | Prompts show the English word or sentence with at most one picture (🐎, ☕) and ⏪/⏩ for tense; answers are heard, picked, built or said in the target language. Settings → "Show English" off gives the old picture-only mode |
 | **Progressive disclosure**: text only after you've heard it | "Listen first" mode hides spelling until you've answered or tapped *Show* |
 | **Processing Instruction (VanPatten)**: only the ending tells you the answer | "Listen to the ending" tasks (🐕 vs 🐕🐕🐕, 🐕 vs 👉🐕), with a short rule shown afterwards, never before |
 | **Scaffolding**: tiles → partial cloze → speaking, no keyboard | Tile builder, ending-cloze (`hund__` → `-ar`), en/ett cloze |
@@ -35,6 +35,11 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | **Communicative tasks** | Short conversations using only words you know (mid-session and at the end), plus a capstone conversation once the whole unit is known. Answer by speaking or tapping; the other person recasts your mistakes |
 | **No hearts, no streaks** | Mistakes never lock you out. Light XP/levels; activity shown as active days in the last 30, not a streak |
 | **Script-aware typography** | Gurmukhi and Shahmukhi (RTL, Nastaliq) with their own line heights from the research |
+
+## Learners, flags and review export
+- **Learner names instead of a login:** on first open, type your name. Progress, settings and flags are kept per name on this device until erased (Settings). No password, no sync between devices yet.
+- **🚩 Flag** any word or conversation line that looks wrong while playing (with an optional note).
+- **Settings → Review & export:** the whole course (every word form, sentence, conversation line, reply, tip and song line) as **CSV** (Excel / Google Sheets), **JSON** (AI agents) or a **printable table** (Print → Save as PDF), with empty *verdict / correction / comment* columns. Deliberately wrong replies are marked `intended_error`. Flags appear on their rows. The deploy also publishes `export/sv-review.csv` / `export/pa-review.csv` (+ `.json`). A ready prompt for deep-research review: `docs/review-prompt.md`.
 
 ## Voice and speech
 - **Google Cloud voices (recommended, on):** with the GitHub secret `GOOGLE_TTS_API_KEY`, the deploy generates every Swedish *and* Punjabi line with 4 Google Chirp 3 HD voices (2 female, 2 male) instead of Piper (`scripts/gen_audio_google.py`). A full run is well under 100k characters, inside Google's free monthly tier (1M characters for Chirp 3 HD); cached, so only new lines are ever billed. It paces itself under Google's per-minute quota and stops after 25 minutes; the next deploy continues where it stopped.

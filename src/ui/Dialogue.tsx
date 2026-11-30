@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, English, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, useText } from './common';
+import { graphemes } from '../content/index';
+import { Continue, English, FlagButton, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, useText } from './common';
 import type { Done } from './exercises';
 import { speak } from '../audio/tts';
 import { recognitionSupported, type ListenResult } from '../audio/listen';
@@ -21,6 +22,8 @@ interface Line {
   en?: string;
   spoken?: string;
   phonetic?: string;
+  /** review-export id, for the 🚩 flag */
+  rowId: string;
 }
 
 /* ───────────── 6 · Communicative capstone: a short branching conversation ───────────── */
@@ -42,11 +45,12 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
   const canTalk = recognitionSupported();
   const node = nodeId ? nodes.get(nodeId) : undefined;
   const nodeAudio = (id: string) => `dlg.${dlgKey}.${id}`;
+  const rowId = (nid: string, choice?: number) => `dlg:${unit.id}:${step.dialogueId ?? 'final'}:${nid}${choice === undefined ? '' : `:${choice}`}`;
 
   // interlocutor speaks when a node becomes active
   useEffect(() => {
     if (!node) return;
-    setLog((l) => [...l, { who: 'them', text: node.line, shown: t({ text: node.line, alt: node.alt }), audio: nodeAudio(node.id), visual: node.visual, speaker: node.speaker, en: node.en, spoken: node.spoken, phonetic: node.alt?.Phonetic }]);
+    setLog((l) => [...l, { who: 'them', text: node.line, shown: t({ text: node.line, alt: node.alt }), audio: nodeAudio(node.id), visual: node.visual, speaker: node.speaker, en: node.en, spoken: node.spoken, phonetic: node.alt?.Phonetic, rowId: rowId(node.id) }]);
     setRevealed(settings.mode === 'analytical');
     const tm = setTimeout(() => play(nodeAudio(node.id), node.line), 300);
     return () => clearTimeout(tm);
@@ -73,6 +77,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
       register: c.register,
       en: giveHint ? undefined : c.en,
       phonetic: c.alt?.Phonetic,
+      rowId: rowId(node!.id, i),
     };
     setLog((l) => [...l, me]);
     if (giveHint) {
@@ -86,7 +91,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
       // the interlocutor reformulates correctly, as a real person would (corrective recast)
       setLog((l) => [
         ...l,
-        { who: 'them', text: c.recast!, shown: c.recast!, audio: `recast.${dlgKey}.${node!.id}.${i}`, speaker: node!.speaker, en: c.recast_en },
+        { who: 'them', text: c.recast!, shown: c.recast!, audio: `recast.${dlgKey}.${node!.id}.${i}`, speaker: node!.speaker, en: c.recast_en, rowId: `${rowId(node!.id, i)}:recast` },
       ]);
       await speak(c.recast, pack.tts_lang, { rate: settings.rate });
     }
@@ -121,7 +126,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
             <div key={i} className={`bubble-row ${line.who}`}>
               {line.who === 'them' && <span className="avatar" aria-hidden="true">{line.speaker ?? dlg.nodes[0].speaker}</span>}
               <div className={`bubble ${line.fit ?? ''}`}>
-                {line.visual && <div className="bubble-visual" aria-hidden="true">{line.visual}</div>}
+                {line.visual && graphemes(line.visual).length <= 2 && <div className="bubble-visual" aria-hidden="true">{line.visual}</div>}
                 {hide ? (
                   <button type="button" className="link" onClick={() => setRevealed(true)}>
                     Show text
@@ -142,6 +147,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
                 {line.heard && <p className="bubble-note">🎤 “{line.heard}”</p>}
                 {line.register && <span className="register-tag">{line.register}</span>}
                 {line.note && <p className="bubble-note">{line.note}</p>}
+                {!isCurrent && <FlagButton id={line.rowId} text={line.text} />}
               </div>
             </div>
           );

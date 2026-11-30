@@ -31,7 +31,7 @@ function Ring({ value, size = 76, children }: { value: number; size?: number; ch
 }
 
 export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; onShop: () => void }) {
-  const { pack, progress } = useApp();
+  const { pack, progress, learner, switchLearner } = useApp();
   const t = useText();
   const lex = lexMap(pack);
   const lvl = levelOf(progress.xp);
@@ -119,6 +119,11 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
           <div className="hero-mid">
             <div className="hero-title">{pack.name}</div>
             <div className="hero-pills">
+              {learner && (
+                <button type="button" className="learner-pill" onClick={switchLearner} aria-label={`Learning as ${learner}. Switch learner`}>
+                  👤 {learner}
+                </button>
+              )}
               <span className="level-pill">Level {lvl.level}</span>
               <button type="button" className="coin-pill" onClick={onShop} aria-label={`${progress.coins} coins. Open the shop`}>
                 🪙 {progress.coins}

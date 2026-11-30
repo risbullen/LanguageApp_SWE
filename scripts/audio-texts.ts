@@ -25,7 +25,7 @@ const words = (lang: string, text: string) =>
 for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
   const pack = Pack.parse(JSON.parse(readFileSync(join(dir, file), 'utf8')));
   const lang = pack.tts_lang;
-  for (const l of pack.lexicon) for (const f of l.forms) add(lang, f.text);
+  for (const l of pack.lexicon) for (const f of l.forms) add(lang, f.say ?? f.text);
   for (const u of pack.units) {
     for (const pair of u.minimal_pairs ?? []) for (const side of pair) add(lang, side.text);
     for (const line of u.song?.lines ?? []) add(lang, line.text);

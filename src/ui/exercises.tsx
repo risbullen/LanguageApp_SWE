@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Lexeme } from '../content/schema';
-import { audioId, formVisual, graphemes, lexMap } from '../content/index';
+import { audioId, graphemes, lexMap, sayOf, singlePicture } from '../content/index';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { sfx } from '../audio/sfx';
 import { buildTiles, spells } from '../engine/tiles';
-import { Continue, Details, English, FaintText, Inflected, Phonetic, PictureSentence, ScriptText, SpeakerButton, Visual, usePlayer, useText, visualClass } from './common';
+import { Continue, Cue, Details, English, FaintText, FlagButton, Inflected, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
 
 export type Done = (correct: boolean | null, extra?: { sprintPoints?: number }) => void;
 type P<K extends Step['kind']> = { step: Extract<Step, { kind: K }>; onDone: Done };
@@ -22,6 +22,7 @@ function Reveal({ lex, tag, correct, onDone, extra }: { lex: Lexeme; tag: string
   const { pack, script } = useApp();
   const t = useText();
   const f = formOf(lex, tag);
+  const pic = singlePicture(lex);
   useEffect(() => {
     if (correct) sfx.correct();
   }, [correct]);
@@ -29,25 +30,21 @@ function Reveal({ lex, tag, correct, onDone, extra }: { lex: Lexeme; tag: string
     <>
       <div className={`reveal ${correct ? 'good' : 'fix'}`} role="status">
         <div className="reveal-head">{correct ? 'Yes!' : 'This one:'}</div>
-        {f.parts && script === pack.script_metadata.primary_script ? (
-          <div className="reveal-body">
-            <PictureSentence parts={f.parts} />
-            <SpeakerButton audioId={audioId(lex.id, tag)} text={f.text} auto />
-          </div>
-        ) : (
-          <div className="reveal-body">
+        <div className="reveal-body">
+          {pic && (
             <span className="reveal-visual" aria-hidden="true">
-              {formVisual(pack, lex, tag)}
+              {pic}
             </span>
-            <Inflected text={t(f)} stem={script === pack.script_metadata.primary_script && f !== lex.forms[0] ? f.stem : undefined} script={script} />
-            <SpeakerButton audioId={audioId(lex.id, tag)} text={f.text} auto />
-          </div>
-        )}
+          )}
+          <Inflected text={t(f)} stem={script === pack.script_metadata.primary_script && f !== lex.forms[0] ? f.stem : undefined} script={script} />
+          <SpeakerButton audioId={audioId(lex.id, tag)} text={sayOf(f)} auto />
+        </div>
         <Phonetic form={f} />
         {f.spoken && <p className="spoken-form">🗣️ Casual: {f.spoken}</p>}
         <English text={f.en} />
         <Details lex={lex} form={f} />
         {extra}
+        <FlagButton id={`lex:${lex.id}:${f.tag}`} text={f.text} />
       </div>
       <Continue onClick={() => onDone(correct)} tone={correct ? 'good' : 'fix'} />
     </>
@@ -57,35 +54,40 @@ function Reveal({ lex, tag, correct, onDone, extra }: { lex: Lexeme; tag: string
 /* ───────────── 1 · Priming: just listen and look ───────────── */
 export function Prime({ step, onDone }: P<'prime'>) {
   const lex = useLex();
-  const { pack, settings, script } = useApp();
+  const { settings, script } = useApp();
   const t = useText();
   const [i, setI] = useState(0);
   const [showText, setShowText] = useState(settings.mode === 'analytical');
   const l = lex.get(step.lexIds[i])!;
   const f = l.forms[0];
+  const isLetter = l.pos === 'letter';
   useEffect(() => setShowText(settings.mode === 'analytical'), [i, settings.mode]);
   return (
     <div className="exercise">
       <p className="instruction">Listen and look. Nothing to answer yet.</p>
       <div className="card prime" key={l.id}>
-        <Visual>{formVisual(pack, l, f.tag)}</Visual>
-        <SpeakerButton audioId={audioId(l.id, f.tag)} text={f.text} auto />
-        {showText ? (
+        {isLetter ? (
+          // a letter is the thing to learn: show it big, with its sound
+          <ScriptText script={script} big className="letter-big">
+            {t(f)}
+          </ScriptText>
+        ) : (
+          <Cue lex={l} tag={f.tag} size="xl" />
+        )}
+        <SpeakerButton audioId={audioId(l.id, f.tag)} text={sayOf(f)} auto />
+        {isLetter ? (
+          <Cue lex={l} size="md" />
+        ) : showText ? (
           <>
-            {f.parts && script === pack.script_metadata.primary_script ? (
-              <PictureSentence parts={f.parts} />
-            ) : (
-              <ScriptText script={script} big>
-                {t(f)}
-              </ScriptText>
-            )}
+            <ScriptText script={script} big>
+              {t(f)}
+            </ScriptText>
             <Phonetic form={f} />
-            <English text={f.en} />
-            <Details lex={l} form={f} />
           </>
         ) : (
           <FaintText text={t(f)} onReveal={() => setShowText(true)} form={f} />
         )}
+        {(showText || isLetter) && <Details lex={l} form={f} />}
       </div>
       <div className="dots" aria-label={`${i + 1} of ${step.lexIds.length}`}>
         {step.lexIds.map((id, k) => (
@@ -100,28 +102,33 @@ export function Prime({ step, onDone }: P<'prime'>) {
 /* ───────────── 2 · Referential: hear → pick the picture ───────────── */
 export function ListenPick({ step, onDone }: P<'listen_pick'>) {
   const lex = useLex();
-  const { pack, settings, script } = useApp();
+  const { script } = useApp();
   const t = useText();
   const target = lex.get(step.lexId)!;
   const f = formOf(target, step.tag);
+  const isLetter = target.pos === 'letter';
   const [picked, setPicked] = useState<string | null>(null);
   return (
     <div className="exercise">
-      <p className="instruction">Which one do you hear?</p>
+      <p className="instruction">{isLetter ? 'Which letter makes this sound?' : 'What does it mean?'}</p>
       <div className="center">
-        <SpeakerButton audioId={audioId(target.id, f.tag)} text={f.text} auto />
+        <SpeakerButton audioId={audioId(target.id, f.tag)} text={sayOf(f)} auto />
+        {/* letters: the sound is the cue, the letters are the answers (never letter → same letter) */}
+        {isLetter && <Cue lex={target} size="md" />}
       </div>
       <div className="grid-options">
         {step.options.map((id) => {
           const l = lex.get(id)!;
           const state = picked && (id === step.lexId ? 'right' : id === picked ? 'wrong' : 'dim');
           return (
-            <button type="button" key={id} className={`option pic ${visualClass(formVisual(pack, l, l.forms[0].tag))} ${state || ''}`} disabled={!!picked} onClick={() => setPicked(id)}>
-              {formVisual(pack, l, l.forms[0].tag)}
-              <span className={`faint ${settings.mode === 'analytical' ? 'full' : ''}`}>
-                <ScriptText script={script}>{t(l.forms[0])}</ScriptText>
-                <Phonetic form={l.forms[0]} />
-              </span>
+            <button type="button" key={id} className={`option ${isLetter ? 'letter' : 'meaning'} ${state || ''}`} disabled={!!picked} onClick={() => setPicked(id)}>
+              {isLetter ? (
+                <ScriptText script={script} big>
+                  {t(l.forms[0])}
+                </ScriptText>
+              ) : (
+                <Cue lex={l} size="md" />
+              )}
             </button>
           );
         })}
@@ -134,23 +141,22 @@ export function ListenPick({ step, onDone }: P<'listen_pick'>) {
 /* ───────────── 2b · Structured input: only the ending tells you ───────────── */
 export function Structured({ step, onDone }: P<'structured'>) {
   const lex = useLex();
-  const { pack } = useApp();
   const l = lex.get(step.lexId)!;
   const tag = step.tags[step.answer];
   const f = formOf(l, tag);
   const [picked, setPicked] = useState<number | null>(null);
   return (
     <div className="exercise">
-      <p className="instruction">Listen to the ending. Which picture matches?</p>
+      <p className="instruction">Listen to the ending. Which one do you hear?</p>
       <div className="center">
-        <SpeakerButton audioId={audioId(l.id, tag)} text={f.text} auto />
+        <SpeakerButton audioId={audioId(l.id, tag)} text={sayOf(f)} auto />
       </div>
       <div className="grid-options two">
         {step.tags.map((t, k) => {
           const state = picked !== null && (k === step.answer ? 'right' : k === picked ? 'wrong' : 'dim');
           return (
-            <button type="button" key={t} className={`option pic ${state || ''}`} disabled={picked !== null} onClick={() => setPicked(k)}>
-              {formVisual(pack, l, t)}
+            <button type="button" key={t} className={`option meaning ${state || ''}`} disabled={picked !== null} onClick={() => setPicked(k)}>
+              <Cue lex={l} tag={t} size="md" />
             </button>
           );
         })}
@@ -205,10 +211,8 @@ export function Rule({ step, onDone }: P<'rule'>) {
                   const f = formOf(l, tag);
                   return (
                     <td key={tag}>
-                      <span className="mini-visual" aria-hidden="true">
-                        {formVisual(pack, l, tag)}
-                      </span>
                       <Inflected text={t(f)} stem={showStem ? f.stem : undefined} script={script} />
+                      {f.en && <small className="rule-en">{f.en}</small>}
                     </td>
                   );
                 })}
@@ -308,8 +312,10 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
       <p className="instruction">{wordMode ? 'Put the words in order.' : 'Build the word.'}</p>
       {!wordMode && <p className="muted small">Each letter appears once. Tap it again if the word has it twice.</p>}
       <div className="center">
-        <Visual size="lg">{formVisual(pack, l, step.tag)}</Visual>
-        <SpeakerButton audioId={audioId(l.id, step.tag)} text={f.text} />
+        <Cue lex={l} tag={step.tag} />
+        {/* non-Latin scripts: build the script from how it sounds */}
+        <Phonetic form={f} />
+        <SpeakerButton audioId={audioId(l.id, step.tag)} text={sayOf(f)} />
       </div>
       <div className={`slots ${wordMode ? "words" : ""}`} data-script={script} dir={script === 'Shahmukhi' ? 'rtl' : 'ltr'}>
         {target.map((_, k) => {
@@ -336,7 +342,7 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
 
 /* ───────────── 3b · Morphological cloze: only the ending is missing ───────────── */
 export function Cloze({ step, onDone }: P<'cloze'>) {
-  const { pack, script } = useApp();
+  const { script } = useApp();
   const lex = useLex();
   const l = lex.get(step.lexId)!;
   const f = formOf(l, step.tag);
@@ -345,9 +351,9 @@ export function Cloze({ step, onDone }: P<'cloze'>) {
   const [picked, setPicked] = useState<string | null>(null);
   return (
     <div className="exercise">
-      <p className="instruction">Finish the word so it matches the picture.</p>
+      <p className="instruction">Finish the word.</p>
       <div className="center">
-        <Visual size="lg">{formVisual(pack, l, step.tag)}</Visual>
+        <Cue lex={l} tag={step.tag} />
         <div className="cloze-line">
           <ScriptText script={script} big>
             {stem}
@@ -372,7 +378,7 @@ export function Cloze({ step, onDone }: P<'cloze'>) {
 
 /* ───────────── 3c · Article cloze (en / ett) ───────────── */
 export function Article({ step, onDone }: P<'article'>) {
-  const { pack, script } = useApp();
+  const { script } = useApp();
   const lex = useLex();
   const l = lex.get(step.lexId)!;
   const f = l.forms[0];
@@ -381,7 +387,7 @@ export function Article({ step, onDone }: P<'article'>) {
     <div className="exercise">
       <p className="instruction">Which little word goes in front?</p>
       <div className="center">
-        <Visual size="lg">{formVisual(pack, l, f.tag)}</Visual>
+        <Cue lex={l} tag={f.tag} />
         <div className="cloze-line">
           <ScriptText script={script} big>
             <span className="blank">{picked ?? '   '}</span> {f.text}

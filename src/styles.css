@@ -2091,3 +2091,126 @@ body {
 .voice-star.on { border-color: #f5b400; }
 .voice-picks { margin-top: 0.6rem; display: flex; flex-direction: column; gap: 0.4rem; }
 .voice-picks code { white-space: normal; word-break: break-word; font-size: 0.8rem; }
+
+/* English-first cue: one picture + the English meaning (v0.10) */
+.cue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+.cue-pic {
+  line-height: 1.1;
+}
+.cue-xl .cue-pic { font-size: 4.6rem; }
+.cue-lg .cue-pic { font-size: 3.4rem; }
+.cue-md .cue-pic { font-size: 2.2rem; }
+.cue-en {
+  font-weight: 700;
+  line-height: 1.25;
+}
+.cue-xl .cue-en { font-size: 1.6rem; }
+.cue-lg .cue-en { font-size: 1.35rem; }
+.cue-md .cue-en { font-size: 1.05rem; }
+.cue-tense {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: 0.75em;
+  font-weight: 600;
+  vertical-align: middle;
+}
+.cue-letter .cue-sound { font-size: 1.3rem; font-weight: 700; }
+.cue-letter .cue-en { font-weight: 500; font-size: 1rem; opacity: 0.85; }
+.letter-big { font-size: 5rem !important; line-height: 1.2; }
+.option.meaning {
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 8px;
+}
+.option.letter {
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.option.letter .script-text.big { font-size: 2.8rem; }
+.rule-en { display: block; opacity: 0.75; font-size: 0.8rem; margin-top: 2px; }
+
+/* Learners (v0.10) */
+.learner-pill {
+  font-size: 0.7rem;
+  font-weight: 800;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.learners { display: flex; flex-direction: column; gap: 18px; padding-top: 32px; }
+.learner-list { display: flex; flex-direction: column; gap: 10px; }
+.learner {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px; border-radius: var(--radius);
+  background: var(--surface); border: 2px solid var(--line);
+  font-size: 1.1rem; font-weight: 700; color: inherit; text-align: left; cursor: pointer;
+}
+.learner.on { border-color: var(--accent-text); }
+.learner-initial {
+  width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--accent); color: var(--accent-ink); font-weight: 800;
+}
+.learner-new { display: flex; flex-direction: column; gap: 8px; }
+.learner-new input {
+  font-size: 1.1rem; padding: 12px; border-radius: var(--radius);
+  border: 2px solid var(--line); background: var(--surface); color: inherit;
+}
+
+/* Flags + review export (v0.10) */
+.flag-btn {
+  align-self: flex-end;
+  margin-top: 6px;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+.flag-btn.on { border-color: #ef4444; color: #fca5a5; }
+.bubble .flag-btn { display: block; margin-left: auto; }
+.review-actions { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.review-unit { margin: 18px 0; }
+.review-unit h3 { font-size: 1rem; margin: 0 0 6px; }
+.review-unit.planned h3 { opacity: 0.6; font-weight: 500; }
+.review-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.review-table th, .review-table td { border-bottom: 1px solid var(--line); padding: 6px 4px; text-align: left; vertical-align: top; }
+.review-table th { font-size: 0.75rem; color: var(--muted); }
+.review-table tr.intended td { opacity: 0.7; }
+.review-table tr.flagged td { background: rgba(239, 68, 68, 0.12); }
+.rt-type { color: var(--muted); white-space: nowrap; font-size: 0.75rem; }
+.rt-sub { color: var(--muted); font-size: 0.78rem; }
+.rt-notes { font-size: 0.75rem; color: var(--muted); }
+.print-only { display: none; }
+@media print {
+  body, .app { background: #fff !important; color: #000 !important; }
+  .no-print, .tabs, .banner { display: none !important; }
+  .print-only { display: revert; }
+  h1.print-only { font-size: 16pt; margin: 0 0 8pt; }
+  .review-unit { break-inside: auto; }
+  .review-unit h3 { break-after: avoid; color: #000; }
+  .review-table { font-size: 9pt; }
+  .review-table th, .review-table td, .rt-type, .rt-sub, .rt-notes, .muted { color: #000 !important; border-color: #999; }
+  .review-table td.print-only { width: 2.5em; border: 1px solid #999; }
+  .review-table tr.flagged td { background: #fee; }
+  .screen { padding: 0 !important; max-width: none !important; }
+}

@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import { audioId, formVisual, lexMap } from '../content/index';
+import { audioId, lexMap, sayOf } from '../content/index';
 import { playBlob, recognitionSupported, type ListenResult } from '../audio/listen';
 import { matchSpeech, passes, type MatchResult } from '../engine/match';
 import { sfx } from '../audio/sfx';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, Details, English, FaintText, Phonetic, PushToTalk, ScriptText, SpeakerButton, Visual, usePlayer, useText } from './common';
+import { Continue, Cue, Details, English, FaintText, Phonetic, PushToTalk, ScriptText, SpeakerButton, usePlayer, useText } from './common';
 import type { Done } from './exercises';
 
 /** What was heard, word by word: green = understood, amber = not caught. */
@@ -57,7 +57,7 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
     if (first === null) setFirst(ok);
     if (ok) sfx.correct();
     // contrast while it's fresh: native model, then the learner's own attempt
-    await play(id, f.text);
+    await play(id, sayOf(f));
     if (r.recording) await playBlob(r.recording);
   };
 
@@ -67,8 +67,8 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
     <div className="exercise">
       <p className="instruction">Say it out loud.</p>
       <div className="center">
-        <Visual size="lg">{formVisual(pack, l, f.tag)}</Visual>
-        <SpeakerButton audioId={id} text={f.text} auto />
+        <Cue lex={l} tag={f.tag} />
+        <SpeakerButton audioId={id} text={sayOf(f)} auto />
         {showWord ? (
           <>
             <ScriptText script={script} big>
@@ -98,7 +98,7 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
               {f.spoken && <p className="spoken-form">🗣️ Casual: {f.spoken}</p>}
               <English text={f.en} />
               <div className="compare">
-                <button type="button" className="secondary" onClick={() => play(id, f.text)}>
+                <button type="button" className="secondary" onClick={() => play(id, sayOf(f))}>
                   ▶ Native
                 </button>
                 {mine && (

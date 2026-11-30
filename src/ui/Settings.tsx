@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import { PACKS } from '../content/index';
-import { emptyProgress, saveProgress } from '../engine/store';
-import { builtInVoices, deviceVoicesFor, getVoiceSource, playClip, shortVoiceName, speak, type VoiceSource } from '../audio/tts';
+import { emptyProgress, eraseLearner, saveProgress } from '../engine/store';
+import { builtInVoices, deviceVoicesFor, getVoiceSource, lastSpeaker, playClip, shortVoiceName, speak, type VoiceSource } from '../audio/tts';
 import { canRecordAlongside, recognitionSupported, type ListenResult } from '../audio/listen';
 import { PushToTalk } from './common';
+import { Review } from './Review';
 import { versionLabel } from '../version';
 import { useApp } from '../ctx';
 
@@ -48,14 +49,21 @@ function VoicePicker({ lang }: { lang: string }) {
   };
   const pickText = picks.length ? `Voices for ${lang}: ${picks.join(', ')}` : '';
   const kinds = [...new Set(list.map((v) => v.kind))];
+
   return (
     <div className="field voices">
       <span>Voices</span>
       <p className="hint left">
         {builtIn
-          ? `Lessons use ${builtIn.engine}: ${builtIn.speakers.join(', ')} (${builtIn.speakers.length} speakers, ${builtIn.lines} lines, works offline).`
+          ? `Lessons use ${builtIn.engine}: ${builtIn.speakers.join(', ')} (${builtIn.speakers.length} speakers taking turns, ${builtIn.lines} lines, works offline).`
           : 'No built-in voices for this language yet: lessons use the online voice.'}
       </p>
+      {list.length > 0 && (
+        <p className="hint left voice-count">
+          <strong>{list.length} voices available</strong>
+          {kinds.length > 1 && ` (${kinds.map((k) => `${list.filter((v) => v.kind === k).length} ${k === 'Chirp3-HD' ? 'Chirp 3 HD' : k}`).join(', ')})`}.
+        </p>
+      )}
       {list.length > 0 && (
         <>
           <button type="button" className="secondary" onClick={() => setOpen(!open)}>
@@ -120,10 +128,11 @@ function VoicePicker({ lang }: { lang: string }) {
 }
 
 export function SettingsScreen() {
-  const { pack, settings, setSettings, setProgress, script } = useApp();
+  const { pack, settings, setSettings, setProgress, script, learner, switchLearner, onErased } = useApp();
   const [deviceVoices, setDeviceVoices] = useState<string[]>([]);
   const [tested, setTested] = useState<VoiceSource | null>(getVoiceSource());
   const [mic, setMic] = useState<ListenResult | null>(null);
+  const [review, setReview] = useState(false);
   useEffect(() => {
     deviceVoicesFor(pack.tts_lang).then((v) => setDeviceVoices(v.map((x) => x.name)));
   }, [pack.tts_lang]);
@@ -135,9 +144,22 @@ export function SettingsScreen() {
     none: `No ${pack.tts_lang} voice found. Check your internet connection.`,
   };
 
+  if (review) return <Review onBack={() => setReview(false)} />;
+
   return (
     <div className="screen settings">
       <h2>Settings</h2>
+      {learner && (
+        <div className="field learner-field">
+          <span>Learner</span>
+          <p className="hint left">
+            Learning as <strong>{learner}</strong>. Progress is saved under this name on this device.
+          </p>
+          <button type="button" className="secondary" onClick={switchLearner}>
+            👤 Switch learner
+          </button>
+        </div>
+      )}
       <label className="field">
         <span>Language</span>
         <select
@@ -180,8 +202,8 @@ export function SettingsScreen() {
           onChange={(e) => setSettings({ ...settings, english: e.target.checked })}
         />
         <span>
-          <strong>Show English after answering</strong>
-          <small>Confirms what a word or sentence meant, once you've answered. Never shown before.</small>
+          <strong>Show English</strong>
+          <small>Words and sentences are shown in English with one picture, and the English is confirmed after you answer. Off: pictures only.</small>
         </span>
       </label>
 
@@ -230,13 +252,27 @@ export function SettingsScreen() {
         >
           🔊 Test voice
         </button>
-        {tested && <p className={tested === 'none' ? 'banner' : 'hint left'}>{voiceText[tested]}</p>}
+        {tested && (
+          <p className={tested === 'none' ? 'banner' : 'hint left'}>
+            {tested === 'file' && lastSpeaker()
+              ? `Speaker ${lastSpeaker()!.index + 1} of ${lastSpeaker()!.total}: ${lastSpeaker()!.name}. Not random: the speakers take turns, so press again for the next one. ${voiceText.file}`
+              : voiceText[tested]}
+          </p>
+        )}
         <p className="hint left">
           Backup voices on this device: {deviceVoices.length ? deviceVoices.join(', ') : 'none'}
         </p>
       </div>
 
       <VoicePicker lang={pack.target_language} />
+
+      <div className="field">
+        <span>Check the translations</span>
+        <p className="hint left">The whole course as CSV, JSON or a printable list, to check with AI tools or a native speaker. Includes 🚩 flags from lessons.</p>
+        <button type="button" className="secondary" onClick={() => setReview(true)}>
+          📋 Review &amp; export
+        </button>
+      </div>
 
       <div className="field">
         <span>Speaking</span>
@@ -278,6 +314,20 @@ export function SettingsScreen() {
       >
         Reset progress for {pack.name}
       </button>
+      {learner && (
+        <button
+          type="button"
+          className="danger"
+          onClick={() => {
+            if (confirm(`Erase ${learner} and all of ${learner}'s progress on this device?`)) {
+              eraseLearner(learner);
+              onErased();
+            }
+          }}
+        >
+          Erase {learner}
+        </button>
+      )}
       <p className="muted small">Pack {pack.pack_id}. Progress is stored on this device only.</p>
       <p className="version">{versionLabel()}</p>
     </div>

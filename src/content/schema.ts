@@ -25,10 +25,12 @@ const Form = z.object({
   ipa: z.string().optional(),
   /** Length (in grapheme clusters) of the stem; the rest is the inflection ("bent form"). */
   stem: z.number().int().nonnegative().optional(),
-  /** English meaning: shown only AFTER answering, to confirm the guess (never as the prompt). */
+  /** English meaning: the prompt (English-first), and confirmation after answering. */
   en: z.string().optional(),
   /** How it's actually said in casual speech, e.g. "Ja e trött å hungri". Also accepted when speaking. */
   spoken: z.string().optional(),
+  /** What the voice reads, if not the text itself, e.g. a lone letter ਤ is read by its name ਤੱਤਾ. */
+  say: z.string().optional(),
   /** Picture-sentence: each word (or chunk) with its emoji, e.g. [["Jag","🙋"],["gillar","👍"],["fisk","🐟"]] */
   parts: z.array(z.tuple([z.string(), z.string()])).optional(),
 });

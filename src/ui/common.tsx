@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Form, Lexeme, ScriptId } from '../content/schema';
-import { inScript } from '../content/index';
+import { formVisual, inScript, singlePicture } from '../content/index';
 import { speak, stopSpeaking, whenQuiet } from '../audio/tts';
+import { myFlags, toggleFlag } from '../engine/store';
 import { listen, markRecorderConflict, recognitionSupported, type ListenResult } from '../audio/listen';
 import { useApp } from '../ctx';
 
@@ -80,7 +81,8 @@ export function useText() {
 /** Extra layer shown only on demand: transliteration + IPA + notes (progressive disclosure). */
 export function Details({ lex, form }: { lex?: Lexeme; form: { text: string; alt?: Form['alt']; ipa?: string } }) {
   const { settings, pack } = useApp();
-  const [open, setOpen] = useState(settings.mode === 'analytical');
+  // for a new script, how it sounds matters too much to hide behind a tap
+  const [open, setOpen] = useState(settings.mode === 'analytical' || pack.script_metadata.primary_script !== 'Latin');
   const latin = pack.script_metadata.primary_script !== 'Latin' ? form.alt?.Latin : undefined;
   const ipa = form.ipa ?? lex?.forms[0].ipa;
   if (!latin && !ipa && !lex?.note && !lex?.prosodic_class) return null;
@@ -105,6 +107,50 @@ export function Visual({ children, size = 'xl' }: { children: ReactNode; size?: 
   return (
     <div className={`visual visual-${size} ${fit}`} aria-hidden="true">
       {children}
+    </div>
+  );
+}
+
+/** ⏪ for past-tense forms, ⏩ for future: time stays visible without a picture puzzle. */
+export function tenseChip(tag: string): string | null {
+  if (/^past/.test(tag)) return '⏪ past';
+  if (/^fut/.test(tag)) return '⏩ future';
+  return null;
+}
+
+/**
+ * The prompt for a word or phrase: its English meaning with at most ONE picture (🐎, ☕),
+ * plus ⏪/⏩ for tense. Letters are cued by their sound instead (never by the letter itself).
+ * With "Show English" off, the old picture-only cue is used.
+ */
+export function Cue({ lex, tag, size = 'lg' }: { lex: Lexeme; tag?: string; size?: 'xl' | 'lg' | 'md' }) {
+  const { pack, settings } = useApp();
+  const f = (tag && lex.forms.find((x) => x.tag === tag)) || lex.forms[0];
+  if (lex.pos === 'letter')
+    return (
+      <div className={`cue cue-${size} cue-letter`}>
+        {f.alt?.Phonetic && <span className="cue-sound">🗣 {f.alt.Phonetic}</span>}
+        {f.en && (
+          <span className="cue-en" lang="en">
+            {f.en}
+          </span>
+        )}
+      </div>
+    );
+  if (settings.english === false) return <Visual size={size}>{formVisual(pack, lex, f.tag)}</Visual>;
+  const pic = singlePicture(lex);
+  const tense = tenseChip(f.tag);
+  return (
+    <div className={`cue cue-${size}`}>
+      {pic && (
+        <span className="cue-pic" aria-hidden="true">
+          {pic}
+        </span>
+      )}
+      <span className="cue-en" lang="en">
+        {tense && <span className="cue-tense">{tense}</span>}
+        {f.en ?? lex.gloss ?? ''}
+      </span>
     </div>
   );
 }
@@ -328,25 +374,6 @@ export function English({ text }: { text?: string }) {
   );
 }
 
-/** Each word under its emoji, so the picture-sentence can be read word by word. */
-export function PictureSentence({ parts }: { parts: [string, string][] }) {
-  const { script } = useApp();
-  return (
-    <div className="picture-sentence" dir={script === 'Shahmukhi' ? 'rtl' : 'ltr'}>
-      {parts.map(([word, emoji], i) => (
-        <span key={i} className="ps-part">
-          <span className="ps-emoji" aria-hidden="true">
-            {emoji}
-          </span>
-          <ScriptText script={script} className="ps-word">
-            {word}
-          </ScriptText>
-        </span>
-      ))}
-    </div>
-  );
-}
-
 /** Emoji strings get smaller as they get longer, so picture-sentences fit. */
 export function visualClass(v: string): string {
   const n = graphemesCount(v);
@@ -365,18 +392,21 @@ export function FaintText({ text, onReveal, form }: { text: string; onReveal?: (
   const { script, settings } = useApp();
   const [full, setFull] = useState(settings.mode === 'analytical');
   return (
-    <button
-      type="button"
-      className={`faint ${full ? 'full' : ''}`}
-      onClick={() => {
-        setFull(true);
-        onReveal?.();
-      }}
-      title="Tap to see it clearly"
-    >
-      <ScriptText script={script}>{text}</ScriptText>
+    <>
+      <button
+        type="button"
+        className={`faint ${full ? 'full' : ''}`}
+        onClick={() => {
+          setFull(true);
+          onReveal?.();
+        }}
+        title="Tap to see it clearly"
+      >
+        <ScriptText script={script}>{text}</ScriptText>
+      </button>
+      {/* how it sounds is always readable: the script can stay faint, the sound shouldn't */}
       <Phonetic form={form} />
-    </button>
+    </>
   );
 }
 
@@ -392,5 +422,34 @@ export function Phonetic({ form }: { form?: { alt?: { Phonetic?: string } } }) {
     <span className="phonetic" lang="en">
       🗣 {ph}
     </span>
+  );
+}
+
+/**
+ * 🚩 "This translation looks wrong": marks an item while playing. Saved per learner, and
+ * included in Settings → Review & export so it can be checked with a native speaker.
+ */
+export function FlagButton({ id, text }: { id: string; text: string }) {
+  const { pack } = useApp();
+  const [on, setOn] = useState(() => myFlags().some((f) => f.id === id && f.pack === pack.pack_id));
+  return (
+    <button
+      type="button"
+      className={`flag-btn ${on ? 'on' : ''}`}
+      onClick={() => {
+        if (on) {
+          toggleFlag({ id, pack: pack.pack_id, text, note: '' }, false);
+          return setOn(false);
+        }
+        const note = window.prompt('What looks wrong? (optional: a better translation or a note)', '');
+        if (note === null) return;
+        toggleFlag({ id, pack: pack.pack_id, text, note }, true);
+        setOn(true);
+      }}
+      aria-label={on ? 'Flagged as looking wrong. Tap to unflag' : 'Flag: the translation looks wrong'}
+      title={on ? 'Flagged' : 'Translation looks wrong?'}
+    >
+      {on ? '🚩 Flagged' : '⚑ Flag'}
+    </button>
   );
 }

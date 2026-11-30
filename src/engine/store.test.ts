@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buyCourse, emptyProgress, todayXp, dayKey } from './store';
+import { buyCourse, emptyProgress, todayXp, dayKey, eraseLearner, listLearners, loadProgress, saveProgress, selectLearner, lastLearner } from './store';
 import { audioKey } from '../audio/key';
 
 describe('shop', () => {
@@ -29,5 +29,39 @@ describe('audio keys', () => {
     expect(audioKey('sv-SE', 'hund')).toBe(audioKey('sv', ' hund '));
     expect(audioKey('sv-SE', 'hund')).not.toBe(audioKey('pa-IN', 'hund'));
     expect(audioKey('sv', 'hund')).toMatch(/^[0-9a-f]{14}$/);
+  });
+});
+
+describe('learners (type your name)', () => {
+  it('keeps progress per name, migrates old progress to the first name, and erases', () => {
+    const mem = new Map<string, string>();
+    const ls = {
+      getItem: (k: string) => mem.get(k) ?? null,
+      setItem: (k: string, v: string) => void mem.set(k, v),
+      removeItem: (k: string) => void mem.delete(k),
+    };
+    // Object.keys(localStorage) must list stored keys
+    const proxy = new Proxy(ls, { ownKeys: () => [...mem.keys()], getOwnPropertyDescriptor: () => ({ enumerable: true, configurable: true }) });
+    (globalThis as unknown as { localStorage: unknown }).localStorage = proxy;
+
+    // progress from before names existed
+    saveProgress('pk', { ...emptyProgress(), xp: 42 });
+    selectLearner('Johan');
+    expect(loadProgress('pk').xp).toBe(42); // inherited
+    saveProgress('pk', { ...emptyProgress(), xp: 100 });
+
+    selectLearner('Justine');
+    expect(loadProgress('pk').xp).toBe(0); // her own, fresh
+    saveProgress('pk', { ...emptyProgress(), xp: 7 });
+
+    selectLearner(' johan ');
+    expect(loadProgress('pk').xp).toBe(100);
+    expect(listLearners()).toEqual(['Johan', 'Justine']);
+    expect(lastLearner()).toBe('Johan');
+
+    eraseLearner('Justine');
+    expect(listLearners()).toEqual(['Johan']);
+    expect([...mem.keys()].some((k) => k.includes('justine'))).toBe(false);
+    delete (globalThis as unknown as { localStorage?: unknown }).localStorage;
   });
 });

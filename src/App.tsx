@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { getPack, PACKS } from './content/index';
 import type { ScriptId } from './content/schema';
-import { loadProgress, loadSettings, saveSettings, type Progress, type Settings } from './engine/store';
+import { lastLearner, loadProgress, loadSettings, saveSettings, selectLearner, type Progress, type Settings } from './engine/store';
+import { Learners } from './ui/Learners';
 import { Ctx } from './ctx';
 import { Home } from './ui/Home';
 import { Session } from './ui/Session';
@@ -15,6 +16,12 @@ type Tab = 'home' | 'shop' | 'settings';
 const DEFAULTS: Settings = { packId: PACKS[0].pack_id, mode: 'associative', script: 'Latin', rate: 0.9, english: true };
 
 export default function App() {
+  // the last learner on this device carries on; otherwise ask "who's learning?"
+  const [learner, setLearner] = useState<string | null>(() => {
+    const last = lastLearner();
+    return last ? selectLearner(last) : null;
+  });
+  const [picking, setPicking] = useState(false);
   const [settings, setSettingsState] = useState<Settings>(() => loadSettings(DEFAULTS));
   const pack = getPack(settings.packId);
   const [progress, setProgress] = useState<Progress>(() => loadProgress(pack.pack_id));
@@ -23,7 +30,16 @@ export default function App() {
 
   const [voice, setVoice] = useState<VoiceSource | null>(null);
 
-  useEffect(() => setProgress(loadProgress(pack.pack_id)), [pack.pack_id]);
+  useEffect(() => setProgress(loadProgress(pack.pack_id)), [pack.pack_id, learner]);
+  const pickLearner = (name: string) => {
+    const n = selectLearner(name);
+    const s = loadSettings(DEFAULTS);
+    setSettingsState(s);
+    setProgress(loadProgress(getPack(s.packId).pack_id));
+    setLearner(n);
+    setPicking(false);
+    setTab('home');
+  };
   useEffect(() => onVoiceSource(setVoice), []);
   // phones only allow sound after a tap: unlock audio on the first one
   useEffect(() => {
@@ -46,12 +62,18 @@ export default function App() {
       script,
       progress,
       setProgress,
+      learner,
+      switchLearner: () => setPicking(true),
+      onErased: () => {
+        setLearner(null);
+        setPicking(true);
+      },
       setSettings: (s: Settings) => {
         saveSettings(s);
         setSettingsState(s);
       },
     }),
-    [pack, settings, script, progress],
+    [pack, settings, script, progress, learner],
   );
 
   return (
@@ -62,7 +84,9 @@ export default function App() {
             No {pack.name} voice available. The online voice didn’t load and this device has no {pack.tts_lang} voice. Check your internet connection.
           </p>
         )}
-        {unit ? (
+        {!learner || picking ? (
+          <Learners onPick={pickLearner} current={learner} />
+        ) : unit ? (
           <Session unitId={unit} onExit={() => setUnit(null)} />
         ) : (
           <>

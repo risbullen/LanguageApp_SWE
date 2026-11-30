@@ -77,6 +77,8 @@ jobs:
           python scripts/gen_audio.py audio-texts.json voices public/audio
           du -sh public/audio
 
+      - name: Export the course for review (CSV + JSON)
+        run: npx tsx scripts/export-review.ts
       - run: npm run build
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

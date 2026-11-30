@@ -9,6 +9,10 @@ export interface AppCtx {
   setSettings: (s: Settings) => void;
   progress: Progress;
   setProgress: (p: Progress) => void;
+  /** the person learning (typed name), null before anyone is picked */
+  learner: string | null;
+  switchLearner: () => void;
+  onErased: () => void;
 }
 
 export const Ctx = createContext<AppCtx | null>(null);

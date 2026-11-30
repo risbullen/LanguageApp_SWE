@@ -1,9 +1,11 @@
 import type { Lexeme, Pack } from '../content/schema';
-import { lexMap } from '../content/index';
+import { lexMap, singlePicture } from '../content/index';
 
 export interface SprintSentence {
   text: string;
   visual: string;
+  /** one clear picture for the word, if it has one */
+  pic?: string;
   en?: string;
 }
 
@@ -32,7 +34,7 @@ export function sprintSentences(pack: Pack, unitId: string): SprintSentence[] {
     const l = lex.get(id);
     if (!l) continue;
     if (l.pos === 'phrase') {
-      out.push({ text: l.forms[0].text, visual: l.visual, en: l.forms[0].en });
+      out.push({ text: l.forms[0].text, visual: l.visual, pic: singlePicture(l) ?? undefined, en: l.forms[0].en });
       continue;
     }
     const tags = new Set(l.forms.map((f) => f.tag));
@@ -41,7 +43,7 @@ export function sprintSentences(pack: Pack, unitId: string): SprintSentence[] {
       const text = fill(fr.text, l);
       const visual = fill(fr.visual, l);
       if (!text || !visual) continue;
-      out.push({ text, visual, en: fr.en ? (fill(fr.en, l) ?? undefined) : undefined });
+      out.push({ text, visual, pic: singlePicture(l) ?? undefined, en: fr.en ? (fill(fr.en, l) ?? undefined) : undefined });
     }
   }
   return out;

@@ -162,7 +162,8 @@
       "Phonetic": "sa (sassa)",
       "Shahmukhi": "س"
      },
-     "en": "s, as in sun"
+     "en": "s, as in sun",
+     "say": "ਸੱਸਾ"
     }
    ]
   },
@@ -178,7 +179,8 @@
       "Phonetic": "ha (haha)",
       "Shahmukhi": "ہ"
      },
-     "en": "h, as in hat"
+     "en": "h, as in hat",
+     "say": "ਹਾਹਾ"
     }
    ]
   },
@@ -194,7 +196,8 @@
       "Phonetic": "ka (kakka)",
       "Shahmukhi": "ک"
      },
-     "en": "k, as in skate (no puff of air)"
+     "en": "k, as in skate (no puff of air)",
+     "say": "ਕੱਕਾ"
     }
    ]
   },
@@ -210,7 +213,8 @@
       "Phonetic": "ga (gagga)",
       "Shahmukhi": "گ"
      },
-     "en": "g, as in go"
+     "en": "g, as in go",
+     "say": "ਗੱਗਾ"
     }
    ]
   },
@@ -226,7 +230,8 @@
       "Phonetic": "ta (soft) (tatta)",
       "Shahmukhi": "ت"
      },
-     "en": "soft t: tongue on the teeth"
+     "en": "soft t: tongue on the teeth",
+     "say": "ਤੱਤਾ"
     }
    ]
   },
@@ -242,7 +247,8 @@
       "Phonetic": "da (soft) (dadda)",
       "Shahmukhi": "د"
      },
-     "en": "soft d: tongue on the teeth"
+     "en": "soft d: tongue on the teeth",
+     "say": "ਦੱਦਾ"
     }
    ]
   },
@@ -258,7 +264,8 @@
       "Phonetic": "na (nanna)",
       "Shahmukhi": "ن"
      },
-     "en": "n, as in no"
+     "en": "n, as in no",
+     "say": "ਨੱਨਾ"
     }
    ]
   },
@@ -274,7 +281,8 @@
       "Phonetic": "ma (mamma)",
       "Shahmukhi": "م"
      },
-     "en": "m, as in mum"
+     "en": "m, as in mum",
+     "say": "ਮੱਮਾ"
     }
    ]
   },
@@ -290,7 +298,8 @@
       "Phonetic": "ra (rarra)",
       "Shahmukhi": "ر"
      },
-     "en": "r, tapped"
+     "en": "r, tapped",
+     "say": "ਰਾਰਾ"
     }
    ]
   },
@@ -306,7 +315,8 @@
       "Phonetic": "la (lalla)",
       "Shahmukhi": "ل"
      },
-     "en": "l, as in love"
+     "en": "l, as in love",
+     "say": "ਲੱਲਾ"
     }
    ]
   },
@@ -322,7 +332,8 @@
       "Phonetic": "a / aa (aira)",
       "Shahmukhi": "ا"
      },
-     "en": "carrier for a-vowels at the start of a word"
+     "en": "carrier for a-vowels at the start of a word",
+     "say": "ਐੜਾ"
     }
    ]
   },

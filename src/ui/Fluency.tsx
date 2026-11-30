@@ -28,7 +28,7 @@ function shuffle<T>(a: T[]): T[] {
  * 60 seconds. Each recognised sentence is a point. The mic opens by itself for every sentence.
  */
 export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency' }>; onDone: Done }) {
-  const { pack, progress } = useApp();
+  const { pack, progress, settings } = useApp();
   const pool = useMemo(() => shuffle(sprintSentences(pack, step.unitId)), [pack, step.unitId]);
   const best = progress.sprintBest?.[step.unitId] ?? 0;
   const canListen = recognitionSupported();
@@ -143,7 +143,20 @@ export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency
           </span>
         </div>
         <div className="card sprint-card" key={idx}>
-          <Visual size="lg">{sentence.visual}</Visual>
+          {settings.english !== false && sentence.en ? (
+            <div className="cue cue-lg">
+              {sentence.pic && (
+                <span className="cue-pic" aria-hidden="true">
+                  {sentence.pic}
+                </span>
+              )}
+              <span className="cue-en" lang="en">
+                {sentence.en}
+              </span>
+            </div>
+          ) : (
+            <Visual size="lg">{sentence.visual}</Visual>
+          )}
           <FaintText text={sentence.text} />
         </div>
         <PushToTalk key={`${idx}-${attempt}`} onResult={onResult} label="Say the sentence" autoStart="always" />
@@ -167,7 +180,7 @@ export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency
         <ul className="sprint-said">
           {said.map((s, i) => (
             <li key={i}>
-              <span aria-hidden="true">{s.visual}</span> {s.text}
+              {s.pic && <span aria-hidden="true">{s.pic}</span>} {s.text}
               <English text={s.en} />
             </li>
           ))}
