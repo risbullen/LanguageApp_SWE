@@ -74,7 +74,10 @@ def throttle() -> None:
 
 
 def out_of_time() -> bool:
-    return time.time() > DEADLINE
+    return time.time() > min(DEADLINE, LANG_DEADLINE[0])
+
+
+LANG_DEADLINE = [float("inf")]  # each language gets its share of the time, so none waits for the other
 
 
 def call(url: str, body: dict | None = None) -> dict:
@@ -196,7 +199,10 @@ def main() -> None:
     for t in texts:
         by_lang.setdefault(t["lang"], []).append(t)
 
-    for lang, items in by_lang.items():
+    langs = [l for l in by_lang if l in LANG_CODES]
+    for n_lang, (lang, items) in enumerate((l, by_lang[l]) for l in langs):
+        # this language's share of the time left (an unused share passes on to the next one)
+        LANG_DEADLINE[0] = time.time() + max(0.0, DEADLINE - time.time()) / (len(langs) - n_lang)
         code = LANG_CODES.get(lang)
         if not code:
             continue
