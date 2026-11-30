@@ -239,12 +239,15 @@ def main() -> None:
             print(f"{lang}: time budget used up; the next deploy continues from here")
         keys = sorted({t["key"] for t in items if all((lang_dir / f"{t['key']}.{i}.mp3").exists() for i in range(len(voices)))})
         manifest[lang] = {"voices": voices, "keys": keys}
-        # near-silent clips (e.g. a lone letter the voice can't say) are suspiciously small
+        # drop clips of lines that are no longer in the course (keeps the deploy small)
+        current = {t["key"] for t in items}
+        stale = [f for f in lang_dir.glob("*.mp3") if f.name.split(".")[0] not in current]
+        for f in stale:
+            f.unlink()
+        # the shortest clips, to spot a line the voice could hardly say (e.g. a lone letter)
         text_of = {t["key"]: t["text"] for t in items}
         sizes = sorted((f.stat().st_size, f.name) for f in lang_dir.glob("*.mp3"))
-        tiny = [(n, name) for n, name in sizes if n < 3500]
-        if tiny:
-            print(f"{lang}: WARNING {len(tiny)} very short clips, e.g. " + ", ".join(f"{text_of.get(name.split('.')[0], '?')} ({n} B)" for n, name in tiny[:8]))
+        print(f"{lang}: {len(stale)} old clips removed; shortest: " + ", ".join(f"{text_of[name.split('.')[0]]} ({n} B)" for n, name in sizes[:6]))
         print(f"{lang}: {chars} characters billed, {len(keys)} of {len(items)} texts ready", flush=True)
 
     manifest_path.write_text(json.dumps(manifest), encoding="utf-8")

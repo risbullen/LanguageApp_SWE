@@ -181,9 +181,10 @@ export function Rule({ step, onDone }: P<'rule'>) {
           <p>{unit.tip}</p>
           {unit.tip_examples && (
             <ul className="aha-examples">
-              {unit.tip_examples.map(([sv, en], i) => (
+              {unit.tip_examples.map(([sv, en, ph], i) => (
                 <li key={i}>
                   <ScriptText script={script}>{sv}</ScriptText>
+                  <Phonetic form={{ alt: { Phonetic: ph } }} />
                   <span className="muted">{en}</span>
                 </li>
               ))}

@@ -33,7 +33,7 @@ describe('buildSession', () => {
   it('builds a valid session for the Punjabi demo pack', () => {
     const pa = PACKS[1];
     // (a lesson after the first: the first one shows the grammar tip instead of a sound pair)
-    const steps = buildSession(pa, pa.units[0].id, { ...emptyProgress(), rulesSeen: [pa.units[0].id] }, { rng: seeded() });
+    const steps = buildSession(pa, 'pa_jaanvar', { ...emptyProgress(), rulesSeen: ['pa_jaanvar'] }, { rng: seeded() });
     // ਘੋੜਾ / ਕੋੜਾ are spelled differently, so text-to-speech can voice the tone pair
     expect(steps.some((s) => s.kind === 'minimal_pair')).toBe(true);
     expect(steps.at(-1)!.kind).toBe('dialogue');

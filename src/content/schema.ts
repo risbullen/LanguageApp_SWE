@@ -108,13 +108,13 @@ const Unit = z.object({
   about: z.string().optional(),
   /** One-off tip shown once, for units without a two-form grammar contrast (e.g. word order). */
   tip: z.string().optional(),
-  /** Examples shown big under the tip: [Swedish, English]. */
-  tip_examples: z.array(z.tuple([z.string(), z.string()])).optional(),
+  /** Examples shown big under the tip: [target, English, optional phonetic spelling]. */
+  tip_examples: z.array(z.tuple([z.string(), z.string()]).rest(z.string())).optional(),
   /** Song unit: learn a song line by line. */
   song: z
     .object({
       title: z.string(),
-      lines: z.array(z.object({ text: z.string(), gap: z.string(), visual: z.string(), en: z.string().optional() })).min(1),
+      lines: z.array(z.object({ text: z.string(), gap: z.string(), visual: z.string(), en: z.string().optional(), alt: Form.shape.alt })).min(1),
     })
     .optional(),
   grammar_focus: z
@@ -167,11 +167,11 @@ export const Pack = z
     courses: z.array(Course).min(1),
     /**
      * Sentence frames for the speaking sprint, filled with a unit's words. Placeholders:
-     * {tag} = that form's text (e.g. {def_sg}), {en:tag} = its English, {article}, {v} = the word's picture.
+     * {tag} = that form's text (e.g. {def_sg}), {en:tag} = its English, {ph:tag} = its phonetic spelling, {article}, {v} = the word's picture.
      * A frame is used for a word only if the word has every form tag the frame needs.
      */
     sprint_frames: z
-      .array(z.object({ needs: z.array(z.string()), text: z.string(), visual: z.string(), en: z.string().optional() }))
+      .array(z.object({ needs: z.array(z.string()), text: z.string(), visual: z.string(), en: z.string().optional(), ph: z.string().optional() }))
       .default([]),
     /** Recurring characters: speaker emoji → name, so the same people show up across lessons. */
     characters: z.record(z.string(), z.string()).default({}),

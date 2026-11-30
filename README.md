@@ -1,6 +1,6 @@
 # SvenskaKul: language-learning prototype
 
-A prototype built from two deep-research documents on language acquisition. It teaches **Swedish** first, because you can judge the content as a native speaker. The engine itself is language-neutral, and Punjabi is just another content file (a small demo pack is included).
+A prototype built from two deep-research documents on language acquisition. It teaches **Swedish** (prototype complete) and **Punjabi** (full prototype since v0.11, mirroring the Swedish syllabus, *not yet checked by a native speaker*). The engine is language-neutral: each language is one content file.
 
 **Run it:** https://risbullen.github.io/LanguageApp_SWE/ in any browser, phone included. To get an app icon: in the browser menu choose *Add to Home Screen* (iPhone: Share → Add to Home Screen). It then works offline too.
 
@@ -15,6 +15,8 @@ Five tracks following the conversation-first curriculum research (CEFR-based):
 | B2 · News | 📰 Nyheter | coming soon |
 | C1 · Nuance | 🔥 Svenska på riktigt | Idioms, casual Swedish. Text hidden, full speed |
 | Shop | 🛍️ Mini-courses | 👵 Svärmor · 🎵 Barnsånger · ❤️ Kärleksord · 🤡 Roliga ord · 🍓 Midsommar |
+
+**Punjabi** follows the same syllabus (same tracks, unit counts and exercise mix) plus a Gurmukhi script course first: ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਚਾਹ ਪਾਣੀ, ਜਾਨਵਰ, ਘਰ, ਪਰਿਵਾਰ, ਸ਼ਬਦਾਂ ਦਾ ਕ੍ਰਮ (A1) · ਬੀਤਿਆ ਕੱਲ੍ਹ, ਹਫ਼ਤੇ ਦਾ ਅੰਤ, ਰਾਏ (A2) · ਮੁਹਾਵਰੇ, ਰੋਜ਼ਾਨਾ ਪੰਜਾਬੀ (C1) · mini-courses ਸੱਸ, two children's songs, ਪਿਆਰ ਦੇ ਬੋਲ, ਮਜ਼ੇਦਾਰ ਸ਼ਬਦ, ਵਿਸਾਖੀ. 45 conversations, every line with an easy phonetic spelling, a grammar "aha" per unit (gender agreement, ਨੇ in the past, ਮੈਨੂੰ for feelings, verb last, ਤੁਸੀਂ/ਜੀ politeness, tone letters). Planned units mirror the Swedish ones.
 
 Home is one scrolling list, a section per track. Each lesson says each new word on its own first, then uses it in conversation: 42 conversations of 3–6 turns, always 3 replies to choose from (one usually a grammar slip or off-topic), answered by voice or tap. Grammar slips get a hint and a second try before the partner recasts. Once all words of a unit are known, a **speaking sprint** comes before the final conversation: say as many short sentences as you can in 60 seconds (built from the unit's words, e.g. "Jag vill ha en kopp."), one point each, personal best saved. Casual **spoken forms** ("Ja e trött å hungri", "humårru") are shown and accepted. A ↶ button goes back a step (undoing its XP/coins). Optional: the mic can start by itself after the voice (Settings). Sessions are checked by a test to stay ≥ 70 % listening/speaking and ≤ 25 % explicit grammar.
 

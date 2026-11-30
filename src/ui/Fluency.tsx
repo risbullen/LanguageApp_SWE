@@ -157,7 +157,7 @@ export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency
           ) : (
             <Visual size="lg">{sentence.visual}</Visual>
           )}
-          <FaintText text={sentence.text} />
+          <FaintText text={sentence.text} form={{ alt: { Phonetic: sentence.phonetic } }} />
         </div>
         <PushToTalk key={`${idx}-${attempt}`} onResult={onResult} label="Say the sentence" autoStart="always" />
         {heard && flash !== 'hit' && <p className="muted center-text">Heard: “{heard}”</p>}

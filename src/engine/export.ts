@@ -114,7 +114,7 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
     add({ id: `unit:${u.id}`, item_type: 'unit', target: u.title, english: u.about ?? '', context: u.planned ? 'planned, not built yet' : '' });
     if (u.planned) continue;
     if (u.tip) add({ id: `tip:${u.id}`, item_type: 'tip', target: '', english: u.tip });
-    (u.tip_examples ?? []).forEach(([t, en], i) => add({ id: `tipex:${u.id}:${i}`, item_type: 'tip example', target: t, english: en }));
+    (u.tip_examples ?? []).forEach(([t, en, ph], i) => add({ id: `tipex:${u.id}:${i}`, item_type: 'tip example', target: t, english: en, phonetic: ph ?? '' }));
     if (u.grammar_focus)
       add({ id: `rule:${u.id}`, item_type: 'grammar rule', target: '', english: u.grammar_focus.rule, context: u.grammar_focus.contrast.join(' vs ') });
     for (const id of u.lexicon_ids) {
@@ -139,7 +139,7 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
       ),
     );
     (u.song?.lines ?? []).forEach((line, i) =>
-      add({ id: `song:${u.id}:${i}`, item_type: 'song line', target: line.text, english: line.en ?? '', context: u.song!.title }),
+      add({ id: `song:${u.id}:${i}`, item_type: 'song line', target: line.text, english: line.en ?? '', context: u.song!.title }, line.alt),
     );
     const dialogues = [...(u.dialogue ? [{ id: 'final', ...u.dialogue }] : []), ...(u.mini_dialogues ?? [])];
     for (const d of dialogues) {
