@@ -38,6 +38,9 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | **No hearts, no streaks** | Mistakes never lock you out. Light XP/levels; activity shown as active days in the last 30, not a streak |
 | **Script-aware typography** | Gurmukhi and Shahmukhi (RTL, Nastaliq) with their own line heights from the research |
 
+## How a unit is built (v0.13)
+Each unit is one scene: its words plus a verb or describing word that make them combine, 10+ hand-written **combinations** (real sentences, max 8 words) that bend the words into their forms and reuse earlier units, and steps that use them (*Words together*: hear → meaning; *Build the sentence*: English → word tiles). Research basis, rules and audit: `docs/curriculum-design.md` (rules enforced by `src/engine/v13.test.ts`).
+
 ## Learners, flags and review export
 - **Learner names instead of a login:** on first open, type your name. Progress, settings and flags are kept per name on this device until erased (Settings). No password, no sync between devices yet.
 - **🚩 Flag** any word or conversation line that looks wrong while playing (with an optional note).

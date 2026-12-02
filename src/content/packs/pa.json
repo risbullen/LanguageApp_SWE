@@ -9,8 +9,7 @@
  "script_metadata": {
   "primary_script": "Gurmukhi",
   "supported_scripts": [
-   "Gurmukhi",
-   "Shahmukhi"
+   "Gurmukhi"
   ],
   "has_pitch_or_tone": true,
   "tone_type": "contour_tone"
@@ -24,7 +23,11 @@
   "my": "🙋{v}",
   "present": "▶️{v}",
   "past": "⏪{v}",
-  "phrase": "{v}"
+  "phrase": "{v}",
+  "adj": "{v}",
+  "adj_m": "{v}",
+  "adj_f": "{v}",
+  "adj_pl": "{v}{v}"
  },
  "lexicon": [
   {
@@ -36,8 +39,7 @@
      "tag": "letter",
      "text": "ਸ",
      "alt": {
-      "Phonetic": "sa (sassa)",
-      "Shahmukhi": "س"
+      "Phonetic": "sa (sassa)"
      },
      "en": "s, as in sun",
      "say": "ਸੱਸਾ"
@@ -53,8 +55,7 @@
      "tag": "letter",
      "text": "ਹ",
      "alt": {
-      "Phonetic": "ha (haha)",
-      "Shahmukhi": "ہ"
+      "Phonetic": "ha (haha)"
      },
      "en": "h, as in hat",
      "say": "ਹਾਹਾ"
@@ -70,8 +71,7 @@
      "tag": "letter",
      "text": "ਕ",
      "alt": {
-      "Phonetic": "ka (kakka)",
-      "Shahmukhi": "ک"
+      "Phonetic": "ka (kakka)"
      },
      "en": "k, as in skate (no puff of air)",
      "say": "ਕੱਕਾ"
@@ -87,8 +87,7 @@
      "tag": "letter",
      "text": "ਗ",
      "alt": {
-      "Phonetic": "ga (gagga)",
-      "Shahmukhi": "گ"
+      "Phonetic": "ga (gagga)"
      },
      "en": "g, as in go",
      "say": "ਗੱਗਾ"
@@ -104,8 +103,7 @@
      "tag": "letter",
      "text": "ਤ",
      "alt": {
-      "Phonetic": "ta (soft) (tatta)",
-      "Shahmukhi": "ت"
+      "Phonetic": "ta (soft) (tatta)"
      },
      "en": "soft t: tongue on the teeth",
      "say": "ਤੱਤਾ"
@@ -121,8 +119,7 @@
      "tag": "letter",
      "text": "ਦ",
      "alt": {
-      "Phonetic": "da (soft) (dadda)",
-      "Shahmukhi": "د"
+      "Phonetic": "da (soft) (dadda)"
      },
      "en": "soft d: tongue on the teeth",
      "say": "ਦੱਦਾ"
@@ -138,8 +135,7 @@
      "tag": "letter",
      "text": "ਨ",
      "alt": {
-      "Phonetic": "na (nanna)",
-      "Shahmukhi": "ن"
+      "Phonetic": "na (nanna)"
      },
      "en": "n, as in no",
      "say": "ਨੱਨਾ"
@@ -155,8 +151,7 @@
      "tag": "letter",
      "text": "ਮ",
      "alt": {
-      "Phonetic": "ma (mamma)",
-      "Shahmukhi": "م"
+      "Phonetic": "ma (mamma)"
      },
      "en": "m, as in mum",
      "say": "ਮੱਮਾ"
@@ -172,8 +167,7 @@
      "tag": "letter",
      "text": "ਰ",
      "alt": {
-      "Phonetic": "ra (rarra)",
-      "Shahmukhi": "ر"
+      "Phonetic": "ra (rarra)"
      },
      "en": "r, tapped",
      "say": "ਰਾਰਾ"
@@ -189,8 +183,7 @@
      "tag": "letter",
      "text": "ਲ",
      "alt": {
-      "Phonetic": "la (lalla)",
-      "Shahmukhi": "ل"
+      "Phonetic": "la (lalla)"
      },
      "en": "l, as in love",
      "say": "ਲੱਲਾ"
@@ -206,8 +199,7 @@
      "tag": "letter",
      "text": "ਅ",
      "alt": {
-      "Phonetic": "a / aa (aira)",
-      "Shahmukhi": "ا"
+      "Phonetic": "a / aa (aira)"
      },
      "en": "carrier for a-vowels at the start of a word",
      "say": "ਐੜਾ"
@@ -358,7 +350,6 @@
      "tag": "direct_sg",
      "text": "ਘਰ",
      "alt": {
-      "Shahmukhi": "گھر",
       "Phonetic": "ghar · low tone"
      },
      "en": "house / home"
@@ -374,7 +365,6 @@
      "tag": "direct_sg",
      "text": "ਮਾਂ",
      "alt": {
-      "Shahmukhi": "ماں",
       "Phonetic": "maan (nasal n)"
      },
      "en": "mother"
@@ -390,7 +380,6 @@
      "tag": "direct_sg",
      "text": "ਨਾਮ",
      "alt": {
-      "Shahmukhi": "نام",
       "Phonetic": "naam"
      },
      "en": "name"
@@ -406,7 +395,6 @@
      "tag": "direct_sg",
      "text": "ਦਿਲ",
      "alt": {
-      "Shahmukhi": "دل",
       "Phonetic": "dil (soft d)"
      },
      "en": "heart"
@@ -422,7 +410,6 @@
      "tag": "direct_sg",
      "text": "ਕੰਮ",
      "alt": {
-      "Shahmukhi": "کم",
       "Phonetic": "kamm (hold the m)"
      },
      "en": "work"
@@ -530,7 +517,6 @@
      "tag": "direct_sg",
      "text": "ਚਾਹ",
      "alt": {
-      "Shahmukhi": "چاہ",
       "Phonetic": "chaah · high tone"
      },
      "en": "tea"
@@ -574,7 +560,6 @@
      "tag": "direct_sg",
      "text": "ਰੋਟੀ",
      "alt": {
-      "Shahmukhi": "روٹی",
       "Phonetic": "roti"
      },
      "en": "a roti (flatbread)"
@@ -583,7 +568,6 @@
      "tag": "direct_pl",
      "text": "ਰੋਟੀਆਂ",
      "alt": {
-      "Shahmukhi": "روٹیاں",
       "Phonetic": "rotiaan"
      },
      "en": "rotis"
@@ -601,7 +585,6 @@
      "tag": "direct_sg",
      "text": "ਪਾਣੀ",
      "alt": {
-      "Shahmukhi": "پانی",
       "Phonetic": "paani"
      },
      "en": "water"
@@ -669,7 +652,6 @@
      "tag": "direct_sg",
      "text": "ਘੋੜਾ",
      "alt": {
-      "Shahmukhi": "گھوڑا",
       "Phonetic": "ghoraa · low tone"
      },
      "en": "a horse"
@@ -678,7 +660,6 @@
      "tag": "direct_pl",
      "text": "ਘੋੜੇ",
      "alt": {
-      "Shahmukhi": "گھوڑے",
       "Phonetic": "ghore · low tone"
      },
      "en": "horses"
@@ -1358,6 +1339,17 @@
      },
      "en": "he ate (before)"
     }
+   ],
+   "also": [
+    "ਖਾਂਦੀ",
+    "ਖਾਂਦੇ",
+    "ਖਾਧੀ",
+    "ਖਾਧੇ",
+    "ਖਾਧੀਆਂ",
+    "ਖਾ",
+    "ਖਾਓ",
+    "ਖਾਓਗੇ",
+    "ਖਾਈਏ"
    ]
   },
   {
@@ -1382,6 +1374,15 @@
      },
      "en": "he drank (before)"
     }
+   ],
+   "also": [
+    "ਪੀਂਦੀ",
+    "ਪੀਂਦੇ",
+    "ਪੀਤੀ",
+    "ਪੀਤੇ",
+    "ਪੀ",
+    "ਪੀਓ",
+    "ਪੀਓਗੇ"
    ]
   },
   {
@@ -1406,6 +1407,12 @@
      },
      "en": "he slept (before)"
     }
+   ],
+   "also": [
+    "ਸੌਂਦੀ",
+    "ਸੁੱਤੀ",
+    "ਸੁੱਤੇ",
+    "ਸੌਂ"
    ]
   },
   {
@@ -1430,6 +1437,13 @@
      },
      "en": "he danced (before)"
     }
+   ],
+   "also": [
+    "ਨੱਚਦੀ",
+    "ਨੱਚਦੇ",
+    "ਨੱਚੀ",
+    "ਨੱਚੇ",
+    "ਨੱਚ"
    ]
   },
   {
@@ -1454,6 +1468,13 @@
      },
      "en": "he ran (before)"
     }
+   ],
+   "also": [
+    "ਦੌੜਦੀ",
+    "ਦੌੜਦੇ",
+    "ਦੌੜੀ",
+    "ਦੌੜੇ",
+    "ਦੌੜ"
    ]
   },
   {
@@ -1478,6 +1499,13 @@
      },
      "en": "he read (before)"
     }
+   ],
+   "also": [
+    "ਪੜ੍ਹਦੀ",
+    "ਪੜ੍ਹਦੇ",
+    "ਪੜ੍ਹੀ",
+    "ਪੜ੍ਹੀਆਂ",
+    "ਪੜ੍ਹ"
    ]
   },
   {
@@ -1502,6 +1530,12 @@
      },
      "en": "he swam (before)"
     }
+   ],
+   "also": [
+    "ਤੈਰਦੀ",
+    "ਤੈਰਦੀਆਂ",
+    "ਤੈਰੇ",
+    "ਤੈਰ"
    ]
   },
   {
@@ -1526,6 +1560,12 @@
      },
      "en": "he sang (before)"
     }
+   ],
+   "also": [
+    "ਗਾਉਂਦੀ",
+    "ਗਾਉਂਦੇ",
+    "ਗਾਉਂਦੀਆਂ",
+    "ਗਾ"
    ]
   },
   {
@@ -2087,6 +2127,246 @@
       "Phonetic": "langar chhako ji."
      },
      "en": "Please have some langar. (the free community meal)"
+    }
+   ]
+  },
+  {
+   "id": "pa_garam",
+   "visual": "🔥",
+   "pos": "adjective",
+   "gloss": "hot",
+   "forms": [
+    {
+     "tag": "adj",
+     "text": "ਗਰਮ",
+     "en": "hot, warm",
+     "alt": {
+      "Phonetic": "garam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa_thanda",
+   "visual": "🧊",
+   "pos": "adjective",
+   "gloss": "cold",
+   "also": [
+    "ਠੰਢੀਆਂ"
+   ],
+   "forms": [
+    {
+     "tag": "adj_m",
+     "text": "ਠੰਢਾ",
+     "en": "cold (masculine)",
+     "alt": {
+      "Phonetic": "thandaa"
+     }
+    },
+    {
+     "tag": "adj_f",
+     "text": "ਠੰਢੀ",
+     "en": "cold (feminine)",
+     "alt": {
+      "Phonetic": "thandi"
+     }
+    },
+    {
+     "tag": "adj_pl",
+     "text": "ਠੰਢੇ",
+     "en": "cold (plural)",
+     "alt": {
+      "Phonetic": "thande"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa_dekhna",
+   "visual": "👀",
+   "pos": "verb",
+   "gloss": "see",
+   "also": [
+    "ਦੇਖਦੀ",
+    "ਦੇਖਦੇ",
+    "ਦੇਖੀ",
+    "ਦੇਖੇ",
+    "ਦੇਖੋ",
+    "ਦੇਖ"
+   ],
+   "forms": [
+    {
+     "tag": "present",
+     "text": "ਉਹ ਦੇਖਦਾ ਹੈ",
+     "en": "he sees (now)",
+     "alt": {
+      "Phonetic": "uh dekhdaa hai"
+     }
+    },
+    {
+     "tag": "past",
+     "text": "ਉਸ ਨੇ ਦੇਖਿਆ",
+     "en": "he saw (before)",
+     "alt": {
+      "Phonetic": "us ne dekhiaa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa_chhota",
+   "visual": "🐭",
+   "pos": "adjective",
+   "gloss": "small",
+   "also": [
+    "ਛੋਟੀਆਂ"
+   ],
+   "forms": [
+    {
+     "tag": "adj_m",
+     "text": "ਛੋਟਾ",
+     "en": "small (masculine)",
+     "alt": {
+      "Phonetic": "chhotaa"
+     }
+    },
+    {
+     "tag": "adj_f",
+     "text": "ਛੋਟੀ",
+     "en": "small (feminine)",
+     "alt": {
+      "Phonetic": "chhoti"
+     }
+    },
+    {
+     "tag": "adj_pl",
+     "text": "ਛੋਟੇ",
+     "en": "small (plural)",
+     "alt": {
+      "Phonetic": "chhote"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa_kholhna",
+   "visual": "🔓",
+   "pos": "verb",
+   "gloss": "open",
+   "also": [
+    "ਖੋਲ੍ਹੋ",
+    "ਖੋਲ੍ਹ",
+    "ਖੋਲ੍ਹਾਂ",
+    "ਖੋਲ੍ਹੀ"
+   ],
+   "forms": [
+    {
+     "tag": "present",
+     "text": "ਉਹ ਖੋਲ੍ਹਦਾ ਹੈ",
+     "en": "he opens (now)",
+     "alt": {
+      "Phonetic": "uh kholhdaa hai"
+     }
+    },
+    {
+     "tag": "past",
+     "text": "ਉਸ ਨੇ ਖੋਲ੍ਹਿਆ",
+     "en": "he opened (before)",
+     "alt": {
+      "Phonetic": "us ne kholhiaa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa_navaan",
+   "visual": "✨",
+   "pos": "adjective",
+   "gloss": "new",
+   "forms": [
+    {
+     "tag": "adj_m",
+     "text": "ਨਵਾਂ",
+     "en": "new (masculine)",
+     "alt": {
+      "Phonetic": "navaan"
+     }
+    },
+    {
+     "tag": "adj_f",
+     "text": "ਨਵੀਂ",
+     "en": "new (feminine)",
+     "alt": {
+      "Phonetic": "navin"
+     }
+    },
+    {
+     "tag": "adj_pl",
+     "text": "ਨਵੇਂ",
+     "en": "new (plural)",
+     "alt": {
+      "Phonetic": "nave"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa_rahina",
+   "visual": "🏡",
+   "pos": "verb",
+   "gloss": "live",
+   "also": [
+    "ਰਹਿੰਦੀ",
+    "ਰਹਿੰਦੇ"
+   ],
+   "forms": [
+    {
+     "tag": "present",
+     "text": "ਉਹ ਰਹਿੰਦਾ ਹੈ",
+     "en": "he lives (now)",
+     "alt": {
+      "Phonetic": "uh rahindaa hai"
+     }
+    },
+    {
+     "tag": "past",
+     "text": "ਉਹ ਰਹਿੰਦਾ ਸੀ",
+     "en": "he lived (before)",
+     "alt": {
+      "Phonetic": "uh rahindaa si"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pa_piaara",
+   "visual": "🥰",
+   "pos": "adjective",
+   "gloss": "sweet",
+   "forms": [
+    {
+     "tag": "adj_m",
+     "text": "ਪਿਆਰਾ",
+     "en": "sweet, dear (masculine)",
+     "alt": {
+      "Phonetic": "piaaraa"
+     }
+    },
+    {
+     "tag": "adj_f",
+     "text": "ਪਿਆਰੀ",
+     "en": "sweet, dear (feminine)",
+     "alt": {
+      "Phonetic": "piaari"
+     }
+    },
+    {
+     "tag": "adj_pl",
+     "text": "ਪਿਆਰੇ",
+     "en": "sweet, dear (plural)",
+     "alt": {
+      "Phonetic": "piaare"
+     }
     }
    ]
   }
@@ -2826,6 +3106,92 @@
       "pa_s_milaange"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ, ਮੇਰਾ ਨਾਮ ਐਲੈਕਸ ਹੈ।",
+     "en": "Hello, my name is Alex.",
+     "alt": {
+      "Phonetic": "sat sri akaal ji, meraa naam Alex hai."
+     }
+    },
+    {
+     "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ, ਮਾਂ ਜੀ?",
+     "en": "How are you, Mother?",
+     "alt": {
+      "Phonetic": "tusin kiven ho, maan ji?"
+     }
+    },
+    {
+     "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ ਜੀ।",
+     "en": "I'm fine, thank you.",
+     "alt": {
+      "Phonetic": "main theek haan, dhannvaad ji."
+     }
+    },
+    {
+     "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+     "en": "What's your name?",
+     "alt": {
+      "Phonetic": "tuhaadaa naam ki hai?"
+     }
+    },
+    {
+     "text": "ਫਿਰ ਮਿਲਾਂਗੇ, ਘਰ ਆਇਓ!",
+     "en": "See you, come over to our house!",
+     "alt": {
+      "Phonetic": "phir milaange, ghar aaio!"
+     }
+    },
+    {
+     "text": "ਕੰਮ ਕਿਵੇਂ ਹੈ? ਸਭ ਠੀਕ?",
+     "en": "How's work? All good?",
+     "alt": {
+      "Phonetic": "kamm kiven hai? sabh theek?"
+     }
+    },
+    {
+     "text": "ਧੰਨਵਾਦ ਜੀ, ਫਿਰ ਮਿਲਾਂਗੇ।",
+     "en": "Thank you, see you again.",
+     "alt": {
+      "Phonetic": "dhannvaad ji, phir milaange."
+     }
+    },
+    {
+     "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+     "en": "Hello, how are you?",
+     "alt": {
+      "Phonetic": "sat sri akaal, tusin kiven ho?"
+     }
+    },
+    {
+     "text": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ, ਤੁਹਾਡਾ?",
+     "en": "My name is Simran, and yours?",
+     "alt": {
+      "Phonetic": "meraa naam Simran hai, tuhaadaa?"
+     }
+    },
+    {
+     "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਤੁਸੀਂ ਸੁਣਾਓ?",
+     "en": "I'm fine, and how about you?",
+     "alt": {
+      "Phonetic": "main theek haan, tusin sunaao?"
+     }
+    },
+    {
+     "text": "ਤੁਹਾਡਾ ਘਰ ਕਿੱਥੇ ਹੈ?",
+     "en": "Where is your house?",
+     "alt": {
+      "Phonetic": "tuhaadaa ghar kitthe hai?"
+     }
+    },
+    {
+     "text": "ਧੰਨਵਾਦ, ਤੁਸੀਂ ਬਹੁਤ ਦਿਲ ਵਾਲੇ ਹੋ।",
+     "en": "Thanks, you're very big-hearted.",
+     "alt": {
+      "Phonetic": "dhannvaad, tusin bahut dil vaale ho."
+     }
+    }
    ]
   },
   {
@@ -2839,7 +3205,9 @@
     "pa_roti",
     "pa_pani",
     "pa_pakaura",
-    "pa_cup"
+    "pa_cup",
+    "pa_garam",
+    "pa_thanda"
    ],
    "grammar_focus": {
     "contrast": [
@@ -2854,7 +3222,6 @@
       "id": "mp_paka",
       "text": "ਪਕਾ",
       "alt": {
-       "Shahmukhi": "پکا",
        "Latin": "pakā",
        "Phonetic": "pakaa"
       },
@@ -2865,7 +3232,6 @@
       "id": "mp_pakka",
       "text": "ਪੱਕਾ",
       "alt": {
-       "Shahmukhi": "پکّا",
        "Latin": "pakkā",
        "Phonetic": "pakkaa (hold the k)"
       },
@@ -3486,6 +3852,99 @@
       "pa_cup"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਚਾਹ ਗਰਮ ਹੈ, ਪਾਣੀ ਠੰਢਾ ਹੈ।",
+     "en": "The tea is hot, the water is cold.",
+     "alt": {
+      "Phonetic": "chaah garam hai, paani thandaa hai."
+     }
+    },
+    {
+     "text": "ਦੋ ਕੱਪ ਗਰਮ ਚਾਹ, ਜੀ।",
+     "en": "Two cups of hot tea, please.",
+     "alt": {
+      "Phonetic": "do kapp garam chaah, ji."
+     }
+    },
+    {
+     "text": "ਸਮੋਸੇ ਗਰਮ ਹਨ, ਜਲਦੀ ਖਾਓ!",
+     "en": "The samosas are hot, eat them quickly!",
+     "alt": {
+      "Phonetic": "samose garam han, jaldi khaao!"
+     }
+    },
+    {
+     "text": "ਰੋਟੀ ਠੰਢੀ ਹੋ ਗਈ।",
+     "en": "The roti has gone cold.",
+     "alt": {
+      "Phonetic": "roti thandi ho gayi."
+     }
+    },
+    {
+     "text": "ਮੈਨੂੰ ਠੰਢਾ ਪਾਣੀ ਦਿਓ, ਜੀ।",
+     "en": "Please give me cold water.",
+     "alt": {
+      "Phonetic": "mainu thandaa paani dio, ji."
+     }
+    },
+    {
+     "text": "ਪਕੌੜੇ ਤੇ ਚਾਹ, ਮੀਂਹ ਵਿੱਚ ਵਧੀਆ!",
+     "en": "Pakoras and tea, perfect in the rain!",
+     "alt": {
+      "Phonetic": "pakaure te chaah, meenh vich vadhiaa!"
+     }
+    },
+    {
+     "text": "ਇੱਕ ਕੱਪ ਚਾਹ ਹੋਰ, ਜੀ।",
+     "en": "One more cup of tea, please.",
+     "alt": {
+      "Phonetic": "ikk kapp chaah hor, ji."
+     }
+    },
+    {
+     "text": "ਸਮੋਸੇ ਠੰਢੇ ਹਨ, ਗਰਮ ਕਰੋ।",
+     "en": "The samosas are cold, heat them up.",
+     "alt": {
+      "Phonetic": "samose thande han, garam karo."
+     }
+    },
+    {
+     "text": "ਘਰ ਦੀ ਚਾਹ ਸਭ ਤੋਂ ਵਧੀਆ।",
+     "en": "Home-made tea is the best.",
+     "alt": {
+      "Phonetic": "ghar di chaah sabh ton vadhiaa."
+     }
+    },
+    {
+     "text": "ਮਾਂ ਗਰਮ ਰੋਟੀਆਂ ਬਣਾਉਂਦੀ ਹੈ।",
+     "en": "Mum makes hot rotis.",
+     "alt": {
+      "Phonetic": "maan garam rotiaan banaaundi hai."
+     }
+    },
+    {
+     "text": "ਧੰਨਵਾਦ ਜੀ, ਪਕੌੜੇ ਬਹੁਤ ਸੁਆਦ ਸਨ।",
+     "en": "Thank you, the pakoras were delicious.",
+     "alt": {
+      "Phonetic": "dhannvaad ji, pakaure bahut suaad san."
+     }
+    },
+    {
+     "text": "ਚਾਹ ਠੰਢੀ ਹੈ, ਹੋਰ ਬਣਾਵਾਂ?",
+     "en": "The tea is cold, shall I make more?",
+     "alt": {
+      "Phonetic": "chaah thandi hai, hor banaavaan?"
+     }
+    },
+    {
+     "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ? ਚਾਹ ਪੀਓਗੇ?",
+     "en": "How are you? Will you have tea?",
+     "alt": {
+      "Phonetic": "tusin kiven ho? chaah peeoge?"
+     }
+    }
    ]
   },
   {
@@ -3499,7 +3958,9 @@
     "pa_billi",
     "pa_gaan",
     "pa_majh",
-    "pa_chiri"
+    "pa_chiri",
+    "pa_dekhna",
+    "pa_chhota"
    ],
    "grammar_focus": {
     "contrast": [
@@ -3516,7 +3977,6 @@
       "label": "low tone (ਘ)",
       "text": "ਘੋੜਾ",
       "alt": {
-       "Shahmukhi": "گھوڑا",
        "Latin": "ghoṛā",
        "Phonetic": "ghoraa · low tone"
       }
@@ -3527,7 +3987,6 @@
       "label": "level tone (ਕ)",
       "text": "ਕੋੜਾ",
       "alt": {
-       "Shahmukhi": "کوڑا",
        "Latin": "koṛā",
        "Phonetic": "koraa"
       }
@@ -4148,6 +4607,99 @@
       "pa_chiri"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਕੁੱਤਾ ਵੱਡਾ ਹੈ, ਬਿੱਲੀ ਛੋਟੀ ਹੈ।",
+     "en": "The dog is big, the cat is small.",
+     "alt": {
+      "Phonetic": "kuttaa vaddaa hai, billi chhoti hai."
+     }
+    },
+    {
+     "text": "ਮੈਂ ਦੋ ਘੋੜੇ ਦੇਖੇ।",
+     "en": "I saw two horses.",
+     "alt": {
+      "Phonetic": "main do ghore dekhe."
+     }
+    },
+    {
+     "text": "ਛੋਟੀ ਬਿੱਲੀ ਦੁੱਧ ਪੀਂਦੀ ਹੈ।",
+     "en": "The little cat drinks milk.",
+     "alt": {
+      "Phonetic": "chhoti billi duddh peendi hai."
+     }
+    },
+    {
+     "text": "ਗਾਂ ਤੇ ਮੱਝ ਖੇਤ ਵਿੱਚ ਹਨ।",
+     "en": "The cow and the buffalo are in the field.",
+     "alt": {
+      "Phonetic": "gaan te majj khet vich han."
+     }
+    },
+    {
+     "text": "ਦੇਖੋ, ਛੋਟੀਆਂ ਚਿੜੀਆਂ!",
+     "en": "Look, little birds!",
+     "alt": {
+      "Phonetic": "dekho, chhotiaan chiriaan!"
+     }
+    },
+    {
+     "text": "ਕੁੱਤਾ ਰੋਟੀ ਖਾ ਰਿਹਾ ਹੈ!",
+     "en": "The dog is eating the roti!",
+     "alt": {
+      "Phonetic": "kuttaa roti khaa rihaa hai!"
+     }
+    },
+    {
+     "text": "ਚਿੜੀ ਪਾਣੀ ਪੀ ਰਹੀ ਹੈ।",
+     "en": "The bird is drinking water.",
+     "alt": {
+      "Phonetic": "chiri paani pee rahi hai."
+     }
+    },
+    {
+     "text": "ਮੱਝ ਦਾ ਦੁੱਧ ਚਾਹ ਲਈ ਵਧੀਆ ਹੈ।",
+     "en": "Buffalo milk is great for tea.",
+     "alt": {
+      "Phonetic": "majj daa duddh chaah layi vadhiaa hai."
+     }
+    },
+    {
+     "text": "ਛੋਟਾ ਘੋੜਾ ਬਹੁਤ ਤੇਜ਼ ਹੈ।",
+     "en": "The little horse is very fast.",
+     "alt": {
+      "Phonetic": "chhotaa ghoraa bahut tez hai."
+     }
+    },
+    {
+     "text": "ਬਿੱਲੀ ਨੇ ਚਿੜੀ ਦੇਖੀ!",
+     "en": "The cat saw a bird!",
+     "alt": {
+      "Phonetic": "billi ne chiri dekhi!"
+     }
+    },
+    {
+     "text": "ਗਰਮੀ ਵਿੱਚ ਮੱਝਾਂ ਪਾਣੀ ਵਿੱਚ ਬੈਠਦੀਆਂ ਹਨ।",
+     "en": "In the heat, buffaloes sit in the water.",
+     "alt": {
+      "Phonetic": "garmi vich majjaan paani vich baithdiaan han."
+     }
+    },
+    {
+     "text": "ਕੁੱਤੇ ਨੂੰ ਸਮੋਸਾ ਨਾ ਦਿਓ!",
+     "en": "Don't give the dog a samosa!",
+     "alt": {
+      "Phonetic": "kutte nu samosaa naa dio!"
+     }
+    },
+    {
+     "text": "ਤੁਸੀਂ ਮੇਰਾ ਕੁੱਤਾ ਦੇਖਿਆ?",
+     "en": "Have you seen my dog?",
+     "alt": {
+      "Phonetic": "tusin meraa kuttaa dekhiaa?"
+     }
+    }
    ]
   },
   {
@@ -4161,7 +4713,9 @@
     "pa_manja",
     "pa_booha",
     "pa_baari",
-    "pa_pakkha"
+    "pa_pakkha",
+    "pa_kholhna",
+    "pa_navaan"
    ],
    "grammar_focus": {
     "contrast": [
@@ -4176,7 +4730,6 @@
       "id": "mp_ghar",
       "text": "ਘਰ",
       "alt": {
-       "Shahmukhi": "گھر",
        "Latin": "ghar",
        "Phonetic": "ghar · low tone"
       },
@@ -4187,7 +4740,6 @@
       "id": "mp_kar",
       "text": "ਕਰ",
       "alt": {
-       "Shahmukhi": "کر",
        "Latin": "kar",
        "Phonetic": "kar"
       },
@@ -4200,7 +4752,6 @@
       "id": "mp_taal",
       "text": "ਤਾਲ",
       "alt": {
-       "Shahmukhi": "تال",
        "Latin": "tāl",
        "Phonetic": "taal (soft t, tongue on teeth)"
       },
@@ -4211,7 +4762,6 @@
       "id": "mp_ttaal",
       "text": "ਟਾਲ",
       "alt": {
-       "Shahmukhi": "ٹال",
        "Latin": "ṭāl",
        "Phonetic": "Taal (hard T, tongue curled back)"
       },
@@ -4827,6 +5377,92 @@
       "pa_pakkha"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਬਾਰੀ ਖੋਲ੍ਹੋ, ਬਹੁਤ ਗਰਮੀ ਹੈ।",
+     "en": "Open the window, it's very hot.",
+     "alt": {
+      "Phonetic": "baari kholho, bahut garmi hai."
+     }
+    },
+    {
+     "text": "ਸਾਡਾ ਨਵਾਂ ਘਰ ਵੱਡਾ ਹੈ।",
+     "en": "Our new house is big.",
+     "alt": {
+      "Phonetic": "saadaa navaan ghar vaddaa hai."
+     }
+    },
+    {
+     "text": "ਕਮਰੇ ਵਿੱਚ ਨਵੀਂ ਕੁਰਸੀ ਹੈ।",
+     "en": "There's a new chair in the room.",
+     "alt": {
+      "Phonetic": "kamre vich navin kursi hai."
+     }
+    },
+    {
+     "text": "ਬਿੱਲੀ ਮੰਜੇ ਉੱਤੇ ਸੁੱਤੀ ਹੈ।",
+     "en": "The cat is asleep on the bed.",
+     "alt": {
+      "Phonetic": "billi manje utte sutti hai."
+     }
+    },
+    {
+     "text": "ਪੱਖੇ ਹੇਠਾਂ ਚਾਹ ਪੀਂਦੇ ਹਾਂ।",
+     "en": "We drink tea under the fan.",
+     "alt": {
+      "Phonetic": "pakkhe hethaan chaah peende haan."
+     }
+    },
+    {
+     "text": "ਬੂਹਾ ਕਿਸ ਨੇ ਖੋਲ੍ਹਿਆ?",
+     "en": "Who opened the door?",
+     "alt": {
+      "Phonetic": "boohaa kis ne kholhiaa?"
+     }
+    },
+    {
+     "text": "ਨਵੇਂ ਮੰਜੇ ਬਹੁਤ ਸੋਹਣੇ ਹਨ।",
+     "en": "The new beds are very nice.",
+     "alt": {
+      "Phonetic": "nave manje bahut sohne han."
+     }
+    },
+    {
+     "text": "ਕੁੱਤਾ ਬੂਹੇ ਕੋਲ ਬੈਠਾ ਹੈ।",
+     "en": "The dog is sitting by the door.",
+     "alt": {
+      "Phonetic": "kuttaa boohe kol baithaa hai."
+     }
+    },
+    {
+     "text": "ਕਮਰਾ ਛੋਟਾ ਹੈ, ਪਰ ਸੋਹਣਾ ਹੈ।",
+     "en": "The room is small, but nice.",
+     "alt": {
+      "Phonetic": "kamraa chhotaa hai, par sohnaa hai."
+     }
+    },
+    {
+     "text": "ਬਾਰੀ ਕੋਲ ਦੋ ਕੁਰਸੀਆਂ ਰੱਖੋ।",
+     "en": "Put two chairs by the window.",
+     "alt": {
+      "Phonetic": "baari kol do kursiaan rakkho."
+     }
+    },
+    {
+     "text": "ਮਾਂ ਨੇ ਬੂਹਾ ਖੋਲ੍ਹਿਆ।",
+     "en": "Mum opened the door.",
+     "alt": {
+      "Phonetic": "maan ne boohaa kholhiaa."
+     }
+    },
+    {
+     "text": "ਗਰਮੀ ਹੈ, ਪੱਖਾ ਚਲਾ ਦਿਓ।",
+     "en": "It's hot, turn on the fan.",
+     "alt": {
+      "Phonetic": "garmi hai, pakkhaa chalaa dio."
+     }
+    }
    ]
   },
   {
@@ -4840,7 +5476,9 @@
     "pa_naani",
     "pa_puttar",
     "pa_dhee",
-    "pa_chaacha"
+    "pa_chaacha",
+    "pa_rahina",
+    "pa_piaara"
    ],
    "grammar_focus": {
     "contrast": [
@@ -5462,6 +6100,92 @@
       "pa_dhee",
       "pa_chaacha"
      ]
+    }
+   ],
+   "combos": [
+    {
+     "text": "ਮੇਰਾ ਭਰਾ ਕੈਨੇਡਾ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।",
+     "en": "My brother lives in Canada.",
+     "alt": {
+      "Phonetic": "meraa praa Kaineda vich rahindaa hai."
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਭੈਣ ਬਹੁਤ ਪਿਆਰੀ ਹੈ।",
+     "en": "My sister is very sweet.",
+     "alt": {
+      "Phonetic": "meri pain bahut piaari hai."
+     }
+    },
+    {
+     "text": "ਨਾਨੀ ਜੀ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।",
+     "en": "Grandma lives in the village.",
+     "alt": {
+      "Phonetic": "naani ji pind vich rahinde han."
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਧੀ ਛੋਟੀ ਹੈ।",
+     "en": "My daughter is little.",
+     "alt": {
+      "Phonetic": "meri tee chhoti hai."
+     }
+    },
+    {
+     "text": "ਚਾਚਾ ਜੀ ਨਵੇਂ ਘਰ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।",
+     "en": "Uncle lives in a new house.",
+     "alt": {
+      "Phonetic": "chaachaa ji nave ghar vich rahinde han."
+     }
+    },
+    {
+     "text": "ਮੇਰਾ ਪੁੱਤਰ ਬਹੁਤ ਪਿਆਰਾ ਹੈ।",
+     "en": "My son is so sweet.",
+     "alt": {
+      "Phonetic": "meraa puttar bahut piaaraa hai."
+     }
+    },
+    {
+     "text": "ਭਰਾ ਤੇ ਭੈਣ ਚਾਹ ਪੀ ਰਹੇ ਹਨ।",
+     "en": "Brother and sister are drinking tea.",
+     "alt": {
+      "Phonetic": "praa te pain chaah pee rahe han."
+     }
+    },
+    {
+     "text": "ਨਾਨੀ ਗਰਮ ਰੋਟੀਆਂ ਬਣਾਉਂਦੀ ਹੈ।",
+     "en": "Grandma makes hot rotis.",
+     "alt": {
+      "Phonetic": "naani garam rotiaan banaaundi hai."
+     }
+    },
+    {
+     "text": "ਅਸੀਂ ਪਹਿਲਾਂ ਲੁਧਿਆਣੇ ਰਹਿੰਦੇ ਸੀ।",
+     "en": "We used to live in Ludhiana.",
+     "alt": {
+      "Phonetic": "asin pahilaan Ludhiaane rahinde si."
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਧੀ ਦੀ ਬਿੱਲੀ ਬਹੁਤ ਪਿਆਰੀ ਹੈ।",
+     "en": "My daughter's cat is very sweet.",
+     "alt": {
+      "Phonetic": "meri tee di billi bahut piaari hai."
+     }
+    },
+    {
+     "text": "ਚਾਚਾ ਜੀ ਦਾ ਕੁੱਤਾ ਵੱਡਾ ਹੈ।",
+     "en": "Uncle's dog is big.",
+     "alt": {
+      "Phonetic": "chaachaa ji daa kuttaa vaddaa hai."
+     }
+    },
+    {
+     "text": "ਮੇਰਾ ਪੁੱਤਰ ਕਮਰੇ ਵਿੱਚ ਸੌਂਦਾ ਹੈ।",
+     "en": "My son sleeps in his room.",
+     "alt": {
+      "Phonetic": "meraa puttar kamre vich saundaa hai."
+     }
     }
    ]
   },
@@ -6107,6 +6831,92 @@
       "pa_k_kade"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਕੱਲ੍ਹ ਅਸੀਂ ਨਵਾਂ ਮੰਜਾ ਲਵਾਂਗੇ।",
+     "en": "Tomorrow we'll buy a new bed.",
+     "alt": {
+      "Phonetic": "kallh asin navaan manjaa lavaange."
+     }
+    },
+    {
+     "text": "ਹੁਣ ਮੈਂ ਗਰਮ ਚਾਹ ਪੀ ਰਿਹਾ ਹਾਂ।",
+     "en": "Now I'm drinking hot tea. (man speaking)",
+     "alt": {
+      "Phonetic": "hun main garam chaah pee rihaa haan."
+     }
+    },
+    {
+     "text": "ਭੈਣ ਹਰ ਰੋਜ਼ ਗੱਡੀ ਵਿੱਚ ਜਾਂਦੀ ਹੈ।",
+     "en": "My sister goes by train every day.",
+     "alt": {
+      "Phonetic": "pain har roz gaddi vich jaandi hai."
+     }
+    },
+    {
+     "text": "ਚਾਚਾ ਜੀ ਕਦੇ ਕਦੇ ਗਾਉਂਦੇ ਹਨ।",
+     "en": "Uncle sometimes sings.",
+     "alt": {
+      "Phonetic": "chaachaa ji kade kade gaaunde han."
+     }
+    },
+    {
+     "text": "ਮੈਂ ਘਰ ਵਿੱਚ ਰੋਟੀ ਖਾਂਦਾ ਹਾਂ।",
+     "en": "I eat roti at home. (man speaking)",
+     "alt": {
+      "Phonetic": "main ghar vich roti khaandaa haan."
+     }
+    },
+    {
+     "text": "ਕੱਲ੍ਹ ਨਾਨੀ ਜੀ ਆਉਣਗੇ।",
+     "en": "Tomorrow Grandma is coming.",
+     "alt": {
+      "Phonetic": "kallh naani ji aaunge."
+     }
+    },
+    {
+     "text": "ਕੁੱਤਾ ਹਰ ਰੋਜ਼ ਬੂਹੇ ਕੋਲ ਸੌਂਦਾ ਹੈ।",
+     "en": "Every day the dog sleeps by the door.",
+     "alt": {
+      "Phonetic": "kuttaa har roz boohe kol saundaa hai."
+     }
+    },
+    {
+     "text": "ਹੁਣ ਅਸੀਂ ਪਕੌੜੇ ਖਾ ਰਹੇ ਹਾਂ।",
+     "en": "Now we're eating pakoras.",
+     "alt": {
+      "Phonetic": "hun asin pakaure khaa rahe haan."
+     }
+    },
+    {
+     "text": "ਕੱਲ੍ਹ ਅਸੀਂ ਬਾਜ਼ਾਰ ਤੋਂ ਸਮੋਸੇ ਲਿਆਵਾਂਗੇ।",
+     "en": "Tomorrow we'll bring samosas from the market.",
+     "alt": {
+      "Phonetic": "kallh asin baazaar ton samose liaavaange."
+     }
+    },
+    {
+     "text": "ਮੇਰਾ ਭਰਾ ਕਦੇ ਕਦੇ ਨੱਚਦਾ ਹੈ।",
+     "en": "My brother sometimes dances.",
+     "alt": {
+      "Phonetic": "meraa praa kade kade nachdaa hai."
+     }
+    },
+    {
+     "text": "ਬਿੱਲੀ ਹੁਣ ਮੰਜੇ ਉੱਤੇ ਹੈ।",
+     "en": "The cat is on the bed now.",
+     "alt": {
+      "Phonetic": "billi hun manje utte hai."
+     }
+    },
+    {
+     "text": "ਮੈਂ ਹਰ ਰੋਜ਼ ਠੰਢਾ ਪਾਣੀ ਪੀਂਦਾ ਹਾਂ।",
+     "en": "I drink cold water every day. (man speaking)",
+     "alt": {
+      "Phonetic": "main har roz thandaa paani peendaa haan."
+     }
+    }
    ]
   },
   {
@@ -6737,6 +7547,92 @@
       "pa_peena"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਕੱਲ੍ਹ ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ।",
+     "en": "Yesterday I ate two samosas.",
+     "alt": {
+      "Phonetic": "kallh main do samose khaadhe."
+     }
+    },
+    {
+     "text": "ਉਸ ਨੇ ਠੰਢਾ ਪਾਣੀ ਪੀਤਾ।",
+     "en": "He drank cold water.",
+     "alt": {
+      "Phonetic": "us ne thandaa paani peetaa."
+     }
+    },
+    {
+     "text": "ਉਸ ਨੇ ਗਰਮ ਚਾਹ ਪੀਤੀ।",
+     "en": "He drank hot tea.",
+     "alt": {
+      "Phonetic": "us ne garam chaah peeti."
+     }
+    },
+    {
+     "text": "ਬੱਚੇ ਮੰਜੇ ਉੱਤੇ ਸੁੱਤੇ।",
+     "en": "The children slept on the bed.",
+     "alt": {
+      "Phonetic": "bachche manje utte sutte."
+     }
+    },
+    {
+     "text": "ਵਿਆਹ ਵਿੱਚ ਸਾਰੇ ਨੱਚੇ।",
+     "en": "Everyone danced at the wedding.",
+     "alt": {
+      "Phonetic": "viaah vich saare nachche."
+     }
+    },
+    {
+     "text": "ਕੁੱਤੇ ਨੇ ਮੇਰੀ ਰੋਟੀ ਖਾਧੀ!",
+     "en": "The dog ate my roti!",
+     "alt": {
+      "Phonetic": "kutte ne meri roti khaadhi!"
+     }
+    },
+    {
+     "text": "ਬਿੱਲੀ ਸਾਰਾ ਦਿਨ ਸੁੱਤੀ।",
+     "en": "The cat slept all day.",
+     "alt": {
+      "Phonetic": "billi saaraa din sutti."
+     }
+    },
+    {
+     "text": "ਉਹ ਹਰ ਰੋਜ਼ ਚਾਹ ਪੀਂਦਾ ਹੈ।",
+     "en": "He drinks tea every day.",
+     "alt": {
+      "Phonetic": "uh har roz chaah peendaa hai."
+     }
+    },
+    {
+     "text": "ਨਾਨੀ ਜੀ ਵੀ ਨੱਚੇ!",
+     "en": "Even Grandma danced!",
+     "alt": {
+      "Phonetic": "naani ji vi nachche!"
+     }
+    },
+    {
+     "text": "ਅਸੀਂ ਪਕੌੜੇ ਖਾਧੇ ਤੇ ਲੱਸੀ ਪੀਤੀ।",
+     "en": "We ate pakoras and drank lassi.",
+     "alt": {
+      "Phonetic": "asin pakaure khaadhe te lassi peeti."
+     }
+    },
+    {
+     "text": "ਬੱਚਾ ਦੁਪਹਿਰੇ ਸੌਂਦਾ ਹੈ।",
+     "en": "The baby sleeps in the afternoon.",
+     "alt": {
+      "Phonetic": "bachchaa dupahire saundaa hai."
+     }
+    },
+    {
+     "text": "ਮੇਰਾ ਭਰਾ ਬਹੁਤ ਨੱਚਦਾ ਹੈ।",
+     "en": "My brother dances a lot.",
+     "alt": {
+      "Phonetic": "meraa praa bahut nachdaa hai."
+     }
+    }
    ]
   },
   {
@@ -7361,6 +8257,92 @@
       "pa_gauna",
       "pa_parhna"
      ]
+    }
+   ],
+   "combos": [
+    {
+     "text": "ਕੁੱਤਾ ਪਾਰਕ ਵਿੱਚ ਦੌੜਿਆ।",
+     "en": "The dog ran in the park.",
+     "alt": {
+      "Phonetic": "kuttaa paark vich dauriaa."
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਭੈਣ ਨੇ ਕਿਤਾਬ ਪੜ੍ਹੀ।",
+     "en": "My sister read a book.",
+     "alt": {
+      "Phonetic": "meri pain ne kitaab parhi."
+     }
+    },
+    {
+     "text": "ਬੱਚੇ ਨਹਿਰ ਵਿੱਚ ਤੈਰੇ।",
+     "en": "The children swam in the canal.",
+     "alt": {
+      "Phonetic": "bachche nahir vich taire."
+     }
+    },
+    {
+     "text": "ਨਾਨੀ ਜੀ ਨੇ ਪੁਰਾਣਾ ਗੀਤ ਗਾਇਆ।",
+     "en": "Grandma sang an old song.",
+     "alt": {
+      "Phonetic": "naani ji ne puraanaa geet gaaiaa."
+     }
+    },
+    {
+     "text": "ਉਹ ਹਰ ਸਵੇਰ ਦੌੜਦਾ ਹੈ।",
+     "en": "He runs every morning.",
+     "alt": {
+      "Phonetic": "uh har saver daurdaa hai."
+     }
+    },
+    {
+     "text": "ਪਾਪਾ ਅਖ਼ਬਾਰ ਪੜ੍ਹਦੇ ਹਨ।",
+     "en": "Dad reads the newspaper.",
+     "alt": {
+      "Phonetic": "paapaa akhbaar parhde han."
+     }
+    },
+    {
+     "text": "ਮੱਝਾਂ ਵੀ ਪਾਣੀ ਵਿੱਚ ਤੈਰਦੀਆਂ ਹਨ!",
+     "en": "Even buffaloes swim in the water!",
+     "alt": {
+      "Phonetic": "majjaan vi paani vich tairdiaan han!"
+     }
+    },
+    {
+     "text": "ਤੈਰ ਕੇ ਸਾਨੂੰ ਬਹੁਤ ਭੁੱਖ ਲੱਗੀ।",
+     "en": "After swimming we were very hungry.",
+     "alt": {
+      "Phonetic": "tair ke saanu bahut pukkh laggi."
+     }
+    },
+    {
+     "text": "ਚਿੜੀਆਂ ਸਵੇਰੇ ਗਾਉਂਦੀਆਂ ਹਨ।",
+     "en": "The birds sing in the morning.",
+     "alt": {
+      "Phonetic": "chiriaan savere gaaundiaan han."
+     }
+    },
+    {
+     "text": "ਮੈਂ ਬੱਚਿਆਂ ਲਈ ਕਹਾਣੀ ਪੜ੍ਹੀ।",
+     "en": "I read a story for the children.",
+     "alt": {
+      "Phonetic": "main bachchiaan layi kahaani parhi."
+     }
+    },
+    {
+     "text": "ਉਹ ਦੌੜ ਕੇ ਬੂਹੇ ਕੋਲ ਆਇਆ।",
+     "en": "He came running to the door.",
+     "alt": {
+      "Phonetic": "uh daur ke boohe kol aaiaa."
+     }
+    },
+    {
+     "text": "ਭਰਾ ਨੇ ਨੱਚ ਕੇ ਗਾਣਾ ਗਾਇਆ।",
+     "en": "My brother danced and sang a song.",
+     "alt": {
+      "Phonetic": "praa ne nachch ke gaanaa gaaiaa."
+     }
     }
    ]
   },
@@ -8042,6 +9024,92 @@
       "pa_r_ki"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਮੈਨੂੰ ਗਰਮ ਪਕੌੜੇ ਪਸੰਦ ਹਨ।",
+     "en": "I like hot pakoras.",
+     "alt": {
+      "Phonetic": "mainu garam pakaure pasand han."
+     }
+    },
+    {
+     "text": "ਮੈਨੂੰ ਠੰਢੀ ਚਾਹ ਪਸੰਦ ਨਹੀਂ।",
+     "en": "I don't like cold tea.",
+     "alt": {
+      "Phonetic": "mainu thandi chaah pasand nahin."
+     }
+    },
+    {
+     "text": "ਦੌੜ ਕੇ ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+     "en": "I'm tired from running. (man speaking)",
+     "alt": {
+      "Phonetic": "daur ke main thakk giaa haan."
+     }
+    },
+    {
+     "text": "ਬੱਚਿਆਂ ਨੂੰ ਭੁੱਖ ਲੱਗੀ ਹੈ।",
+     "en": "The children are hungry.",
+     "alt": {
+      "Phonetic": "bachchiaan nu pukkh laggi hai."
+     }
+    },
+    {
+     "text": "ਵਿਆਹ ਵਿੱਚ ਬਹੁਤ ਮਜ਼ਾ ਆਇਆ!",
+     "en": "The wedding was so much fun!",
+     "alt": {
+      "Phonetic": "viaah vich bahut mazaa aaiaa!"
+     }
+    },
+    {
+     "text": "ਨਵੇਂ ਘਰ ਬਾਰੇ ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਹੈ?",
+     "en": "What do you think of the new house?",
+     "alt": {
+      "Phonetic": "nave ghar baare tuhaadaa ki khiaal hai?"
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਭੈਣ ਨੂੰ ਬਿੱਲੀਆਂ ਪਸੰਦ ਹਨ।",
+     "en": "My sister likes cats.",
+     "alt": {
+      "Phonetic": "meri pain nu billiaan pasand han."
+     }
+    },
+    {
+     "text": "ਮੈਨੂੰ ਮੀਂਹ ਵਿੱਚ ਦੌੜਨਾ ਪਸੰਦ ਨਹੀਂ।",
+     "en": "I don't like running in the rain.",
+     "alt": {
+      "Phonetic": "mainu meenh vich daurnaa pasand nahin."
+     }
+    },
+    {
+     "text": "ਭੁੱਖ ਲੱਗੀ ਹੈ, ਰੋਟੀ ਖਾਈਏ?",
+     "en": "I'm hungry, shall we eat?",
+     "alt": {
+      "Phonetic": "pukkh laggi hai, roti khaaiye?"
+     }
+    },
+    {
+     "text": "ਨੱਚ ਕੇ ਬਹੁਤ ਮਜ਼ਾ ਆਇਆ।",
+     "en": "Dancing was great fun.",
+     "alt": {
+      "Phonetic": "nachch ke bahut mazaa aaiaa."
+     }
+    },
+    {
+     "text": "ਪਾਪਾ ਥੱਕ ਗਏ ਹਨ, ਸੌਂ ਰਹੇ ਹਨ।",
+     "en": "Dad is tired, he's sleeping.",
+     "alt": {
+      "Phonetic": "paapaa thakk gae han, saun rahe han."
+     }
+    },
+    {
+     "text": "ਚਾਹ ਜਾਂ ਲੱਸੀ, ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਹੈ?",
+     "en": "Tea or lassi, what do you think?",
+     "alt": {
+      "Phonetic": "chaah jaan lassi, tuhaadaa ki khiaal hai?"
+     }
+    }
    ]
   },
   {
@@ -8679,6 +9747,92 @@
       "pa_m_taaraa",
       "pa_m_naudo"
      ]
+    }
+   ],
+   "combos": [
+    {
+     "text": "ਭਰਾ ਤੇ ਉਸ ਦਾ ਯਾਰ ਘਿਓ ਖਿਚੜੀ।",
+     "en": "My brother and his friend are thick as thieves.",
+     "alt": {
+      "Phonetic": "praa te us daa yaar kio khichri."
+     }
+    },
+    {
+     "text": "ਬਿੱਲੀ ਨੌ ਦੋ ਗਿਆਰਾਂ ਹੋ ਗਈ!",
+     "en": "The cat ran off!",
+     "alt": {
+      "Phonetic": "billi nau do giaaraan ho gayi!"
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਧੀ ਮੇਰੀਆਂ ਅੱਖਾਂ ਦਾ ਤਾਰਾ ਹੈ।",
+     "en": "My daughter is the apple of my eye.",
+     "alt": {
+      "Phonetic": "meri tee meriaan akkhaan daa taaraa hai."
+     }
+    },
+    {
+     "text": "ਦਾਲ ਵਿੱਚ ਕੁਝ ਕਾਲਾ ਹੈ, ਯਾਰ।",
+     "en": "Something's fishy, mate.",
+     "alt": {
+      "Phonetic": "daal vich kujh kaalaa hai, yaar."
+     }
+    },
+    {
+     "text": "ਮੇਰਾ ਪੁੱਤਰ ਸਾਰਿਆਂ ਨੂੰ ਉਂਗਲਾਂ ਤੇ ਨਚਾਉਂਦਾ ਹੈ।",
+     "en": "My son has everyone wrapped around his finger.",
+     "alt": {
+      "Phonetic": "meraa puttar saariaan nu unglaan te nachaaundaa hai."
+     }
+    },
+    {
+     "text": "ਸਮੋਸੇ ਗਾਇਬ? ਦਾਲ ਵਿੱਚ ਕੁਝ ਕਾਲਾ ਹੈ!",
+     "en": "The samosas are gone? Something's fishy!",
+     "alt": {
+      "Phonetic": "samose gaaib? daal vich kujh kaalaa hai!"
+     }
+    },
+    {
+     "text": "ਕੁੱਤਾ ਰੋਟੀ ਲੈ ਕੇ ਨੌ ਦੋ ਗਿਆਰਾਂ!",
+     "en": "The dog grabbed the roti and ran off!",
+     "alt": {
+      "Phonetic": "kuttaa roti lai ke nau do giaaraan!"
+     }
+    },
+    {
+     "text": "ਨਾਨੀ ਤੇ ਬਿੱਲੀ ਘਿਓ ਖਿਚੜੀ ਹਨ।",
+     "en": "Grandma and the cat are inseparable.",
+     "alt": {
+      "Phonetic": "naani te billi kio khichri han."
+     }
+    },
+    {
+     "text": "ਛੋਟਾ ਭਰਾ ਮਾਂ ਦੀਆਂ ਅੱਖਾਂ ਦਾ ਤਾਰਾ ਹੈ।",
+     "en": "My little brother is Mum's darling.",
+     "alt": {
+      "Phonetic": "chhotaa praa maan diaan akkhaan daa taaraa hai."
+     }
+    },
+    {
+     "text": "ਬਿੱਲੀ ਸਾਨੂੰ ਉਂਗਲਾਂ ਤੇ ਨਚਾਉਂਦੀ ਹੈ।",
+     "en": "The cat has us wrapped around her paw.",
+     "alt": {
+      "Phonetic": "billi saanu unglaan te nachaaundi hai."
+     }
+    },
+    {
+     "text": "ਚੋਰ ਨੌ ਦੋ ਗਿਆਰਾਂ ਹੋ ਗਏ।",
+     "en": "The thieves ran off.",
+     "alt": {
+      "Phonetic": "chor nau do giaaraan ho gae."
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਭੈਣ ਤੇ ਮੈਂ ਘਿਓ ਖਿਚੜੀ ਹਾਂ।",
+     "en": "My sister and I are thick as thieves.",
+     "alt": {
+      "Phonetic": "meri pain te main kio khichri haan."
+     }
     }
    ]
   },
@@ -9319,6 +10473,92 @@
       "pa_c_vadhiya",
       "pa_c_chal"
      ]
+    }
+   ],
+   "combos": [
+    {
+     "text": "ਕੀ ਹਾਲ ਹੈ, ਭਰਾ?",
+     "en": "How's it going, brother?",
+     "alt": {
+      "Phonetic": "ki haal hai, praa?"
+     }
+    },
+    {
+     "text": "ਚੱਕ ਦੇ ਫੱਟੇ, ਕੱਲ੍ਹ ਮੈਚ ਹੈ!",
+     "en": "Go for it, the match is tomorrow!",
+     "alt": {
+      "Phonetic": "chakk de phatte, kallh maich hai!"
+     }
+    },
+    {
+     "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ, ਹੋਰ ਚਾਹ ਬਣਾਉਂਦੇ ਹਾਂ।",
+     "en": "No worries, we'll make more tea.",
+     "alt": {
+      "Phonetic": "koi gall nahin, hor chaah banaaunde haan."
+     }
+    },
+    {
+     "text": "ਬਹੁਤ ਵਧੀਆ, ਨਵਾਂ ਫ਼ੋਨ!",
+     "en": "Awesome, a new phone!",
+     "alt": {
+      "Phonetic": "bahut vadhiaa, navaan fon!"
+     }
+    },
+    {
+     "text": "ਚੱਲ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ, ਸ਼ਾਮ ਨੂੰ।",
+     "en": "OK, see you later, this evening.",
+     "alt": {
+      "Phonetic": "chall, phir milde haan, shaam nu."
+     }
+    },
+    {
+     "text": "ਕੀ ਹਾਲ ਹੈ? ਭੁੱਖ ਲੱਗੀ ਹੈ?",
+     "en": "How's it going? Hungry?",
+     "alt": {
+      "Phonetic": "ki haal hai? pukkh laggi hai?"
+     }
+    },
+    {
+     "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ, ਨਵਾਂ ਕੱਪ ਲੈ ਲਵਾਂਗੇ।",
+     "en": "No worries, we'll get a new cup.",
+     "alt": {
+      "Phonetic": "koi gall nahin, navaan kapp lai lavaange."
+     }
+    },
+    {
+     "text": "ਬਹੁਤ ਵਧੀਆ ਪਕੌੜੇ, ਯਾਰ!",
+     "en": "Awesome pakoras, mate!",
+     "alt": {
+      "Phonetic": "bahut vadhiaa pakaure, yaar!"
+     }
+    },
+    {
+     "text": "ਚੱਕ ਦੇ ਫੱਟੇ, ਦੌੜ ਸ਼ੁਰੂ!",
+     "en": "Let's go, the race is on!",
+     "alt": {
+      "Phonetic": "chakk de phatte, daur shuroo!"
+     }
+    },
+    {
+     "text": "ਭੈਣ ਨੂੰ ਮੇਰੀ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਕਹੀਂ।",
+     "en": "Say hello to your sister from me.",
+     "alt": {
+      "Phonetic": "pain nu meri sat sri akaal kahin."
+     }
+    },
+    {
+     "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ, ਕੱਲ੍ਹ ਕਰ ਲਵਾਂਗੇ।",
+     "en": "No worries, we'll do it tomorrow.",
+     "alt": {
+      "Phonetic": "koi gall nahin, kallh kar lavaange."
+     }
+    },
+    {
+     "text": "ਬਹੁਤ ਵਧੀਆ, ਮਜ਼ਾ ਆ ਗਿਆ!",
+     "en": "Awesome, that was fun!",
+     "alt": {
+      "Phonetic": "bahut vadhiaa, mazaa aa giaa!"
+     }
     }
    ]
   },
@@ -10089,6 +11329,92 @@
       "pa_ss_bhaande",
       "pa_ss_kheer"
      ]
+    }
+   ],
+   "combos": [
+    {
+     "text": "ਮੰਮੀ ਜੀ, ਚਾਹ ਮੈਂ ਬਣਾ ਦਿੰਦੀ ਹਾਂ।",
+     "en": "Mummy ji, I'll make the tea. (woman speaking)",
+     "alt": {
+      "Phonetic": "mammi ji, chaah main banaa dindi haan."
+     }
+    },
+    {
+     "text": "ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਸੀ, ਖ਼ਾਸ ਕਰਕੇ ਰੋਟੀਆਂ।",
+     "en": "The food was delicious, especially the rotis.",
+     "alt": {
+      "Phonetic": "khaanaa bahut suaad si, khaas karke rotiaan."
+     }
+    },
+    {
+     "text": "ਤੁਹਾਡਾ ਨਵਾਂ ਘਰ ਬਹੁਤ ਸੋਹਣਾ ਹੈ!",
+     "en": "Your new house is lovely!",
+     "alt": {
+      "Phonetic": "tuhaadaa navaan ghar bahut sohnaa hai!"
+     }
+    },
+    {
+     "text": "ਕੀ ਮੈਂ ਜੁੱਤੀਆਂ ਬੂਹੇ ਕੋਲ ਉਤਾਰ ਦਿਆਂ?",
+     "en": "Shall I take my shoes off by the door?",
+     "alt": {
+      "Phonetic": "ki main juttiaan boohe kol utaar diaan?"
+     }
+    },
+    {
+     "text": "ਮੰਮੀ ਜੀ, ਤੁਸੀਂ ਕੁਰਸੀ ਉੱਤੇ ਬੈਠੋ।",
+     "en": "Mummy ji, please sit on the chair.",
+     "alt": {
+      "Phonetic": "mammi ji, tusin kursi utte baitho."
+     }
+    },
+    {
+     "text": "ਥੋੜ੍ਹੀ ਖੀਰ ਹੋਰ ਮਿਲੇਗੀ? ਬਹੁਤ ਸੁਆਦ ਹੈ।",
+     "en": "Could I have a little more kheer? It's delicious.",
+     "alt": {
+      "Phonetic": "thorri kheer hor milegi? bahut suaad hai."
+     }
+    },
+    {
+     "text": "ਮੈਂ ਭਾਂਡੇ ਧੋ ਦਿਆਂ, ਤੁਸੀਂ ਆਰਾਮ ਕਰੋ।",
+     "en": "Let me wash the dishes, you rest.",
+     "alt": {
+      "Phonetic": "main paande dho diaan, tusin aaraam karo."
+     }
+    },
+    {
+     "text": "ਮੰਮੀ ਜੀ, ਪਕੌੜੇ ਬਹੁਤ ਗਰਮ ਹਨ!",
+     "en": "Mummy ji, the pakoras are very hot!",
+     "alt": {
+      "Phonetic": "mammi ji, pakaure bahut garam han!"
+     }
+    },
+    {
+     "text": "ਨਾਨੀ ਜੀ ਵੀ ਆਰਾਮ ਕਰਨ।",
+     "en": "Grandma should rest too.",
+     "alt": {
+      "Phonetic": "naani ji vi aaraam karan."
+     }
+    },
+    {
+     "text": "ਤੁਹਾਡੀ ਚਾਹ ਸਭ ਤੋਂ ਵਧੀਆ ਹੈ।",
+     "en": "Your tea is the best.",
+     "alt": {
+      "Phonetic": "tuhaadi chaah sabh ton vadhiaa hai."
+     }
+    },
+    {
+     "text": "ਮੰਮੀ ਜੀ, ਖੀਰ ਠੰਢੀ ਹੈ ਜਾਂ ਗਰਮ?",
+     "en": "Mummy ji, is the kheer cold or warm?",
+     "alt": {
+      "Phonetic": "mammi ji, kheer thandi hai jaan garam?"
+     }
+    },
+    {
+     "text": "ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਸੀ, ਧੰਨਵਾਦ ਜੀ!",
+     "en": "The food was delicious, thank you!",
+     "alt": {
+      "Phonetic": "khaanaa bahut suaad si, dhannvaad ji!"
+     }
     }
    ]
   },
@@ -10861,6 +12187,92 @@
       "pa_p_ghumman"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਮੈਨੂੰ ਤੇਰੀ ਤੇ ਬਿੱਲੀ ਦੀ ਯਾਦ ਆਉਂਦੀ ਹੈ।",
+     "en": "I miss you and the cat.",
+     "alt": {
+      "Phonetic": "mainu teri te billi di yaad aaundi hai."
+     }
+    },
+    {
+     "text": "ਸ਼ੁਭ ਰਾਤ, ਮੇਰੀ ਜਾਨ, ਸੌਂ ਜਾ।",
+     "en": "Good night, my love, go to sleep.",
+     "alt": {
+      "Phonetic": "shubh raat, meri jaan, saun jaa."
+     }
+    },
+    {
+     "text": "ਤੂੰ ਨਵੇਂ ਸੂਟ ਵਿੱਚ ਬਹੁਤ ਸੋਹਣੀ ਹੈਂ।",
+     "en": "You look so beautiful in your new outfit.",
+     "alt": {
+      "Phonetic": "toon nave soot vich bahut sohni hain."
+     }
+    },
+    {
+     "text": "ਕਿਤੇ ਘੁੰਮਣ ਚੱਲੀਏ, ਫਿਰ ਚਾਹ ਪੀਵਾਂਗੇ।",
+     "en": "Let's go out, then we'll have tea.",
+     "alt": {
+      "Phonetic": "kite kumman challiye, phir chaah peevaange."
+     }
+    },
+    {
+     "text": "ਮੈਂ ਤੈਨੂੰ ਬਹੁਤ ਪਿਆਰ ਕਰਦੀ ਹਾਂ।",
+     "en": "I love you so much. (woman speaking)",
+     "alt": {
+      "Phonetic": "main tainu bahut piaar kardi haan."
+     }
+    },
+    {
+     "text": "ਮੈਨੂੰ ਤੇਰੀ ਚਾਹ ਦੀ ਯਾਦ ਆਉਂਦੀ ਹੈ।",
+     "en": "I miss your tea.",
+     "alt": {
+      "Phonetic": "mainu teri chaah di yaad aaundi hai."
+     }
+    },
+    {
+     "text": "ਸ਼ੁਭ ਰਾਤ, ਕੱਲ੍ਹ ਫ਼ੋਨ ਕਰਾਂਗੀ।",
+     "en": "Good night, I'll call tomorrow. (woman speaking)",
+     "alt": {
+      "Phonetic": "shubh raat, kallh fon karaangi."
+     }
+    },
+    {
+     "text": "ਤੂੰ ਮੇਰੀ ਜਾਨ ਹੈਂ।",
+     "en": "You are my love.",
+     "alt": {
+      "Phonetic": "toon meri jaan hain."
+     }
+    },
+    {
+     "text": "ਕਿਤੇ ਘੁੰਮਣ ਚੱਲੀਏ, ਨਹਿਰ ਕੰਢੇ?",
+     "en": "Shall we go for a walk by the canal?",
+     "alt": {
+      "Phonetic": "kite kumman challiye, nahir kandhe?"
+     }
+    },
+    {
+     "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ, ਹਮੇਸ਼ਾ।",
+     "en": "I love you, always. (man speaking)",
+     "alt": {
+      "Phonetic": "main tainu piaar kardaa haan, hameshaa."
+     }
+    },
+    {
+     "text": "ਮੇਰੀ ਜਾਨ, ਤੂੰ ਥੱਕੀ ਲੱਗਦੀ ਹੈਂ।",
+     "en": "My love, you look tired.",
+     "alt": {
+      "Phonetic": "meri jaan, toon thakki lagdi hain."
+     }
+    },
+    {
+     "text": "ਨਵੇਂ ਘਰ ਵਿੱਚ ਸਾਡਾ ਪਹਿਲਾ ਦਿਨ!",
+     "en": "Our first day in the new home!",
+     "alt": {
+      "Phonetic": "nave ghar vich saadaa pahilaa din!"
+     }
+    }
    ]
   },
   {
@@ -11521,6 +12933,92 @@
       "pa_f_panga",
       "pa_f_phukra"
      ]
+    }
+   ],
+   "combos": [
+    {
+     "text": "ਮੰਜੇ ਨਾਲ ਪੱਖਾ? ਪੂਰਾ ਜੁਗਾੜ!",
+     "en": "A fan on the bed? Total jugaad!",
+     "alt": {
+      "Phonetic": "manje naal pakkhaa? pooraa jugaar!"
+     }
+    },
+    {
+     "text": "ਬੱਲੇ ਬੱਲੇ, ਸਮੋਸੇ ਆ ਗਏ!",
+     "en": "Hooray, the samosas are here!",
+     "alt": {
+      "Phonetic": "balle balle, samose aa gae!"
+     }
+    },
+    {
+     "text": "ਕੁੱਤੇ ਨਾਲ ਪੰਗਾ ਨਾ ਲੈ!",
+     "en": "Don't mess with the dog!",
+     "alt": {
+      "Phonetic": "kutte naal pangaa naa lai!"
+     }
+    },
+    {
+     "text": "ਉਹ ਨਵੀਂ ਕਾਰ ਵਿੱਚ ਫੁਕਰਾ ਬਣਿਆ ਫਿਰਦਾ ਹੈ।",
+     "en": "He's showing off in his new car.",
+     "alt": {
+      "Phonetic": "uh navin kaar vich phukraa baniaa phirdaa hai."
+     }
+    },
+    {
+     "text": "ਪੱਕਾ ਵਾਅਦਾ? ਕੱਲ੍ਹ ਆਵੇਂਗਾ?",
+     "en": "Promise? You'll come tomorrow?",
+     "alt": {
+      "Phonetic": "pakkaa vaadaa? kallh aavengaa?"
+     }
+    },
+    {
+     "text": "ਨਾਨੀ ਨੇ ਬੋਤਲ ਨਾਲ ਜੁਗਾੜ ਕੀਤਾ।",
+     "en": "Grandma rigged up a fix with a bottle.",
+     "alt": {
+      "Phonetic": "naani ne botal naal jugaar keetaa."
+     }
+    },
+    {
+     "text": "ਭੈਣ ਨਾਲ ਪੰਗਾ ਨਾ ਲੈ, ਯਾਰ!",
+     "en": "Don't pick a fight with your sister, mate!",
+     "alt": {
+      "Phonetic": "pain naal pangaa naa lai, yaar!"
+     }
+    },
+    {
+     "text": "ਬੱਲੇ ਬੱਲੇ, ਭਰਾ ਦਾ ਵਿਆਹ ਹੈ!",
+     "en": "Hooray, it's my brother's wedding!",
+     "alt": {
+      "Phonetic": "balle balle, praa daa viaah hai!"
+     }
+    },
+    {
+     "text": "ਪੱਕਾ, ਮੈਂ ਪਕੌੜੇ ਨਹੀਂ ਖਾਵਾਂਗਾ।",
+     "en": "Promise, I won't eat the pakoras. (man speaking)",
+     "alt": {
+      "Phonetic": "pakkaa, main pakaure nahin khaavaangaa."
+     }
+    },
+    {
+     "text": "ਬਿੱਲੀ ਵੀ ਬਹੁਤ ਫੁਕਰੀ ਹੈ!",
+     "en": "The cat is a show-off too!",
+     "alt": {
+      "Phonetic": "billi vi bahut phukri hai!"
+     }
+    },
+    {
+     "text": "ਅੰਬ ਪੱਕੇ ਹਨ, ਬੱਲੇ ਬੱਲੇ!",
+     "en": "The mangoes are ripe, hooray!",
+     "alt": {
+      "Phonetic": "amb pakke han, balle balle!"
+     }
+    },
+    {
+     "text": "ਇਹ ਜੁਗਾੜ ਪੱਕਾ ਚੱਲੇਗਾ!",
+     "en": "This jugaad will definitely work!",
+     "alt": {
+      "Phonetic": "ih jugaar pakkaa challegaa!"
+     }
     }
    ]
   },
@@ -12197,6 +13695,92 @@
       "pa_v_langar"
      ]
     }
+   ],
+   "combos": [
+    {
+     "text": "ਵਿਸਾਖੀ ਦੀਆਂ ਵਧਾਈਆਂ, ਨਾਨੀ ਜੀ!",
+     "en": "Happy Vaisakhi, Grandma!",
+     "alt": {
+      "Phonetic": "visaakhi diaan vadhaaiaan, naani ji!"
+     }
+    },
+    {
+     "text": "ਖੇਤਾਂ ਵਿੱਚ ਕਣਕ ਪੱਕ ਗਈ ਹੈ।",
+     "en": "The wheat in the fields is ripe.",
+     "alt": {
+      "Phonetic": "khetaan vich kanak pakk gayi hai."
+     }
+    },
+    {
+     "text": "ਮੇਲੇ ਚੱਲੀਏ? ਉੱਥੇ ਜਲੇਬੀਆਂ ਹਨ!",
+     "en": "Shall we go to the fair? There are jalebis!",
+     "alt": {
+      "Phonetic": "mele challiye? utthe jalebiaan han!"
+     }
+    },
+    {
+     "text": "ਆਓ, ਭਰਾ ਨਾਲ ਭੰਗੜਾ ਪਾਈਏ!",
+     "en": "Come on, let's do bhangra with my brother!",
+     "alt": {
+      "Phonetic": "aao, praa naal pangraa paaiye!"
+     }
+    },
+    {
+     "text": "ਲੰਗਰ ਵਿੱਚ ਦਾਲ ਤੇ ਗਰਮ ਰੋਟੀਆਂ।",
+     "en": "Daal and hot rotis at the langar.",
+     "alt": {
+      "Phonetic": "langar vich daal te garam rotiaan."
+     }
+    },
+    {
+     "text": "ਚਾਚਾ ਜੀ ਢੋਲ ਵਜਾਉਂਦੇ ਹਨ, ਅਸੀਂ ਨੱਚਦੇ ਹਾਂ।",
+     "en": "Uncle plays the dhol, we dance.",
+     "alt": {
+      "Phonetic": "chaachaa ji dhol vajaaunde han, asin nachde haan."
+     }
+    },
+    {
+     "text": "ਕਣਕ ਪੱਕ ਗਈ, ਬੱਲੇ ਬੱਲੇ!",
+     "en": "The wheat is ripe, hooray!",
+     "alt": {
+      "Phonetic": "kanak pakk gayi, balle balle!"
+     }
+    },
+    {
+     "text": "ਲੰਗਰ ਛਕੋ ਜੀ, ਠੰਢਾ ਪਾਣੀ ਵੀ ਹੈ।",
+     "en": "Please have langar, there's cold water too.",
+     "alt": {
+      "Phonetic": "langar chhako ji, thandaa paani vi hai."
+     }
+    },
+    {
+     "text": "ਮੇਲੇ ਵਿੱਚ ਬੱਚੇ ਘੋੜੇ ਉੱਤੇ ਬੈਠੇ।",
+     "en": "At the fair the children rode a horse.",
+     "alt": {
+      "Phonetic": "mele vich bachche ghore utte baithe."
+     }
+    },
+    {
+     "text": "ਵਿਸਾਖੀ ਤੇ ਸਾਰਾ ਪਿੰਡ ਭੰਗੜਾ ਪਾਉਂਦਾ ਹੈ।",
+     "en": "At Vaisakhi the whole village does bhangra.",
+     "alt": {
+      "Phonetic": "visaakhi te saaraa pind pangraa paaundaa hai."
+     }
+    },
+    {
+     "text": "ਮੇਲੇ ਚੱਲੀਏ, ਮਾਂ ਨੂੰ ਵੀ ਲੈ ਚੱਲੀਏ।",
+     "en": "Let's go to the fair, and take Mum too.",
+     "alt": {
+      "Phonetic": "mele challiye, maan nu vi lai challiye."
+     }
+    },
+    {
+     "text": "ਵਧਾਈਆਂ! ਇਸ ਸਾਲ ਕਣਕ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+     "en": "Congratulations! The wheat is great this year.",
+     "alt": {
+      "Phonetic": "vadhaaiaan! is saal kanak bahut vadhiaa hai."
+     }
+    }
    ]
   },
   {
@@ -12456,10 +14040,10 @@
    "lexicon_ids": []
   },
   {
-   "id": "pa_p_shahmukhi",
-   "title": "ਸ਼ਾਹਮੁਖੀ",
-   "visual": "📝",
-   "about": "Reading the Perso-Arabic script of Pakistani Punjab",
+   "id": "pa_p_siyasat",
+   "title": "ਸਿਆਸਤ ਤੇ ਬਹਿਸ",
+   "visual": "🗳️",
+   "about": "Politics and debate: agree, disagree, argue politely",
    "planned": true,
    "lexicon_ids": []
   }
@@ -12565,7 +14149,7 @@
     "pa_p_mazaak",
     "pa_p_boliyan",
     "pa_p_rasmi",
-    "pa_p_shahmukhi"
+    "pa_p_siyasat"
    ]
   },
   {
@@ -12625,98 +14209,7 @@
    ]
   }
  ],
- "sprint_frames": [
-  {
-   "needs": [
-    "direct_sg"
-   ],
-   "text": "ਇਹ {direct_sg} ਹੈ।",
-   "ph": "ih {ph:direct_sg} hai.",
-   "visual": "{v}",
-   "en": "This is {en:direct_sg}."
-  },
-  {
-   "needs": [
-    "direct_sg"
-   ],
-   "text": "{direct_sg} ਕਿੱਥੇ ਹੈ?",
-   "ph": "{ph:direct_sg} kitthe hai?",
-   "visual": "❓{v}",
-   "en": "Where is the {gloss}?"
-  },
-  {
-   "needs": [
-    "direct_pl"
-   ],
-   "text": "ਇਹ {direct_pl} ਹਨ।",
-   "ph": "ih {ph:direct_pl} han.",
-   "visual": "{v}{v}",
-   "en": "These are {en:direct_pl}."
-  },
-  {
-   "needs": [
-    "direct_pl"
-   ],
-   "text": "ਮੈਨੂੰ {direct_pl} ਪਸੰਦ ਹਨ।",
-   "ph": "mainu {ph:direct_pl} pasand han.",
-   "visual": "👍{v}{v}",
-   "en": "I like {en:direct_pl}."
-  },
-  {
-   "needs": [
-    "big"
-   ],
-   "text": "ਉਹ {big} ਹੈ।",
-   "ph": "uh {ph:big} hai.",
-   "visual": "⬆️{v}",
-   "en": "That's {en:big}."
-  },
-  {
-   "needs": [
-    "at"
-   ],
-   "text": "ਬਿੱਲੀ {at} ਹੈ।",
-   "ph": "billi {ph:at} hai.",
-   "visual": "🐈📍{v}",
-   "en": "The cat is {en:at}."
-  },
-  {
-   "needs": [
-    "my"
-   ],
-   "text": "{my} ਕਿੱਥੇ ਹੈ?",
-   "ph": "{ph:my} kitthe hai?",
-   "visual": "❓{v}",
-   "en": "Where is {en:my}?"
-  },
-  {
-   "needs": [
-    "present"
-   ],
-   "text": "ਅੱਜ {present}।",
-   "ph": "ajj {ph:present}.",
-   "visual": "▶️{v}",
-   "en": "Today {en:present}."
-  },
-  {
-   "needs": [
-    "present"
-   ],
-   "text": "ਹਰ ਰੋਜ਼ {present}।",
-   "ph": "har roz {ph:present}.",
-   "visual": "🔁{v}",
-   "en": "Every day {en:present}."
-  },
-  {
-   "needs": [
-    "past"
-   ],
-   "text": "ਕੱਲ੍ਹ {past}।",
-   "ph": "kallh {ph:past}.",
-   "visual": "⏪{v}",
-   "en": "Yesterday {en:past}."
-  }
- ],
+ "sprint_frames": [],
  "characters": {
   "👴": "Dadaji",
   "👵": "Biji",
@@ -12726,5 +14219,6 @@
   "👧": "Jasleen",
   "🧑‍🍳": "Bittu",
   "👩‍🦳": "Mummy ji"
- }
+ },
+ "dialogue_support": "english"
 }

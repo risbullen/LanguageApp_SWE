@@ -195,6 +195,8 @@ const BADGES: Record<string, [string, string]> = {
   song_full: ['Sing along', 'yellow'],
   fluency: ['Speaking sprint', 'green'],
   read: ['Read it', 'purple'],
+  combo_listen: ['Words together', 'yellow'],
+  combo_build: ['Build the sentence', 'blue'],
 };
 export function Badge({ kind, retry, hard }: { kind: string; retry?: boolean; hard?: boolean }) {
   const [label, tone] = BADGES[kind] ?? [kind, 'blue'];
@@ -423,6 +425,20 @@ export function Phonetic({ form }: { form?: { alt?: { Phonetic?: string } } }) {
   return (
     <span className="phonetic" lang="en">
       🗣 {ph}
+      {/* how to read it: a span, not a button, because it can sit inside an answer button */}
+      <span
+        role="button"
+        tabIndex={0}
+        className="phonetic-help"
+        aria-label="How to read this spelling"
+        onClick={(e) => {
+          e.stopPropagation();
+          e.preventDefault();
+          window.dispatchEvent(new Event('open-sound-guide'));
+        }}
+      >
+        ⓘ
+      </span>
     </span>
   );
 }

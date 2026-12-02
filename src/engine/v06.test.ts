@@ -10,9 +10,9 @@ const seeded = (seed = 1) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 
 /** Rough seconds per exercise, to check the Four Strands balance from the research. */
 const SECONDS: Record<string, number> = {
   prime: 15, listen_pick: 10, structured: 10, rule: 20, minimal_pair: 12, tiles: 25, cloze: 15, article: 10,
-  speak: 20, dialogue: 60, fluency: 180, song_line: 20, song_full: 40,
+  speak: 20, dialogue: 60, fluency: 180, song_line: 20, song_full: 40, read: 10, combo_listen: 12, combo_build: 25,
 };
-const NOT_AUDIO = new Set(['tiles', 'cloze', 'article']); // reading/spelling tasks
+const NOT_AUDIO = new Set(['tiles', 'cloze', 'article', 'combo_build']); // reading/spelling tasks
 const LANGUAGE_FOCUS = new Set(['rule', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article']);
 /** ~20 s per conversation turn (listen, think, answer, hear the reply) */
 function dialogueSeconds(s: Extract<Step, { kind: 'dialogue' }>) {
@@ -97,13 +97,12 @@ describe('v0.7 sentence sprint', () => {
       }
     }
   });
-  it('fills frames correctly', async () => {
+  it('uses the hand-written combinations (real sentences), no generic frames', async () => {
     const { sprintSentences } = await import('./sprint');
     const s = sprintSentences(sv, 'fika').map((x) => x.text);
-    expect(s).toContain('Jag vill ha en kopp.');
-    expect(s).toContain('Här är koppen.');
-    expect(s).toContain('Jag ser tre koppar.');
-    expect(sprintSentences(sv, 'verb1').map((x) => x.en)).toContain('Yesterday I ate.');
+    expect(s).toContain('Kaffet är varmt och gott.');
+    expect(s).not.toContain('Jag vill ha en kopp.');
+    expect(sprintSentences(sv, 'verb1').map((x) => x.en)).toContain('Yesterday I ate two buns.');
   });
 });
 

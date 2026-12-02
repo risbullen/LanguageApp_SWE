@@ -2,6 +2,7 @@ import type { Pack, Lexeme, Unit } from '../content/schema';
 import { lexMap } from '../content/index';
 import type { Progress } from './store';
 import { isDue } from './scheduler';
+import { usableCombos } from './vocab';
 
 /**
  * The session loop from the research, in order:
@@ -23,14 +24,16 @@ export type Exercise =
   | { kind: 'song_line'; line: number; options: string[] } // hear a line, fill the missing word
   | { kind: 'song_full' } // whole song, karaoke-style
   | { kind: 'fluency' }
-  | { kind: 'read'; lexId: string; options: string[] }; // see the script, pick the phonetic spelling // speaking sprint: same talk 3×, 60 → 45 → 30 s (Nation's 4-3-2)
+  | { kind: 'read'; lexId: string; options: string[] } // see the script, pick the phonetic spelling
+  | { kind: 'combo_listen'; combo: number; options: number[] } // hear a combination sentence, pick its meaning
+  | { kind: 'combo_build'; combo: number }; // English → build the sentence from word tiles
 
 /** Speaking-sprint round lengths for A1/A2 learners (the 4:3:2 ratio, scaled down). */
 export const FLUENCY_ROUNDS = [60, 45, 30] as const;
 
 export type Step = Exercise & { key: string; retry?: boolean; unitId: string };
 
-export const SCORED = new Set(['listen_pick', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'speak', 'read']);
+export const SCORED = new Set(['listen_pick', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'speak', 'read', 'combo_listen', 'combo_build']);
 
 /** Phonetic (easy English) spelling of a lexeme's first form, if the pack has one. */
 export const phoneticOf = (l: Lexeme) => l.forms[0].alt?.Phonetic;
@@ -48,6 +51,14 @@ function readIt(pack: Pack, lexId: string, rng: Rng): Exercise | null {
   const others = [...new Set(pool.filter((o) => o.id !== lexId).map(phoneticOf).filter((x): x is string => !!x && x !== right))];
   if (others.length < 2) return null;
   return { kind: 'read', lexId, options: shuffle([right, ...sample(others.slice(0, Math.max(2, sameUnit.length - 1)), 2, rng)], rng) };
+}
+
+/** Hear a combination sentence, pick its English meaning among 3 from the same unit. */
+function comboListen(pack: Pack, unitId: string, combo: number, rng: Rng): Exercise | null {
+  const unit = pack.units.find((u) => u.id === unitId)!;
+  const others = unit.combos.map((_, i) => i).filter((i) => i !== combo && unit.combos[i].en !== unit.combos[combo].en);
+  if (others.length < 2) return null;
+  return { kind: 'combo_listen', combo, options: shuffle([combo, ...sample(others, 2, rng)], rng) };
 }
 
 /** How far back a failed item is re-inserted: far enough that it leaves working memory. */
@@ -232,7 +243,15 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   const shuffled = shuffle(fresh, rng);
   const isLetter = (id: string) => lex.get(id)?.pos === 'letter';
   const tileable = shuffled.filter((id) => !isLetter(id));
-  if (tileable.length) ex.push({ kind: 'tiles', lexId: tileable[0], tag: firstForm(lex.get(tileable[0])!).tag });
+  // the unit's words in combination: hear a sentence that combines them, then build another one
+  // (a built sentence takes the place of the single-word tiles, so lessons don't get longer)
+  const knownNow = new Set([...introduced, ...fresh]);
+  const toBuild = shuffle(usableCombos(pack, unit, knownNow, 'build'), rng);
+  const toHear = shuffle(usableCombos(pack, unit, knownNow, 'listen'), rng).filter((i) => i !== toBuild[0]);
+  const heard = toHear.length ? comboListen(pack, unit.id, toHear[0], rng) : null;
+  if (heard) ex.push(heard);
+  if (toBuild.length) ex.push({ kind: 'combo_build', combo: toBuild[0] });
+  else if (tileable.length) ex.push({ kind: 'tiles', lexId: tileable[0], tag: firstForm(lex.get(tileable[0])!).tag });
   // reading the script: for packs whose script isn't Latin, read each new word into its phonetic spelling
   if (pack.script_metadata.primary_script !== 'Latin')
     for (const id of shuffled) {
@@ -273,6 +292,11 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   // 6 · end with a conversation
   if (endDialogue) ex.push(endDialogue);
 
+  // keep lessons short (≤ 15 steps): the combination-listening step gives way first
+  if (ex.length > 15) {
+    const at = ex.findIndex((e) => e.kind === 'combo_listen');
+    if (at >= 0) ex.splice(at, 1);
+  }
   return ex.map((e, i) => ({ ...e, key: `s${i}`, unitId }));
 }
 
@@ -304,6 +328,10 @@ export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random):
     }
     case 'structured':
       return { ...e, answer: e.answer === 0 ? 1 : 0 };
+    case 'combo_build':
+      return e; // same sentence again: building it is the point
+    case 'combo_listen':
+      return e;
     case 'minimal_pair':
       return { ...e, answer: e.answer === 0 ? 1 : 0 };
     default:

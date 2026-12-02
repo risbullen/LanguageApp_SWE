@@ -7,7 +7,7 @@ import { getVoiceSource } from '../audio/tts';
 import { sfx } from '../audio/sfx';
 import { Badge } from './common';
 import { Ctx, useApp } from '../ctx';
-import { Article, Cloze, ListenPick, MinimalPair, Prime, ReadIt, Rule, Structured, Tiles, type Done } from './exercises';
+import { Article, Cloze, ComboBuild, ComboListen, ListenPick, MinimalPair, Prime, ReadIt, Rule, Structured, Tiles, type Done } from './exercises';
 import { Speak } from './Speak';
 import { Dialogue } from './Dialogue';
 import { SongFull, SongLine } from './Song';
@@ -176,16 +176,17 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
         });
       } else setCombo(0);
     }
-    if (correct !== null && SCORED.has(step.kind) && lexId) {
-      const o = (outcomes.current[lexId] ??= { lapsed: false, ratings: [] });
+    if (correct !== null && SCORED.has(step.kind)) {
+      // (combination sentences have no single word to schedule, but are scored and retried)
+      const o = lexId ? (outcomes.current[lexId] ??= { lapsed: false, ratings: [] }) : null;
       if (!step.retry) {
         recent.current.push(correct);
         stats.current.scored++;
         if (correct) stats.current.firstTry++;
       }
-      if (correct && !step.retry) o.ratings.push(ratingFromLatency(step.kind, Date.now() - shownAt.current));
+      if (o && correct && !step.retry) o.ratings.push(ratingFromLatency(step.kind, Date.now() - shownAt.current));
       if (!correct) {
-        o.lapsed = true;
+        if (o) o.lapsed = true;
         // sticky buffer: comes back a few items later, in a different format, at most once
         // per session (a second miss is left to the long-term scheduler, no endless loops)
         if (!step.retry) {
@@ -286,6 +287,8 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
           {step.kind === 'song_full' && <SongFull {...props} />}
           {step.kind === 'fluency' && <Fluency {...props} />}
           {step.kind === 'read' && <ReadIt {...props} />}
+          {step.kind === 'combo_listen' && <ComboListen {...props} />}
+          {step.kind === 'combo_build' && <ComboBuild {...props} />}
         </main>
       </div>
     </Ctx.Provider>

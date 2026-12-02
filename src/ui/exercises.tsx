@@ -306,7 +306,11 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
   const f = formOf(l, step.tag);
   // phrases are built from word tiles (sentence builder), single words from letters
   const wordMode = t(f).trim().includes(' ');
-  const split = (s: string) => (wordMode ? s.trim().split(/\s+/) : graphemes(s));
+  // punctuation is never part of the answer: "Orka!" is built as O-r-k-a
+  const split = (s: string) => {
+    const bare = s.replace(/[!?.,…¡¿;:"“”«»।॥]/g, '').trim();
+    return wordMode ? bare.split(/\s+/).filter(Boolean) : graphemes(bare.replace(/\s+/g, ''));
+  };
   const target = useMemo(() => split(t(f)), [f, t]); // eslint-disable-line react-hooks/exhaustive-deps
   const tiles = useMemo(() => {
     // distractors: pieces of other words/phrases in the pack that aren't in this one
@@ -480,6 +484,129 @@ export function ReadIt({ step, onDone }: P<'read'>) {
       </div>
       {!picked && <DontKnow onClick={() => setPicked(IDK)} />}
       {picked && <Reveal lex={l} tag={f.tag} correct={picked === right} onDone={onDone} />}
+    </div>
+  );
+}
+
+/* ───────────── Combinations: the unit's words together in a real sentence ───────────── */
+function ComboReveal({ unitId, combo, correct, onDone }: { unitId: string; combo: number; correct: boolean; onDone: Done }) {
+  const { pack, script } = useApp();
+  const t = useText();
+  const c = pack.units.find((u) => u.id === unitId)!.combos[combo];
+  useEffect(() => {
+    if (correct) sfx.correct();
+  }, [correct]);
+  return (
+    <>
+      <div className={`reveal ${correct ? 'good' : 'fix'}`} role="status">
+        <div className="reveal-head">{correct ? 'Yes!' : 'This one:'}</div>
+        <div className="reveal-body">
+          <ScriptText script={script}>{t(c)}</ScriptText>
+          <SpeakerButton audioId={`combo.${unitId}.${combo}`} text={c.text} auto />
+        </div>
+        <Phonetic form={c} />
+        <English text={c.en} />
+        <FlagButton id={`combo:${unitId}:${combo}`} text={c.text} />
+      </div>
+      <Continue onClick={() => onDone(correct)} tone={correct ? 'good' : 'fix'} />
+    </>
+  );
+}
+
+/** Hear a sentence that combines the unit's words → pick what it means. */
+export function ComboListen({ step, onDone }: P<'combo_listen'>) {
+  const { pack } = useApp();
+  const unit = pack.units.find((u) => u.id === step.unitId)!;
+  const c = unit.combos[step.combo];
+  const [picked, setPicked] = useState<number | null>(null);
+  return (
+    <div className="exercise">
+      <p className="instruction">What does it mean?</p>
+      <div className="center">
+        <SpeakerButton audioId={`combo.${unit.id}.${step.combo}`} text={c.text} auto />
+      </div>
+      <div className="choices">
+        {step.options.map((o) => {
+          const state = picked !== null && (o === step.combo ? 'right' : o === picked ? 'wrong' : 'dim');
+          return (
+            <button type="button" key={o} className={`option choice ${state || ''}`} disabled={picked !== null} onClick={() => setPicked(o)}>
+              {unit.combos[o].en}
+            </button>
+          );
+        })}
+      </div>
+      {picked === null && <DontKnow onClick={() => setPicked(-1)} />}
+      {picked !== null && <ComboReveal unitId={unit.id} combo={step.combo} correct={picked === step.combo} onDone={onDone} />}
+    </div>
+  );
+}
+
+/** English (+ how it sounds) → build the sentence from word tiles. */
+export function ComboBuild({ step, onDone }: P<'combo_build'>) {
+  const { pack, script } = useApp();
+  const t = useText();
+  const unit = pack.units.find((u) => u.id === step.unitId)!;
+  const c = unit.combos[step.combo];
+  const words = (s: string) =>
+    s
+      .replace(/[!?.,…¡¿;:"“”«»।॥]/g, '')
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean);
+  const target = useMemo(() => words(t(c)), [c]); // eslint-disable-line react-hooks/exhaustive-deps
+  const tiles = useMemo(() => {
+    // one or two words from the unit's other sentences that aren't in this one
+    const lower = new Set(target.map((w) => w.toLowerCase()));
+    const pool = [...new Set(unit.combos.flatMap((o, i) => (i === step.combo ? [] : words(t(o)))))].filter((w) => !lower.has(w.toLowerCase()));
+    const extra = pool.sort(() => Math.random() - 0.5).slice(0, 2);
+    return buildTiles(target, extra, true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [step.key]);
+  const [placed, setPlaced] = useState<number[]>([]);
+  const [result, setResult] = useState<boolean | null>(null);
+  const tap = (i: number) => {
+    if (result !== null) return;
+    const next = [...placed, i];
+    setPlaced(next);
+    if (next.length === target.length) setResult(spells(tiles, next, target, true));
+  };
+  return (
+    <div className="exercise">
+      <p className="instruction">Say it in {pack.name}: build the sentence.</p>
+      <div className="center">
+        <div className="cue cue-lg">
+          <span className="cue-en" lang="en">
+            {c.en}
+          </span>
+        </div>
+        <Phonetic form={c} />
+        <SpeakerButton audioId={`combo.${unit.id}.${step.combo}`} text={c.text} />
+      </div>
+      <div className="slots words" data-script={script}>
+        {target.map((_, k) => {
+          const tile = placed[k] !== undefined ? tiles.find((x) => x.i === placed[k]) : undefined;
+          return (
+            <button
+              type="button"
+              key={k}
+              className={`slot ${tile ? 'filled' : ''}`}
+              onClick={() => tile && result === null && setPlaced(placed.filter((_, idx) => idx !== k))}
+              disabled={!tile || result !== null}
+            >
+              <ScriptText script={script}>{tile?.g ?? ''}</ScriptText>
+            </button>
+          );
+        })}
+      </div>
+      <div className="tiles">
+        {tiles.map(({ g, i }) => (
+          <button type="button" key={i} className="tile" disabled={placed.includes(i) || result !== null} onClick={() => tap(i)}>
+            <ScriptText script={script}>{g}</ScriptText>
+          </button>
+        ))}
+      </div>
+      {result === null && <DontKnow onClick={() => setResult(false)} />}
+      {result !== null && <ComboReveal unitId={unit.id} combo={step.combo} correct={result} onDone={onDone} />}
     </div>
   );
 }

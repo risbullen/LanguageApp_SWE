@@ -21,7 +21,10 @@
   "def_pl": "👉{v}{v}{v}",
   "phrase": "{v}",
   "present": "▶️{v}",
-  "past": "⏪{v}"
+  "past": "⏪{v}",
+  "adj_utr": "{v}",
+  "adj_neu": "{v}",
+  "adj_pl": "{v}{v}"
  },
  "lexicon": [
   {
@@ -877,7 +880,12 @@
      "en": "ate (before)"
     }
    ],
-   "gloss": "eat"
+   "gloss": "eat",
+   "also": [
+    "äta",
+    "ät",
+    "ätit"
+   ]
   },
   {
    "id": "sv_dricka",
@@ -896,7 +904,12 @@
      "en": "drank (before)"
     }
    ],
-   "gloss": "drink"
+   "gloss": "drink",
+   "also": [
+    "dricka",
+    "drick",
+    "druckit"
+   ]
   },
   {
    "id": "sv_sova",
@@ -915,7 +928,11 @@
      "en": "slept (before)"
     }
    ],
-   "gloss": "sleep"
+   "gloss": "sleep",
+   "also": [
+    "sova",
+    "sovit"
+   ]
   },
   {
    "id": "sv_dansa",
@@ -936,7 +953,10 @@
      "en": "danced (before)"
     }
    ],
-   "gloss": "dance"
+   "gloss": "dance",
+   "also": [
+    "dansa"
+   ]
   },
   {
    "id": "sv_springa",
@@ -955,7 +975,11 @@
      "en": "ran (before)"
     }
    ],
-   "gloss": "run"
+   "gloss": "run",
+   "also": [
+    "springa",
+    "sprungit"
+   ]
   },
   {
    "id": "sv_lasa",
@@ -976,7 +1000,11 @@
      "en": "read (before)"
     }
    ],
-   "gloss": "read"
+   "gloss": "read",
+   "also": [
+    "läsa",
+    "läst"
+   ]
   },
   {
    "id": "sv_simma",
@@ -997,7 +1025,10 @@
      "en": "swam (before)"
     }
    ],
-   "gloss": "swim"
+   "gloss": "swim",
+   "also": [
+    "simma"
+   ]
   },
   {
    "id": "sv_sjunga",
@@ -1016,7 +1047,11 @@
      "en": "sang (before)"
     }
    ],
-   "gloss": "sing"
+   "gloss": "sing",
+   "also": [
+    "sjunga",
+    "sjungit"
+   ]
   },
   {
    "id": "sv_p_tyckerom",
@@ -2128,6 +2163,205 @@
      ]
     }
    ]
+  },
+  {
+   "id": "sv_kaffe",
+   "visual": "☕",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "coffee",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "kaffe",
+     "en": "coffee"
+    },
+    {
+     "tag": "def_sg",
+     "text": "kaffet",
+     "en": "the coffee"
+    }
+   ]
+  },
+  {
+   "id": "sv_varm",
+   "visual": "🔥",
+   "pos": "adjective",
+   "gloss": "warm",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "varm",
+     "en": "warm (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "varmt",
+     "en": "warm (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "varma",
+     "en": "warm (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv_god",
+   "visual": "😋",
+   "pos": "adjective",
+   "gloss": "tasty",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "god",
+     "en": "tasty (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "gott",
+     "en": "tasty (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "goda",
+     "en": "tasty (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv_stor",
+   "visual": "🐘",
+   "pos": "adjective",
+   "gloss": "big",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "stor",
+     "en": "big (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "stort",
+     "en": "big (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "stora",
+     "en": "big (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv_se",
+   "visual": "👀",
+   "pos": "verb",
+   "gloss": "see",
+   "also": [
+    "se",
+    "sett"
+   ],
+   "forms": [
+    {
+     "tag": "present",
+     "text": "ser",
+     "en": "sees (now)"
+    },
+    {
+     "tag": "past",
+     "text": "såg",
+     "en": "saw (before)"
+    }
+   ]
+  },
+  {
+   "id": "sv_ny",
+   "visual": "✨",
+   "pos": "adjective",
+   "gloss": "new",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "ny",
+     "en": "new (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "nytt",
+     "en": "new (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "nya",
+     "en": "new (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv_oppna",
+   "visual": "🔓",
+   "pos": "verb",
+   "gloss": "open",
+   "also": [
+    "öppna"
+   ],
+   "forms": [
+    {
+     "tag": "present",
+     "text": "öppnar",
+     "en": "opens (now)"
+    },
+    {
+     "tag": "past",
+     "text": "öppnade",
+     "en": "opened (before)"
+    }
+   ]
+  },
+  {
+   "id": "sv_bo",
+   "visual": "🏡",
+   "pos": "verb",
+   "gloss": "live",
+   "also": [
+    "bo"
+   ],
+   "forms": [
+    {
+     "tag": "present",
+     "text": "bor",
+     "en": "lives (now)"
+    },
+    {
+     "tag": "past",
+     "text": "bodde",
+     "en": "lived (before)"
+    }
+   ]
+  },
+  {
+   "id": "sv_gammal",
+   "visual": "👴",
+   "pos": "adjective",
+   "gloss": "old",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "gammal",
+     "en": "old (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "gammalt",
+     "en": "old (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "gamla",
+     "en": "old (plural, or 'the')"
+    }
+   ]
   }
  ],
  "units": [
@@ -2141,7 +2375,10 @@
     "sv_kaka",
     "sv_smorgas",
     "sv_glas",
-    "sv_tarta"
+    "sv_tarta",
+    "sv_kaffe",
+    "sv_varm",
+    "sv_god"
    ],
    "grammar_focus": {
     "contrast": [
@@ -2631,7 +2868,57 @@
      }
     ]
    ],
-   "about": "Order coffee, buns and cake at a café"
+   "about": "Order coffee, buns and cake at a café",
+   "combos": [
+    {
+     "text": "En kopp kaffe och en bulle, tack.",
+     "en": "A cup of coffee and a bun, please."
+    },
+    {
+     "text": "Kaffet är varmt och gott.",
+     "en": "The coffee is warm and good."
+    },
+    {
+     "text": "Bullen är varm, kakan är kall.",
+     "en": "The bun is warm, the cookie is cold."
+    },
+    {
+     "text": "Två koppar kaffe och två bullar.",
+     "en": "Two cups of coffee and two buns."
+    },
+    {
+     "text": "Tårtan är god men söt.",
+     "en": "The cake is good but sweet."
+    },
+    {
+     "text": "Vill du ha ett glas vatten?",
+     "en": "Would you like a glass of water?"
+    },
+    {
+     "text": "Smörgåsarna är goda och varma.",
+     "en": "The sandwiches are tasty and warm."
+    },
+    {
+     "text": "Jag tar en smörgås och kaffe.",
+     "en": "I'll have a sandwich and coffee."
+    },
+    {
+     "text": "Kakorna är goda, ta en till!",
+     "en": "The cookies are good, have another one!"
+    },
+    {
+     "text": "Glaset är tomt, koppen är full.",
+     "en": "The glass is empty, the cup is full."
+    },
+    {
+     "text": "Är kaffet varmt?",
+     "en": "Is the coffee warm?"
+    },
+    {
+     "text": "Bullarna och tårtan står på bordet.",
+     "en": "The buns and the cake are on the table."
+    }
+   ]
   },
   {
    "id": "djur",
@@ -2643,7 +2930,9 @@
     "sv_hast",
     "sv_fagel",
     "sv_far",
-    "sv_ko"
+    "sv_ko",
+    "sv_stor",
+    "sv_se"
    ],
    "grammar_focus": {
     "contrast": [
@@ -3163,7 +3452,57 @@
      ]
     }
    ],
-   "about": "Name animals and talk about pets"
+   "about": "Name animals and talk about pets",
+   "combos": [
+    {
+     "text": "Hunden är stor och katten är liten.",
+     "en": "The dog is big and the cat is small."
+    },
+    {
+     "text": "Jag ser två hästar och en ko.",
+     "en": "I see two horses and a cow."
+    },
+    {
+     "text": "Fåglarna tar bullen!",
+     "en": "The birds are taking the bun!"
+    },
+    {
+     "text": "Såg du den stora hästen?",
+     "en": "Did you see the big horse?"
+    },
+    {
+     "text": "Katten dricker mjölk ur ett glas.",
+     "en": "The cat drinks milk out of a glass."
+    },
+    {
+     "text": "Korna är stora, fåren är små.",
+     "en": "The cows are big, the sheep are small."
+    },
+    {
+     "text": "Hunden vill ha en kaka!",
+     "en": "The dog wants a cookie!"
+    },
+    {
+     "text": "Jag ser en fågel i trädet.",
+     "en": "I see a bird in the tree."
+    },
+    {
+     "text": "Hästarna är stora och fina.",
+     "en": "The horses are big and lovely."
+    },
+    {
+     "text": "Katten vill ha tårtan!",
+     "en": "The cat wants the cake!"
+    },
+    {
+     "text": "Ser du hunden? Den är stor!",
+     "en": "Do you see the dog? It's big!"
+    },
+    {
+     "text": "Kon ger mjölk till kaffet.",
+     "en": "The cow gives milk for the coffee."
+    }
+   ]
   },
   {
    "id": "hemma",
@@ -3175,7 +3514,9 @@
     "sv_sang",
     "sv_dorr",
     "sv_fonster",
-    "sv_lampa"
+    "sv_lampa",
+    "sv_ny",
+    "sv_oppna"
    ],
    "article_cloze": true,
    "grammar_focus": {
@@ -3731,7 +4072,57 @@
      }
     ]
    ],
-   "about": "Talk about a home: house, rooms, furniture"
+   "about": "Talk about a home: house, rooms, furniture",
+   "combos": [
+    {
+     "text": "Huset är nytt och stort.",
+     "en": "The house is new and big."
+    },
+    {
+     "text": "Kan du öppna fönstret?",
+     "en": "Can you open the window?"
+    },
+    {
+     "text": "Hon öppnade dörren för hunden.",
+     "en": "She opened the door for the dog."
+    },
+    {
+     "text": "Vi har en ny säng och två stolar.",
+     "en": "We have a new bed and two chairs."
+    },
+    {
+     "text": "Lampan är ny, men stolen är gammal.",
+     "en": "The lamp is new, but the chair is old."
+    },
+    {
+     "text": "Katten sover i sängen.",
+     "en": "The cat is sleeping in the bed."
+    },
+    {
+     "text": "Öppna dörren, det är varmt här!",
+     "en": "Open the door, it's warm in here!"
+    },
+    {
+     "text": "Stolarna står vid fönstret.",
+     "en": "The chairs are by the window."
+    },
+    {
+     "text": "Tänd lampan, jag ser ingenting!",
+     "en": "Turn on the lamp, I can't see anything!"
+    },
+    {
+     "text": "Vi dricker kaffe vid fönstret.",
+     "en": "We drink coffee by the window."
+    },
+    {
+     "text": "Dörrarna och fönstren är nya.",
+     "en": "The doors and the windows are new."
+    },
+    {
+     "text": "Huset har en stor trädgård.",
+     "en": "The house has a big garden."
+    }
+   ]
   },
   {
    "id": "familj",
@@ -3743,7 +4134,9 @@
     "sv_barn",
     "sv_flicka",
     "sv_pojke",
-    "sv_bebis"
+    "sv_bebis",
+    "sv_bo",
+    "sv_gammal"
    ],
    "grammar_focus": {
     "contrast": [
@@ -4234,7 +4627,61 @@
      }
     ]
    ],
-   "about": "Meet the family and say who is who"
+   "about": "Meet the family and say who is who",
+   "combos": [
+    {
+     "text": "Mamma och pappa bor i ett stort hus.",
+     "en": "Mum and Dad live in a big house."
+    },
+    {
+     "text": "Var bor dina barn?",
+     "en": "Where do your children live?"
+    },
+    {
+     "text": "Pojken är fem år gammal.",
+     "en": "The boy is five years old."
+    },
+    {
+     "text": "Flickan har en katt och en hund.",
+     "en": "The girl has a cat and a dog."
+    },
+    {
+     "text": "Min pappa är gammal men glad.",
+     "en": "My dad is old but happy."
+    },
+    {
+     "text": "Bebisen sover i den nya sängen.",
+     "en": "The baby is sleeping in the new bed."
+    },
+    {
+     "text": "Pojkarna dricker varm choklad.",
+     "en": "The boys are drinking hot chocolate."
+    },
+    {
+     "text": "Mamman bor nära oss.",
+     "en": "The mum lives near us."
+    },
+    {
+     "text": "Hur gammal är bebisen?",
+     "en": "How old is the baby?"
+    },
+    {
+     "text": "Barnen vill ha bullar och kakor.",
+     "en": "The children want buns and cookies."
+    },
+    {
+     "text": "Pappan öppnar dörren för barnen.",
+     "en": "The dad opens the door for the children."
+    },
+    {
+     "text": "Mina föräldrar bodde i Malmö.",
+     "en": "My parents lived in Malmö."
+    },
+    {
+     "text": "Barnen tittar på gamla bilder.",
+     "en": "The children are looking at old photos."
+    }
+   ]
   },
   {
    "id": "verb1",
@@ -4706,7 +5153,57 @@
      }
     ]
    },
-   "about": "Say what you did yesterday: åt, drack, sov"
+   "about": "Say what you did yesterday: åt, drack, sov",
+   "combos": [
+    {
+     "text": "Igår åt jag två bullar.",
+     "en": "Yesterday I ate two buns."
+    },
+    {
+     "text": "Hon drack kaffe och åt en kaka.",
+     "en": "She drank coffee and ate a cookie."
+    },
+    {
+     "text": "Barnen sov i den nya sängen.",
+     "en": "The children slept in the new bed."
+    },
+    {
+     "text": "Vi dansade hela kvällen.",
+     "en": "We danced all evening."
+    },
+    {
+     "text": "Katten äter och hunden sover.",
+     "en": "The cat is eating and the dog is sleeping."
+    },
+    {
+     "text": "Pappa drack ett glas mjölk.",
+     "en": "Dad drank a glass of milk."
+    },
+    {
+     "text": "Nu dricker vi varm choklad.",
+     "en": "Now we're drinking hot chocolate."
+    },
+    {
+     "text": "Igår dansade mamma och pappa.",
+     "en": "Yesterday Mum and Dad danced."
+    },
+    {
+     "text": "Bebisen sover nu.",
+     "en": "The baby is sleeping now."
+    },
+    {
+     "text": "Vad åt du till frukost?",
+     "en": "What did you have for breakfast?"
+    },
+    {
+     "text": "Hästarna äter i stallet.",
+     "en": "The horses are eating in the stable."
+    },
+    {
+     "text": "Jag sov länge i morse.",
+     "en": "I slept late this morning."
+    }
+   ]
   },
   {
    "id": "verb2",
@@ -5164,7 +5661,57 @@
      }
     ]
    },
-   "about": "Weekend stories: sprang, läste, sjöng"
+   "about": "Weekend stories: sprang, läste, sjöng",
+   "combos": [
+    {
+     "text": "Igår sprang hunden i parken.",
+     "en": "Yesterday the dog ran in the park."
+    },
+    {
+     "text": "Pappa läser och mamma sjunger.",
+     "en": "Dad is reading and Mum is singing."
+    },
+    {
+     "text": "Barnen simmade i sjön.",
+     "en": "The children swam in the lake."
+    },
+    {
+     "text": "Hon läste en bok i sängen.",
+     "en": "She read a book in bed."
+    },
+    {
+     "text": "Vi sjöng och dansade hela natten.",
+     "en": "We sang and danced all night."
+    },
+    {
+     "text": "Jag springer varje morgon.",
+     "en": "I run every morning."
+    },
+    {
+     "text": "Pojken simmar som en fisk.",
+     "en": "The boy swims like a fish."
+    },
+    {
+     "text": "Igår sjöng flickan för bebisen.",
+     "en": "Yesterday the girl sang to the baby."
+    },
+    {
+     "text": "Han sprang till dörren.",
+     "en": "He ran to the door."
+    },
+    {
+     "text": "Läser du för barnen ikväll?",
+     "en": "Are you reading to the children tonight?"
+    },
+    {
+     "text": "Vi simmade och åt glass.",
+     "en": "We swam and had ice cream."
+    },
+    {
+     "text": "Katten sprang efter fågeln.",
+     "en": "The cat ran after the bird."
+    }
+   ]
   },
   {
    "id": "asikter",
@@ -5684,6 +6231,56 @@
      "Jag tycker att kaffe är gott.",
      "I think (that) coffee is good."
     ]
+   ],
+   "combos": [
+    {
+     "text": "Jag tycker om katter, inte hundar.",
+     "en": "I like cats, not dogs."
+    },
+    {
+     "text": "Jag är hungrig, finns det bullar?",
+     "en": "I'm hungry, are there any buns?"
+    },
+    {
+     "text": "Det var kul att dansa igår.",
+     "en": "It was fun to dance yesterday."
+    },
+    {
+     "text": "Vad tycker du om tårtan?",
+     "en": "What do you think of the cake?"
+    },
+    {
+     "text": "Jag gillar inte kallt kaffe.",
+     "en": "I don't like cold coffee."
+    },
+    {
+     "text": "Barnen är trötta efter simningen.",
+     "en": "The children are tired after swimming."
+    },
+    {
+     "text": "Jag tycker att huset är fint.",
+     "en": "I think the house is nice."
+    },
+    {
+     "text": "Mamma gillar inte regn.",
+     "en": "Mum doesn't like rain."
+    },
+    {
+     "text": "Är du trött? Sov lite!",
+     "en": "Are you tired? Get some sleep!"
+    },
+    {
+     "text": "Jag tycker om att läsa.",
+     "en": "I like reading."
+    },
+    {
+     "text": "Pappa är hungrig och trött.",
+     "en": "Dad is hungry and tired."
+    },
+    {
+     "text": "Det var kul att träffa din mamma.",
+     "en": "It was nice to meet your mum."
+    }
    ]
   },
   {
@@ -6164,6 +6761,56 @@
      "Igår åt jag fisk.",
      "Yesterday ate I fish: the verb stays 2nd."
     ]
+   ],
+   "combos": [
+    {
+     "text": "Idag dricker vi kaffe hemma.",
+     "en": "Today we're drinking coffee at home."
+    },
+    {
+     "text": "Igår såg jag en stor häst.",
+     "en": "Yesterday I saw a big horse."
+    },
+    {
+     "text": "Nu öppnar mamma fönstret.",
+     "en": "Now Mum is opening the window."
+    },
+    {
+     "text": "På söndag äter vi tårta.",
+     "en": "On Sunday we're having cake."
+    },
+    {
+     "text": "I morgon reser pappa till Malmö.",
+     "en": "Tomorrow Dad is travelling to Malmö."
+    },
+    {
+     "text": "Ibland sover katten i sängen.",
+     "en": "Sometimes the cat sleeps in the bed."
+    },
+    {
+     "text": "Igår åt barnen bullar.",
+     "en": "Yesterday the children ate buns."
+    },
+    {
+     "text": "Nu spelar pojkarna fotboll.",
+     "en": "Now the boys are playing football."
+    },
+    {
+     "text": "På lördag dricker vi kaffe.",
+     "en": "On Saturday we'll have coffee."
+    },
+    {
+     "text": "Ibland sjunger mamma i köket.",
+     "en": "Sometimes Mum sings in the kitchen."
+    },
+    {
+     "text": "I morgon köper vi en ny stol.",
+     "en": "Tomorrow we'll buy a new chair."
+    },
+    {
+     "text": "Nu är kaffet varmt.",
+     "en": "Now the coffee is warm."
+    }
    ]
   },
   {
@@ -6624,6 +7271,56 @@
      "Ingen fara på taket!",
      "No problem! (never: ingen fara på huset)"
     ]
+   ],
+   "combos": [
+    {
+     "text": "Ingen fara, kaffet är varmt.",
+     "en": "No problem, the coffee is warm."
+    },
+    {
+     "text": "Ingen ko på isen, ta det lugnt.",
+     "en": "No rush, take it easy."
+    },
+    {
+     "text": "Jag lägger rabarber på sista bullen!",
+     "en": "Dibs on the last bun!"
+    },
+    {
+     "text": "Han gled in på en räkmacka igen.",
+     "en": "He had it easy again."
+    },
+    {
+     "text": "Jag säger inget, tystnad är guld.",
+     "en": "I'm saying nothing, silence is golden."
+    },
+    {
+     "text": "Ingen fara på taket, vi har tid.",
+     "en": "No problem, we have time."
+    },
+    {
+     "text": "Mamma la rabarber på kakan.",
+     "en": "Mum called dibs on the cookie."
+    },
+    {
+     "text": "Pojken gled in på en räkmacka.",
+     "en": "The boy had it easy."
+    },
+    {
+     "text": "Ingen ko på isen, mötet är i morgon.",
+     "en": "No rush, the meeting is tomorrow."
+    },
+    {
+     "text": "Det var ingen fara, chefen var glad.",
+     "en": "It was no problem, the boss was happy."
+    },
+    {
+     "text": "Vem lägger rabarber på tårtan?",
+     "en": "Who's calling dibs on the cake?"
+    },
+    {
+     "text": "Tystnad är guld när bebisen sover.",
+     "en": "Silence is golden when the baby is sleeping."
+    }
    ]
   },
   {
@@ -7081,6 +7778,56 @@
      "Hur står det till?",
      "How do you do? (very formal)"
     ]
+   ],
+   "combos": [
+    {
+     "text": "Läget? Vill du ha kaffe?",
+     "en": "What's up? Do you want coffee?"
+    },
+    {
+     "text": "Orka städa huset idag!",
+     "en": "Can't be bothered to clean the house today!"
+    },
+    {
+     "text": "Det löser sig, ta en bulle.",
+     "en": "It'll work out, have a bun."
+    },
+    {
+     "text": "Schysst, en ny lampa!",
+     "en": "Nice, a new lamp!"
+    },
+    {
+     "text": "Lagom mycket kaffe är bäst.",
+     "en": "Just enough coffee is best."
+    },
+    {
+     "text": "Orka springa i regnet!",
+     "en": "Can't be bothered to run in the rain!"
+    },
+    {
+     "text": "Det löser sig med barnen.",
+     "en": "It'll work out with the kids."
+    },
+    {
+     "text": "Schysst hus du har!",
+     "en": "Nice house you've got!"
+    },
+    {
+     "text": "Läget med mamma och pappa?",
+     "en": "How are your mum and dad?"
+    },
+    {
+     "text": "Lagom varmt, lagom kallt.",
+     "en": "Not too warm, not too cold."
+    },
+    {
+     "text": "Jag orkar inte, jag sov dåligt.",
+     "en": "I can't be bothered, I slept badly."
+    },
+    {
+     "text": "Det löser sig, vi har tid.",
+     "en": "It'll work out, we have time."
+    }
    ]
   },
   {
@@ -7620,6 +8367,56 @@
      "Ta av dig jackan!",
      "Take off your jacket!"
     ]
+   ],
+   "combos": [
+    {
+     "text": "Ska jag ta av mig skorna här?",
+     "en": "Should I take my shoes off here?"
+    },
+    {
+     "text": "Vad fint ni har det, nya stolar!",
+     "en": "What a lovely home, new chairs!"
+    },
+    {
+     "text": "Tack för maten, tårtan var jättegod!",
+     "en": "Thanks for the meal, the cake was delicious!"
+    },
+    {
+     "text": "Får jag ta en bit tårta till?",
+     "en": "May I have another piece of cake?"
+    },
+    {
+     "text": "Kan jag hjälpa till med kaffet?",
+     "en": "Can I help with the coffee?"
+    },
+    {
+     "text": "Det var jättegott, tack!",
+     "en": "It was delicious, thanks!"
+    },
+    {
+     "text": "Svärmor bjuder på kaffe och bullar.",
+     "en": "Mother-in-law serves coffee and buns."
+    },
+    {
+     "text": "Ta av dig skorna vid dörren.",
+     "en": "Take your shoes off by the door."
+    },
+    {
+     "text": "Får jag ta en kaka till?",
+     "en": "May I have another cookie?"
+    },
+    {
+     "text": "Pappa hjälper till med disken.",
+     "en": "Dad helps with the dishes."
+    },
+    {
+     "text": "Vad fint huset är!",
+     "en": "What a lovely house!"
+    },
+    {
+     "text": "Barnen tackar för maten.",
+     "en": "The children say thanks for the meal."
+    }
    ]
   },
   {
@@ -8200,6 +8997,56 @@
      "Älskar du mig?",
      "Do you love me?"
     ]
+   ],
+   "combos": [
+    {
+     "text": "Jag saknar dig varje kväll.",
+     "en": "I miss you every evening."
+    },
+    {
+     "text": "God natt, älskling, sov gott.",
+     "en": "Good night, darling, sleep well."
+    },
+    {
+     "text": "Du är så fin idag!",
+     "en": "You look so lovely today!"
+    },
+    {
+     "text": "Ska vi ta en kopp kaffe?",
+     "en": "Shall we have a cup of coffee?"
+    },
+    {
+     "text": "Jag älskar dig och barnen.",
+     "en": "I love you and the children."
+    },
+    {
+     "text": "Ska vi dansa ikväll, älskling?",
+     "en": "Shall we dance tonight, darling?"
+    },
+    {
+     "text": "Jag saknar dig, kom hem snart.",
+     "en": "I miss you, come home soon."
+    },
+    {
+     "text": "Du är så fin när du sjunger.",
+     "en": "You're so lovely when you sing."
+    },
+    {
+     "text": "Ska vi gå på dejt på lördag?",
+     "en": "Shall we go on a date on Saturday?"
+    },
+    {
+     "text": "Jag älskar dina kakor!",
+     "en": "I love your cookies!"
+    },
+    {
+     "text": "God natt, jag saknar dig redan.",
+     "en": "Good night, I miss you already."
+    },
+    {
+     "text": "Vi åt tårta på vår första dejt.",
+     "en": "We had cake on our first date."
+    }
    ]
   },
   {
@@ -8660,6 +9507,56 @@
      "ful / full",
      "ugly / full"
     ]
+   ],
+   "combos": [
+    {
+     "text": "Två glassar och en kopp kaffe, tack.",
+     "en": "Two ice creams and a cup of coffee, please."
+    },
+    {
+     "text": "Vad roligt att du är gift!",
+     "en": "How lovely that you're married!"
+    },
+    {
+     "text": "Fartkontroll! Kör sakta förbi skolan.",
+     "en": "Speed camera! Drive slowly past the school."
+    },
+    {
+     "text": "Glass, inte glas, tack!",
+     "en": "Ice cream, not a glass, please!"
+    },
+    {
+     "text": "Slutspurt, sen blir det glass!",
+     "en": "Final sprint, then it's ice cream!"
+    },
+    {
+     "text": "Min syster är gift med en kock.",
+     "en": "My sister is married to a chef."
+    },
+    {
+     "text": "Vad roligt, barnen simmade!",
+     "en": "How fun, the children went swimming!"
+    },
+    {
+     "text": "Ett glas vatten och en glass, tack.",
+     "en": "A glass of water and an ice cream, please."
+    },
+    {
+     "text": "Slutspurt till dörren!",
+     "en": "Final sprint to the door!"
+    },
+    {
+     "text": "Hunden vann slutspurten!",
+     "en": "The dog won the final sprint!"
+    },
+    {
+     "text": "Vad roligt, en ny glass!",
+     "en": "How fun, a new ice cream!"
+    },
+    {
+     "text": "Fartkontroll vid huset!",
+     "en": "Speed camera by the house!"
+    }
    ]
   },
   {
@@ -9136,6 +10033,56 @@
      "en glad midsommar → glada midsomrar",
      "a happy midsummer → happy midsummers"
     ]
+   ],
+   "combos": [
+    {
+     "text": "Glad midsommar, mamma och pappa!",
+     "en": "Happy Midsummer, Mum and Dad!"
+    },
+    {
+     "text": "Jordgubbar med grädde är jättegott.",
+     "en": "Strawberries with cream are delicious."
+    },
+    {
+     "text": "Barnen dansar små grodorna.",
+     "en": "The children dance the Little Frogs."
+    },
+    {
+     "text": "Vi äter sill och potatis.",
+     "en": "We're having herring and potatoes."
+    },
+    {
+     "text": "Flickorna plockar blommor till kransen.",
+     "en": "The girls are picking flowers for the wreath."
+    },
+    {
+     "text": "Vill du ha jordgubbar med grädde?",
+     "en": "Would you like strawberries with cream?"
+    },
+    {
+     "text": "Sill, potatis och ett glas mjölk.",
+     "en": "Herring, potatoes and a glass of milk."
+    },
+    {
+     "text": "Vi dansade runt stången igår.",
+     "en": "We danced around the maypole yesterday."
+    },
+    {
+     "text": "Mormor plockar jordgubbar.",
+     "en": "Grandma is picking strawberries."
+    },
+    {
+     "text": "Hunden dansar små grodorna!",
+     "en": "The dog is dancing the Little Frogs!"
+    },
+    {
+     "text": "Glad midsommar, ta en jordgubbe!",
+     "en": "Happy Midsummer, have a strawberry!"
+    },
+    {
+     "text": "Vi sjöng och plockade blommor.",
+     "en": "We sang and picked flowers."
+    }
    ]
   },
   {
@@ -9571,54 +10518,5 @@
   "🧑‍💼": "Maja",
   "💑": "Älsklingen"
  },
- "sprint_frames": [
-  {
-   "needs": [
-    "indef_sg"
-   ],
-   "text": "Jag vill ha {article} {indef_sg}.",
-   "visual": "🙋👉{v}",
-   "en": "I want {en:indef_sg}."
-  },
-  {
-   "needs": [
-    "def_sg"
-   ],
-   "text": "Här är {def_sg}.",
-   "visual": "👇{v}",
-   "en": "Here is {en:def_sg}."
-  },
-  {
-   "needs": [
-    "indef_pl"
-   ],
-   "text": "Jag ser tre {indef_pl}.",
-   "visual": "👀{v}{v}{v}",
-   "en": "I see three {en:indef_pl}."
-  },
-  {
-   "needs": [
-    "def_sg"
-   ],
-   "text": "Var är {def_sg}?",
-   "visual": "❓{v}",
-   "en": "Where is {en:def_sg}?"
-  },
-  {
-   "needs": [
-    "present"
-   ],
-   "text": "Nu {present} jag.",
-   "visual": "▶️{v}🙋",
-   "en": "Now I {gloss}."
-  },
-  {
-   "needs": [
-    "past"
-   ],
-   "text": "Igår {past} jag.",
-   "visual": "⏪{v}🙋",
-   "en": "Yesterday I {en:past}."
-  }
- ]
+ "sprint_frames": []
 }

@@ -150,8 +150,8 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
                 {line.who === 'them' && <SpeakerButton audioId={line.audio} text={line.text} />}
                 {!hide && <Phonetic form={{ alt: { Phonetic: line.phonetic } }} />}
                 {line.spoken && !hide && <p className="spoken-form">🗣️ {line.spoken}</p>}
-                {/* English once that turn is over, to confirm what was said */}
-                {!isCurrent && <English text={line.en} />}
+                {/* English once that turn is over, to confirm what was said (right away for a hard new language) */}
+                {(!isCurrent || (pack.dialogue_support === 'english' && !hide)) && <English text={line.en} />}
                 {line.heard && <p className="bubble-note">🎤 “{line.heard}”</p>}
                 {line.register && <span className="register-tag">{line.register}</span>}
                 {line.note && <p className="bubble-note">{line.note}</p>}
@@ -175,6 +175,10 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
               <button type="button" className="option choice" onClick={() => choose(i)}>
                 <ScriptText script={script}>{t(c)}</ScriptText>
                 <Phonetic form={c} />
+                {pack.dialogue_support === 'english' && c.en && (
+                  // (the note on a deliberate slip, e.g. "(wrong: rotiaan)", would give the answer away)
+                  <span className="choice-en">{c.fit === 'meh' ? c.en.replace(/\s*\([^)]*\)\s*$/, '') : c.en}</span>
+                )}
               </button>
               <SpeakerButton audioId={`${nodeAudio(node.id)}.${i}`} text={c.text} label="Hear this answer" />
             </div>

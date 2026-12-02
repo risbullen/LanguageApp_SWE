@@ -5,6 +5,7 @@ import { builtInVoices, deviceVoicesFor, getVoiceSource, lastSpeaker, playClip, 
 import { canRecordAlongside, recognitionSupported, type ListenResult } from '../audio/listen';
 import { PushToTalk } from './common';
 import { Review } from './Review';
+import { openSoundGuide } from './SoundGuide';
 import { versionLabel } from '../version';
 import { useApp } from '../ctx';
 
@@ -263,7 +264,12 @@ export function SettingsScreen() {
           <input type="checkbox" checked={settings.phonetic !== false} onChange={(e) => setSettings({ ...settings, phonetic: e.target.checked })} />
           <span>
             <strong>Show phonetic spelling</strong>
-            <small>An easy English-style spelling under the {pack.script_metadata.primary_script} script, e.g. ਘੋੜਾ → ghoraa.</small>
+            <small>
+              An easy English-style spelling under the {pack.script_metadata.primary_script} script, e.g. ਘੋੜਾ → ghoraa.{' '}
+              <button type="button" className="link" onClick={(e) => (e.preventDefault(), openSoundGuide())}>
+                How to read it
+              </button>
+            </small>
           </span>
         </label>
       )}

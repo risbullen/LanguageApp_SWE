@@ -22,12 +22,12 @@ export interface ReviewRow {
     | 'phrase'
     | 'sound pair'
     | 'song line'
+    | 'combination'
     | 'scene'
     | 'conversation line'
     | 'reply'
     | 'recast';
   target: string;
-  shahmukhi: string;
   phonetic: string;
   spoken_form: string;
   english: string;
@@ -51,7 +51,6 @@ export const REVIEW_COLUMNS: (keyof ReviewRow)[] = [
   'unit',
   'item_type',
   'target',
-  'shahmukhi',
   'phonetic',
   'spoken_form',
   'english',
@@ -74,7 +73,7 @@ export interface Flag {
 
 const LEVEL_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'mini'];
 
-type Alt = { Shahmukhi?: string; Phonetic?: string } | undefined;
+type Alt = { Phonetic?: string } | undefined;
 
 export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
   const lex = new Map(pack.lexicon.map((l) => [l.id, l]));
@@ -98,7 +97,6 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
         level,
         course,
         unit: u.title,
-        shahmukhi: alt?.Shahmukhi ?? '',
         phonetic: alt?.Phonetic ?? '',
         spoken_form: '',
         english: '',
@@ -138,6 +136,7 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
         add({ id: `pair:${u.id}:${i}:${k}`, item_type: 'sound pair', target: side.text, context: side.label, english: side.visual }, side.alt),
       ),
     );
+    u.combos.forEach((c, i) => add({ id: `combo:${u.id}:${i}`, item_type: 'combination', target: c.text, english: c.en, context: 'words of the unit used together' }, c.alt));
     (u.song?.lines ?? []).forEach((line, i) =>
       add({ id: `song:${u.id}:${i}`, item_type: 'song line', target: line.text, english: line.en ?? '', context: u.song!.title }, line.alt),
     );

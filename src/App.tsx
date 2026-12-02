@@ -3,6 +3,7 @@ import { getPack, PACKS } from './content/index';
 import type { ScriptId } from './content/schema';
 import { lastLearner, loadProgress, loadSettings, saveSettings, selectLearner, type Progress, type Settings } from './engine/store';
 import { Learners } from './ui/Learners';
+import { SoundGuide } from './ui/SoundGuide';
 import { Ctx } from './ctx';
 import { Home } from './ui/Home';
 import { Session } from './ui/Session';
@@ -80,6 +81,7 @@ export default function App() {
   return (
     <Ctx.Provider value={ctx}>
       <div className="app">
+        <SoundGuide />
         {voice === 'none' && (
           <p className="banner voice-warning" role="alert">
             No {pack.name} voice available. The online voice didn’t load and this device has no {pack.tts_lang} voice. Check your internet connection.

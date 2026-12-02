@@ -48,6 +48,8 @@ const Lexeme = z.object({
     .optional(),
   note: z.string().optional(), // analytical-mode only
   gloss: z.string().optional(), // English base form, e.g. "eat" (used to build English sentences)
+  /** Other inflections, only to recognise the word inside sentences (e.g. dricka, drick; ਪੀਤੀ, ਪੀਤੇ). */
+  also: z.array(z.string()).optional(),
 });
 export type Lexeme = z.infer<typeof Lexeme>;
 
@@ -110,6 +112,12 @@ const Unit = z.object({
   tip: z.string().optional(),
   /** Examples shown big under the tip: [target, English, optional phonetic spelling]. */
   tip_examples: z.array(z.tuple([z.string(), z.string()]).rest(z.string())).optional(),
+  /**
+   * Combinations: short, natural sentences that put this unit's words together with each other
+   * and with earlier units' words (the "bent and twisted" vocabulary). Used for listening,
+   * sentence building and the speaking sprint.
+   */
+  combos: z.array(z.object({ text: z.string(), en: z.string(), alt: Form.shape.alt })).default([]),
   /** Song unit: learn a song line by line. */
   song: z
     .object({
@@ -173,6 +181,8 @@ export const Pack = z
     sprint_frames: z
       .array(z.object({ needs: z.array(z.string()), text: z.string(), visual: z.string(), en: z.string().optional(), ph: z.string().optional() }))
       .default([]),
+    /** "english": conversations show the English of every line and reply (for a hard new language). */
+    dialogue_support: z.enum(['none', 'english']).default('none'),
     /** Recurring characters: speaker emoji → name, so the same people show up across lessons. */
     characters: z.record(z.string(), z.string()).default({}),
   })

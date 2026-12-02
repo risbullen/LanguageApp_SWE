@@ -55,5 +55,9 @@ export function sprintSentences(pack: Pack, unitId: string): SprintSentence[] {
       });
     }
   }
+  // hand-written combinations: real sentences that put the unit's words together
+  for (const c of unit.combos)
+    if (c.text.split(/\s+/).length <= 8)
+      out.push({ text: c.text, visual: '', en: c.en, phonetic: c.alt?.Phonetic });
   return out;
 }

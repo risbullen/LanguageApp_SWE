@@ -31,7 +31,7 @@ VOICES_PER_LANG = int(os.environ.get("TTS_VOICES", "8"))  # half women, half men
 # Preferred Chirp 3 HD voices if available (clear, natural); otherwise picked automatically.
 PREFERRED = ["Aoede", "Kore", "Charon", "Puck", "Leda", "Fenrir", "Zephyr", "Orus"]
 CONFIG = Path(__file__).with_name("tts-voices.json")
-KINDS = ("Chirp3-HD", "Chirp-HD", "Neural2", "Wavenet", "Standard")
+KINDS = ("Chirp3-HD",)  # only the natural Chirp 3 HD voices (no Standard / WaveNet)
 # one short line per language for auditioning voices: everyday speech + a hard sound combination
 SAMPLE_TEXT = {
     "sv": "Hej! Vill du ha en kopp kaffe? Sju sjösjuka sjömän sköljde skjortorna.",
@@ -47,13 +47,18 @@ def chosen(lang: str) -> list[str]:
     return [v for v in cfg.get(lang, []) if isinstance(v, str) and v]
 
 
+def full(lang_code: str, name: str) -> str:
+    """'Charon' → 'sv-SE-Chirp3-HD-Charon' (tts-voices.json may use short names)."""
+    return name if "-" in name else f"{lang_code}-Chirp3-HD-{name}"
+
+
 def kind_of(name: str) -> str:
     return next((k for k in KINDS if f"-{k}-" in name), "Other")
 
 
 def list_voices(lang_code: str) -> list[dict]:
     voices = call(f"{API}/voices?languageCode={lang_code}").get("voices", [])
-    return [v for v in voices if lang_code in v.get("languageCodes", [])]
+    return [v for v in voices if lang_code in v.get("languageCodes", []) and kind_of(v["name"]) in KINDS]
 
 
 # Chirp 3 HD allows about 100-200 requests per minute per project: stay under it, and stop after a
@@ -160,7 +165,7 @@ def samples(out_dir: Path) -> None:
         except RuntimeError as e:
             print(f"{lang}: could not list voices ({e}); no samples")
             continue
-        in_use = set(pick_voices(code, chosen(lang))) if voices else set()
+        in_use = set(pick_voices(code, [full(code, w) for w in chosen(lang)])) if voices else set()
         (out_dir / lang).mkdir(exist_ok=True)
         rows = []
         jobs = []
@@ -207,7 +212,7 @@ def main() -> None:
         if not code:
             continue
         try:
-            voices = pick_voices(code, chosen(lang))
+            voices = pick_voices(code, [full(code, w) for w in chosen(lang)])
         except RuntimeError as e:
             print(f"{lang}: could not list voices ({e}); skipped")
             continue
@@ -218,11 +223,23 @@ def main() -> None:
         lang_dir.mkdir(exist_ok=True)
         # different voices than last time (e.g. switching from Piper)? start this language afresh
         marker = lang_dir / "voices.json"
-        before = json.loads(marker.read_text()) if marker.exists() else None
-        # more voices than last time, same ones first? keep the clips we have (file names are by voice index)
-        if before != voices and not (before and voices[: len(before)] == before):
-            for f in lang_dir.glob("*.mp3"):
-                f.unlink()
+        before = json.loads(marker.read_text()) if marker.exists() else []
+        # file names are by voice index: when the voice list changes, keep the clips of voices that stay
+        # (moved to their new index) and drop the others
+        if before != voices:
+            moves = {i: voices.index(v) for i, v in enumerate(before) if v in voices}
+            tmp = []
+            for f in list(lang_dir.glob("*.mp3")):
+                key, idx = f.name.split(".")[:2]
+                if int(idx) in moves:
+                    t = f.with_name(f"{key}.{moves[int(idx)]}.mp3.tmp")
+                    f.rename(t)
+                    tmp.append(t)
+                else:
+                    f.unlink()
+            for t in tmp:
+                t.rename(t.with_name(t.name[: -len(".tmp")]))
+            print(f"{lang}: voices changed, kept {len(moves)} of {len(before)} speakers' clips")
         marker.write_text(json.dumps(voices))
 
         # text by text (all voices of one line before the next), so a stopped run leaves whole lines ready
@@ -248,15 +265,14 @@ def main() -> None:
         if out_of_time():
             print(f"{lang}: time budget used up; the next deploy continues from here")
         # a line is playable as soon as voice 0 exists; "partial" says how many voices a line has so far
+        # a line is playable once any voice has it; "partial" lists which voices a line has so far
         have = {}
         for t in items:
-            n = 0
-            while n < len(voices) and (lang_dir / f"{t['key']}.{n}.mp3").exists():
-                n += 1
-            if n:
-                have[t["key"]] = n
+            idx = [i for i in range(len(voices)) if (lang_dir / f"{t['key']}.{i}.mp3").exists()]
+            if idx:
+                have[t["key"]] = idx
         keys = sorted(have)
-        manifest[lang] = {"voices": voices, "keys": keys, "partial": {k: n for k, n in have.items() if n < len(voices)}}
+        manifest[lang] = {"voices": voices, "keys": keys, "partial": {k: v for k, v in have.items() if len(v) < len(voices)}}
         # drop clips of lines that are no longer in the course (keeps the deploy small)
         current = {t["key"] for t in items}
         stale = [f for f in lang_dir.glob("*.mp3") if f.name.split(".")[0] not in current]

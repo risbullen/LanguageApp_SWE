@@ -90,7 +90,7 @@ describe('v0.11 Punjabi prototype mirrors the Swedish one', () => {
         expect(x.phonetic).not.toMatch(/[{}·]/);
       }
     }
-    expect(sprintSentences(pa, 'pa_beete').map((x) => x.text)).toContain('ਕੱਲ੍ਹ ਉਸ ਨੇ ਖਾਧਾ।');
+    expect(sprintSentences(pa, 'pa_beete').map((x) => x.text)).toContain('ਕੱਲ੍ਹ ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ।');
   });
 
   it('Four Strands budget holds for Punjabi too (≥70% listening/speaking)', () => {

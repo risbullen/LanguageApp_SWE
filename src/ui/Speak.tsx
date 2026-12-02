@@ -103,6 +103,12 @@ export function Speak({ step, onDone }: { step: Extract<Step, { kind: 'speak' }>
           {match && (
             <div className={`reveal ${ok ? 'good' : 'fix'}`} role="status">
               <div className="reveal-head">{ok ? 'Yes, understood!' : 'Not quite. Listen and try again.'}</div>
+              <div className="reveal-word">
+                <ScriptText script={script} big>
+                  {t(f)}
+                </ScriptText>
+                <Phonetic form={f} />
+              </div>
               <HeardLine m={match} />
               {f.spoken && <p className="spoken-form">🗣️ Casual: {f.spoken}</p>}
               <English text={f.en} />

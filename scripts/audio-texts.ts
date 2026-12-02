@@ -29,6 +29,7 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
   for (const u of pack.units) {
     for (const pair of u.minimal_pairs ?? []) for (const side of pair) add(lang, side.text);
     for (const line of u.song?.lines ?? []) add(lang, line.text);
+    for (const c of u.combos ?? []) add(lang, c.text);
     for (const d of [...(u.dialogue ? [u.dialogue] : []), ...(u.mini_dialogues ?? [])])
       for (const n of d.nodes) {
         add(lang, n.line);

@@ -10,13 +10,13 @@ import { audioKey } from './key';
 export type VoiceSource = 'file' | 'google' | 'device' | 'none';
 
 /* ── pre-generated audio files (built by scripts/gen_audio.py with Piper) ── */
-type Manifest = Record<string, { voices: string[]; keys: string[]; partial?: Record<string, number> }>;
+type Manifest = Record<string, { voices: string[]; keys: string[]; partial?: Record<string, number[] | number> }>;
 let rawManifest: Promise<Manifest> | null = null;
 const fetchManifest = () =>
   (rawManifest ??= fetch('./audio/manifest.json')
     .then((r) => (r.ok ? (r.json() as Promise<Manifest>) : ({} as Manifest)))
     .catch(() => ({}) as Manifest));
-let manifest: Promise<Map<string, { voices: number; names: string[]; keys: Set<string>; partial: Record<string, number> }>> | null = null;
+let manifest: Promise<Map<string, { voices: number; names: string[]; keys: Set<string>; partial: Record<string, number[] | number> }>> | null = null;
 function loadManifest() {
   manifest ??= fetchManifest().then(
     (m) =>
@@ -35,8 +35,9 @@ export function setVoicesOff(names: string[]) {
 const lastIndex: Record<string, number> = {};
 
 /** A random speaker for this line, among the ones it has and that are switched on; never the same twice in a row. */
-export function pickSpeaker(names: string[], available: number, last: number | undefined, off: Set<string>, rnd = Math.random): number {
-  const all = Array.from({ length: Math.min(available, names.length) }, (_, i) => i);
+export function pickSpeaker(names: string[], available: number | number[], last: number | undefined, off: Set<string>, rnd = Math.random): number {
+  // available: the voice indices this line has (or a count: the first n voices)
+  const all = Array.isArray(available) ? available.filter((i) => i < names.length) : Array.from({ length: Math.min(available, names.length) }, (_, i) => i);
   let pool = all.filter((i) => !off.has(names[i]));
   if (!pool.length) pool = all; // everyone switched off: better a voice than none
   if (pool.length > 1 && last !== undefined) pool = pool.filter((i) => i !== last);
