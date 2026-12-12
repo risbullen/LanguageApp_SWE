@@ -1,0 +1,403 @@
+{
+ "unit": {
+  "id": "sv01_hej",
+  "title": "Hej!",
+  "visual": "👋",
+  "phase": 1,
+  "about": "Say hello, thank you and goodbye",
+  "can_do": "I can greet people, thank them and say goodbye.",
+  "lexicon_ids": [
+   "sv01_hej",
+   "sv01_godmorgon",
+   "sv01_hejda",
+   "sv01_tack",
+   "sv01_varsagod",
+   "sv01_ja",
+   "sv01_nej"
+  ],
+  "tip": "Swedes say \"Hej\" to everyone, from friends to the king. \"Tack\" is used all the time, and \"Varsågod\" is what you say when you hand something over.",
+  "tip_examples": [
+   [
+    "Hej!",
+    "Hi!"
+   ],
+   [
+    "Tack!",
+    "Thanks!"
+   ],
+   [
+    "Varsågod!",
+    "Here you go!"
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Hej, god morgon!",
+    "en": "Hi, good morning!"
+   },
+   {
+    "text": "Hej hej!",
+    "en": "Hi there!"
+   },
+   {
+    "text": "Tack, hej då!",
+    "en": "Thanks, bye!"
+   },
+   {
+    "text": "Ja, tack!",
+    "en": "Yes, please!"
+   },
+   {
+    "text": "Nej, tack.",
+    "en": "No, thank you."
+   },
+   {
+    "text": "Tack! Varsågod!",
+    "en": "Thanks! You're welcome!"
+   },
+   {
+    "text": "Hej då, hej då!",
+    "en": "Bye-bye!"
+   },
+   {
+    "text": "Tack, tack!",
+    "en": "Thanks, thanks!"
+   },
+   {
+    "text": "God morgon! Varsågod!",
+    "en": "Good morning! Here you go!"
+   },
+   {
+    "text": "Ja, hej då!",
+    "en": "Yes, bye!"
+   },
+   {
+    "text": "Hej! Tack!",
+    "en": "Hi! Thanks!"
+   }
+  ],
+  "dialogue": {
+   "scene": "Your first Swedish morning: coffee from Bosse at the café.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑‍🍳",
+     "line": "Hej hej! God morgon!",
+     "en": "Hi there! Good morning!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Hej! God morgon!",
+       "en": "Hi! Good morning!",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "That is goodbye. Start with Hej or God morgon.",
+       "recast": "Hej! God morgon!",
+       "recast_en": "Hi! Good morning!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Nej.",
+       "en": "No.",
+       "feedback": "He just said good morning.",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑‍🍳",
+     "line": "Ja, varsågod!",
+     "en": "Yes, here you go!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack, tack!",
+       "en": "Thanks, thanks!",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Varsågod!",
+       "en": "Here you go!",
+       "feedback": "He gives, you thank: Tack!",
+       "recast": "Varsågod! Tack!",
+       "recast_en": "Here you go! Thanks!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "God morgon!",
+       "en": "Good morning!",
+       "feedback": "You already said good morning. Now say thanks.",
+       "next": "n2"
+      }
+     ],
+     "visual": "☕"
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑‍🍳",
+     "line": "Hej då!",
+     "en": "Bye!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack! Hej då!",
+       "en": "Thanks! Bye!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Hej, god morgon!",
+       "en": "Hi, good morning!",
+       "feedback": "He is saying goodbye.",
+       "next": "n3"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "A café in the morning: say hello back.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍🍳",
+      "line": "Hej! God morgon!",
+      "en": "Hi! Good morning!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "Hej hej!",
+        "en": "Hi there!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "That is goodbye. He is saying hello.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍🍳",
+      "line": "Hej då!",
+      "en": "Bye!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "He is leaving: say goodbye.",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "He is saying goodbye.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv01_hej_m1",
+    "requires": [
+     "sv01_hej",
+     "sv01_godmorgon",
+     "sv01_hejda"
+    ]
+   },
+   {
+    "scene": "Bosse hands you your coffee.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍🍳",
+      "line": "Varsågod!",
+      "en": "Here you go!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Tack!",
+        "en": "Thanks!",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Varsågod!",
+        "en": "Here you go!",
+        "feedback": "That is what the person giving says. You say \"Tack\".",
+        "recast": "Tack, tack!",
+        "recast_en": "Thanks, thanks!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "He is handing you something: say thanks.",
+        "next": "n1"
+       }
+      ],
+      "visual": "☕"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍🍳",
+      "line": "Hej då!",
+      "en": "Bye!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Tack, hej då!",
+        "en": "Thanks, bye!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "He is leaving: say goodbye.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv01_hej_m2",
+    "requires": [
+     "sv01_hej",
+     "sv01_godmorgon",
+     "sv01_hejda",
+     "sv01_tack",
+     "sv01_varsagod"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv01_hej",
+   "visual": "👋",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Hej!",
+     "en": "Hi!"
+    }
+   ]
+  },
+  {
+   "id": "sv01_godmorgon",
+   "visual": "🌅",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "God morgon!",
+     "en": "Good morning!"
+    }
+   ]
+  },
+  {
+   "id": "sv01_hejda",
+   "visual": "🚪👋",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Hej då!",
+     "en": "Bye!",
+     "spoken": "Hej då!"
+    }
+   ]
+  },
+  {
+   "id": "sv01_tack",
+   "visual": "🙏",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Tack!",
+     "en": "Thanks!"
+    }
+   ]
+  },
+  {
+   "id": "sv01_varsagod",
+   "visual": "🤲",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Varsågod!",
+     "en": "Here you go! / You're welcome!",
+     "spoken": "Vasshågo!"
+    }
+   ]
+  },
+  {
+   "id": "sv01_ja",
+   "visual": "👍",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Ja.",
+     "en": "Yes."
+    }
+   ]
+  },
+  {
+   "id": "sv01_nej",
+   "visual": "👎",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Nej.",
+     "en": "No."
+    }
+   ]
+  }
+ ]
+}

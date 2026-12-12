@@ -23,6 +23,10 @@ export interface ReviewRow {
     | 'sound pair'
     | 'song line'
     | 'combination'
+    | 'story title'
+    | 'story sentence'
+    | 'question'
+    | 'prompt'
     | 'scene'
     | 'conversation line'
     | 'reply'
@@ -71,7 +75,7 @@ export interface Flag {
   at: string;
 }
 
-const LEVEL_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'mini'];
+const LEVEL_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'extra', 'mini'];
 
 type Alt = { Phonetic?: string } | undefined;
 
@@ -80,6 +84,7 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
   const rows: ReviewRow[] = [];
   const courses = [...pack.courses].sort((a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level));
   const placed = new Set<string>();
+  const exported = new Set<string>();
   const order: { unitId: string; level: string; course: string }[] = [];
   for (const c of courses)
     for (const id of c.unit_ids)
@@ -117,7 +122,8 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
       add({ id: `rule:${u.id}`, item_type: 'grammar rule', target: '', english: u.grammar_focus.rule, context: u.grammar_focus.contrast.join(' vs ') });
     for (const id of u.lexicon_ids) {
       const l = lex.get(id);
-      if (!l) continue;
+      if (!l || exported.has(id)) continue; // a word reused by a later unit is reviewed once, where it is first taught
+      exported.add(id);
       for (const f of l.forms)
         add(
           {
@@ -137,6 +143,19 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
       ),
     );
     u.combos.forEach((c, i) => add({ id: `combo:${u.id}:${i}`, item_type: 'combination', target: c.text, english: c.en, context: 'words of the unit used together' }, c.alt));
+    if (u.story) {
+      const kind = u.story.kind === 'news' ? 'easy news' : 'story';
+      add({ id: `storytitle:${u.id}`, item_type: 'story title', target: u.story.title, context: kind });
+      u.story.sentences.forEach((x, i) =>
+        add({ id: `story:${u.id}:${i}`, item_type: 'story sentence', target: x.text, english: x.en, context: `${kind}, sentence ${i + 1} ${x.visual}` }, x.alt),
+      );
+      u.story.questions.forEach((q, i) =>
+        add({ id: `storyq:${u.id}:${i}`, item_type: 'question', target: q.text, english: q.en, context: `answers: ${q.answers.join(' / ')}` }, q.alt),
+      );
+    }
+    (u.prompts ?? []).forEach((p, i) =>
+      add({ id: `prompt:${u.id}:${i}`, item_type: 'prompt', target: p.text, english: p.en, context: `model answers: ${p.models.join(' / ')}` }, p.alt),
+    );
     (u.song?.lines ?? []).forEach((line, i) =>
       add({ id: `song:${u.id}:${i}`, item_type: 'song line', target: line.text, english: line.en ?? '', context: u.song!.title }, line.alt),
     );

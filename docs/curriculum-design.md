@@ -1,4 +1,4 @@
-# Curriculum design: how a unit is built (v0.13)
+# Curriculum design: how a unit is built (v0.13, closed loop since v0.14)
 
 Why this exists: a learner noticed that a unit taught its words but rarely **combined** them. Sentences came
 from generic frames ("Jag vill ha en mamma", "ਮੈਨੂੰ ਭਰਾ ਪਸੰਦ ਹਨ"), and words were seldom bent into new
@@ -47,6 +47,55 @@ it (all enforced by tests), and an audit before/after.
 
 Still to do: write combinations for each new unit as the syllabus grows (the tests require them), and have a
 native speaker review the Punjabi combinations (export CSV).
+
+## v0.14 · The closed loop
+
+**Problem found in the v0.14 audit:** in the old Swedish conversations, **1,722 of 2,824 words (61 %) were never
+taught**. Function words weren't modelled at all (jag, du, är, det, och, inte, vad, var, bra…), so learners got
+through the conversations by guessing. The Swedish main path was rebuilt from zero as **20 units in 4 phases**
+(the old units moved to "Extra övning", and words that fit kept their ids so progress carries over).
+
+### Rules (tests in `src/engine/v14.test.ts`, check script `npm run validate`)
+
+1. **0 untaught words.** Every conversation line, every reply (the deliberately wrong ones too), every recast,
+   combination, tip example, story sentence, question, answer, prompt and model answer may only use words taught
+   in this unit or earlier: a lexeme's forms, its `also` inflections and its article, plus the pack's
+   `proper_nouns` and character names. Function words are taught *inside chunks* ("Hur mår du?" teaches hur, mår,
+   du). Short conversations mid-unit may only use earlier units plus the words they `require`.
+   `src/engine/curriculum.ts` (`untaught`) is script-neutral (`\p{L}\p{M}` tokens), so Punjabi can use it as is.
+2. **5–8 new chunks per unit.**
+3. **Dialogue ramp** (pack field `dialogue_ramp`): units 1–4 at most 3 turns of ≤ 5 words, 5–8: 4 / 7,
+   9–11: 5 / 9, 12–15: 6 / 10, 16–20: 8 / 12.
+4. **Exercise mix** (pack field `exercise_mix`): about 40 % listen (picture grid, endings, words together, sound
+   pairs), 30 % speak (say it, say the form, sprint, story questions), 20 % build (letter/word tiles, sentence
+   building, endings) and 10 % conversation (short conversations, capstone, open talk). `balanceMix` in
+   `session.ts` nudges each lesson toward it, never past 15 steps; the test checks every unit's lessons stay
+   within ±8 points.
+5. **Active grammar:** in grammar units you *say* the bent form (`transform`: see "en hund" + 🐕🐕, say "hundar").
+6. **Stories and news:** units 13–15 are 100–150-word stories, unit 16 a 60–100-word easy news item, each with
+   4+ questions answered out loud. Unit 20 ends in open talk (questions with model answers).
+7. **Picture-only listening grid:** the four answer cards show only pictures, all different; Swedish and English
+   appear after answering.
+
+### Audit after v0.14
+
+| | Before (v0.13 path) | After (v0.14 path) |
+|---|---|---|
+| Untaught words in conversations | 1,722 of 2,824 (61 %) | **0** of 3,303, plus 0 in 280 combinations, 4 stories/news and the prompts |
+| Units / new chunks | 11 built + 36 planned outline units | 20 units, 159 chunks (≈ 360 word forms) |
+| Conversation length | 6+ turns from the very first unit | 3 turns of ≤ 5 words in unit 1, up to 6 turns of ≤ 12 words in phase 4 |
+| Exercise mix | not enforced | ~40/30/20/10 per unit, tested |
+| Grammar | chosen (cloze, endings) | also **said** (transform drills) |
+
+### What level this reaches, honestly
+
+20 units × ~8 chunks ≈ 160 chunks and ~360 word forms. That is solid **A2 speaking with B1 topics** (telling what
+happened yesterday, following a short story, easy news, giving an opinion), not B2 proficiency, which needs a few
+thousand words. The phases keep the A1 → B2 labels as *themes*. At about one lesson a day (3 new chunks a lesson,
+~70 lessons) the path takes 2–3 months. A "Season 2" of story and news units on the same rules is the natural next
+step.
+
+The language-neutral 20-unit skeleton that Punjabi will fill in: `docs/curriculum-skeleton.md`.
 
 ## Sources
 

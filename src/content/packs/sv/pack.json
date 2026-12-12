@@ -1,0 +1,209 @@
+{
+ "pack_id": "en-sv-0.1.0",
+ "name": "Svenska",
+ "flag": "🇸🇪",
+ "source_language": "en",
+ "target_language": "sv",
+ "tts_lang": "sv-SE",
+ "verified_by_native": false,
+ "script_metadata": {
+  "primary_script": "Latin",
+  "supported_scripts": [
+   "Latin"
+  ],
+  "has_pitch_or_tone": true,
+  "tone_type": "lexical_pitch_accent"
+ },
+ "form_visuals": {
+  "indef_sg": "{v}",
+  "def_sg": "👉{v}",
+  "indef_pl": "{v}{v}{v}",
+  "def_pl": "👉{v}{v}{v}",
+  "phrase": "{v}",
+  "present": "▶️{v}",
+  "past": "⏪{v}",
+  "adj_utr": "{v}",
+  "adj_neu": "{v}",
+  "adj_pl": "{v}{v}"
+ },
+ "characters": {
+  "🧑‍🍳": "Bosse",
+  "👵": "Birgitta",
+  "🧒": "Leo",
+  "👧": "Saga",
+  "🧑": "Kim",
+  "👩": "Anna",
+  "👨‍🌾": "Lars",
+  "🧑‍💼": "Maja",
+  "💑": "Älsklingen"
+ },
+ "sprint_frames": [],
+ "proper_nouns": [
+  "Stockholm",
+  "Göteborg",
+  "Leo",
+  "Kim",
+  "Anna",
+  "Lars",
+  "Maja",
+  "Bosse",
+  "Birgitta",
+  "Saga"
+ ],
+ "dialogue_ramp": [
+  {
+   "upto": 4,
+   "turns": 3,
+   "words": 5
+  },
+  {
+   "upto": 8,
+   "turns": 4,
+   "words": 7
+  },
+  {
+   "upto": 11,
+   "turns": 5,
+   "words": 9
+  },
+  {
+   "upto": 15,
+   "turns": 6,
+   "words": 10
+  },
+  {
+   "upto": 20,
+   "turns": 8,
+   "words": 12
+  }
+ ],
+ "exercise_mix": {
+  "listen": 0.4,
+  "speak": 0.3,
+  "build": 0.2,
+  "talk": 0.1
+ },
+ "courses": [
+  {
+   "id": "p1",
+   "title": "Överleva",
+   "emoji": "🌱",
+   "level": "A1",
+   "tagline": "Phase 1 · Survival: hello, how are you, who you are, fika and your safety-net phrases.",
+   "unit_ids": [
+    "sv01_hej",
+    "sv02_hurmardu",
+    "sv03_vemardu",
+    "sv04_fika",
+    "sv05_hjalp"
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Vardag",
+   "emoji": "🏡",
+   "level": "A2",
+   "tagline": "Phase 2 · Daily life: home, plans, the way, shopping, dinner with family, and saying the forms.",
+   "unit_ids": [
+    "sv06_hemma",
+    "sv07_planer",
+    "sv08_vagen",
+    "sv09_affar",
+    "sv10_middag",
+    "sv11_former"
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Berättelser",
+   "emoji": "📖",
+   "level": "B1",
+   "tagline": "Phase 3 · Yesterday and short stories: listen, then answer out loud.",
+   "unit_ids": [
+    "sv12_igar",
+    "sv13_anna",
+    "sv14_taget",
+    "sv15_katten"
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "Nyheter & kultur",
+   "emoji": "📰",
+   "level": "B2",
+   "tagline": "Phase 4 · Easy news, work talk, humour and the unwritten rules (in simple Swedish).",
+   "unit_ids": [
+    "sv16_nyheter",
+    "sv17_jobbet",
+    "sv18_roliga",
+    "sv19_regler",
+    "sv20_tycker"
+   ]
+  },
+  {
+   "id": "extra",
+   "title": "Extra övning",
+   "emoji": "🧩",
+   "level": "extra",
+   "tagline": "More words and conversations from earlier versions: animals, home, family, opinions, idioms, funny words.",
+   "unit_ids": [
+    "fika",
+    "djur",
+    "hemma",
+    "familj",
+    "ordfoljd",
+    "verb1",
+    "verb2",
+    "asikter",
+    "idiom",
+    "vardag",
+    "roliga"
+   ]
+  },
+  {
+   "id": "mini_svarmor",
+   "title": "Svärmor",
+   "emoji": "👵",
+   "tagline": "Charm your mother-in-law at Sunday dinner.",
+   "level": "mini",
+   "price": 80,
+   "unit_ids": [
+    "svarmor"
+   ]
+  },
+  {
+   "id": "mini_sanger",
+   "title": "Barnsånger",
+   "emoji": "🎵",
+   "tagline": "Two classic children's songs, line by line.",
+   "level": "mini",
+   "price": 60,
+   "unit_ids": [
+    "imse",
+    "baba"
+   ]
+  },
+  {
+   "id": "mini_karlek",
+   "title": "Kärleksord",
+   "emoji": "❤️",
+   "tagline": "Sweet words for your sweetheart.",
+   "level": "mini",
+   "price": 60,
+   "unit_ids": [
+    "karlek"
+   ]
+  },
+  {
+   "id": "mini_midsommar",
+   "title": "Midsommar",
+   "emoji": "🍓",
+   "tagline": "Herring, strawberries and dancing like a frog.",
+   "level": "mini",
+   "price": 100,
+   "unit_ids": [
+    "midsommar"
+   ]
+  }
+ ]
+}

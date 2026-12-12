@@ -6,7 +6,7 @@ import { z } from 'zod';
  * many languages. Everything language-specific lives in the pack, never in code.
  */
 
-export const ScriptId = z.enum(['Latin', 'Gurmukhi', 'Shahmukhi']);
+export const ScriptId = z.enum(['Latin', 'Gurmukhi']);
 export type ScriptId = z.infer<typeof ScriptId>;
 
 /** A written form: canonical text in the pack's primary script, plus optional alternates. */
@@ -15,7 +15,6 @@ const Form = z.object({
   text: z.string(), // primary script
   alt: z
     .object({
-      Shahmukhi: z.string().optional(),
       Latin: z.string().optional(), // pedagogical transliteration
       /** Easy English-style spelling for reading aloud, e.g. ਘੋੜਾ → "ghoraa (low tone)" */
       Phonetic: z.string().optional(),
@@ -133,6 +132,21 @@ const Unit = z.object({
     .optional(),
   article_cloze: z.boolean().optional(), // drill the article (en/ett) as a cloze
   minimal_pairs: z.array(z.tuple([MinimalPairSide, MinimalPairSide])).optional(),
+  /** Path phase (1 survival … 4 news & culture): shown on Home. */
+  phase: z.number().int().min(1).max(9).optional(),
+  /** "I can …" statement for the unit. */
+  can_do: z.string().optional(),
+  /** Graded story or easy news item: heard sentence by sentence, then spoken questions. */
+  story: z
+    .object({
+      kind: z.enum(['story', 'news']),
+      title: z.string(),
+      sentences: z.array(z.object({ text: z.string(), en: z.string(), visual: z.string(), alt: Form.shape.alt })).min(1),
+      questions: z.array(z.object({ text: z.string(), en: z.string(), answers: z.array(z.string()).min(1), alt: Form.shape.alt })).default([]),
+    })
+    .optional(),
+  /** Open talk: a question to answer freely, with model answers shown afterwards. */
+  prompts: z.array(z.object({ text: z.string(), en: z.string(), models: z.array(z.string()).min(1), alt: Form.shape.alt })).optional(),
   /** Capstone: needs every word of the unit. */
   dialogue: Dialogue.optional(),
   /** Short conversations that only need a few words — used mid-session and early on. */
@@ -145,8 +159,8 @@ const Course = z.object({
   title: z.string(),
   emoji: z.string(),
   tagline: z.string(),
-  /** CEFR-based track (A1 spoken core → C1 nuance), or a buyable mini-course */
-  level: z.enum(['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'mini']), // A0 = learning the script
+  /** CEFR-based track (A1 spoken core → C1 nuance), a free "extra practice" course, or a buyable mini-course */
+  level: z.enum(['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'extra', 'mini']), // A0 = learning the script
   price: z.number().int().positive().optional(), // in coins; only mini-courses are bought
   unit_ids: z.array(z.string()).default([]),
   coming_soon: z.boolean().optional(), // shown on the journey bar, no lessons yet
@@ -185,6 +199,14 @@ export const Pack = z
     dialogue_support: z.enum(['none', 'english']).default('none'),
     /** Recurring characters: speaker emoji → name, so the same people show up across lessons. */
     characters: z.record(z.string(), z.string()).default({}),
+    /** Names and places that may appear in conversations without being taught. */
+    proper_nouns: z.array(z.string()).default([]),
+    /** Conversation length by unit position on the main path: up to unit N, at most this many turns and words per line. */
+    dialogue_ramp: z.array(z.object({ upto: z.number().int().positive(), turns: z.number().int().positive(), words: z.number().int().positive() })).default([]),
+    /** Target share of each exercise family in a lesson (sums to 1). */
+    exercise_mix: z
+      .object({ listen: z.number(), speak: z.number(), build: z.number(), talk: z.number() })
+      .default({ listen: 0.4, speak: 0.3, build: 0.2, talk: 0.1 }),
   })
   .superRefine((pack, ctx) => {
     const ids = new Set(pack.lexicon.map((l) => l.id));

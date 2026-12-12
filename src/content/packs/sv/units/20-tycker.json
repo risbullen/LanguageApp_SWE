@@ -1,0 +1,585 @@
+{
+ "unit": {
+  "id": "sv20_tycker",
+  "title": "Vad tycker du?",
+  "visual": "💬",
+  "phase": 4,
+  "about": "Give your opinion, agree, and talk freely",
+  "can_do": "I can say what I think, agree, give a reason and talk freely for a minute.",
+  "lexicon_ids": [
+   "sv20_tycka",
+   "sv20_hallermed",
+   "sv20_foratt",
+   "sv20_kanske",
+   "sv20_egentligen",
+   "sv20_tyckerom",
+   "sv20_svar",
+   "sv20_latt"
+  ],
+  "tip": "\"Jag tycker att …\" gives your opinion; \"för att …\" gives the reason. \"Jag håller med\" means I agree.",
+  "tip_examples": [
+   [
+    "Jag tycker om fika, för att det är trevligt.",
+    "I like fika, because it’s nice."
+   ],
+   [
+    "Jag håller med.",
+    "I agree."
+   ]
+  ],
+  "prompts": [
+   {
+    "text": "Vad tycker du om fika?",
+    "en": "What do you think of fika?",
+    "models": [
+     "Jag tycker om fika, för att det är trevligt.",
+     "Fika är bäst! Kaffe och en bulle."
+    ]
+   },
+   {
+    "text": "Vad gjorde du igår?",
+    "en": "What did you do yesterday?",
+    "models": [
+     "Igår jobbade jag, och sen lagade jag mat.",
+     "Igår träffade jag Anna. Vi drack kaffe."
+    ]
+   },
+   {
+    "text": "Vad är svårt med svenska?",
+    "en": "What is difficult about Swedish?",
+    "models": [
+     "En och ett är svårt.",
+     "Egentligen är svenska lätt, men gift är svårt!"
+    ]
+   }
+  ],
+  "combos": [
+   {
+    "text": "Vad tycker du om Sverige?",
+    "en": "What do you think of Sweden?"
+   },
+   {
+    "text": "Jag håller med dig.",
+    "en": "I agree with you."
+   },
+   {
+    "text": "Svenska är svårt, men roligt.",
+    "en": "Swedish is difficult, but fun."
+   },
+   {
+    "text": "Kanske imorgon?",
+    "en": "Maybe tomorrow?"
+   },
+   {
+    "text": "Egentligen är jag trött.",
+    "en": "Actually I'm tired."
+   },
+   {
+    "text": "Jag tycker om fika. Det är trevligt.",
+    "en": "I like fika. It’s nice."
+   },
+   {
+    "text": "Är engelska lätt?",
+    "en": "Is English easy?"
+   },
+   {
+    "text": "Det är inte så svårt.",
+    "en": "It's not that difficult."
+   },
+   {
+    "text": "Kanske, men jag vet inte.",
+    "en": "Maybe, but I don't know."
+   },
+   {
+    "text": "Egentligen vill jag sova.",
+    "en": "Actually I want to sleep."
+   },
+   {
+    "text": "Lätt eller svårt? Lätt!",
+    "en": "Easy or difficult? Easy!"
+   },
+   {
+    "text": "Vi kanske fikar på fredag.",
+    "en": "Maybe we’ll have fika on Friday."
+   },
+   {
+    "text": "Jag tyckte om maten.",
+    "en": "I liked the food."
+   },
+   {
+    "text": "Egentligen är svenska lätt.",
+    "en": "Actually Swedish is easy."
+   },
+   {
+    "text": "Det var svårt, men jag förstår.",
+    "en": "It was difficult, but I understand."
+   },
+   {
+    "text": "Hon håller inte med.",
+    "en": "She doesn't agree."
+   },
+   {
+    "text": "Det är lätt att fika!",
+    "en": "It's easy to have fika!"
+   }
+  ],
+  "dialogue": {
+   "scene": "Fika with Anna: a real conversation.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "👩",
+     "line": "Du pratar så bra svenska!",
+     "en": "You speak such good Swedish!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack! Men svenska är lite svårt.",
+       "en": "Thanks! But Swedish is a bit difficult.",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Tack! Men svenska är lite svår.",
+       "en": "Thanks! But Swedish is a bit difficult.",
+       "feedback": "A language is like \"det\": svårt.",
+       "recast": "Svårt? Ja, lite!",
+       "recast_en": "Difficult? Yes, a little!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, gärna! Vi ses imorgon, Anna.",
+       "en": "Yes, I'd love to! See you tomorrow, Anna.",
+       "feedback": "That answers \"How fun! Shall we have fika tomorrow and talk about it?\", not this.",
+       "next": "n1"
+      }
+     ],
+     "visual": "🗣️"
+    },
+    {
+     "id": "n2",
+     "speaker": "👩",
+     "line": "Vad är svårt, tycker du?",
+     "en": "What is difficult, do you think?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "En och ett. Och gift!",
+       "en": "En and ett. And \"gift\"!",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Egentligen är det lätt, men jag är trött.",
+       "en": "Actually it's easy, but I'm tired.",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, gärna! Vi ses imorgon, Anna.",
+       "en": "Yes, I'd love to! See you tomorrow, Anna.",
+       "feedback": "That answers \"How fun! Shall we have fika tomorrow and talk about it?\", not this.",
+       "next": "n2"
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "👩",
+     "line": "Ja, det är svårt. Vad är bäst med Sverige?",
+     "en": "Yes, that is hard. What is the best thing about Sweden?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Fika är bäst! Och lagom.",
+       "en": "Fika is best! And lagom.",
+       "next": "n4"
+      },
+      {
+       "fit": "ok",
+       "text": "Jag tycker om fika och snö!",
+       "en": "I like fika and snow!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, gärna! Vi ses imorgon, Anna.",
+       "en": "Yes, I'd love to! See you tomorrow, Anna.",
+       "feedback": "That answers \"How fun! Shall we have fika tomorrow and talk about it?\", not this.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🇸🇪"
+    },
+    {
+     "id": "n4",
+     "speaker": "👩",
+     "line": "Jag håller med! Fika är viktigt.",
+     "en": "I agree! Fika is important.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, för att vi pratar och skrattar.",
+       "en": "Yes, because we talk and laugh.",
+       "next": "n5"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, för att vi pratar och skratta.",
+       "en": "Yes, because we talk and laugh.",
+       "feedback": "Now: skrattar, with -r.",
+       "recast": "Vi skrattar, ja!",
+       "recast_en": "We laugh, yes!",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Tack! Men svenska är lite svårt.",
+       "en": "Thanks! But Swedish is a bit difficult.",
+       "feedback": "That answers \"You speak such good Swedish!\", not this.",
+       "next": "n4"
+      }
+     ]
+    },
+    {
+     "id": "n5",
+     "speaker": "👩",
+     "line": "Vill du jobba i Sverige?",
+     "en": "Do you want to work in Sweden?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Kanske. Egentligen vill jag laga mat.",
+       "en": "Maybe. Actually I want to cook.",
+       "next": "n6"
+      },
+      {
+       "fit": "meh",
+       "text": "Kanske. Egentligen jag vill laga mat.",
+       "en": "Maybe. Actually I want to cook.",
+       "feedback": "Verb second: Egentligen vill jag.",
+       "recast": "Laga mat? Vad roligt!",
+       "recast_en": "Cook? How fun!",
+       "next": "n6"
+      },
+      {
+       "fit": "no",
+       "text": "Tack! Men svenska är lite svårt.",
+       "en": "Thanks! But Swedish is a bit difficult.",
+       "feedback": "That answers \"You speak such good Swedish!\", not this.",
+       "next": "n5"
+      }
+     ]
+    },
+    {
+     "id": "n6",
+     "speaker": "👩",
+     "line": "Vad roligt! Ska vi fika imorgon och prata om det?",
+     "en": "How fun! Shall we have fika tomorrow and talk about it?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Vi ses imorgon, Anna.",
+       "en": "Yes, I'd love to! See you tomorrow, Anna.",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Ja! Klockan tre är bra.",
+       "en": "Yes! Three is good.",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Tack! Men svenska är lite svårt.",
+       "en": "Thanks! But Swedish is a bit difficult.",
+       "feedback": "That answers \"You speak such good Swedish!\", not this.",
+       "next": "n6"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Anna asks your opinion.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Fika är viktigt. Vad tycker du?",
+      "en": "Fika is important. What do you think?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag håller med, för att fika är trevligt.",
+        "en": "I agree, because fika is nice.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Jag håller, för att fika är trevligt.",
+        "en": "I hold, because fika is nice.",
+        "feedback": "Agree = håller med (don’t forget med).",
+        "recast": "Du håller med? Bra!",
+        "recast_en": "You agree? Good!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Vad kostar det?",
+        "en": "What does it cost?",
+        "feedback": "She asked what you think.",
+        "next": "n1"
+       }
+      ],
+      "visual": "☕"
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "Bra! Vi ses!",
+      "en": "Good! See you!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Vi ses, Anna!",
+        "en": "See you, Anna!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Hej då! Vi ses!",
+        "en": "Bye! See you!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag håller med, för att fika är trevligt.",
+        "en": "I agree, because fika is nice.",
+        "feedback": "That answers \"Fika is important. What do you think?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv20_tycker_m1",
+    "requires": [
+     "sv20_tycka",
+     "sv20_hallermed",
+     "sv20_foratt"
+    ]
+   },
+   {
+    "scene": "Kim suggests Friday.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Ska vi fika på fredag?",
+      "en": "Shall we have fika on Friday?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Kanske. Egentligen jobbar jag på fredag.",
+        "en": "Maybe. Actually I'm working on Friday.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Kanske. Egentligen jag jobbar på fredag.",
+        "en": "Maybe. Actually I'm working on Friday.",
+        "feedback": "Verb second: Egentligen jobbar jag.",
+        "recast": "Du jobbar på fredag?",
+        "recast_en": "You're working on Friday?",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Jag håller med.",
+        "en": "I agree.",
+        "feedback": "Kim asked a question.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Måndag, då?",
+      "en": "Monday, then?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, gärna! Måndag är bra.",
+        "en": "Yes, I'd love to! Monday is good.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Ja! Jag tycker om måndag.",
+        "en": "Yes! I like Monday.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Kanske. Egentligen jobbar jag på fredag.",
+        "en": "Maybe. Actually I'm working on Friday.",
+        "feedback": "That answers \"Shall we have fika on Friday?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv20_tycker_m2",
+    "requires": [
+     "sv20_tycka",
+     "sv20_hallermed",
+     "sv20_foratt",
+     "sv20_kanske",
+     "sv20_egentligen",
+     "sv20_tyckerom"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv20_tycka",
+   "visual": "🤔💬",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vad tycker du?",
+     "en": "What do you think?"
+    }
+   ],
+   "also": [
+    "tycker",
+    "tyckte",
+    "tycka"
+   ]
+  },
+  {
+   "id": "sv20_hallermed",
+   "visual": "🤝👍",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag håller med.",
+     "en": "I agree.",
+     "spoken": "Ja håller me."
+    }
+   ],
+   "also": [
+    "håller"
+   ]
+  },
+  {
+   "id": "sv20_foratt",
+   "visual": "➡️❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "för att",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "id": "sv20_kanske",
+   "visual": "🤷",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "kanske",
+     "en": "maybe"
+    }
+   ],
+   "gloss": "maybe"
+  },
+  {
+   "id": "sv20_egentligen",
+   "visual": "💡",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "egentligen",
+     "en": "actually"
+    }
+   ],
+   "gloss": "actually"
+  },
+  {
+   "id": "sv20_tyckerom",
+   "visual": "😍",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag tycker om …",
+     "en": "I like …",
+     "say": "Jag tycker om"
+    }
+   ],
+   "also": [
+    "om"
+   ]
+  },
+  {
+   "id": "sv20_svar",
+   "visual": "🧗",
+   "pos": "adjective",
+   "gloss": "difficult",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "svår",
+     "en": "difficult (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "svårt",
+     "en": "difficult (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "svåra",
+     "en": "difficult (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv20_latt",
+   "visual": "🪶",
+   "pos": "adjective",
+   "gloss": "easy",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "lätt",
+     "en": "easy (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "lätt",
+     "en": "easy (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "lätta",
+     "en": "easy (plural, or 'the')"
+    }
+   ]
+  }
+ ]
+}

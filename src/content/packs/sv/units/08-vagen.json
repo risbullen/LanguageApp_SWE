@@ -1,0 +1,530 @@
+{
+ "unit": {
+  "id": "sv08_vagen",
+  "title": "Vägen dit",
+  "visual": "🚏",
+  "phase": 2,
+  "about": "Ask the way and take the bus or train",
+  "can_do": "I can ask how to get somewhere and understand left, right and straight ahead.",
+  "lexicon_ids": [
+   "sv08_hurkommer",
+   "sv08_station",
+   "sv08_buss",
+   "sv08_tag",
+   "sv08_ta",
+   "sv08_hoger",
+   "sv08_vanster",
+   "sv08_raktfram"
+  ],
+  "tip": "\"The\" is an ending in Swedish: en buss → bussen (the bus), ett tåg → tåget (the train).",
+  "tip_examples": [
+   [
+    "bussen",
+    "the bus"
+   ],
+   [
+    "tåget",
+    "the train"
+   ],
+   [
+    "stationen",
+    "the station"
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Hur kommer jag till stationen?",
+    "en": "How do I get to the station?"
+   },
+   {
+    "text": "Ta bussen till stationen.",
+    "en": "Take the bus to the station."
+   },
+   {
+    "text": "Stationen är till vänster.",
+    "en": "The station is to the left."
+   },
+   {
+    "text": "Tåget är här!",
+    "en": "The train is here!"
+   },
+   {
+    "text": "Rakt fram och till höger.",
+    "en": "Straight ahead and to the right."
+   },
+   {
+    "text": "Tar du bussen eller tåget?",
+    "en": "Are you taking the bus or the train?"
+   },
+   {
+    "text": "Jag tar tåget idag.",
+    "en": "I'm taking the train today."
+   },
+   {
+    "text": "Ursäkta, var är bussen?",
+    "en": "Excuse me, where is the bus?"
+   },
+   {
+    "text": "Bussen? Rakt fram, till vänster.",
+    "en": "The bus? Straight ahead, to the left."
+   },
+   {
+    "text": "Ska vi ta tåget imorgon?",
+    "en": "Shall we take the train tomorrow?"
+   },
+   {
+    "text": "Stationen? Förlåt, jag förstår inte.",
+    "en": "The station? Sorry, I don't understand."
+   },
+   {
+    "text": "Jag tog bussen.",
+    "en": "I took the bus."
+   }
+  ],
+  "dialogue": {
+   "scene": "Ask a stranger the way to the station.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑‍💼",
+     "line": "Ja, hej?",
+     "en": "Yes, hi?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ursäkta, hur kommer jag till stationen?",
+       "en": "Excuse me, how do I get to the station?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Ursäkta, hur kommer jag till station?",
+       "en": "Excuse me, how do I get to station?",
+       "feedback": "The station: stationen.",
+       "recast": "Till stationen?",
+       "recast_en": "To the station?",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Kaffe eller te?",
+       "en": "Coffee or tea?",
+       "feedback": "Ask the way.",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑‍💼",
+     "line": "Rakt fram och till vänster.",
+     "en": "Straight ahead and to the left.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Förlåt, kan du säga det igen?",
+       "en": "Sorry, can you say that again?",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Rakt fram, till vänster? Tack!",
+       "en": "Straight ahead, to the left? Thanks!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Jag älskar dig!",
+       "en": "I love you!",
+       "feedback": "She is a stranger!",
+       "next": "n2"
+      }
+     ],
+     "visual": "⬆️⬅️"
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑‍💼",
+     "line": "Rakt fram. Till vänster.",
+     "en": "Straight ahead. To the left.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack! Kan jag ta bussen?",
+       "en": "Thanks! Can I take the bus?",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Tack! Kan jag ta buss?",
+       "en": "Thanks! Can I take bus?",
+       "feedback": "The bus: bussen.",
+       "recast": "Ta bussen? Ja!",
+       "recast_en": "Take the bus? Yes!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Ursäkta, hur kommer jag till stationen?",
+       "en": "Excuse me, how do I get to the station?",
+       "feedback": "That answers \"Yes, hi?\", not this.",
+       "next": "n3"
+      }
+     ]
+    },
+    {
+     "id": "n4",
+     "speaker": "🧑‍💼",
+     "line": "Ja, bussen är här!",
+     "en": "Yes, the bus is here!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Bra! Tack, hej då!",
+       "en": "Good! Thanks, bye!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Tack! Vi ses, Maja!",
+       "en": "Thanks! See you, Maja!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Ursäkta, hur kommer jag till stationen?",
+       "en": "Excuse me, how do I get to the station?",
+       "feedback": "That answers \"Yes, hi?\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🚌"
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "A stranger sees you looking at a map.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍💼",
+      "line": "Hej! Kan jag hjälpa dig?",
+      "en": "Hi! Can I help you?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, tack! Hur kommer jag till stationen?",
+        "en": "Yes, thanks! How do I get to the station?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Hur kommer jag till station?",
+        "en": "How do I get to station?",
+        "feedback": "The station: stationen.",
+        "recast": "Till stationen? Bussen!",
+        "recast_en": "To the station? The bus!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "She offered to help.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🗺️"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍💼",
+      "line": "Bussen, där!",
+      "en": "The bus, there!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Bussen är där? Tack!",
+        "en": "The bus is there? Thanks!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack, hej då!",
+        "en": "Thanks, bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja, tack! Hur kommer jag till stationen?",
+        "en": "Yes, thanks! How do I get to the station?",
+        "feedback": "That answers \"Hi! Can I help you?\", not this.",
+        "next": "n2"
+       }
+      ],
+      "visual": "🚌"
+     }
+    ],
+    "id": "sv08_vagen_m1",
+    "requires": [
+     "sv08_hurkommer",
+     "sv08_station",
+     "sv08_buss"
+    ]
+   },
+   {
+    "scene": "Lars is going into town too.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👨‍🌾",
+      "line": "Tar du bussen?",
+      "en": "Are you taking the bus?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Nej, jag tar tåget.",
+        "en": "No, I'm taking the train.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Nej, jag tar tåg.",
+        "en": "No, I take train.",
+        "feedback": "The train: tåget.",
+        "recast": "Tåget? Bra.",
+        "recast_en": "The train? Good.",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "He asked about the bus.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "👨‍🌾",
+      "line": "Tåget är till höger.",
+      "en": "The train is to the right.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Till höger? Tack!",
+        "en": "To the right? Thanks!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack, Lars! Hej då!",
+        "en": "Thanks, Lars! Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Nej, jag tar tåget.",
+        "en": "No, I'm taking the train.",
+        "feedback": "That answers \"Are you taking the bus?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv08_vagen_m2",
+    "requires": [
+     "sv08_hurkommer",
+     "sv08_station",
+     "sv08_buss",
+     "sv08_tag",
+     "sv08_ta",
+     "sv08_hoger"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv08_hurkommer",
+   "visual": "🗺️❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Hur kommer jag till …?",
+     "en": "How do I get to …?",
+     "spoken": "Hur kommer ja till …?",
+     "say": "Hur kommer jag till"
+    }
+   ],
+   "also": [
+    "till"
+   ]
+  },
+  {
+   "id": "sv08_station",
+   "visual": "🚉",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "station",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "station",
+     "en": "a station",
+     "stem": 7
+    },
+    {
+     "tag": "def_sg",
+     "text": "stationen",
+     "en": "the station",
+     "stem": 7
+    },
+    {
+     "tag": "indef_pl",
+     "text": "stationer",
+     "en": "stations",
+     "stem": 7
+    },
+    {
+     "tag": "def_pl",
+     "text": "stationerna",
+     "en": "the stations",
+     "stem": 7
+    }
+   ]
+  },
+  {
+   "id": "sv08_buss",
+   "visual": "🚌",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "bus",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "buss",
+     "en": "a bus",
+     "stem": 4
+    },
+    {
+     "tag": "def_sg",
+     "text": "bussen",
+     "en": "the bus",
+     "stem": 4
+    },
+    {
+     "tag": "indef_pl",
+     "text": "bussar",
+     "en": "buses",
+     "stem": 4
+    },
+    {
+     "tag": "def_pl",
+     "text": "bussarna",
+     "en": "the buses",
+     "stem": 4
+    }
+   ]
+  },
+  {
+   "id": "sv08_tag",
+   "visual": "🚆",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "gloss": "train",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "tåg",
+     "en": "a train",
+     "stem": 3
+    },
+    {
+     "tag": "def_sg",
+     "text": "tåget",
+     "en": "the train",
+     "stem": 3
+    },
+    {
+     "tag": "indef_pl",
+     "text": "tåg",
+     "en": "trains",
+     "stem": 3
+    },
+    {
+     "tag": "def_pl",
+     "text": "tågen",
+     "en": "the trains",
+     "stem": 3
+    }
+   ]
+  },
+  {
+   "id": "sv08_ta",
+   "visual": "🫴",
+   "pos": "verb",
+   "gloss": "take",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "tar",
+     "en": "takes (now)"
+    },
+    {
+     "tag": "past",
+     "text": "tog",
+     "en": "took (before)"
+    }
+   ],
+   "also": [
+    "ta"
+   ]
+  },
+  {
+   "id": "sv08_hoger",
+   "visual": "➡️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "till höger",
+     "en": "to the right"
+    }
+   ]
+  },
+  {
+   "id": "sv08_vanster",
+   "visual": "⬅️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "till vänster",
+     "en": "to the left"
+    }
+   ]
+  },
+  {
+   "id": "sv08_raktfram",
+   "visual": "⬆️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "rakt fram",
+     "en": "straight ahead"
+    }
+   ]
+  }
+ ]
+}

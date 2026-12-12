@@ -54,8 +54,9 @@ jobs:
         continue-on-error: true
         timeout-minutes: 40
         run: |
-          # paced under Google's per-minute quota; stops after 25 minutes and continues next deploy
-          TTS_MAX_MINUTES=25 python -u scripts/gen_audio_google.py audio-texts.json public/audio
+          # paced under Google's per-minute quota; stops after 25 minutes and continues next deploy.
+          # Stops at 900k characters a month (free tier is 1M); December had 323k before the counter existed.
+          TTS_MAX_MINUTES=25 TTS_MONTH_CAP=900000 TTS_USED_BEFORE="2026-12:323000" python -u scripts/gen_audio_google.py audio-texts.json public/audio
           # one clip per available voice, to audition them in Settings → Voices
           TTS_MAX_MINUTES=5 python -u scripts/gen_audio_google.py --samples public/audio/samples
           du -sh public/audio

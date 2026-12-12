@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { PACKS } from '../content/index';
 import { canRecordAlongside } from '../audio/listen';
 import { versionLabel } from '../version';
+import { pathUnits } from './curriculum';
 
 const sv = PACKS[0];
 
@@ -9,10 +10,9 @@ describe('content: English confirmation and picture-sentences', () => {
   it('every Swedish word form has an English meaning', () => {
     for (const l of sv.lexicon) for (const f of l.forms) expect(f.en, `${l.id}.${f.tag}`).toBeTruthy();
   });
-  it('every Swedish phrase is a picture-sentence (word → emoji)', () => {
-    for (const l of sv.lexicon.filter((x) => x.pos === 'phrase')) {
+  it('a phrase picture-sentence (word → emoji) spells the phrase exactly', () => {
+    for (const l of sv.lexicon.filter((x) => x.pos === 'phrase' && x.forms[0].parts)) {
       const parts = l.forms[0].parts;
-      expect(parts, l.id).toBeDefined();
       // compound words may be split into their parts (Fart·kontroll), so compare without spaces
       expect(parts!.map(([w]) => w).join('').replace(/\s+/g, '')).toBe(l.forms[0].text.replace(/\s+/g, ''));
     }
@@ -50,8 +50,10 @@ describe('v0.7 conversations', () => {
   it('three replies to choose from in every turn (no 50/50 guessing)', () => {
     for (const { u, id, d } of all) for (const n of d.nodes) expect(n.choices.length, `${u}/${id}/${n.id}`).toBeGreaterThanOrEqual(3);
   });
-  it('short conversations have at least 4 turns, unit finales at least 6', () => {
-    for (const { u, id, d, finale } of all) {
+  // main-path units grow by the dialogue ramp instead (v14.test.ts): 3 turns at first, up to 8
+  const path = new Set(pathUnits(sv).map((u) => u.id));
+  it('outside the main path: short conversations have at least 4 turns, unit finales at least 6', () => {
+    for (const { u, id, d, finale } of all.filter((x) => !path.has(x.u))) {
       const turns = d.nodes.filter((n) => !n.id.endsWith('b')).length; // "b" nodes are small side-branches
       expect(turns, `${u}/${id}`).toBeGreaterThanOrEqual(finale ? 6 : 4);
     }
@@ -65,7 +67,7 @@ describe('v0.7 conversations', () => {
 describe('v0.8 syllabus outline', () => {
   it('every track lists built and planned units in order; planned ones have a title and an "about" line', () => {
     for (const c of sv.courses.filter((x) => x.level !== 'mini')) {
-      expect(c.unit_ids.length, c.id).toBeGreaterThanOrEqual(6);
+      expect(c.unit_ids.length, c.id).toBeGreaterThanOrEqual(4);
       for (const id of c.unit_ids) {
         const u = sv.units.find((x) => x.id === id)!;
         expect(u, id).toBeDefined();

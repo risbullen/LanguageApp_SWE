@@ -1,0 +1,488 @@
+{
+ "unit": {
+  "id": "sv06_hemma",
+  "title": "Hemma",
+  "visual": "🏡",
+  "phase": 2,
+  "about": "Talk with your partner at home",
+  "can_do": "I can greet my partner, say where things are and offer something.",
+  "lexicon_ids": [
+   "sv06_minman",
+   "sv06_alskling",
+   "sv06_alskar",
+   "sv06_ocksa",
+   "sv06_hemma",
+   "sv06_nyckel",
+   "sv06_har",
+   "sv06_villduha"
+  ],
+  "tip": "\"Här\" is here and \"där\" is there. \"Vill du ha …?\" (Do you want …?) is the friendliest way to offer anything.",
+  "tip_examples": [
+   [
+    "Nycklarna är här.",
+    "The keys are here."
+   ],
+   [
+    "Vill du ha te?",
+    "Do you want tea?"
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Hej älskling! Jag är hemma.",
+    "en": "Hi darling! I'm home."
+   },
+   {
+    "text": "Var är nycklarna?",
+    "en": "Where are the keys?"
+   },
+   {
+    "text": "Nycklarna är här.",
+    "en": "The keys are here."
+   },
+   {
+    "text": "Jag älskar dig, älskling.",
+    "en": "I love you, darling."
+   },
+   {
+    "text": "Jag älskar dig också!",
+    "en": "I love you too!"
+   },
+   {
+    "text": "Min man är hemma.",
+    "en": "My husband is at home."
+   },
+   {
+    "text": "Vill du ha kaffe, älskling?",
+    "en": "Do you want coffee, darling?"
+   },
+   {
+    "text": "Ja tack, och te också.",
+    "en": "Yes please, and tea too."
+   },
+   {
+    "text": "Är du hemma? Jag är här!",
+    "en": "Are you home? I'm here!"
+   },
+   {
+    "text": "Nyckeln är där, inte här.",
+    "en": "The key is there, not here."
+   },
+   {
+    "text": "Min man är trött också.",
+    "en": "My husband is tired too."
+   },
+   {
+    "text": "Vill du ha en bulle? Jag har bullar.",
+    "en": "Do you want a bun? I have buns."
+   },
+   {
+    "text": "Var är min nyckel? Hemma?",
+    "en": "Where is my key? At home?"
+   }
+  ],
+  "dialogue": {
+   "scene": "Your husband comes home after work.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "💑",
+     "line": "Hej älskling! Jag är hemma!",
+     "en": "Hi darling! I'm home!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Hej! Hur mår du?",
+       "en": "Hi! How are you?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Hej! Hur är du?",
+       "en": "Hi! How are you?",
+       "feedback": "Swedes ask \"Hur mår du?\"",
+       "recast": "Jag mår bra, tack!",
+       "recast_en": "I'm fine, thanks!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Var är nycklarna?",
+       "en": "Where are the keys?",
+       "feedback": "Say hello first!",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "💑",
+     "line": "Bra, lite trött. Var är nycklarna?",
+     "en": "Fine, a little tired. Where are the keys?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Nycklarna är här, älskling.",
+       "en": "The keys are here, darling.",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Här! Nycklarna är här.",
+       "en": "Here! The keys are here.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Nyckeln är här.",
+       "en": "The key is here.",
+       "feedback": "He asked for the keys (several): nycklarna.",
+       "recast": "Nycklarna? Tack!",
+       "recast_en": "The keys? Thanks!",
+       "next": "n3"
+      }
+     ],
+     "visual": "🔑🔑"
+    },
+    {
+     "id": "n3",
+     "speaker": "💑",
+     "line": "Tack! Vill du ha te?",
+     "en": "Thanks! Do you want tea?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja tack, med mjölk.",
+       "en": "Yes please, with milk.",
+       "next": "n4"
+      },
+      {
+       "fit": "ok",
+       "text": "Nej tack, kaffe!",
+       "en": "No thanks, coffee!",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, jag vill te.",
+       "en": "Yes, I want tea.",
+       "feedback": "Add ha: Jag vill ha te.",
+       "recast": "Du vill ha te? Varsågod!",
+       "recast_en": "You want tea? Here you go!",
+       "next": "n4"
+      }
+     ],
+     "visual": "🍵"
+    },
+    {
+     "id": "n4",
+     "speaker": "💑",
+     "line": "Varsågod. Jag älskar dig.",
+     "en": "Here you go. I love you.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag älskar dig också!",
+       "en": "I love you too!",
+       "next": null
+      },
+      {
+       "fit": "meh",
+       "text": "Jag älskar du också.",
+       "en": "I love you too.",
+       "feedback": "After älskar: dig, not du.",
+       "recast": "Du älskar mig också!",
+       "recast_en": "You love me too!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Något mer?",
+       "en": "Anything else?",
+       "feedback": "He said he loves you.",
+       "next": "n4"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Your husband comes into the kitchen.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "💑",
+      "line": "Hej älskling!",
+      "en": "Hi darling!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Hej älskling! Jag älskar dig.",
+        "en": "Hi darling! I love you.",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "Hej! Hur mår du, älskling?",
+        "en": "Hi! How are you, darling?",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "He just came in.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "💑",
+      "line": "Jag mår bra. Jag älskar dig!",
+      "en": "I'm fine. I love you!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag älskar dig, älskling!",
+        "en": "I love you, darling!",
+        "next": null
+       },
+       {
+        "fit": "meh",
+        "text": "Jag älskar du!",
+        "en": "I love you!",
+        "feedback": "After älskar: dig, not du.",
+        "recast": "Du älskar mig!",
+        "recast_en": "You love me!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Hej älskling! Jag älskar dig.",
+        "en": "Hi darling! I love you.",
+        "feedback": "That answers \"Hi darling!\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv06_hemma_m1",
+    "requires": [
+     "sv06_minman",
+     "sv06_alskling",
+     "sv06_alskar"
+    ]
+   },
+   {
+    "scene": "Anna calls: are you at home?",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Hej! Är du hemma?",
+      "en": "Hi! Are you at home?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, jag är hemma. Min man också.",
+        "en": "Yes, I'm home. My husband too.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Nej, jag är hemma.",
+        "en": "No, I'm at home.",
+        "feedback": "Nej and then you are home? Say Ja.",
+        "recast": "Du är hemma? Bra!",
+        "recast_en": "You're home? Good!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Tack!",
+        "en": "Thanks!",
+        "feedback": "She asked if you are at home.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "Bra! Hej då!",
+      "en": "Good! Bye!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Hej då, Anna!",
+        "en": "Bye, Anna!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack! Hej då!",
+        "en": "Thanks! Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja, jag är hemma. Min man också.",
+        "en": "Yes, I'm home. My husband too.",
+        "feedback": "That answers \"Hi! Are you at home?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv06_hemma_m2",
+    "requires": [
+     "sv06_minman",
+     "sv06_alskling",
+     "sv06_alskar",
+     "sv06_ocksa",
+     "sv06_hemma",
+     "sv06_nyckel"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv06_minman",
+   "visual": "🙋💑",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "min man",
+     "en": "my husband"
+    }
+   ]
+  },
+  {
+   "id": "sv06_alskling",
+   "visual": "💕",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "älskling",
+     "en": "darling"
+    }
+   ],
+   "gloss": "darling"
+  },
+  {
+   "id": "sv06_alskar",
+   "visual": "❤️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag älskar dig.",
+     "en": "I love you.",
+     "spoken": "Ja älskar dej."
+    }
+   ]
+  },
+  {
+   "id": "sv06_ocksa",
+   "visual": "➕",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "också",
+     "en": "too, also"
+    }
+   ],
+   "gloss": "too"
+  },
+  {
+   "id": "sv06_hemma",
+   "visual": "🏠",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "hemma",
+     "en": "at home"
+    }
+   ],
+   "gloss": "at home"
+  },
+  {
+   "id": "sv06_nyckel",
+   "visual": "🔑",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "key",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "nyckel",
+     "en": "a key",
+     "stem": 6
+    },
+    {
+     "tag": "def_sg",
+     "text": "nyckeln",
+     "en": "the key",
+     "stem": 6
+    },
+    {
+     "tag": "indef_pl",
+     "text": "nycklar",
+     "en": "keys",
+     "stem": 6
+    },
+    {
+     "tag": "def_pl",
+     "text": "nycklarna",
+     "en": "the keys",
+     "stem": 6
+    }
+   ]
+  },
+  {
+   "id": "sv06_har",
+   "visual": "👇",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "här",
+     "en": "here"
+    }
+   ],
+   "also": [
+    "där"
+   ],
+   "note": "där = there",
+   "gloss": "here"
+  },
+  {
+   "id": "sv06_villduha",
+   "visual": "🤲❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vill du ha …?",
+     "en": "Do you want …?",
+     "say": "Vill du ha"
+    }
+   ],
+   "also": [
+    "har"
+   ],
+   "note": "ha = have; jag har = I have"
+  }
+ ]
+}

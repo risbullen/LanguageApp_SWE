@@ -69,6 +69,41 @@ _lock = threading.Lock()
 _next = [0.0]
 
 
+# Monthly character cap: Chirp 3 HD is free up to 1M characters a month. Stop before that; the
+# count lives in usage.json next to the clips (kept by the deploy cache) and resets each month.
+MONTH_CAP = int(os.environ.get("TTS_MONTH_CAP", "900000"))
+_usage_lock = threading.Lock()
+_usage = {"month": time.strftime("%Y-%m", time.gmtime()), "chars": 0, "path": None}
+
+
+def load_usage(out_dir: Path) -> None:
+    path = out_dir / "usage.json"
+    _usage["path"] = path
+    data = json.loads(path.read_text()) if path.exists() else {}
+    # characters used this month before usage.json existed, e.g. TTS_USED_BEFORE="2026-12:323000"
+    seed = dict(x.split(":") for x in os.environ.get("TTS_USED_BEFORE", "").split(",") if ":" in x)
+    _usage["chars"] = int(data.get(_usage["month"], seed.get(_usage["month"], 0)))
+    print(f"TTS usage {_usage['month']}: {_usage['chars']} of {MONTH_CAP} characters so far", flush=True)
+
+
+def reserve(n: int) -> bool:
+    """Book n characters against this month's cap; False = over the cap, skip this clip."""
+    with _usage_lock:
+        if _usage["chars"] + n > MONTH_CAP:
+            return False
+        _usage["chars"] += n
+        return True
+
+
+def save_usage() -> None:
+    path = _usage["path"]
+    if not path:
+        return
+    data = json.loads(path.read_text()) if path.exists() else {}
+    data[_usage["month"]] = _usage["chars"]
+    path.write_text(json.dumps(data, indent=1))
+
+
 def throttle() -> None:
     with _lock:
         now = time.time()
@@ -197,6 +232,7 @@ def main() -> None:
     texts = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     out_dir = Path(sys.argv[2])
     out_dir.mkdir(parents=True, exist_ok=True)
+    load_usage(out_dir)
     manifest_path = out_dir / "manifest.json"
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
 
@@ -247,10 +283,14 @@ def main() -> None:
         jobs = [(i, v, t) for t in items for i, v in enumerate(voices) if not (lang_dir / f"{t['key']}.{i}.mp3").exists()]
         jobs.sort(key=lambda j: 0 if j[0] < 4 else 1)
         errors = []
+        capped = [0]
 
         def one(job) -> int:
             i, v, t = job
             if out_of_time():
+                return 0
+            if not reserve(len(t["text"])):
+                capped[0] += 1
                 return 0
             try:
                 return synth(code, v, t["text"], lang_dir / f"{t['key']}.{i}.mp3")
@@ -264,6 +304,9 @@ def main() -> None:
             print(f"{lang}: {len(errors)} requests failed, e.g. {errors[0][:200]}")
         if out_of_time():
             print(f"{lang}: time budget used up; the next deploy continues from here")
+        if capped[0]:
+            print(f"{lang}: monthly cap of {MONTH_CAP} characters reached; {capped[0]} clips wait for next month (the app uses the Google voice meanwhile)")
+        save_usage()
         # a line is playable as soon as voice 0 exists; "partial" says how many voices a line has so far
         # a line is playable once any voice has it; "partial" lists which voices a line has so far
         have = {}

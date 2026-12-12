@@ -6,6 +6,7 @@ import { commitSession } from './scheduler';
 import { emptyProgress } from './store';
 
 const sv = PACKS[0];
+const FIKA = sv.units.find((u) => u.id === 'sv04_fika')!;
 // deterministic rng
 const seeded = (seed = 1) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
 
@@ -23,8 +24,8 @@ describe('buildSession', () => {
   });
 
   it('does not repeat the rule once seen, and skips priming when nothing is new', () => {
-    const p = { ...emptyProgress(), introduced: sv.units[0].lexicon_ids, rulesSeen: ['fika'] };
-    const kinds = buildSession(sv, 'fika', p, { rng: seeded() }).map((s) => s.kind);
+    const p = { ...emptyProgress(), introduced: FIKA.lexicon_ids, rulesSeen: ['sv04_fika'] };
+    const kinds = buildSession(sv, 'sv04_fika', p, { rng: seeded() }).map((s) => s.kind);
     expect(kinds).not.toContain('prime');
     expect(kinds).not.toContain('rule');
     expect(kinds.length).toBeGreaterThan(3); // free practice still available
@@ -89,7 +90,7 @@ describe('difficulty targeting (~85% success)', () => {
 
 describe('v2: shorter sessions and more conversations', () => {
   it('a first session is about half the old length (≤ 15 steps)', () => {
-    for (const id of sv.courses.find((c) => c.id === 'a1')!.unit_ids.filter((id) => id !== 'ordfoljd' && !id.startsWith('p_'))) {
+    for (const id of sv.courses.find((c) => c.id === 'p1')!.unit_ids.filter((id) => id !== 'ordfoljd' && !id.startsWith('p_'))) {
       const steps = buildSession(sv, id, emptyProgress(), { rng: seeded(3) });
       expect(steps.length).toBeLessThanOrEqual(15);
       expect(steps.filter((s) => s.kind === 'prime')[0]).toMatchObject({ lexIds: expect.any(Array) });
@@ -97,23 +98,24 @@ describe('v2: shorter sessions and more conversations', () => {
   });
 
   it('ends the first session with a short conversation that only uses known words', () => {
-    const steps = buildSession(sv, 'fika', emptyProgress(), { rng: seeded(3) });
+    const steps = buildSession(sv, 'sv04_fika', emptyProgress(), { rng: seeded(3) });
     const last = steps.at(-1)!;
     expect(last.kind).toBe('dialogue');
     const id = (last as { dialogueId?: string }).dialogueId;
     expect(id).toBeDefined(); // not the capstone: not all words known yet
     const known = new Set((steps[0] as { lexIds: string[] }).lexIds);
-    const mini = sv.units[0].mini_dialogues!.find((d) => d.id === id)!;
+    const mini = FIKA.mini_dialogues!.find((d) => d.id === id)!;
     expect(mini.requires.every((r) => known.has(r))).toBe(true);
   });
 
   it('once all words are known: a short conversation mid-session and the capstone at the end', () => {
-    const p = { ...emptyProgress(), introduced: sv.units[0].lexicon_ids };
-    const steps = buildSession(sv, 'fika', p, { rng: seeded(3) });
+    const p = { ...emptyProgress(), introduced: FIKA.lexicon_ids };
+    const steps = buildSession(sv, 'sv04_fika', p, { rng: seeded(3) });
     const dialogues = steps.filter((s) => s.kind === 'dialogue') as { dialogueId?: string }[];
-    expect(dialogues.length).toBe(2);
+    expect(dialogues.length).toBeGreaterThanOrEqual(2);
     expect(dialogues[0].dialogueId).toBeDefined();
-    expect(dialogues[1].dialogueId).toBeUndefined();
+    expect(dialogues.at(-1)!.dialogueId).toBeUndefined();
+    expect(steps.at(-1)!.kind).toBe('dialogue');
   });
 
   it('skips word-melody drills when only device voices are available', () => {
@@ -139,7 +141,7 @@ describe('v3: courses, mini-courses, songs', () => {
 
   it('has basic, intermediate, hard and at least 4 buyable mini-courses', () => {
     const levels = sv.courses.map((c) => c.level);
-    expect(levels).toEqual(expect.arrayContaining(['A1', 'A2', 'B1', 'B2', 'C1']));
+    expect(levels).toEqual(expect.arrayContaining(['A1', 'A2', 'B1', 'B2', 'extra']));
     const minis = sv.courses.filter((c) => c.level === 'mini');
     expect(minis.length).toBeGreaterThanOrEqual(4);
     for (const m of minis) expect(m.price).toBeGreaterThan(0);
@@ -194,9 +196,9 @@ describe('v4: more talking, less tapping', () => {
   });
 
   it('two different conversations once all words are known', () => {
-    const steps = buildSession(sv, 'fika', { ...emptyProgress(), introduced: sv.units[0].lexicon_ids }, { rng: seeded(4) });
+    const steps = buildSession(sv, 'sv04_fika', { ...emptyProgress(), introduced: FIKA.lexicon_ids }, { rng: seeded(4) });
     const ids = steps.filter((s) => s.kind === 'dialogue').map((s) => (s as { dialogueId?: string }).dialogueId ?? 'capstone');
-    expect(ids.length).toBe(2);
-    expect(new Set(ids).size).toBe(2);
+    expect(ids.length).toBeGreaterThanOrEqual(2);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 });

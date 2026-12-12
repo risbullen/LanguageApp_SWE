@@ -1,0 +1,695 @@
+{
+ "unit": {
+  "id": "sv15_katten",
+  "title": "Katten är borta",
+  "visual": "🐈",
+  "phase": 3,
+  "about": "Story: a lost cat. Listen, look, and help find it",
+  "can_do": "I can say where things are and follow a short story about looking for something.",
+  "lexicon_ids": [
+   "sv15_borta",
+   "sv15_leta",
+   "sv15_hitta",
+   "sv15_under",
+   "sv15_bakom",
+   "sv15_tradgard",
+   "sv_sang",
+   "sv15_vetinte"
+  ],
+  "tip": "Where is it? \"under\" (under), \"bakom\" (behind), \"i\" (in): under sängen, bakom huset, i trädgården.",
+  "tip_examples": [
+   [
+    "Katten är under sängen.",
+    "The cat is under the bed."
+   ],
+   [
+    "Han är bakom huset.",
+    "He is behind the house."
+   ]
+  ],
+  "story": {
+   "kind": "story",
+   "title": "Katten är borta",
+   "sentences": [
+    {
+     "text": "Saga har en liten katt.",
+     "en": "Saga has a small cat.",
+     "visual": "👧🐈"
+    },
+    {
+     "text": "Katten heter Leo.",
+     "en": "The cat's name is Leo.",
+     "visual": "🐈"
+    },
+    {
+     "text": "Leo är gammal, men han är glad.",
+     "en": "Leo is old, but he is happy.",
+     "visual": "🐈😃"
+    },
+    {
+     "text": "Igår var Leo borta.",
+     "en": "Yesterday Leo was gone.",
+     "visual": "❓"
+    },
+    {
+     "text": "Saga letade i huset.",
+     "en": "Saga looked in the house.",
+     "visual": "🏠🔍"
+    },
+    {
+     "text": "Hon letade under sängen.",
+     "en": "She looked under the bed.",
+     "visual": "🛏️"
+    },
+    {
+     "text": "Hon letade bakom sängen också.",
+     "en": "She looked behind the bed too.",
+     "visual": "🛏️🔍"
+    },
+    {
+     "text": "Leo var inte där.",
+     "en": "Leo was not there.",
+     "visual": "🚫"
+    },
+    {
+     "text": "Hon letade i trädgården.",
+     "en": "She looked in the garden.",
+     "visual": "🌳"
+    },
+    {
+     "text": "Leo var inte i trädgården.",
+     "en": "Leo was not in the garden.",
+     "visual": "🚫"
+    },
+    {
+     "text": "Saga var inte glad.",
+     "en": "Saga was not happy.",
+     "visual": "😢"
+    },
+    {
+     "text": "Hon gick till Lars.",
+     "en": "She went to Lars.",
+     "visual": "👨‍🌾"
+    },
+    {
+     "text": "Lars bor i ett stort hus.",
+     "en": "Lars lives in a big house.",
+     "visual": "🏠"
+    },
+    {
+     "text": "– Hej Lars! Min katt är borta!",
+     "en": "– Hi Lars! My cat is gone!",
+     "visual": "👧"
+    },
+    {
+     "text": "– Jag vet inte var han är, men vi kan leta.",
+     "en": "– I don't know where he is, but we can look.",
+     "visual": "👨‍🌾"
+    },
+    {
+     "text": "Lars och Saga letade bakom huset.",
+     "en": "Lars and Saga looked behind the house.",
+     "visual": "🔍🏠"
+    },
+    {
+     "text": "Där var Leo! Han sov.",
+     "en": "There was Leo! He was sleeping.",
+     "visual": "🐈😴"
+    },
+    {
+     "text": "– Vi hittade Leo! Tack, Lars!",
+     "en": "– We found Leo! Thanks, Lars!",
+     "visual": "🎉"
+    },
+    {
+     "text": "Saga var så glad.",
+     "en": "Saga was so happy.",
+     "visual": "😃"
+    },
+    {
+     "text": "På kvällen åt Leo mat, och sen sov han i sängen.",
+     "en": "In the evening Leo ate, and then he slept in the bed.",
+     "visual": "🐈🛏️"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Vad heter katten?",
+     "en": "What is the cat's name?",
+     "answers": [
+      "Leo.",
+      "Katten heter Leo."
+     ]
+    },
+    {
+     "text": "Var letade Saga?",
+     "en": "Where did Saga look?",
+     "answers": [
+      "I huset.",
+      "Under sängen.",
+      "I trädgården."
+     ]
+    },
+    {
+     "text": "Var var Leo?",
+     "en": "Where was Leo?",
+     "answers": [
+      "Bakom huset.",
+      "Han var bakom huset."
+     ]
+    },
+    {
+     "text": "Var Saga glad på kvällen?",
+     "en": "Was Saga happy in the evening?",
+     "answers": [
+      "Ja, hon var glad.",
+      "Ja."
+     ]
+    }
+   ]
+  },
+  "combos": [
+   {
+    "text": "Min katt är borta!",
+    "en": "My cat is gone!"
+   },
+   {
+    "text": "Vi letar i trädgården.",
+    "en": "We're looking in the garden."
+   },
+   {
+    "text": "Jag hittade nycklarna!",
+    "en": "I found the keys!"
+   },
+   {
+    "text": "Katten är under sängen.",
+    "en": "The cat is under the bed."
+   },
+   {
+    "text": "Hunden sover bakom huset.",
+    "en": "The dog is sleeping behind the house."
+   },
+   {
+    "text": "Var är nyckeln? Jag vet inte.",
+    "en": "Where is the key? I don't know."
+   },
+   {
+    "text": "Barnen är i trädgården.",
+    "en": "The children are in the garden."
+   },
+   {
+    "text": "Vi letade under sängen.",
+    "en": "We looked under the bed."
+   },
+   {
+    "text": "Bussen är borta! Jag missade den.",
+    "en": "The bus is gone! I missed it."
+   },
+   {
+    "text": "Han hittade katten bakom sängen.",
+    "en": "He found the cat behind the bed."
+   },
+   {
+    "text": "Jag vet inte var han är.",
+    "en": "I don't know where he is."
+   },
+   {
+    "text": "Leta bakom huset!",
+    "en": "Look behind the house!"
+   },
+   {
+    "text": "Vi hittar Leo, Saga!",
+    "en": "We'll find Leo, Saga!"
+   },
+   {
+    "text": "Trädgården är stor och gammal.",
+    "en": "The garden is big and old."
+   }
+  ],
+  "dialogue": {
+   "scene": "Saga knocks on your door: her cat Leo is gone.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "👧",
+     "line": "Hej! Min katt är borta!",
+     "en": "Hi! My cat is gone!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Nej! Stackars dig. Var är katten?",
+       "en": "Oh no! Poor you. Where is the cat?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Nej! Var är katt?",
+       "en": "Oh no! Where is cat?",
+       "feedback": "The cat: katten.",
+       "recast": "Katten? Jag vet inte!",
+       "recast_en": "The cat? I don't know!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Vad kostar det?",
+       "en": "What does it cost?",
+       "feedback": "Saga needs help.",
+       "next": "n1"
+      }
+     ],
+     "visual": "🐈❓"
+    },
+    {
+     "id": "n2",
+     "speaker": "👧",
+     "line": "Jag vet inte! Jag letade i trädgården.",
+     "en": "I don't know! I looked in the garden.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Är katten under sängen?",
+       "en": "Is the cat under the bed?",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Är han under sängen?",
+       "en": "Is he under the bed?",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Varsågod, Saga! Hej då, Leo!",
+       "en": "You're welcome, Saga! Bye, Leo!",
+       "feedback": "That answers \"I'm so happy! Thanks!\", not this.",
+       "next": "n2"
+      }
+     ],
+     "visual": "🌳"
+    },
+    {
+     "id": "n3",
+     "speaker": "👧",
+     "line": "Nej, inte under sängen.",
+     "en": "No, not under the bed.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Bakom huset? Vi kan leta där.",
+       "en": "Behind the house? We can look there.",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Bakom huset? Vi kan letar där.",
+       "en": "Behind the house? We can looks there.",
+       "feedback": "After kan: leta.",
+       "recast": "Leta bakom huset? Ja!",
+       "recast_en": "Look behind the house? Yes!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Vad bra! Tack för maten!",
+       "en": "Great! Thanks for the meal!",
+       "feedback": "The cat is still gone.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🛏️"
+    },
+    {
+     "id": "n4",
+     "speaker": "👧",
+     "line": "Ja! Där! Han är bakom huset!",
+     "en": "Yes! There! He's behind the house!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vad bra! Katten är inte borta!",
+       "en": "Great! The cat isn't gone!",
+       "next": "n5"
+      },
+      {
+       "fit": "ok",
+       "text": "Vi hittade Leo!",
+       "en": "We found Leo!",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Nej! Stackars dig. Var är katten?",
+       "en": "Oh no! Poor you. Where is the cat?",
+       "feedback": "That answers \"Hi! My cat is gone!\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🏠🐈"
+    },
+    {
+     "id": "n5",
+     "speaker": "👧",
+     "line": "Jag är så glad! Tack!",
+     "en": "I'm so happy! Thanks!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Varsågod, Saga! Hej då, Leo!",
+       "en": "You're welcome, Saga! Bye, Leo!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Varsågod! Vi ses!",
+       "en": "You're welcome! See you!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Nej! Stackars dig. Var är katten?",
+       "en": "Oh no! Poor you. Where is the cat?",
+       "feedback": "That answers \"Hi! My cat is gone!\", not this.",
+       "next": "n5"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "The keys are missing again.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "💑",
+      "line": "Nycklarna är borta!",
+      "en": "The keys are gone!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Vi kan leta, älskling.",
+        "en": "We can look, darling.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Vi kan letar, älskling.",
+        "en": "We can looks, darling.",
+        "feedback": "After kan: leta (no -r).",
+        "recast": "Leta? Ja, tack!",
+        "recast_en": "Look? Yes, thanks!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Skål!",
+        "en": "Cheers!",
+        "feedback": "The keys are missing.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🔑❓"
+     },
+     {
+      "id": "n2",
+      "speaker": "💑",
+      "line": "Tack! Jag hittade nycklarna!",
+      "en": "Thanks! I found the keys!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Vad bra, älskling!",
+        "en": "Great, darling!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Bra! Jag letade också.",
+        "en": "Good! I looked too.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Vi kan leta, älskling.",
+        "en": "We can look, darling.",
+        "feedback": "That answers \"The keys are gone!\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv15_katten_m1",
+    "requires": [
+     "sv15_borta",
+     "sv15_leta",
+     "sv15_hitta"
+    ]
+   },
+   {
+    "scene": "Saga is looking for Leo.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👧",
+      "line": "Var är katten?",
+      "en": "Where is the cat?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Bakom huset? Eller i trädgården?",
+        "en": "Behind the house? Or in the garden?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Bakom hus? Eller i trädgården?",
+        "en": "Behind house? Or in the garden?",
+        "feedback": "The house: huset.",
+        "recast": "Bakom huset? Vi letar!",
+        "recast_en": "Behind the house? Let's look!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Tack för maten!",
+        "en": "Thanks for the meal!",
+        "feedback": "Help Saga find the cat.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🐈❓"
+     },
+     {
+      "id": "n2",
+      "speaker": "👧",
+      "line": "Ja! Han är i trädgården!",
+      "en": "Yes! He's in the garden!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Vad bra! Hej Leo!",
+        "en": "Great! Hi Leo!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Bra! Vi hittade Leo!",
+        "en": "Good! We found Leo!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Bakom huset? Eller i trädgården?",
+        "en": "Behind the house? Or in the garden?",
+        "feedback": "That answers \"Where is the cat?\", not this.",
+        "next": "n2"
+       }
+      ],
+      "visual": "🌳🐈"
+     }
+    ],
+    "id": "sv15_katten_m2",
+    "requires": [
+     "sv15_borta",
+     "sv15_leta",
+     "sv15_hitta",
+     "sv15_under",
+     "sv15_bakom",
+     "sv15_tradgard"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv15_borta",
+   "visual": "❓💨",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "borta",
+     "en": "gone, missing"
+    }
+   ],
+   "gloss": "gone"
+  },
+  {
+   "id": "sv15_leta",
+   "visual": "🔍",
+   "pos": "verb",
+   "gloss": "look for",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "letar",
+     "en": "looks for (now)"
+    },
+    {
+     "tag": "past",
+     "text": "letade",
+     "en": "looked for (before)"
+    }
+   ],
+   "also": [
+    "leta"
+   ]
+  },
+  {
+   "id": "sv15_hitta",
+   "visual": "💡",
+   "pos": "verb",
+   "gloss": "find",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "hittar",
+     "en": "finds (now)"
+    },
+    {
+     "tag": "past",
+     "text": "hittade",
+     "en": "found (before)"
+    }
+   ],
+   "also": [
+    "hitta"
+   ]
+  },
+  {
+   "id": "sv15_under",
+   "visual": "⬇️📦",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "under",
+     "en": "under"
+    }
+   ],
+   "gloss": "under"
+  },
+  {
+   "id": "sv15_bakom",
+   "visual": "🔙🧱",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "bakom",
+     "en": "behind"
+    }
+   ],
+   "gloss": "behind"
+  },
+  {
+   "id": "sv15_tradgard",
+   "visual": "🌳",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "garden",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "trädgård",
+     "en": "a garden",
+     "stem": 8
+    },
+    {
+     "tag": "def_sg",
+     "text": "trädgården",
+     "en": "the garden",
+     "stem": 8
+    },
+    {
+     "tag": "indef_pl",
+     "text": "trädgårdar",
+     "en": "gardens",
+     "stem": 8
+    },
+    {
+     "tag": "def_pl",
+     "text": "trädgårdarna",
+     "en": "the gardens",
+     "stem": 8
+    }
+   ]
+  },
+  {
+   "id": "sv_sang",
+   "visual": "🛏️",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "säng",
+     "ipa": "/sɛŋ/",
+     "stem": 4,
+     "en": "a bed"
+    },
+    {
+     "tag": "def_sg",
+     "text": "sängen",
+     "stem": 4,
+     "en": "the bed"
+    },
+    {
+     "tag": "indef_pl",
+     "text": "sängar",
+     "stem": 4,
+     "en": "beds"
+    },
+    {
+     "tag": "def_pl",
+     "text": "sängarna",
+     "stem": 4,
+     "en": "the beds"
+    }
+   ],
+   "prosodic_class": "accent_1"
+  },
+  {
+   "id": "sv15_vetinte",
+   "visual": "🤷‍♀️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag vet inte.",
+     "en": "I don't know.",
+     "spoken": "Ja vet inte."
+    }
+   ],
+   "also": [
+    "vet"
+   ]
+  }
+ ]
+}

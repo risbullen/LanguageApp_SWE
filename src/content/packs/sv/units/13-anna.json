@@ -1,0 +1,724 @@
+{
+ "unit": {
+  "id": "sv13_anna",
+  "title": "Anna igår",
+  "visual": "📖",
+  "phase": 3,
+  "about": "Story: an ordinary day. Listen, then answer out loud",
+  "can_do": "I can follow a short story about someone’s day and answer questions about it.",
+  "lexicon_ids": [
+   "sv13_vakna",
+   "sv13_frukost",
+   "sv13_ga",
+   "sv13_jobb",
+   "sv13_laga",
+   "sv13_kvall",
+   "sv13_hon",
+   "sv13_kom"
+  ],
+  "tip": "Stories use he and she: \"hon\" (she) and \"han\" (he). Listen to the whole story first; you don’t need every word.",
+  "tip_examples": [
+   [
+    "Hon vaknade klockan sex.",
+    "She woke up at six."
+   ],
+   [
+    "Han kom på kvällen.",
+    "He came in the evening."
+   ]
+  ],
+  "story": {
+   "kind": "story",
+   "title": "Anna igår",
+   "sentences": [
+    {
+     "text": "Anna bor i Stockholm.",
+     "en": "Anna lives in Stockholm.",
+     "visual": "🏙️"
+    },
+    {
+     "text": "Hon har ett nytt jobb.",
+     "en": "She has a new job.",
+     "visual": "💼✨"
+    },
+    {
+     "text": "Igår vaknade Anna klockan sex.",
+     "en": "Yesterday Anna woke up at six.",
+     "visual": "⏰"
+    },
+    {
+     "text": "Hon var trött.",
+     "en": "She was tired.",
+     "visual": "🥱"
+    },
+    {
+     "text": "Till frukost drack hon kaffe med mjölk och åt en bulle.",
+     "en": "For breakfast she drank coffee with milk and ate a bun.",
+     "visual": "☕🥐"
+    },
+    {
+     "text": "Sen tog hon bussen till jobbet.",
+     "en": "Then she took the bus to work.",
+     "visual": "🚌"
+    },
+    {
+     "text": "Bussen var liten och gammal.",
+     "en": "The bus was small and old.",
+     "visual": "🚌"
+    },
+    {
+     "text": "På jobbet träffade hon Kim.",
+     "en": "At work she met Kim.",
+     "visual": "🤝"
+    },
+    {
+     "text": "– Hej Anna! Hur mår du?",
+     "en": "– Hi Anna! How are you?",
+     "visual": "🧑"
+    },
+    {
+     "text": "– Lite trött, men bra!",
+     "en": "– A little tired, but fine!",
+     "visual": "👩"
+    },
+    {
+     "text": "Klockan tio drack Anna och Kim kaffe.",
+     "en": "At ten Anna and Kim drank coffee.",
+     "visual": "☕☕"
+    },
+    {
+     "text": "Klockan fem gick Anna till stationen.",
+     "en": "At five Anna walked to the station.",
+     "visual": "🚉"
+    },
+    {
+     "text": "Klockan sex var hon hemma.",
+     "en": "At six she was at home.",
+     "visual": "🏠"
+    },
+    {
+     "text": "På kvällen lagade hon mat: potatis och sås.",
+     "en": "In the evening she cooked: potatoes and sauce.",
+     "visual": "🥔🫗"
+    },
+    {
+     "text": "Sen kom Kim.",
+     "en": "Then Kim came.",
+     "visual": "🧑"
+    },
+    {
+     "text": "Kim och Anna åt mat och drack te.",
+     "en": "Kim and Anna ate and drank tea.",
+     "visual": "🍲🍵"
+    },
+    {
+     "text": "Maten var jättegod.",
+     "en": "The food was delicious.",
+     "visual": "😋"
+    },
+    {
+     "text": "Klockan nio tog Kim bussen.",
+     "en": "At nine Kim took the bus.",
+     "visual": "🚌"
+    },
+    {
+     "text": "Sen sov Anna bra.",
+     "en": "Then Anna slept well.",
+     "visual": "😴"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Vad åt Anna till frukost?",
+     "en": "What did Anna eat for breakfast?",
+     "answers": [
+      "En bulle.",
+      "Hon åt en bulle."
+     ]
+    },
+    {
+     "text": "Hur kom hon till jobbet?",
+     "en": "How did she get to work?",
+     "answers": [
+      "Hon tog bussen.",
+      "Med bussen.",
+      "Bussen."
+     ]
+    },
+    {
+     "text": "Vad lagade hon på kvällen?",
+     "en": "What did she cook in the evening?",
+     "answers": [
+      "Potatis och sås.",
+      "Hon lagade potatis och sås."
+     ]
+    },
+    {
+     "text": "Var Anna trött?",
+     "en": "Was Anna tired?",
+     "answers": [
+      "Ja, hon var trött.",
+      "Ja."
+     ]
+    }
+   ]
+  },
+  "combos": [
+   {
+    "text": "Hon vaknade klockan sex.",
+    "en": "She woke up at six."
+   },
+   {
+    "text": "Vad åt du till frukost?",
+    "en": "What did you eat for breakfast?"
+   },
+   {
+    "text": "Frukosten var jättegod.",
+    "en": "Breakfast was delicious."
+   },
+   {
+    "text": "Kim kom klockan sex.",
+    "en": "Kim came at six."
+   },
+   {
+    "text": "Hon kommer till jobbet klockan tio.",
+    "en": "She comes to work at ten."
+   },
+   {
+    "text": "Jag går till jobbet.",
+    "en": "I'm walking to work."
+   },
+   {
+    "text": "Han gick till stationen.",
+    "en": "He walked to the station."
+   },
+   {
+    "text": "Jag lagar mat på kvällen.",
+    "en": "I cook in the evening."
+   },
+   {
+    "text": "Han kom klockan sju.",
+    "en": "He came at seven."
+   },
+   {
+    "text": "Hon har ett nytt jobb.",
+    "en": "She has a new job."
+   },
+   {
+    "text": "Kommer du på kvällen?",
+    "en": "Are you coming in the evening?"
+   },
+   {
+    "text": "Frukosten var god.",
+    "en": "The breakfast was good."
+   },
+   {
+    "text": "Igår vaknade han klockan fem.",
+    "en": "Yesterday he woke up at five."
+   },
+   {
+    "text": "Vad lagade du igår?",
+    "en": "What did you cook yesterday?"
+   },
+   {
+    "text": "Jobbet är bra, men jag är trött.",
+    "en": "The job is good, but I'm tired."
+   },
+   {
+    "text": "Kvällen var god.",
+    "en": "The evening was good."
+   }
+  ],
+  "dialogue": {
+   "scene": "Kim asks you about Anna.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑",
+     "line": "Hej! Var är Anna idag?",
+     "en": "Hi! Where is Anna today?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Hon är hemma. Hon är trött.",
+       "en": "She's at home. She's tired.",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Han är hemma. Han är trött.",
+       "en": "He's at home. He's tired.",
+       "feedback": "Anna is a woman: hon.",
+       "recast": "Hon är trött? Stackars Anna.",
+       "recast_en": "She's tired? Poor Anna.",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Vad kostar det?",
+       "en": "What does it cost?",
+       "feedback": "Kim asked about Anna.",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑",
+     "line": "Stackars Anna! Vad gjorde hon igår?",
+     "en": "Poor Anna! What did she do yesterday?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Hon vaknade klockan sex och gick till jobbet.",
+       "en": "She woke up at six and went to work.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Hon vaknar klockan sex och går till jobbet.",
+       "en": "She wakes up at six and goes to work.",
+       "feedback": "Yesterday is past: vaknade, gick.",
+       "recast": "Klockan sex? Och sen?",
+       "recast_en": "At six? And then?",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Vi ses imorgon, Kim!",
+       "en": "See you tomorrow, Kim!",
+       "feedback": "That answers \"How nice! See you, bye!\", not this.",
+       "next": "n2"
+      }
+     ],
+     "visual": "⏰💼"
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑",
+     "line": "Och på kvällen?",
+     "en": "And in the evening?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "På kvällen lagade hon mat.",
+       "en": "In the evening she cooked.",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "På kvällen hon lagade mat.",
+       "en": "In the evening she cooked.",
+       "feedback": "Verb second: På kvällen lagade hon.",
+       "recast": "Hon lagade mat? Bra!",
+       "recast_en": "She cooked? Nice!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Hon är hemma. Hon är trött.",
+       "en": "She's at home. She's tired.",
+       "feedback": "That answers \"Hi! Where is Anna today?\", not this.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🌆"
+    },
+    {
+     "id": "n4",
+     "speaker": "🧑",
+     "line": "Vad lagade hon?",
+     "en": "What did she cook?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Potatis och sås. Det var jättegott!",
+       "en": "Potatoes and sauce. It was delicious!",
+       "next": "n5"
+      },
+      {
+       "fit": "ok",
+       "text": "Potatis och sås.",
+       "en": "Potatoes and sauce.",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Hon är hemma. Hon är trött.",
+       "en": "She's at home. She's tired.",
+       "feedback": "That answers \"Hi! Where is Anna today?\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🥔🫗"
+    },
+    {
+     "id": "n5",
+     "speaker": "🧑",
+     "line": "Vad bra! Vi ses, hej då!",
+     "en": "How nice! See you, bye!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vi ses imorgon, Kim!",
+       "en": "See you tomorrow, Kim!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Hej då, Kim!",
+       "en": "Bye, Kim!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Hon är hemma. Hon är trött.",
+       "en": "She's at home. She's tired.",
+       "feedback": "That answers \"Hi! Where is Anna today?\", not this.",
+       "next": "n5"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Early morning at home.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "💑",
+      "line": "God morgon! Vaknade du klockan sex?",
+      "en": "Good morning! Did you wake up at six?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, jag vaknade klockan sex.",
+        "en": "Yes, I woke up at six.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ja, jag vaknar klockan sex.",
+        "en": "Yes, I wake up at six.",
+        "feedback": "This morning is past: vaknade.",
+        "recast": "Klockan sex? Stackars dig!",
+        "recast_en": "At six? Poor you!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Tack för maten!",
+        "en": "Thanks for the meal!",
+        "feedback": "Breakfast has not started yet.",
+        "next": "n1"
+       }
+      ],
+      "visual": "⏰"
+     },
+     {
+      "id": "n2",
+      "speaker": "💑",
+      "line": "Vill du ha frukost?",
+      "en": "Do you want breakfast?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja tack! Kaffe och en bulle.",
+        "en": "Yes please! Coffee and a bun.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Nej tack, jag går till stationen.",
+        "en": "No thanks, I'm walking to the station.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja, jag vaknade klockan sex.",
+        "en": "Yes, I woke up at six.",
+        "feedback": "That answers \"Good morning! Did you wake up at six?\", not this.",
+        "next": "n2"
+       }
+      ],
+      "visual": "🍳"
+     }
+    ],
+    "id": "sv13_anna_m1",
+    "requires": [
+     "sv13_vakna",
+     "sv13_frukost",
+     "sv13_ga"
+    ]
+   },
+   {
+    "scene": "Kim asks about your Tuesday.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Vad gjorde du igår?",
+      "en": "What did you do yesterday?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag gick till jobbet. På kvällen lagade jag mat.",
+        "en": "I went to work. In the evening I cooked.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Jag går till jobbet.",
+        "en": "I go to work.",
+        "feedback": "Yesterday is past: gick.",
+        "recast": "Du gick till jobbet? Bra.",
+        "recast_en": "You went to work? Good.",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "Kim asked about yesterday.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Vad lagade du?",
+      "en": "What did you cook?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Potatis och sås. Det var gott!",
+        "en": "Potatoes and sauce. It was good!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Potatis och sås!",
+        "en": "Potatoes and sauce!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag gick till jobbet. På kvällen lagade jag mat.",
+        "en": "I went to work. In the evening I cooked.",
+        "feedback": "That answers \"What did you do yesterday?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv13_anna_m2",
+    "requires": [
+     "sv13_vakna",
+     "sv13_frukost",
+     "sv13_ga",
+     "sv13_jobb",
+     "sv13_laga",
+     "sv13_kvall"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv13_vakna",
+   "visual": "⏰",
+   "pos": "verb",
+   "gloss": "wake up",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "vaknar",
+     "en": "wakes up (now)"
+    },
+    {
+     "tag": "past",
+     "text": "vaknade",
+     "en": "woke up (before)"
+    }
+   ],
+   "also": [
+    "vakna"
+   ]
+  },
+  {
+   "id": "sv13_frukost",
+   "visual": "🍳",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "breakfast",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "frukost",
+     "en": "breakfast",
+     "stem": 7
+    },
+    {
+     "tag": "def_sg",
+     "text": "frukosten",
+     "en": "the breakfast",
+     "stem": 7
+    }
+   ]
+  },
+  {
+   "id": "sv13_ga",
+   "visual": "🚶",
+   "pos": "verb",
+   "gloss": "go, walk",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "går",
+     "en": "goes (now)"
+    },
+    {
+     "tag": "past",
+     "text": "gick",
+     "en": "went (before)"
+    }
+   ],
+   "also": [
+    "gå"
+   ]
+  },
+  {
+   "id": "sv13_jobb",
+   "visual": "💼",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "gloss": "job",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "jobb",
+     "en": "a job",
+     "stem": 4
+    },
+    {
+     "tag": "def_sg",
+     "text": "jobbet",
+     "en": "the job",
+     "stem": 4
+    },
+    {
+     "tag": "indef_pl",
+     "text": "jobb",
+     "en": "jobs",
+     "stem": 4
+    },
+    {
+     "tag": "def_pl",
+     "text": "jobben",
+     "en": "the jobs",
+     "stem": 4
+    }
+   ]
+  },
+  {
+   "id": "sv13_laga",
+   "visual": "👩‍🍳",
+   "pos": "verb",
+   "gloss": "cook",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "lagar",
+     "en": "cooks (now)"
+    },
+    {
+     "tag": "past",
+     "text": "lagade",
+     "en": "cooked (before)"
+    }
+   ],
+   "also": [
+    "laga"
+   ]
+  },
+  {
+   "id": "sv13_kvall",
+   "visual": "🌆",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "evening",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "kväll",
+     "en": "an evening",
+     "stem": 5
+    },
+    {
+     "tag": "def_sg",
+     "text": "kvällen",
+     "en": "the evening",
+     "stem": 5
+    },
+    {
+     "tag": "indef_pl",
+     "text": "kvällar",
+     "en": "evenings",
+     "stem": 5
+    },
+    {
+     "tag": "def_pl",
+     "text": "kvällarna",
+     "en": "the evenings",
+     "stem": 5
+    }
+   ]
+  },
+  {
+   "id": "sv13_hon",
+   "visual": "👩",
+   "pos": "pronoun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "hon",
+     "en": "she"
+    }
+   ],
+   "also": [
+    "han"
+   ],
+   "note": "han = he",
+   "gloss": "she"
+  },
+  {
+   "id": "sv13_kom",
+   "visual": "🏃‍♀️",
+   "pos": "verb",
+   "gloss": "come",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "kommer",
+     "en": "comes (now)"
+    },
+    {
+     "tag": "past",
+     "text": "kom",
+     "en": "came (before)"
+    }
+   ],
+   "also": [
+    "komma"
+   ]
+  }
+ ]
+}

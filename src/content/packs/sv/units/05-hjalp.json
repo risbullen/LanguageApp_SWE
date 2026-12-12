@@ -1,0 +1,445 @@
+{
+ "unit": {
+  "id": "sv05_hjalp",
+  "title": "Förstår inte",
+  "visual": "🆘",
+  "phase": 1,
+  "about": "Your safety net: ask people to slow down, repeat and help",
+  "can_do": "I can say I don’t understand and ask someone to repeat or speak slowly.",
+  "lexicon_ids": [
+   "sv05_forstar",
+   "sv05_langsamt",
+   "sv05_igen",
+   "sv05_betyder",
+   "sv05_sagerman",
+   "sv05_ursakta",
+   "sv05_forlat",
+   "sv05_hjalpa"
+  ],
+  "tip": "These phrases keep any conversation going. Swedes are happy to slow down if you ask: \"Kan du prata långsamt?\"",
+  "tip_examples": [
+   [
+    "Jag förstår inte.",
+    "I don't understand."
+   ],
+   [
+    "Kan du säga det igen?",
+    "Can you say that again?"
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Förlåt, jag förstår inte.",
+    "en": "Sorry, I don't understand."
+   },
+   {
+    "text": "Kan du prata långsamt, tack?",
+    "en": "Can you speak slowly, please?"
+   },
+   {
+    "text": "Ursäkta, kan du hjälpa mig?",
+    "en": "Excuse me, can you help me?"
+   },
+   {
+    "text": "Vad betyder \"varsågod\"?",
+    "en": "What does \"varsågod\" mean?"
+   },
+   {
+    "text": "Vad betyder \"stackars\"?",
+    "en": "What does \"stackars\" mean?"
+   },
+   {
+    "text": "Kan du säga det igen, tack?",
+    "en": "Can you say that again, please?"
+   },
+   {
+    "text": "Jag pratar lite svenska. Långsamt, tack!",
+    "en": "I speak a little Swedish. Slowly, please!"
+   },
+   {
+    "text": "Förlåt! Jag är lite trött.",
+    "en": "Sorry! I'm a little tired."
+   },
+   {
+    "text": "Ursäkta, pratar du svenska?",
+    "en": "Excuse me, do you speak Swedish?"
+   },
+   {
+    "text": "Jag förstår inte. Vad betyder det?",
+    "en": "I don't understand. What does that mean?"
+   },
+   {
+    "text": "Kan du hjälpa mig? Tack!",
+    "en": "Can you help me? Thanks!"
+   },
+   {
+    "text": "Hur säger man det på svenska?",
+    "en": "How do you say that in Swedish?"
+   }
+  ],
+  "dialogue": {
+   "scene": "Your neighbour Lars talks very fast.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "👨‍🌾",
+     "line": "Hej! Var kommer du ifrån?",
+     "en": "Hi! Where are you from?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ursäkta, kan du prata långsamt?",
+       "en": "Sorry, can you speak slowly?",
+       "next": "n2"
+      },
+      {
+       "fit": "ok",
+       "text": "Förlåt, jag förstår inte.",
+       "en": "Sorry, I don't understand.",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Prata långsamt!",
+       "en": "Talk slowly!",
+       "feedback": "That sounds like an order. Ask: Kan du prata långsamt?",
+       "recast": "Långsamt? Ja!",
+       "recast_en": "Slowly? Yes!",
+       "next": "n2"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "👨‍🌾",
+     "line": "Var… kommer… du… ifrån?",
+     "en": "Where… are… you… from?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag kommer inte från Sverige.",
+       "en": "I'm not from Sweden.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag kommer inte i Sverige.",
+       "en": "I come not in Sweden.",
+       "feedback": "\"Från\" is from; \"i\" is in.",
+       "recast": "Inte från Sverige? Trevligt!",
+       "recast_en": "Not from Sweden? Nice!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "He asked where you are from.",
+       "next": "n2"
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "👨‍🌾",
+     "line": "Du pratar bra svenska!",
+     "en": "You speak good Swedish!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack! Jag pratar lite svenska.",
+       "en": "Thanks! I speak a little Swedish.",
+       "next": "n4"
+      },
+      {
+       "fit": "ok",
+       "text": "Tack! Lite svenska.",
+       "en": "Thanks! A little Swedish.",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Förlåt!",
+       "en": "Sorry!",
+       "feedback": "That was a compliment: say thanks.",
+       "next": "n3"
+      }
+     ]
+    },
+    {
+     "id": "n4",
+     "speaker": "👨‍🌾",
+     "line": "Trevligt att träffas! Hej då!",
+     "en": "Nice to meet you! Bye!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Trevligt att träffas, Lars!",
+       "en": "Nice to meet you, Lars!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Tack, hej då!",
+       "en": "Thanks, bye!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Kan du hjälpa mig?",
+       "en": "Can you help me?",
+       "feedback": "He is leaving.",
+       "next": "n4"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Maja talks too fast.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍💼",
+      "line": "Hej! Vad heter du?",
+      "en": "Hi! What's your name?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Kan du säga det igen?",
+        "en": "Can you say that again?",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "Kan du prata långsamt?",
+        "en": "Can you speak slowly?",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Tack, hej då!",
+        "en": "Thanks, bye!",
+        "feedback": "Ask her to repeat instead.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍💼",
+      "line": "Vad… heter… du?",
+      "en": "What's… your… name?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag heter … Trevligt att träffas!",
+        "en": "My name is … Nice to meet you!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack! Jag heter …",
+        "en": "Thanks! My name is …",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag mår bra, tack.",
+        "en": "I'm fine, thanks.",
+        "feedback": "She asked your name, not how you are.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv05_hjalp_m1",
+    "requires": [
+     "sv05_forstar",
+     "sv05_langsamt",
+     "sv05_igen"
+    ]
+   },
+   {
+    "scene": "Kim says something you missed.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Hej! Hur mår du?",
+      "en": "Hi! How are you?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ursäkta? Kan du säga det igen?",
+        "en": "Sorry? Can you say that again?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Kan du säga igen?",
+        "en": "Can you say again?",
+        "feedback": "Add \"det\": säga det igen.",
+        "recast": "Säga det igen? Ja!",
+        "recast_en": "Say it again? Yes!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "Kim just said hello.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Hur … mår … du?",
+      "en": "How … are … you?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag mår bra, tack!",
+        "en": "I'm fine, thanks!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Bra, tack! Jag är lite trött.",
+        "en": "Fine, thanks! I'm a bit tired.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Kaffe, tack!",
+        "en": "Coffee, please!",
+        "feedback": "Kim asked how you are.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv05_hjalp_m2",
+    "requires": [
+     "sv05_forstar",
+     "sv05_langsamt",
+     "sv05_igen",
+     "sv05_betyder",
+     "sv05_sagerman",
+     "sv05_ursakta"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv05_forstar",
+   "visual": "🤷",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag förstår inte.",
+     "en": "I don't understand.",
+     "spoken": "Ja förstår inte."
+    }
+   ]
+  },
+  {
+   "id": "sv05_langsamt",
+   "visual": "🐢🗣️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Kan du prata långsamt?",
+     "en": "Can you speak slowly?"
+    }
+   ]
+  },
+  {
+   "id": "sv05_igen",
+   "visual": "🔁🗣️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Kan du säga det igen?",
+     "en": "Can you say that again?",
+     "spoken": "Kan du säja de igen?"
+    }
+   ]
+  },
+  {
+   "id": "sv05_betyder",
+   "visual": "❓📖",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vad betyder …?",
+     "en": "What does … mean?",
+     "spoken": "Va betyder …?",
+     "say": "Vad betyder"
+    }
+   ]
+  },
+  {
+   "id": "sv05_sagerman",
+   "visual": "🗣️🇸🇪❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Hur säger man … på svenska?",
+     "en": "How do you say … in Swedish?",
+     "spoken": "Hur säjer man … på svenska?",
+     "say": "Hur säger man det på svenska?"
+    }
+   ]
+  },
+  {
+   "id": "sv05_ursakta",
+   "visual": "✋🙂",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Ursäkta!",
+     "en": "Excuse me!"
+    }
+   ]
+  },
+  {
+   "id": "sv05_forlat",
+   "visual": "🙇",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Förlåt!",
+     "en": "Sorry!"
+    }
+   ]
+  },
+  {
+   "id": "sv05_hjalpa",
+   "visual": "🆘🙋",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Kan du hjälpa mig?",
+     "en": "Can you help me?",
+     "spoken": "Kan du hjälpa mej?"
+    }
+   ]
+  }
+ ]
+}

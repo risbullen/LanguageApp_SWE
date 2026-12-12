@@ -1,0 +1,469 @@
+{
+ "unit": {
+  "id": "sv04_fika",
+  "title": "Fika",
+  "visual": "☕",
+  "phase": 1,
+  "about": "Order coffee, tea and a bun",
+  "can_do": "I can order something to drink and eat at a café.",
+  "lexicon_ids": [
+   "sv_kaffe",
+   "sv04_te",
+   "sv04_eller",
+   "sv_bulle",
+   "sv04_glasvatten",
+   "sv04_kanjagfa",
+   "sv04_medmjolk",
+   "sv04_nagotmer"
+  ],
+  "tip": "Words are en-words or ett-words: en kaffe, en bulle, but ett te, ett glas. Learn the little word with the word.",
+  "tip_examples": [
+   [
+    "en kaffe",
+    "a coffee"
+   ],
+   [
+    "ett te",
+    "a tea"
+   ],
+   [
+    "en bulle",
+    "a bun"
+   ]
+  ],
+  "article_cloze": true,
+  "combos": [
+   {
+    "text": "Kaffe eller te?",
+    "en": "Coffee or tea?"
+   },
+   {
+    "text": "Kan jag få en kaffe, tack?",
+    "en": "Can I have a coffee, please?"
+   },
+   {
+    "text": "Ett te med mjölk, tack.",
+    "en": "A tea with milk, please."
+   },
+   {
+    "text": "En bulle och en kaffe.",
+    "en": "A bun and a coffee."
+   },
+   {
+    "text": "Jag är trött. Kan jag få kaffe?",
+    "en": "I'm tired. Can I have coffee?"
+   },
+   {
+    "text": "Kan jag få en bulle?",
+    "en": "Can I have a bun?"
+   },
+   {
+    "text": "Ja, och ett glas vatten.",
+    "en": "Yes, and a glass of water."
+   },
+   {
+    "text": "Te eller kaffe? Te, tack!",
+    "en": "Tea or coffee? Tea, please!"
+   },
+   {
+    "text": "Något mer? Nej, tack.",
+    "en": "Anything else? No, thanks."
+   },
+   {
+    "text": "Kaffe med mjölk, tack!",
+    "en": "Coffee with milk, please!"
+   },
+   {
+    "text": "God morgon! Kaffe eller te?",
+    "en": "Good morning! Coffee or tea?"
+   },
+   {
+    "text": "Bullar och kaffe! Tack!",
+    "en": "Buns and coffee! Thanks!"
+   },
+   {
+    "text": "Är kaffet med mjölk?",
+    "en": "Is the coffee with milk?"
+   }
+  ],
+  "dialogue": {
+   "scene": "Fika at Bosse’s café.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑‍🍳",
+     "line": "Hej! Kaffe eller te?",
+     "en": "Hi! Coffee or tea?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Kan jag få en kaffe?",
+       "en": "Can I have a coffee?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Kan jag få ett kaffe?",
+       "en": "Can I have a coffee?",
+       "feedback": "Kaffe is an en-word: en kaffe.",
+       "recast": "En kaffe? Ja!",
+       "recast_en": "A coffee? Yes!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "Order first!",
+       "next": "n1"
+      }
+     ],
+     "visual": "☕🍵"
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑‍🍳",
+     "line": "Med mjölk?",
+     "en": "With milk?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, och en bulle.",
+       "en": "Yes, and a bun.",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Nej tack, och en bulle.",
+       "en": "No thanks, and a bun.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, och ett bulle.",
+       "en": "Yes, and a bun.",
+       "feedback": "Bulle is an en-word: en bulle.",
+       "recast": "En bulle, ja.",
+       "recast_en": "A bun, yes.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🥛"
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑‍🍳",
+     "line": "Något mer?",
+     "en": "Anything else?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, ett glas vatten, tack.",
+       "en": "Yes, a glass of water, please.",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Nej tack.",
+       "en": "No thanks.",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Kaffe eller te?",
+       "en": "Coffee or tea?",
+       "feedback": "That is his question. Answer it.",
+       "next": "n3"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Bosse asks what you would like.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍🍳",
+      "line": "Kaffe eller te?",
+      "en": "Coffee or tea?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Kaffe, tack!",
+        "en": "Coffee, please!",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "Te, tack!",
+        "en": "Tea, please!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "He is asking what you want.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍🍳",
+      "line": "Varsågod!",
+      "en": "Here you go!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Tack!",
+        "en": "Thanks!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack, tack!",
+        "en": "Thanks, thanks!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Kaffe, tack!",
+        "en": "Coffee, please!",
+        "feedback": "That answers \"Coffee or tea?\", not this.",
+        "next": "n2"
+       }
+      ],
+      "visual": "☕"
+     }
+    ],
+    "id": "sv04_fika_m1",
+    "requires": [
+     "sv_kaffe",
+     "sv04_te",
+     "sv04_eller"
+    ]
+   },
+   {
+    "scene": "You want a bun and some water.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍🍳",
+      "line": "Hej! Kaffe eller te?",
+      "en": "Hi! Coffee or tea?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Kan jag få en bulle?",
+        "en": "Can I have a bun?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Kan jag få ett bulle?",
+        "en": "Can I have a bun?",
+        "feedback": "Bulle is an en-word: en bulle.",
+        "recast": "En bulle? Varsågod!",
+        "recast_en": "A bun? Here you go!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "God morgon! Hej då!",
+        "en": "Good morning! Bye!",
+        "feedback": "Order something first.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🥐☕🍵"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍🍳",
+      "line": "Varsågod! Kaffe eller te?",
+      "en": "Here you go! Coffee or tea?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ett glas vatten, tack.",
+        "en": "A glass of water, please.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Te, tack!",
+        "en": "Tea, please!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Kan jag få en bulle?",
+        "en": "Can I have a bun?",
+        "feedback": "That answers \"Hi! Coffee or tea?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv04_fika_m2",
+    "requires": [
+     "sv_kaffe",
+     "sv04_te",
+     "sv04_eller",
+     "sv_bulle",
+     "sv04_glasvatten",
+     "sv04_kanjagfa"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv_kaffe",
+   "visual": "☕",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "coffee",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "kaffe",
+     "en": "coffee"
+    },
+    {
+     "tag": "def_sg",
+     "text": "kaffet",
+     "en": "the coffee"
+    }
+   ]
+  },
+  {
+   "id": "sv04_te",
+   "visual": "🍵",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "gloss": "tea",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "te",
+     "en": "tea",
+     "stem": 2
+    },
+    {
+     "tag": "def_sg",
+     "text": "teet",
+     "en": "the tea",
+     "stem": 2
+    }
+   ]
+  },
+  {
+   "id": "sv04_eller",
+   "visual": "🔀",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "eller",
+     "en": "or"
+    }
+   ],
+   "gloss": "or"
+  },
+  {
+   "id": "sv_bulle",
+   "visual": "🥐",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "bulle",
+     "ipa": "/ˈbɵlɛ/",
+     "stem": 4,
+     "en": "a bun"
+    },
+    {
+     "tag": "def_sg",
+     "text": "bullen",
+     "stem": 4,
+     "en": "the bun"
+    },
+    {
+     "tag": "indef_pl",
+     "text": "bullar",
+     "stem": 4,
+     "en": "buns"
+    },
+    {
+     "tag": "def_pl",
+     "text": "bullarna",
+     "stem": 4,
+     "en": "the buns"
+    }
+   ],
+   "prosodic_class": "accent_2"
+  },
+  {
+   "id": "sv04_glasvatten",
+   "visual": "🥛💧",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "ett glas vatten",
+     "en": "a glass of water"
+    }
+   ]
+  },
+  {
+   "id": "sv04_kanjagfa",
+   "visual": "🙋🤲",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Kan jag få …?",
+     "en": "Can I have …?",
+     "spoken": "Kan ja få …?",
+     "say": "Kan jag få"
+    }
+   ]
+  },
+  {
+   "id": "sv04_medmjolk",
+   "visual": "🥛",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "med mjölk",
+     "en": "with milk"
+    }
+   ]
+  },
+  {
+   "id": "sv04_nagotmer",
+   "visual": "➕❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Något mer?",
+     "en": "Anything else?",
+     "spoken": "Nåt mer?"
+    }
+   ]
+  }
+ ]
+}

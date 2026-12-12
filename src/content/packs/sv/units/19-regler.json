@@ -1,0 +1,587 @@
+{
+ "unit": {
+  "id": "sv19_regler",
+  "title": "Oskrivna regler",
+  "visual": "🤫",
+  "phase": 4,
+  "about": "The unwritten rules: lagom, Jantelagen, queues and shoes off",
+  "can_do": "I can talk about Swedish customs and follow them at someone’s home.",
+  "lexicon_ids": [
+   "sv_c_lagom",
+   "sv19_jante",
+   "sv19_tro",
+   "sv19_tyst",
+   "sv19_ko",
+   "sv_sv_skorna",
+   "sv19_itid",
+   "sv19_viktig"
+  ],
+  "tip": "Lagom: not too much, not too little. Jantelagen: don’t think you are better than others. Be on time, take your shoes off indoors, and wait your turn in the queue.",
+  "tip_examples": [
+   [
+    "Lagom är bäst.",
+    "Just right is best."
+   ],
+   [
+    "Ska jag ta av mig skorna?",
+    "Should I take my shoes off?"
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Lagom är bäst.",
+    "en": "Just right is best."
+   },
+   {
+    "text": "Det är viktigt att komma i tid.",
+    "en": "It's important to be on time."
+   },
+   {
+    "text": "Vi väntar i kön.",
+    "en": "We're waiting in the queue."
+   },
+   {
+    "text": "Var tyst på tåget, tack.",
+    "en": "Be quiet on the train, please."
+   },
+   {
+    "text": "Jag tror att det regnar imorgon.",
+    "en": "I think it will rain tomorrow."
+   },
+   {
+    "text": "Ska jag ta av mig skorna?",
+    "en": "Should I take my shoes off?"
+   },
+   {
+    "text": "Det är en kö på stationen.",
+    "en": "There is a queue at the station."
+   },
+   {
+    "text": "Tror du att hon är arg?",
+    "en": "Do you think she is angry?"
+   },
+   {
+    "text": "Det är viktigt med fika.",
+    "en": "Fika is important."
+   },
+   {
+    "text": "Barnen är tysta i skolan.",
+    "en": "The children are quiet at school."
+   },
+   {
+    "text": "Jantelagen: du är inte bäst.",
+    "en": "Jantelagen: you are not the best."
+   },
+   {
+    "text": "Jag tror inte det.",
+    "en": "I don't think so."
+   },
+   {
+    "text": "Mötet är viktigt. Kom i tid!",
+    "en": "The meeting is important. Be on time!"
+   },
+   {
+    "text": "Vänta i kön, tack!",
+    "en": "Wait in the queue, please!"
+   },
+   {
+    "text": "Vi var tysta på mötet.",
+    "en": "We were quiet in the meeting."
+   },
+   {
+    "text": "Fika är viktigt för mig.",
+    "en": "Fika is important to me."
+   },
+   {
+    "text": "Det är tyst i huset.",
+    "en": "It's quiet in the house."
+   },
+   {
+    "text": "Ursäkta, är det kön?",
+    "en": "Excuse me, is this the queue?"
+   }
+  ],
+  "dialogue": {
+   "scene": "The evening before visiting your mother-in-law.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "💑",
+     "line": "Imorgon ska vi fika med Birgitta.",
+     "en": "Tomorrow we're having fika with Birgitta.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vad bra! Klockan två eller tre?",
+       "en": "Great! At two or three?",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Trevlig helg!",
+       "en": "Have a nice weekend!",
+       "feedback": "Ask about the plan.",
+       "next": "n1"
+      },
+      {
+       "fit": "no",
+       "text": "Tack! Jag är lagom trevlig.",
+       "en": "Thanks! I'm just nice enough.",
+       "feedback": "That answers \"Good! Birgitta thinks you are nice.\", not this.",
+       "next": "n1"
+      }
+     ],
+     "visual": "👵☕"
+    },
+    {
+     "id": "n2",
+     "speaker": "💑",
+     "line": "Klockan tre. Och i tid! Det är viktigt.",
+     "en": "At three. And on time! It's important.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, i tid. Inte för sent!",
+       "en": "Yes, on time. Not too late!",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, det är viktig.",
+       "en": "Yes, it's important.",
+       "feedback": "After det: viktigt.",
+       "recast": "Viktigt, ja!",
+       "recast_en": "Important, yes!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Tack! Jag är lagom trevlig.",
+       "en": "Thanks! I'm just nice enough.",
+       "feedback": "That answers \"Good! Birgitta thinks you are nice.\", not this.",
+       "next": "n2"
+      }
+     ],
+     "visual": "⏰"
+    },
+    {
+     "id": "n3",
+     "speaker": "💑",
+     "line": "Och ta av skorna i huset.",
+     "en": "And take your shoes off in the house.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, skorna av! Jag tror att jag förstår.",
+       "en": "Yes, shoes off! I think I understand.",
+       "next": "n4"
+      },
+      {
+       "fit": "ok",
+       "text": "Ska jag ta av mig skorna? Ja!",
+       "en": "Should I take my shoes off? Yes!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Vad bra! Klockan två eller tre?",
+       "en": "Great! At two or three?",
+       "feedback": "That answers \"Tomorrow we're having fika with Birgitta.\", not this.",
+       "next": "n3"
+      }
+     ],
+     "visual": "👟"
+    },
+    {
+     "id": "n4",
+     "speaker": "💑",
+     "line": "Och Jantelagen: du ska inte tro att du är något!",
+     "en": "And Jantelagen: don't think you're anything special!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag vet. Lagom, inte för mycket.",
+       "en": "I know. Just right, not too much.",
+       "next": "n5"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag vet. Jag är bäst!",
+       "en": "I know. I'm the best!",
+       "feedback": "That is exactly what Jantelagen says NOT to say.",
+       "recast": "Bäst? Nej, lagom!",
+       "recast_en": "The best? No, just right!",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Vad bra! Klockan två eller tre?",
+       "en": "Great! At two or three?",
+       "feedback": "That answers \"Tomorrow we're having fika with Birgitta.\", not this.",
+       "next": "n4"
+      }
+     ]
+    },
+    {
+     "id": "n5",
+     "speaker": "💑",
+     "line": "Bra! Birgitta tror att du är trevlig.",
+     "en": "Good! Birgitta thinks you are nice.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack! Jag är lagom trevlig.",
+       "en": "Thanks! I'm just nice enough.",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Vad bra! Jag tror att hon är trevlig.",
+       "en": "Great! I think she is nice.",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Vad bra! Klockan två eller tre?",
+       "en": "Great! At two or three?",
+       "feedback": "That answers \"Tomorrow we're having fika with Birgitta.\", not this.",
+       "next": "n5"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Kim asks about two Swedish words.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Vad betyder lagom?",
+      "en": "What does lagom mean?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Inte för mycket. Lagom är bäst!",
+        "en": "Not too much. Just right is best!",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "För mycket! Lagom är bäst.",
+        "en": "Too much! Just right is best.",
+        "feedback": "Lagom is NOT too much: inte för mycket.",
+        "recast": "Inte för mycket, ja!",
+        "recast_en": "Not too much, yes!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Ska vi äta lunch?",
+        "en": "Shall we have lunch?",
+        "feedback": "Kim asked what lagom means.",
+        "next": "n1"
+       }
+      ],
+      "visual": "⚖️"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Och Jantelagen?",
+      "en": "And Jantelagen?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag vet inte. Jag förstår inte!",
+        "en": "I don't know. I don't understand!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Du är inte bäst. Lagom!",
+        "en": "You're not the best. Just right!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Minus tio grader!",
+        "en": "Minus ten degrees!",
+        "feedback": "Kim asked about Jantelagen.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv19_regler_m1",
+    "requires": [
+     "sv_c_lagom",
+     "sv19_jante",
+     "sv19_tro"
+    ]
+   },
+   {
+    "scene": "At Birgitta’s door.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "💑",
+      "line": "Här bor Birgitta.",
+      "en": "Birgitta lives here.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ska jag ta av mig skorna?",
+        "en": "Should I take my shoes off?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ska jag ta av skorna mig?",
+        "en": "Should I take off shoes me?",
+        "feedback": "Word order: ta av mig skorna.",
+        "recast": "Ta av dig skorna? Ja!",
+        "recast_en": "Take your shoes off? Yes!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Vi väntar i kön.",
+        "en": "We're waiting in the queue.",
+        "feedback": "There is no queue at the door.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🏠👟"
+     },
+     {
+      "id": "n2",
+      "speaker": "💑",
+      "line": "Ja. Och var tyst, hon sover.",
+      "en": "Yes. And be quiet, she's sleeping.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, jag är tyst.",
+        "en": "Yes, I'm quiet.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tyst! Jag tror att jag förstår.",
+        "en": "Quiet! I think I understand.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ska jag ta av mig skorna?",
+        "en": "Should I take my shoes off?",
+        "feedback": "That answers \"Birgitta lives here.\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv19_regler_m2",
+    "requires": [
+     "sv_c_lagom",
+     "sv19_jante",
+     "sv19_tro",
+     "sv19_tyst",
+     "sv19_ko",
+     "sv_sv_skorna"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv_c_lagom",
+   "visual": "⚖️🏆",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Lagom är bäst.",
+     "en": "Just right is best.",
+     "parts": [
+      [
+       "Lagom",
+       "⚖️"
+      ],
+      [
+       "är",
+       "="
+      ],
+      [
+       "bäst.",
+       "🏆"
+      ]
+     ]
+    }
+   ],
+   "note": "Not too much, not too little: very Swedish."
+  },
+  {
+   "id": "sv19_jante",
+   "visual": "🙅‍♂️🏆",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jantelagen",
+     "en": "the Law of Jante (don’t think you’re better)"
+    }
+   ],
+   "note": "\"Du ska inte tro att du är något\": the first rule."
+  },
+  {
+   "id": "sv19_tro",
+   "visual": "🤔💭",
+   "pos": "verb",
+   "gloss": "think, believe",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "tror",
+     "en": "thinks (now)"
+    },
+    {
+     "tag": "past",
+     "text": "trodde",
+     "en": "thought (before)"
+    }
+   ],
+   "also": [
+    "tro"
+   ]
+  },
+  {
+   "id": "sv19_tyst",
+   "visual": "🤫",
+   "pos": "adjective",
+   "gloss": "quiet",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "tyst",
+     "en": "quiet (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "tyst",
+     "en": "quiet (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "tysta",
+     "en": "quiet (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv19_ko",
+   "visual": "🚶‍♀️🚶🚶‍♂️",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "queue",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "kö",
+     "en": "a queue",
+     "stem": 2
+    },
+    {
+     "tag": "def_sg",
+     "text": "kön",
+     "en": "the queue",
+     "stem": 2
+    },
+    {
+     "tag": "indef_pl",
+     "text": "köer",
+     "en": "queues",
+     "stem": 2
+    },
+    {
+     "tag": "def_pl",
+     "text": "köerna",
+     "en": "the queues",
+     "stem": 2
+    }
+   ]
+  },
+  {
+   "id": "sv_sv_skorna",
+   "visual": "🙋🫳👟",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Ska jag ta av mig skorna?",
+     "en": "Should I take my shoes off?",
+     "parts": [
+      [
+       "Ska jag",
+       "🙋"
+      ],
+      [
+       "ta av mig",
+       "🫳"
+      ],
+      [
+       "skorna?",
+       "👟"
+      ]
+     ],
+     "spoken": "Ska ja ta av mej skorna?"
+    }
+   ],
+   "note": "Shoes come off indoors in Sweden."
+  },
+  {
+   "id": "sv19_itid",
+   "visual": "⏰✅",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "i tid",
+     "en": "on time"
+    }
+   ],
+   "also": [
+    "tid"
+   ]
+  },
+  {
+   "id": "sv19_viktig",
+   "visual": "❗",
+   "pos": "adjective",
+   "gloss": "important",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "viktig",
+     "en": "important (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "viktigt",
+     "en": "important (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "viktiga",
+     "en": "important (plural, or 'the')"
+    }
+   ]
+  }
+ ]
+}

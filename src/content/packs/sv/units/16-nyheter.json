@@ -1,0 +1,686 @@
+{
+ "unit": {
+  "id": "sv16_nyheter",
+  "title": "Nyheter",
+  "visual": "📰",
+  "phase": 4,
+  "about": "Easy news: weather, snow and closed schools",
+  "can_do": "I can understand a short, simple news item and talk about the weather.",
+  "lexicon_ids": [
+   "sv16_nyhet",
+   "sv16_vader",
+   "sv16_sno",
+   "sv16_kall",
+   "sv16_grader",
+   "sv16_minus",
+   "sv16_skola",
+   "sv16_stangd"
+  ],
+  "tip": "News Swedish is short and clear: who, what, where. Listen for the numbers and the place first.",
+  "tip_examples": [
+   [
+    "Det snöar i Stockholm.",
+    "It's snowing in Stockholm."
+   ],
+   [
+    "Minus tio grader.",
+    "Minus ten degrees."
+   ]
+  ],
+  "story": {
+   "kind": "news",
+   "title": "Snö i Stockholm",
+   "sentences": [
+    {
+     "text": "Snö i Stockholm: skolorna är stängda.",
+     "en": "Snow in Stockholm: the schools are closed.",
+     "visual": "❄️🏫🔒"
+    },
+    {
+     "text": "Minus tio grader i Göteborg.",
+     "en": "Minus ten degrees in Gothenburg.",
+     "visual": "🥶"
+    },
+    {
+     "text": "Tågen är sena idag.",
+     "en": "The trains are late today.",
+     "visual": "🚆🐌"
+    },
+    {
+     "text": "Igår snöade det i Stockholm.",
+     "en": "Yesterday it snowed in Stockholm.",
+     "visual": "❄️"
+    },
+    {
+     "text": "Det snöade från klockan sex till klockan tio.",
+     "en": "It snowed from six o'clock to ten o'clock.",
+     "visual": "🕕🕙"
+    },
+    {
+     "text": "Idag är det minus tio grader.",
+     "en": "Today it's minus ten degrees.",
+     "visual": "🌡️"
+    },
+    {
+     "text": "Det är kallt!",
+     "en": "It's cold!",
+     "visual": "🥶"
+    },
+    {
+     "text": "Skolorna i Stockholm är stängda idag.",
+     "en": "The schools in Stockholm are closed today.",
+     "visual": "🏫🔒"
+    },
+    {
+     "text": "Barnen är hemma och glada.",
+     "en": "The children are at home and happy.",
+     "visual": "🧒😃"
+    },
+    {
+     "text": "Tågen är sena, och bussarna är sena också.",
+     "en": "The trains are late, and the buses are late too.",
+     "visual": "🚆🚌"
+    },
+    {
+     "text": "Vädret imorgon: snö, och minus åtta grader.",
+     "en": "The weather tomorrow: snow, and minus eight degrees.",
+     "visual": "🌦️"
+    },
+    {
+     "text": "Imorgon är skolorna inte stängda.",
+     "en": "Tomorrow the schools are not closed.",
+     "visual": "🏫✅"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Var snöade det?",
+     "en": "Where did it snow?",
+     "answers": [
+      "I Stockholm.",
+      "Det snöade i Stockholm."
+     ]
+    },
+    {
+     "text": "Hur kallt är det idag?",
+     "en": "How cold is it today?",
+     "answers": [
+      "Minus tio grader.",
+      "Det är minus tio grader."
+     ]
+    },
+    {
+     "text": "Är skolorna stängda idag?",
+     "en": "Are the schools closed today?",
+     "answers": [
+      "Ja, skolorna är stängda.",
+      "Ja."
+     ]
+    },
+    {
+     "text": "Är tågen sena?",
+     "en": "Are the trains late?",
+     "answers": [
+      "Ja, tågen är sena.",
+      "Ja."
+     ]
+    }
+   ]
+  },
+  "combos": [
+   {
+    "text": "Vad säger nyheterna?",
+    "en": "What does the news say?"
+   },
+   {
+    "text": "Vädret är kallt idag.",
+    "en": "The weather is cold today."
+   },
+   {
+    "text": "Det snöar! Minus fem grader.",
+    "en": "It's snowing! Minus five degrees."
+   },
+   {
+    "text": "Skolan är stängd idag.",
+    "en": "The school is closed today."
+   },
+   {
+    "text": "Nyheterna säger: snö imorgon.",
+    "en": "The news says: snow tomorrow."
+   },
+   {
+    "text": "Är det kallt? Ja, minus tio!",
+    "en": "Is it cold? Yes, minus ten!"
+   },
+   {
+    "text": "Barnen är hemma. Skolan är stängd.",
+    "en": "The children are home. The school is closed."
+   },
+   {
+    "text": "Stationen är stängd idag.",
+    "en": "The station is closed today."
+   },
+   {
+    "text": "Hur är vädret i Göteborg?",
+    "en": "How's the weather in Gothenburg?"
+   },
+   {
+    "text": "Tio grader? Det är inte kallt.",
+    "en": "Ten degrees? That's not cold."
+   },
+   {
+    "text": "Nyheterna är inte bra idag.",
+    "en": "The news isn't good today."
+   },
+   {
+    "text": "Minus två grader och snö.",
+    "en": "Minus two degrees and snow."
+   },
+   {
+    "text": "Vädret imorgon? Kallt!",
+    "en": "The weather tomorrow? Cold!"
+   },
+   {
+    "text": "Skolorna var stängda igår.",
+    "en": "The schools were closed yesterday."
+   },
+   {
+    "text": "Vädret är bra idag.",
+    "en": "The weather is good today."
+   }
+  ],
+  "dialogue": {
+   "scene": "A snowy morning: you read the news to your husband.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "💑",
+     "line": "Vad säger nyheterna idag?",
+     "en": "What does the news say today?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Det snöar i Stockholm. Minus tio grader!",
+       "en": "It's snowing in Stockholm. Minus ten degrees!",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Det snöar i Stockholm. Tio minus grader!",
+       "en": "It's snowing in Stockholm. Ten minus degrees!",
+       "feedback": "Minus comes first: minus tio grader.",
+       "recast": "Minus tio grader? Kallt!",
+       "recast_en": "Minus ten degrees? Cold!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Tack för maten!",
+       "en": "Thanks for the meal!",
+       "feedback": "He asked about the news.",
+       "next": "n1"
+      }
+     ],
+     "visual": "📰❄️"
+    },
+    {
+     "id": "n2",
+     "speaker": "💑",
+     "line": "Minus tio! Är skolorna stängda?",
+     "en": "Minus ten! Are the schools closed?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, skolorna är stängda idag.",
+       "en": "Yes, the schools are closed today.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, skolorna är stängd.",
+       "en": "Yes, the schools are closed.",
+       "feedback": "Several schools: stängda.",
+       "recast": "Stängda? Barnen är glada!",
+       "recast_en": "Closed? The children are happy!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Ja! Kaffe och bullar, älskling.",
+       "en": "Yes! Coffee and buns, darling.",
+       "feedback": "That answers \"Good! Can you make breakfast?\", not this.",
+       "next": "n2"
+      }
+     ],
+     "visual": "🏫🔒"
+    },
+    {
+     "id": "n3",
+     "speaker": "💑",
+     "line": "Och tågen?",
+     "en": "And the trains?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tågen är sena.",
+       "en": "The trains are late.",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Tågen är sent.",
+       "en": "The trains are late.",
+       "feedback": "Several trains: sena.",
+       "recast": "Sena? Igen!",
+       "recast_en": "Late? Again!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Det snöar i Stockholm. Minus tio grader!",
+       "en": "It's snowing in Stockholm. Minus ten degrees!",
+       "feedback": "That answers \"What does the news say today?\", not this.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🚆"
+    },
+    {
+     "id": "n4",
+     "speaker": "💑",
+     "line": "Då tar jag bussen.",
+     "en": "Then I'll take the bus.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Bussen är också sen. Vi fikar hemma!",
+       "en": "The bus is late too. Let's have fika at home!",
+       "next": "n5"
+      },
+      {
+       "fit": "ok",
+       "text": "Bussen är sen också!",
+       "en": "The bus is late too!",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Det snöar i Stockholm. Minus tio grader!",
+       "en": "It's snowing in Stockholm. Minus ten degrees!",
+       "feedback": "That answers \"What does the news say today?\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🚌"
+    },
+    {
+     "id": "n5",
+     "speaker": "💑",
+     "line": "Bra! Kan du laga frukost?",
+     "en": "Good! Can you make breakfast?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja! Kaffe och bullar, älskling.",
+       "en": "Yes! Coffee and buns, darling.",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Kaffe med mjölk.",
+       "en": "Yes, gladly! Coffee with milk.",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Det snöar i Stockholm. Minus tio grader!",
+       "en": "It's snowing in Stockholm. Minus ten degrees!",
+       "feedback": "That answers \"What does the news say today?\", not this.",
+       "next": "n5"
+      }
+     ],
+     "visual": "🍳☕"
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Breakfast and the morning news.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "💑",
+      "line": "Vad säger nyheterna?",
+      "en": "What does the news say?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Snö imorgon! Vädret är inte bra.",
+        "en": "Snow tomorrow! The weather isn't good.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Snö imorgon! Väder är inte bra.",
+        "en": "Snow tomorrow! Weather isn't good.",
+        "feedback": "The weather: vädret.",
+        "recast": "Vädret? Nej, inte bra.",
+        "recast_en": "The weather? No, not good.",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Skål!",
+        "en": "Cheers!",
+        "feedback": "He asked about the news.",
+        "next": "n1"
+       }
+      ],
+      "visual": "📰"
+     },
+     {
+      "id": "n2",
+      "speaker": "💑",
+      "line": "Snö? Vad bra!",
+      "en": "Snow? Great!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, snö är bra!",
+        "en": "Yes, snow is good!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Bra? Jag är inte glad!",
+        "en": "Great? I'm not happy!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Snö imorgon! Vädret är inte bra.",
+        "en": "Snow tomorrow! The weather isn't good.",
+        "feedback": "That answers \"What does the news say?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv16_nyheter_m1",
+    "requires": [
+     "sv16_nyhet",
+     "sv16_vader",
+     "sv16_sno"
+    ]
+   },
+   {
+    "scene": "Anna calls about the cold.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Är det kallt idag?",
+      "en": "Is it cold today?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, minus fem grader!",
+        "en": "Yes, minus five degrees!",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ja, det är kall.",
+        "en": "Yes, it's cold.",
+        "feedback": "After det: kallt, with -t.",
+        "recast": "Kallt? Ja!",
+        "recast_en": "Cold? Yes!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Tack för maten!",
+        "en": "Thanks for the meal!",
+        "feedback": "Anna asked about the weather.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🥶"
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "Vi fikar hemma, då!",
+      "en": "Let's have fika at home, then!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, gärna! Vi ses.",
+        "en": "Yes, I'd love to! See you.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Bra! Vi ses klockan tre.",
+        "en": "Good! See you at three.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja, minus fem grader!",
+        "en": "Yes, minus five degrees!",
+        "feedback": "That answers \"Is it cold today?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv16_nyheter_m2",
+    "requires": [
+     "sv16_nyhet",
+     "sv16_vader",
+     "sv16_sno",
+     "sv16_kall",
+     "sv16_grader",
+     "sv16_minus"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv16_nyhet",
+   "visual": "📰",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "piece of news",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "nyhet",
+     "en": "a piece of news",
+     "stem": 5
+    },
+    {
+     "tag": "def_sg",
+     "text": "nyheten",
+     "en": "the piece of news",
+     "stem": 5
+    },
+    {
+     "tag": "indef_pl",
+     "text": "nyheter",
+     "en": "news",
+     "stem": 5
+    },
+    {
+     "tag": "def_pl",
+     "text": "nyheterna",
+     "en": "the news",
+     "stem": 5
+    }
+   ]
+  },
+  {
+   "id": "sv16_vader",
+   "visual": "🌦️",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "gloss": "weather",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "väder",
+     "en": "weather",
+     "stem": 5
+    },
+    {
+     "tag": "def_sg",
+     "text": "vädret",
+     "en": "the weather",
+     "stem": 5
+    }
+   ]
+  },
+  {
+   "id": "sv16_sno",
+   "visual": "❄️",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "snow",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "snö",
+     "en": "snow",
+     "stem": 3
+    },
+    {
+     "tag": "def_sg",
+     "text": "snön",
+     "en": "the snow",
+     "stem": 3
+    }
+   ],
+   "also": [
+    "snöar",
+    "snöade"
+   ]
+  },
+  {
+   "id": "sv16_kall",
+   "visual": "🥶",
+   "pos": "adjective",
+   "gloss": "cold",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "kall",
+     "en": "cold (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "kallt",
+     "en": "cold (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "kalla",
+     "en": "cold (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv16_grader",
+   "visual": "🌡️",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "grader",
+     "en": "degrees"
+    }
+   ],
+   "also": [
+    "grad"
+   ],
+   "gloss": "degrees"
+  },
+  {
+   "id": "sv16_minus",
+   "visual": "➖",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "minus",
+     "en": "minus (below zero)"
+    }
+   ],
+   "gloss": "minus"
+  },
+  {
+   "id": "sv16_skola",
+   "visual": "🏫",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "school",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "skola",
+     "en": "a school",
+     "stem": 4
+    },
+    {
+     "tag": "def_sg",
+     "text": "skolan",
+     "en": "the school",
+     "stem": 4
+    },
+    {
+     "tag": "indef_pl",
+     "text": "skolor",
+     "en": "schools",
+     "stem": 4
+    },
+    {
+     "tag": "def_pl",
+     "text": "skolorna",
+     "en": "the schools",
+     "stem": 4
+    }
+   ]
+  },
+  {
+   "id": "sv16_stangd",
+   "visual": "🔒",
+   "pos": "adjective",
+   "gloss": "closed",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "stängd",
+     "en": "closed (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "stängt",
+     "en": "closed (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "stängda",
+     "en": "closed (plural, or 'the')"
+    }
+   ]
+  }
+ ]
+}

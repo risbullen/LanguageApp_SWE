@@ -22,8 +22,8 @@ export function ScriptText({
     <span
       className={`script-text ${big ? 'big' : ''} ${className}`}
       data-script={script}
-      dir={script === 'Shahmukhi' ? 'rtl' : 'ltr'}
-      lang={script === 'Gurmukhi' ? 'pa-Guru' : script === 'Shahmukhi' ? 'pa-Arab' : undefined}
+      dir="ltr"
+      lang={script === 'Gurmukhi' ? 'pa-Guru' : undefined}
     >
       {children}
     </span>
@@ -125,7 +125,7 @@ export function tenseChip(tag: string): string | null {
  * plus ⏪/⏩ for tense. Letters are cued by their sound instead (never by the letter itself).
  * With "Show English" off, the old picture-only cue is used.
  */
-export function Cue({ lex, tag, size = 'lg' }: { lex: Lexeme; tag?: string; size?: 'xl' | 'lg' | 'md' }) {
+export function Cue({ lex, tag, size = 'lg', pictureOnly }: { lex: Lexeme; tag?: string; size?: 'xl' | 'lg' | 'md'; pictureOnly?: boolean }) {
   const { pack, settings } = useApp();
   const f = (tag && lex.forms.find((x) => x.tag === tag)) || lex.forms[0];
   if (lex.pos === 'letter')
@@ -139,7 +139,7 @@ export function Cue({ lex, tag, size = 'lg' }: { lex: Lexeme; tag?: string; size
         )}
       </div>
     );
-  if (settings.english === false) return <Visual size={size}>{formVisual(pack, lex, f.tag)}</Visual>;
+  if (settings.english === false || pictureOnly) return <Visual size={size}>{formVisual(pack, lex, f.tag)}</Visual>;
   const pic = singlePicture(lex);
   const tense = tenseChip(f.tag);
   return (
@@ -197,6 +197,10 @@ const BADGES: Record<string, [string, string]> = {
   read: ['Read it', 'purple'],
   combo_listen: ['Words together', 'yellow'],
   combo_build: ['Build the sentence', 'blue'],
+  transform: ['Say the form', 'green'],
+  story: ['Story', 'yellow'],
+  story_q: ['Answer out loud', 'green'],
+  free_talk: ['Open talk', 'green'],
 };
 export function Badge({ kind, retry, hard }: { kind: string; retry?: boolean; hard?: boolean }) {
   const [label, tone] = BADGES[kind] ?? [kind, 'blue'];
@@ -415,7 +419,7 @@ export function FaintText({ text, onReveal, form }: { text: string; onReveal?: (
 }
 
 /**
- * Easy English spelling under Gurmukhi/Shahmukhi text (e.g. "ghoraa · low tone"), so a
+ * Easy English spelling under Gurmukhi text (e.g. "ghoraa · low tone"), so a
  * learner can read it aloud before they know the script. Nothing for Latin-script packs.
  */
 export function Phonetic({ form }: { form?: { alt?: { Phonetic?: string } } }) {

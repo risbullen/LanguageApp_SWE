@@ -1,0 +1,455 @@
+{
+ "unit": {
+  "id": "sv07_planer",
+  "title": "Planer",
+  "visual": "📅",
+  "phase": 2,
+  "about": "Make a plan: when, what time, see you",
+  "can_do": "I can suggest a fika and agree on a day and a time.",
+  "lexicon_ids": [
+   "sv07_idag",
+   "sv07_imorgon",
+   "sv07_skavifika",
+   "sv07_vadgordu",
+   "sv07_klockan",
+   "sv07_ett_tva_tre",
+   "sv07_garna",
+   "sv07_vises"
+  ],
+  "tip": "\"Ska vi …?\" (Shall we …?) is how Swedes suggest things. Times are \"klockan\" + number: klockan tre.",
+  "tip_examples": [
+   [
+    "Ska vi fika imorgon?",
+    "Shall we have a fika tomorrow?"
+   ],
+   [
+    "Klockan tre.",
+    "Three o'clock."
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Ska vi fika idag?",
+    "en": "Shall we have a fika today?"
+   },
+   {
+    "text": "Vad gör du imorgon?",
+    "en": "What are you doing tomorrow?"
+   },
+   {
+    "text": "Klockan två? Ja, gärna!",
+    "en": "Two o'clock? Yes, I'd love to!"
+   },
+   {
+    "text": "Jag är hemma idag.",
+    "en": "I'm at home today."
+   },
+   {
+    "text": "Imorgon klockan tre? Bra!",
+    "en": "Tomorrow at three? Good!"
+   },
+   {
+    "text": "Vill du ha kaffe? Ja, gärna!",
+    "en": "Do you want coffee? Yes, please!"
+   },
+   {
+    "text": "Vi ses imorgon!",
+    "en": "See you tomorrow!"
+   },
+   {
+    "text": "Vad gör du idag, älskling?",
+    "en": "What are you doing today, darling?"
+   },
+   {
+    "text": "Jag är trött idag. Imorgon?",
+    "en": "I'm tired today. Tomorrow?"
+   },
+   {
+    "text": "Ska vi fika klockan tre?",
+    "en": "Shall we have a fika at three?"
+   },
+   {
+    "text": "Ja, gärna. Vi ses klockan två!",
+    "en": "Yes, gladly. See you at two!"
+   },
+   {
+    "text": "Kan vi fika imorgon?",
+    "en": "Can we have a fika tomorrow?"
+   }
+  ],
+  "dialogue": {
+   "scene": "Anna phones to make plans.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "👩",
+     "line": "Hej! Vad gör du imorgon?",
+     "en": "Hi! What are you doing tomorrow?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag är hemma. Och du?",
+       "en": "I'm at home. And you?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag hemma. Och du?",
+       "en": "I home. And you?",
+       "feedback": "Add är: Jag är hemma.",
+       "recast": "Du är hemma? Bra.",
+       "recast_en": "You're home? Good.",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Vi ses imorgon, Anna!",
+       "en": "See you tomorrow, Anna!",
+       "feedback": "That answers \"See you! Bye!\", not this.",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "👩",
+     "line": "Ska vi fika imorgon?",
+     "en": "Shall we have a fika tomorrow?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Klockan två?",
+       "en": "Yes, I'd love to! At two?",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, gärna! Två klockan?",
+       "en": "Yes, gladly! Two o’clock?",
+       "feedback": "Klockan comes first: klockan två.",
+       "recast": "Klockan två? Bra!",
+       "recast_en": "At two? Good!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "She asked you out for a fika.",
+       "next": "n2"
+      }
+     ],
+     "visual": "☕🥐"
+    },
+    {
+     "id": "n3",
+     "speaker": "👩",
+     "line": "Klockan tre är bra.",
+     "en": "Three is good.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Bra! Klockan tre imorgon.",
+       "en": "Good! Three tomorrow.",
+       "next": "n4"
+      },
+      {
+       "fit": "ok",
+       "text": "Ja, gärna. Klockan tre!",
+       "en": "Yes, gladly. At three!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Vad gör du imorgon?",
+       "en": "What are you doing tomorrow?",
+       "feedback": "You already know: fika at three.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🕒"
+    },
+    {
+     "id": "n4",
+     "speaker": "👩",
+     "line": "Vi ses! Hej då!",
+     "en": "See you! Bye!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vi ses imorgon, Anna!",
+       "en": "See you tomorrow, Anna!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Hej då! Vi ses!",
+       "en": "Bye! See you!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Ska vi fika?",
+       "en": "Shall we have a fika?",
+       "feedback": "You already made the plan.",
+       "next": "n4"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Anna wants to have a fika.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Ska vi fika idag?",
+      "en": "Shall we have a fika today?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Inte idag. Imorgon?",
+        "en": "Not today. Tomorrow?",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "Ja! Idag, tack.",
+        "en": "Yes! Today, please.",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hur mår du?",
+        "en": "How are you?",
+        "feedback": "Answer her question.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "Ja, imorgon!",
+      "en": "Yes, tomorrow!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Bra! Hej då!",
+        "en": "Good! Bye!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack! Hej då, Anna!",
+        "en": "Thanks! Bye, Anna!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Inte idag. Imorgon?",
+        "en": "Not today. Tomorrow?",
+        "feedback": "That answers \"Shall we have a fika today?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv07_planer_m1",
+    "requires": [
+     "sv07_idag",
+     "sv07_imorgon",
+     "sv07_skavifika"
+    ]
+   },
+   {
+    "scene": "Kim asks about tomorrow.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Vad gör du imorgon?",
+      "en": "What are you doing tomorrow?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag är hemma. Ska vi fika?",
+        "en": "I'm at home. Shall we have a fika?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Jag hemma. Ska vi fika?",
+        "en": "I home. Shall we fika?",
+        "feedback": "Add är: Jag är hemma.",
+        "recast": "Du är hemma? Bra!",
+        "recast_en": "You're home? Good!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "Kim asked about tomorrow.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Ja! Klockan två?",
+      "en": "Yes! At two?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Klockan tre, tack.",
+        "en": "At three, please.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Ja, klockan två!",
+        "en": "Yes, at two!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag är hemma. Ska vi fika?",
+        "en": "I'm at home. Shall we have a fika?",
+        "feedback": "That answers \"What are you doing tomorrow?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv07_planer_m2",
+    "requires": [
+     "sv07_idag",
+     "sv07_imorgon",
+     "sv07_skavifika",
+     "sv07_vadgordu",
+     "sv07_klockan",
+     "sv07_ett_tva_tre"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv07_idag",
+   "visual": "📍📅",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "idag",
+     "en": "today"
+    }
+   ],
+   "gloss": "today"
+  },
+  {
+   "id": "sv07_imorgon",
+   "visual": "➡️📅",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "imorgon",
+     "en": "tomorrow"
+    }
+   ],
+   "gloss": "tomorrow"
+  },
+  {
+   "id": "sv07_skavifika",
+   "visual": "☕🤝",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Ska vi fika?",
+     "en": "Shall we have a fika?"
+    }
+   ],
+   "also": [
+    "fikar",
+    "fikade"
+   ]
+  },
+  {
+   "id": "sv07_vadgordu",
+   "visual": "🤔",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vad gör du?",
+     "en": "What are you doing?",
+     "spoken": "Va gör du?"
+    }
+   ]
+  },
+  {
+   "id": "sv07_klockan",
+   "visual": "🕒",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "klockan",
+     "en": "o'clock / the time"
+    }
+   ],
+   "gloss": "o'clock"
+  },
+  {
+   "id": "sv07_ett_tva_tre",
+   "visual": "1️⃣2️⃣3️⃣",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "ett, två, tre",
+     "en": "one, two, three"
+    }
+   ],
+   "also": [
+    "ett",
+    "två",
+    "tre"
+   ]
+  },
+  {
+   "id": "sv07_garna",
+   "visual": "😊👍",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "gärna",
+     "en": "gladly, I’d love to"
+    }
+   ],
+   "gloss": "gladly"
+  },
+  {
+   "id": "sv07_vises",
+   "visual": "👋🔜",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vi ses!",
+     "en": "See you!"
+    }
+   ]
+  }
+ ]
+}

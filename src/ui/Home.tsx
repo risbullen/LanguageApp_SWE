@@ -8,11 +8,12 @@ import { versionLabel } from '../version';
 
 const LEVEL_LABEL: Record<Course['level'], string> = {
   A0: 'A0 · Script',
-  A1: 'A1 · Spoken core',
-  A2: 'A2 · Grammar in action',
-  B1: 'B1 · Stories',
-  B2: 'B2 · News',
+  A1: 'Phase 1 · Survival',
+  A2: 'Phase 2 · Daily life',
+  B1: 'Phase 3 · Stories',
+  B2: 'Phase 4 · News & culture',
   C1: 'C1 · Nuance',
+  extra: 'Extra practice',
   mini: 'Mini-course',
 };
 

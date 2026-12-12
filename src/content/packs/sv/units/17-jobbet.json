@@ -1,0 +1,618 @@
+{
+ "unit": {
+  "id": "sv17_jobbet",
+  "title": "På jobbet",
+  "visual": "💼",
+  "phase": 4,
+  "about": "Small talk at work: meetings, lunch and the weekend",
+  "can_do": "I can make small talk with colleagues about work, lunch and the weekend.",
+  "lexicon_ids": [
+   "sv17_jobba",
+   "sv17_kollega",
+   "sv17_mote",
+   "sv17_lunch",
+   "sv17_helg",
+   "sv17_ledig",
+   "sv17_fredag",
+   "sv17_mandag"
+  ],
+  "tip": "Weekdays need \"på\": på måndag (on Monday), på fredag. \"I helgen\" means at/this weekend.",
+  "tip_examples": [
+   [
+    "Vi ses på måndag!",
+    "See you on Monday!"
+   ],
+   [
+    "Trevlig helg!",
+    "Have a nice weekend!"
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Jag jobbar idag, men inte imorgon.",
+    "en": "I'm working today, but not tomorrow."
+   },
+   {
+    "text": "Vi har ett möte klockan tio.",
+    "en": "We have a meeting at ten."
+   },
+   {
+    "text": "Ska vi äta lunch?",
+    "en": "Shall we have lunch?"
+   },
+   {
+    "text": "Min kollega heter Maja.",
+    "en": "My colleague is called Maja."
+   },
+   {
+    "text": "Jag är ledig på fredag!",
+    "en": "I'm off on Friday!"
+   },
+   {
+    "text": "Mötet är på måndag.",
+    "en": "The meeting is on Monday."
+   },
+   {
+    "text": "Trevlig helg! Vi ses på måndag.",
+    "en": "Have a nice weekend! See you on Monday."
+   },
+   {
+    "text": "Jobbade du i helgen?",
+    "en": "Did you work at the weekend?"
+   },
+   {
+    "text": "Lunchen var god idag.",
+    "en": "Lunch was good today."
+   },
+   {
+    "text": "På fredag fikar vi med kollegorna.",
+    "en": "On Friday we have fika with the colleagues."
+   },
+   {
+    "text": "Är du ledig imorgon?",
+    "en": "Are you off tomorrow?"
+   },
+   {
+    "text": "Måndag igen! Jag är trött.",
+    "en": "Monday again! I'm tired."
+   },
+   {
+    "text": "Vi åt lunch med en kollega.",
+    "en": "We had lunch with a colleague."
+   },
+   {
+    "text": "Jag jobbade på fredag.",
+    "en": "I worked on Friday."
+   },
+   {
+    "text": "Ledig på måndag? Vad bra!",
+    "en": "Off on Monday? Great!"
+   },
+   {
+    "text": "Mötet var bra.",
+    "en": "The meeting was good."
+   },
+   {
+    "text": "Jobbar du på fredag?",
+    "en": "Are you working on Friday?"
+   }
+  ],
+  "dialogue": {
+   "scene": "Monday morning by the coffee machine.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑‍💼",
+     "line": "God morgon! Vad gjorde du i helgen?",
+     "en": "Good morning! What did you do at the weekend?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag var hemma och lagade mat. Och du?",
+       "en": "I was at home and cooked. And you?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag var hemma och lagar mat.",
+       "en": "I was at home and cook.",
+       "feedback": "The weekend is past: lagade.",
+       "recast": "Du lagade mat?",
+       "recast_en": "You cooked?",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Trevlig helg!",
+       "en": "Have a nice weekend!",
+       "feedback": "The weekend is over, it is Monday.",
+       "next": "n1"
+      }
+     ],
+     "visual": "☕"
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑‍💼",
+     "line": "Jag tog tåget till Göteborg.",
+     "en": "I took the train to Gothenburg.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vad bra! Har du ett möte idag?",
+       "en": "Nice! Do you have a meeting today?",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Vad bra! Var det kallt?",
+       "en": "Nice! Was it cold?",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Tack, trevlig helg! Vi ses på måndag.",
+       "en": "Thanks, nice weekend! See you on Monday.",
+       "feedback": "That answers \"Good for you! Have a nice weekend, then!\", not this.",
+       "next": "n2"
+      }
+     ],
+     "visual": "🚆"
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑‍💼",
+     "line": "Ja, klockan tio. Och du?",
+     "en": "Yes, at ten. And you?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag har ett möte på måndag.",
+       "en": "I have a meeting on Monday.",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag har en möte på måndag.",
+       "en": "I have a meeting on Monday.",
+       "feedback": "Möte is an ett-word: ett möte.",
+       "recast": "Ett möte på måndag? Bra.",
+       "recast_en": "A meeting on Monday? Good.",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Tack, trevlig helg! Vi ses på måndag.",
+       "en": "Thanks, nice weekend! See you on Monday.",
+       "feedback": "That answers \"Good for you! Have a nice weekend, then!\", not this.",
+       "next": "n3"
+      }
+     ],
+     "visual": "📋"
+    },
+    {
+     "id": "n4",
+     "speaker": "🧑‍💼",
+     "line": "Ska vi äta lunch klockan ett?",
+     "en": "Shall we have lunch at one?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Med kollegorna?",
+       "en": "Yes, I'd love to! With the colleagues?",
+       "next": "n5"
+      },
+      {
+       "fit": "ok",
+       "text": "Ja, gärna. Klockan ett är bra.",
+       "en": "Yes, gladly. One is good.",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Jag var hemma och lagade mat. Och du?",
+       "en": "I was at home and cooked. And you?",
+       "feedback": "That answers \"Good morning! What did you do at the weekend?\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🥗"
+    },
+    {
+     "id": "n5",
+     "speaker": "🧑‍💼",
+     "line": "Ja! Och på fredag fikar vi.",
+     "en": "Yes! And on Friday we're having fika.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag är ledig på fredag. Förlåt!",
+       "en": "I'm off on Friday. Sorry!",
+       "next": "n6"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag är ledig fredag. Förlåt!",
+       "en": "I'm off Friday. Sorry!",
+       "feedback": "Days need på: på fredag.",
+       "recast": "På fredag?",
+       "recast_en": "On Friday?",
+       "next": "n6"
+      },
+      {
+       "fit": "no",
+       "text": "Jag var hemma och lagade mat. Och du?",
+       "en": "I was at home and cooked. And you?",
+       "feedback": "That answers \"Good morning! What did you do at the weekend?\", not this.",
+       "next": "n5"
+      }
+     ]
+    },
+    {
+     "id": "n6",
+     "speaker": "🧑‍💼",
+     "line": "Vad bra för dig! Trevlig helg, då!",
+     "en": "Good for you! Have a nice weekend, then!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack, trevlig helg! Vi ses på måndag.",
+       "en": "Thanks, nice weekend! See you on Monday.",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Tack! Vi ses på måndag.",
+       "en": "Thanks! See you on Monday.",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Jag var hemma och lagade mat. Och du?",
+       "en": "I was at home and cooked. And you?",
+       "feedback": "That answers \"Good morning! What did you do at the weekend?\", not this.",
+       "next": "n6"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Your first day at a new job.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍💼",
+      "line": "Hej! Jobbar du här?",
+      "en": "Hi! Do you work here?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, jag jobbar här. Jag har ett möte.",
+        "en": "Yes, I work here. I have a meeting.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ja, jag jobba här.",
+        "en": "Yes, I work here.",
+        "feedback": "Now: jobbar, with -r.",
+        "recast": "Du jobbar här? Trevligt!",
+        "recast_en": "You work here? Nice!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Skål!",
+        "en": "Cheers!",
+        "feedback": "It is your first day at work.",
+        "next": "n1"
+       }
+      ],
+      "visual": "💼"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍💼",
+      "line": "Vi är kollegor! Jag heter Maja.",
+      "en": "We're colleagues! I'm Maja.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Hej Maja! Trevligt att träffas!",
+        "en": "Hi Maja! Nice to meet you!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Vad bra! Jag heter …",
+        "en": "Great! My name is …",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Minus tio grader!",
+        "en": "Minus ten degrees!",
+        "feedback": "Maja just introduced herself.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv17_jobbet_m1",
+    "requires": [
+     "sv17_jobba",
+     "sv17_kollega",
+     "sv17_mote"
+    ]
+   },
+   {
+    "scene": "Maja asks about lunch.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍💼",
+      "line": "Ska vi äta lunch?",
+      "en": "Shall we have lunch?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, gärna! Jag är ledig.",
+        "en": "Yes, I'd love to! I'm free.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ja, gärna! Jag är ledigt.",
+        "en": "Yes, gladly! I'm free.",
+        "feedback": "For a person: ledig.",
+        "recast": "Du är ledig? Bra!",
+        "recast_en": "You're free? Good!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "She asked about lunch.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🥗"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍💼",
+      "line": "Bra! Och trevlig helg!",
+      "en": "Good! And have a nice weekend!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Tack, trevlig helg!",
+        "en": "Thanks, have a nice weekend!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack, Maja! Trevlig helg!",
+        "en": "Thanks, Maja! Have a nice weekend!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja, gärna! Jag är ledig.",
+        "en": "Yes, I'd love to! I'm free.",
+        "feedback": "That answers \"Shall we have lunch?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv17_jobbet_m2",
+    "requires": [
+     "sv17_jobba",
+     "sv17_kollega",
+     "sv17_mote",
+     "sv17_lunch",
+     "sv17_helg",
+     "sv17_ledig"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv17_jobba",
+   "visual": "🧑‍💻",
+   "pos": "verb",
+   "gloss": "work",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "jobbar",
+     "en": "works (now)"
+    },
+    {
+     "tag": "past",
+     "text": "jobbade",
+     "en": "worked (before)"
+    }
+   ],
+   "also": [
+    "jobba"
+   ]
+  },
+  {
+   "id": "sv17_kollega",
+   "visual": "🧑‍🤝‍🧑",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "colleague",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "kollega",
+     "en": "a colleague",
+     "stem": 6
+    },
+    {
+     "tag": "def_sg",
+     "text": "kollegan",
+     "en": "the colleague",
+     "stem": 6
+    },
+    {
+     "tag": "indef_pl",
+     "text": "kollegor",
+     "en": "colleagues",
+     "stem": 6
+    },
+    {
+     "tag": "def_pl",
+     "text": "kollegorna",
+     "en": "the colleagues",
+     "stem": 6
+    }
+   ]
+  },
+  {
+   "id": "sv17_mote",
+   "visual": "📋",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "gloss": "meeting",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "möte",
+     "en": "a meeting",
+     "stem": 3
+    },
+    {
+     "tag": "def_sg",
+     "text": "mötet",
+     "en": "the meeting",
+     "stem": 3
+    },
+    {
+     "tag": "indef_pl",
+     "text": "möten",
+     "en": "meetings",
+     "stem": 3
+    },
+    {
+     "tag": "def_pl",
+     "text": "mötena",
+     "en": "the meetings",
+     "stem": 3
+    }
+   ]
+  },
+  {
+   "id": "sv17_lunch",
+   "visual": "🥗",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "lunch",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "lunch",
+     "en": "a lunch",
+     "stem": 5
+    },
+    {
+     "tag": "def_sg",
+     "text": "lunchen",
+     "en": "the lunch",
+     "stem": 5
+    },
+    {
+     "tag": "indef_pl",
+     "text": "luncher",
+     "en": "lunches",
+     "stem": 5
+    },
+    {
+     "tag": "def_pl",
+     "text": "luncherna",
+     "en": "the lunches",
+     "stem": 5
+    }
+   ]
+  },
+  {
+   "id": "sv17_helg",
+   "visual": "🎉📅",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Trevlig helg!",
+     "en": "Have a nice weekend!"
+    }
+   ],
+   "also": [
+    "helg",
+    "helgen",
+    "trevlig"
+   ]
+  },
+  {
+   "id": "sv17_ledig",
+   "visual": "🏖️",
+   "pos": "adjective",
+   "gloss": "off (free from work)",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "ledig",
+     "en": "off (free from work) (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "ledigt",
+     "en": "off (free from work) (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "lediga",
+     "en": "off (free from work) (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv17_fredag",
+   "visual": "5️⃣📅",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "fredag",
+     "en": "Friday"
+    }
+   ],
+   "gloss": "Friday"
+  },
+  {
+   "id": "sv17_mandag",
+   "visual": "1️⃣📅",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "måndag",
+     "en": "Monday"
+    }
+   ],
+   "gloss": "Monday"
+  }
+ ]
+}

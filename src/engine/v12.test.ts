@@ -1,13 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { PACKS } from '../content/index';
 import { pickSpeaker } from '../audio/tts';
+import { pathUnits, rampFor } from '../engine/curriculum';
 
 const words = (t: string) => t.match(/[\p{L}\p{M}'’]+/gu)?.length ?? 0;
 
 describe('v0.12 fuller conversation replies', () => {
   for (const pack of PACKS)
     it(`${pack.target_language}: every good reply is a full sentence (3+ words) and not a stock phrase repeated across the unit`, () => {
+      const path = pathUnits(pack);
       for (const u of pack.units) {
+        // the very first units (lines of ≤5 words) may answer "Hej då!" or "Tack, tack!"
+        const i = path.indexOf(u);
+        const firstSteps = i >= 0 && (rampFor(pack, i)?.words ?? 99) <= 5;
+        if (firstSteps) continue;
         const ds = [...(u.dialogue ? [u.dialogue] : []), ...(u.mini_dialogues ?? [])];
         const count = new Map<string, number>();
         for (const d of ds)

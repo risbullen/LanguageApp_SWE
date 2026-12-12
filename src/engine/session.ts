@@ -26,14 +26,41 @@ export type Exercise =
   | { kind: 'fluency' }
   | { kind: 'read'; lexId: string; options: string[] } // see the script, pick the phonetic spelling
   | { kind: 'combo_listen'; combo: number; options: number[] } // hear a combination sentence, pick its meaning
-  | { kind: 'combo_build'; combo: number }; // English → build the sentence from word tiles
+  | { kind: 'combo_build'; combo: number } // English → build the sentence from word tiles
+  | { kind: 'transform'; lexId: string; from: string; to: string } // see one form + a picture cue, SAY the other form
+  | { kind: 'story'; unitId: string } // graded story / easy news, sentence by sentence
+  | { kind: 'story_q'; unitId: string; q: number; options: string[] } // hear a question, answer out loud (pick after a miss)
+  | { kind: 'free_talk'; unitId: string; prompt: number }; // open question, unscored, model answers after
 
 /** Speaking-sprint round lengths for A1/A2 learners (the 4:3:2 ratio, scaled down). */
 export const FLUENCY_ROUNDS = [60, 45, 30] as const;
 
 export type Step = Exercise & { key: string; retry?: boolean; unitId: string };
 
-export const SCORED = new Set(['listen_pick', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'speak', 'read', 'combo_listen', 'combo_build']);
+export const SCORED = new Set(['listen_pick', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'speak', 'read', 'combo_listen', 'combo_build', 'transform', 'story_q']);
+
+/** Exercise families for the lesson mix (pack.exercise_mix): listen / speak / build / talk. */
+export type Family = 'listen' | 'speak' | 'build' | 'talk';
+const FAMILY: Partial<Record<Exercise['kind'], Family>> = {
+  listen_pick: 'listen',
+  structured: 'listen',
+  minimal_pair: 'listen',
+  combo_listen: 'listen',
+  read: 'listen',
+  song_line: 'listen',
+  speak: 'speak',
+  transform: 'speak',
+  fluency: 'speak',
+  story_q: 'speak',
+  tiles: 'build',
+  combo_build: 'build',
+  cloze: 'build',
+  article: 'build',
+  dialogue: 'talk',
+  free_talk: 'talk',
+};
+/** prime, rule, story and the song are input, not counted in the mix. */
+export const familyOf = (e: Pick<Exercise, 'kind'>): Family | null => FAMILY[e.kind] ?? null;
 
 /** Phonetic (easy English) spelling of a lexeme's first form, if the pack has one. */
 export const phoneticOf = (l: Lexeme) => l.forms[0].alt?.Phonetic;
@@ -93,11 +120,46 @@ function suffixOf(l: Lexeme, tag: string): string {
   return [...f.text].slice(f.stem).join('');
 }
 
+/**
+ * Hear a word, pick its picture among 4. The grid shows pictures only, so every option needs a
+ * different picture: same-unit words first, then words from earlier units, then any.
+ */
 function listenPick(pack: Pack, lexId: string, rng: Rng): Exercise {
-  const lex = lexMap(pack).get(lexId)!;
+  const lexs = lexMap(pack);
+  const lex = lexs.get(lexId)!;
   const unit = pack.units.find((u) => u.lexicon_ids.includes(lexId));
-  const pool = (unit?.lexicon_ids ?? pack.lexicon.map((l) => l.id)).filter((id) => id !== lexId);
-  return { kind: 'listen_pick', lexId, tag: firstForm(lex).tag, options: shuffle([lexId, ...sample(pool, 3, rng)], rng) };
+  const order = pack.units.map((u) => u.id);
+  const ui = unit ? order.indexOf(unit.id) : -1;
+  const earlier = pack.units.slice(0, Math.max(0, ui)).flatMap((u) => u.lexicon_ids);
+  const tiers = [unit?.lexicon_ids ?? [], earlier, pack.lexicon.map((l) => l.id)];
+  const pics = new Set([lex.visual]);
+  const picked: string[] = [];
+  for (const tier of tiers)
+    for (const id of shuffle(tier, rng)) {
+      if (picked.length === 3) break;
+      const o = lexs.get(id);
+      if (!o || id === lexId || picked.includes(id) || pics.has(o.visual) || (o.pos === 'letter') !== (lex.pos === 'letter')) continue;
+      pics.add(o.visual);
+      picked.push(id);
+    }
+  return { kind: 'listen_pick', lexId, tag: firstForm(lex).tag, options: shuffle([lexId, ...picked], rng) };
+}
+
+/** Say the other form: "en hund" + 🐕🐕 → "hundar". Needs both forms and a picture cue for the target. */
+function transform(pack: Pack, lexId: string, tags: [string, string] | undefined, rng: Rng): Exercise | null {
+  const l = lexMap(pack).get(lexId)!;
+  const has = (t: string) => l.forms.some((f) => f.tag === t) && !!pack.form_visuals[t];
+  let pair = tags && tags.every(has) ? [...tags] : l.forms.map((f) => f.tag).filter(has).slice(0, 2);
+  if (pair.length < 2 || l.forms.find((f) => f.tag === pair[0])!.text === l.forms.find((f) => f.tag === pair[1])!.text) return null;
+  if (rng() < 0.5) pair = [pair[1], pair[0]];
+  return { kind: 'transform', lexId, from: pair[0], to: pair[1] };
+}
+
+/** Story question: options are this answer plus answers to the other questions (for after a miss). */
+function storyQ(unit: Unit, q: number, rng: Rng): Exercise {
+  const qs = unit.story!.questions;
+  const others = qs.filter((_, i) => i !== q).map((x) => x.answers[0]);
+  return { kind: 'story_q', unitId: unit.id, q, options: shuffle([qs[q].answers[0], ...sample(others, 2, rng)], rng) };
 }
 
 function cloze(pack: Pack, lexId: string, rng: Rng): Exercise | null {
@@ -282,22 +344,126 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   const speakPool = (fresh.length ? shuffle(fresh, rng) : sample(due, 2, rng)).filter((id) => !isLetter(id));
   for (const id of speakPool) ex.push({ kind: 'speak', lexId: id, tag: firstForm(lex.get(id)!).tag });
 
+  // active grammar: say the bent form yourself (one in the lesson that shows the rule, then two)
+  if (gf) {
+    const n = progress.rulesSeen.includes(unit.id) ? 2 : 1;
+    const cands = shuffle(unit.lexicon_ids.filter((id) => known.has(id)), rng);
+    for (const id of cands) {
+      if (ex.filter((e) => e.kind === 'transform').length >= n) break;
+      const t = transform(pack, id, gf.contrast, rng);
+      if (t) ex.push(t);
+    }
+  }
+
   // … and only then used in a conversation
   const midMini = capstoneReady ? minis[0] : minis[1];
   if (midMini) ex.push({ kind: 'dialogue', unitId: unit.id, dialogueId: midMini.id });
 
   // fluency: once every word of the unit is known, a timed speaking sprint (no corrections)
-  if (capstoneReady && unit.lexicon_ids.length >= 4) ex.push({ kind: 'fluency' });
+  if (capstoneReady && unit.lexicon_ids.length >= 4 && !unit.story) ex.push({ kind: 'fluency' });
+
+  // open talk: a question to answer freely (only once the whole unit is known)
+  if (capstoneReady && unit.prompts?.length) ex.push({ kind: 'free_talk', unitId: unit.id, prompt: Math.floor(rng() * unit.prompts.length) });
 
   // 6 · end with a conversation
   if (endDialogue) ex.push(endDialogue);
 
-  // keep lessons short (≤ 15 steps): the combination-listening step gives way first
-  if (ex.length > 15) {
-    const at = ex.findIndex((e) => e.kind === 'combo_listen');
-    if (at >= 0) ex.splice(at, 1);
+  // story units: once every word is known, the story comes first, then questions answered out loud
+  if (capstoneReady && unit.story) {
+    const qs = shuffle(unit.story.questions.map((_, i) => i), rng).slice(0, 4);
+    const at = ex[0]?.kind === 'prime' ? 1 : 0;
+    ex.splice(at, 0, { kind: 'story', unitId: unit.id }, ...qs.map((q) => storyQ(unit, q, rng)));
   }
+
+  balanceMix(pack, unit, ex, { known, fresh, minis: minis.map((m) => m.id), rng, max: 15 });
   return ex.map((e, i) => ({ ...e, key: `s${i}`, unitId }));
+}
+
+/**
+ * Nudge a lesson toward the pack's exercise mix (default 40% listen, 30% speak, 20% build,
+ * 10% talk) without making it longer than `max` steps: add a step to the family furthest
+ * under its share, or, at the length limit, drop one from the family furthest over it.
+ * Input steps (prime, rule, story) and the closing conversation are never removed.
+ */
+export function balanceMix(
+  pack: Pack,
+  unit: Unit,
+  ex: Exercise[],
+  ctx: { known: Set<string>; fresh: string[]; minis: string[]; rng: Rng; max: number },
+): void {
+  const mix = pack.exercise_mix;
+  const lex = lexMap(pack);
+  const words = unit.lexicon_ids.filter((id) => ctx.known.has(id) && lex.get(id)?.pos !== 'letter');
+  if (!words.length) return;
+  const used = (kind: string, id: string) => ex.some((e) => e.kind === kind && 'lexId' in e && e.lexId === id);
+  const tail = () => {
+    // additions go before the closing conversation / sprint block
+    let i = ex.length;
+    while (i > 0 && (ex[i - 1].kind === 'dialogue' || ex[i - 1].kind === 'fluency' || ex[i - 1].kind === 'free_talk')) i--;
+    return i;
+  };
+  const make: Record<Family, () => Exercise | null> = {
+    listen: () => {
+      const id = shuffle(words, ctx.rng).find((w) => !used('listen_pick', w));
+      if (id) return listenPick(pack, id, ctx.rng);
+      const c = usableCombos(pack, unit, ctx.known, 'listen').find((i) => !ex.some((e) => e.kind === 'combo_listen' && e.combo === i));
+      return c === undefined ? null : comboListen(pack, unit.id, c, ctx.rng);
+    },
+    speak: () => {
+      if (unit.grammar_focus)
+        for (const id of shuffle(words, ctx.rng)) {
+          const t = used('transform', id) ? null : transform(pack, id, unit.grammar_focus.contrast, ctx.rng);
+          if (t) return t;
+        }
+      const id = shuffle(words, ctx.rng).find((w) => !used('speak', w));
+      return id ? { kind: 'speak', lexId: id, tag: firstForm(lex.get(id)!).tag } : null;
+    },
+    build: () => {
+      const c = usableCombos(pack, unit, ctx.known, 'build').find((i) => !ex.some((e) => e.kind === 'combo_build' && e.combo === i));
+      // a whole sentence first: building meaning beats spelling single words
+      if (c !== undefined) return { kind: 'combo_build', combo: c };
+      // single-word spelling is explicit language focus: not in the lesson that shows a grammar tip
+      if (ex.some((e) => e.kind === 'rule')) return null;
+      const id = shuffle(words, ctx.rng).find((w) => !used('tiles', w));
+      return id ? { kind: 'tiles', lexId: id, tag: firstForm(lex.get(id)!).tag } : null;
+    },
+    talk: () => {
+      const m = ctx.minis.find((id) => !ex.some((e) => e.kind === 'dialogue' && e.dialogueId === id));
+      return m ? { kind: 'dialogue', unitId: unit.id, dialogueId: m } : null;
+    },
+  };
+  const fams: Family[] = ['listen', 'speak', 'build', 'talk'];
+  const removable = (e: Exercise, i: number) =>
+    familyOf(e) && e.kind !== 'free_talk' && e.kind !== 'story_q' && !(e.kind === 'dialogue' && i === ex.length - 1) && !(e.kind === 'listen_pick' && ctx.fresh.includes(e.lexId)) && !(e.kind === 'speak' && ctx.fresh.includes(e.lexId));
+  for (let round = 0; round < 12; round++) {
+    const count = (f: Family) => ex.filter((e) => familyOf(e) === f).length;
+    const n = ex.filter((e) => familyOf(e)).length || 1;
+    const gap = (f: Family) => mix[f] * n - count(f); // > 0: under its share
+    const under = [...fams].sort((a, b) => gap(b) - gap(a));
+    if (gap(under[0]) < 0.75) break;
+    if (ex.length < ctx.max) {
+      const add = under.map((f) => (gap(f) >= 0.75 ? make[f]() : null)).find(Boolean);
+      if (!add) break;
+      ex.splice(tail(), 0, add);
+    } else {
+      const over = [...fams].sort((a, b) => gap(a) - gap(b))[0];
+      let at = -1;
+      for (let i = ex.length - 1; i >= 0; i--) if (familyOf(ex[i]) === over && removable(ex[i], i)) { at = i; break; }
+      if (at < 0 || gap(over) > -0.75) break;
+      ex.splice(at, 1);
+    }
+  }
+  // hard cap: drop combination listening first, then anything removable from the fullest family
+  while (ex.length > ctx.max) {
+    let at = ex.findIndex((e) => e.kind === 'combo_listen');
+    if (at < 0) {
+      const n = ex.filter((e) => familyOf(e)).length;
+      const over = [...fams].sort((a, b) => ex.filter((e) => familyOf(e) === b).length / n - mix[b] - (ex.filter((e) => familyOf(e) === a).length / n - mix[a]))[0];
+      at = ex.findLastIndex((e, i) => familyOf(e) === over && removable(e, i));
+    }
+    if (at < 0) break;
+    ex.splice(at, 1);
+  }
 }
 
 /** Lexeme id an exercise trains (for scheduling), if any. */
@@ -332,6 +498,11 @@ export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random):
       return e; // same sentence again: building it is the point
     case 'combo_listen':
       return e;
+    case 'transform':
+      // said the wrong form → build it from tiles (the ending is what matters)
+      return { kind: 'tiles', lexId: e.lexId, tag: e.to };
+    case 'story_q':
+      return e;
     case 'minimal_pair':
       return { ...e, answer: e.answer === 0 ? 1 : 0 };
     default:
@@ -350,4 +521,26 @@ export function insertRetry(queue: Step[], index: number, retry: Exercise): Step
   const at = Math.min(index + 1 + STICKY_OFFSET, limit);
   q.splice(at, 0, { ...retry, key: `${queue[index].key}r${index}`, retry: true, unitId: queue[index].unitId });
   return q;
+}
+
+/** Every target-language text a lesson can play (for prefetching its audio). */
+export function stepTexts(pack: Pack, steps: Step[]): string[] {
+  const lex = lexMap(pack);
+  const out: string[] = [];
+  const forms = (id: string) => lex.get(id)?.forms.forEach((f) => out.push(f.say ?? f.text));
+  for (const s of steps) {
+    const unit = pack.units.find((u) => u.id === s.unitId);
+    if ('lexId' in s) forms(s.lexId);
+    if (s.kind === 'prime') s.lexIds.forEach(forms);
+    if (s.kind === 'listen_pick') s.options.forEach(forms);
+    if ((s.kind === 'combo_listen' || s.kind === 'combo_build') && unit?.combos[s.combo]) out.push(unit.combos[s.combo].text);
+    if (s.kind === 'dialogue' && unit) {
+      const d = s.dialogueId ? unit.mini_dialogues?.find((m) => m.id === s.dialogueId) : unit.dialogue;
+      d?.nodes.forEach((n) => out.push(n.line, ...n.choices.flatMap((c) => [c.text, ...(c.recast ? [c.recast] : [])])));
+    }
+    if (s.kind === 'story' && unit?.story) unit.story.sentences.forEach((x) => out.push(x.text));
+    if (s.kind === 'story_q' && unit?.story) out.push(unit.story.questions[s.q].text, ...unit.story.questions[s.q].answers);
+    if (s.kind === 'free_talk' && unit?.prompts) out.push(unit.prompts[s.prompt].text, ...unit.prompts[s.prompt].models);
+  }
+  return out;
 }

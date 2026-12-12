@@ -1,0 +1,601 @@
+{
+ "unit": {
+  "id": "sv18_roliga",
+  "title": "Roliga ord",
+  "visual": "😂",
+  "phase": 4,
+  "about": "False friends and Swedish humour (gift, fart, rolig)",
+  "can_do": "I can spot Swedish words that look like English ones and joke about them.",
+  "lexicon_ids": [
+   "sv_r_gift",
+   "sv18_fart",
+   "sv_r_fart",
+   "sv_r_rolig",
+   "sv18_skamt",
+   "sv18_skratta",
+   "sv_se",
+   "sv18_engelska"
+  ],
+  "tip": "False friends: \"gift\" means married (and poison!), \"fart\" means speed, \"rolig\" means fun. \"Bara ett skämt\" = just a joke.",
+  "tip_examples": [
+   [
+    "Jag är gift.",
+    "I'm married."
+   ],
+   [
+    "Tåget har stor fart.",
+    "The train has a lot of speed."
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Är du gift? Ja, med min man!",
+    "en": "Are you married? Yes, to my husband!"
+   },
+   {
+    "text": "Tåget har stor fart.",
+    "en": "The train has a lot of speed."
+   },
+   {
+    "text": "Jag såg en fartkontroll igår.",
+    "en": "I saw a speed camera yesterday."
+   },
+   {
+    "text": "Det var bara ett skämt!",
+    "en": "It was just a joke!"
+   },
+   {
+    "text": "Vi skrattade på jobbet.",
+    "en": "We laughed at work."
+   },
+   {
+    "text": "Pratar du engelska?",
+    "en": "Do you speak English?"
+   },
+   {
+    "text": "Ser du hunden? Han är rolig!",
+    "en": "Do you see the dog? He is funny!"
+   },
+   {
+    "text": "Jag förstår inte skämtet.",
+    "en": "I don't get the joke."
+   },
+   {
+    "text": "Hon skrattar och skrattar.",
+    "en": "She laughs and laughs."
+   },
+   {
+    "text": "Hur säger man det på engelska?",
+    "en": "How do you say that in English?"
+   },
+   {
+    "text": "Bussen har för mycket fart!",
+    "en": "The bus is going too fast!"
+   },
+   {
+    "text": "Vad roligt! Ett nytt skämt?",
+    "en": "How fun! A new joke?"
+   },
+   {
+    "text": "Såg du nyheterna igår?",
+    "en": "Did you see the news yesterday?"
+   },
+   {
+    "text": "Barnen skrattade i trädgården.",
+    "en": "The children laughed in the garden."
+   },
+   {
+    "text": "Svenska eller engelska? Svenska, tack!",
+    "en": "Swedish or English? Swedish, please!"
+   },
+   {
+    "text": "Stor fart och en fartkontroll!",
+    "en": "High speed and a speed camera!"
+   },
+   {
+    "text": "Skämtet var roligt.",
+    "en": "The joke was funny."
+   }
+  ],
+  "dialogue": {
+   "scene": "Kim and you laugh about Swedish words.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑",
+     "line": "Är du gift?",
+     "en": "Are you married?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, jag är gift! Och du?",
+       "en": "Yes, I'm married! And you?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, jag har gift!",
+       "en": "Yes, I have poison!",
+       "feedback": "Married = är gift. \"Har gift\" means you have poison!",
+       "recast": "Du är gift! Bra!",
+       "recast_en": "You're married! Good!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag skrattar också!",
+       "en": "Yes, I'm laughing too!",
+       "feedback": "That answers \"Swedish is so fun!\", not this.",
+       "next": "n1"
+      }
+     ],
+     "visual": "💍"
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑",
+     "line": "Nej! Gift är inte bra för mig.",
+     "en": "No! Gift (poison) is not good for me.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Du är så rolig, Kim!",
+       "en": "You're so funny, Kim!",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Bara ett skämt?",
+       "en": "Just a joke?",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag skrattar också!",
+       "en": "Yes, I'm laughing too!",
+       "feedback": "That answers \"Swedish is so fun!\", not this.",
+       "next": "n2"
+      }
+     ],
+     "visual": "☠️"
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑",
+     "line": "Jag skrattade på bussen idag.",
+     "en": "I laughed on the bus today.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vad var så roligt?",
+       "en": "What was so funny?",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Vad är så roligt?",
+       "en": "What is so funny?",
+       "feedback": "It happened today, earlier: var.",
+       "recast": "Vad var roligt?",
+       "recast_en": "What was funny?",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag skrattar också!",
+       "en": "Yes, I'm laughing too!",
+       "feedback": "That answers \"Swedish is so fun!\", not this.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🚌😆"
+    },
+    {
+     "id": "n4",
+     "speaker": "🧑",
+     "line": "Jag såg \"Fartkontroll\"!",
+     "en": "I saw \"Fartkontroll\"!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Fart betyder inte det på engelska!",
+       "en": "Fart doesn't mean that in English!",
+       "next": "n5"
+      },
+      {
+       "fit": "ok",
+       "text": "Vad roligt, Kim!",
+       "en": "How funny, Kim!",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag är gift! Och du?",
+       "en": "Yes, I'm married! And you?",
+       "feedback": "That answers \"Are you married?\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🚓📸"
+    },
+    {
+     "id": "n5",
+     "speaker": "🧑",
+     "line": "Vad betyder fart på svenska, då?",
+     "en": "What does fart mean in Swedish, then?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Stor fart! Tåget har stor fart.",
+       "en": "Speed! The train has a lot of speed.",
+       "next": "n6"
+      },
+      {
+       "fit": "ok",
+       "text": "Fart? Bussen har för mycket fart!",
+       "en": "Fart? The bus has too much speed!",
+       "next": "n6"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag är gift! Och du?",
+       "en": "Yes, I'm married! And you?",
+       "feedback": "That answers \"Are you married?\", not this.",
+       "next": "n5"
+      }
+     ],
+     "visual": "💨"
+    },
+    {
+     "id": "n6",
+     "speaker": "🧑",
+     "line": "Svenska är så roligt!",
+     "en": "Swedish is so fun!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, jag skrattar också!",
+       "en": "Yes, I'm laughing too!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Ja! Bara ett skämt, Kim!",
+       "en": "Yes! Just a joke, Kim!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag är gift! Och du?",
+       "en": "Yes, I'm married! And you?",
+       "feedback": "That answers \"Are you married?\", not this.",
+       "next": "n6"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Kim is learning Swedish too.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Är du gift?",
+      "en": "Are you married?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, jag är gift!",
+        "en": "Yes, I'm married!",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ja, jag har gift!",
+        "en": "Yes, I have poison!",
+        "feedback": "Married = är gift. \"Har gift\" is \"have poison\"!",
+        "recast": "Du är gift! Bra!",
+        "recast_en": "You're married! Good!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Fartkontroll!",
+        "en": "Speed camera!",
+        "feedback": "Kim asked if you are married.",
+        "next": "n1"
+       }
+      ],
+      "visual": "💍"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Tåget har stor fart!",
+      "en": "The train is going fast!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja! Och fartkontroll? Nej!",
+        "en": "Yes! And a speed camera? No!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Ja, stor fart!",
+        "en": "Yes, fast!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja, jag är gift!",
+        "en": "Yes, I'm married!",
+        "feedback": "That answers \"Are you married?\", not this.",
+        "next": "n2"
+       }
+      ],
+      "visual": "🚆💨"
+     }
+    ],
+    "id": "sv18_roliga_m1",
+    "requires": [
+     "sv_r_gift",
+     "sv18_fart",
+     "sv_r_fart"
+    ]
+   },
+   {
+    "scene": "Anna tells you a joke.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Jag har ett skämt!",
+      "en": "I have a joke!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Vad roligt! Jag älskar skämt.",
+        "en": "How fun! I love jokes.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Vad rolig! Jag älskar skämt.",
+        "en": "How fun! I love jokes.",
+        "feedback": "The phrase is \"Vad roligt!\" with -t.",
+        "recast": "Vad roligt, ja!",
+        "recast_en": "How fun, yes!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Är du gift?",
+        "en": "Are you married?",
+        "feedback": "Let her tell the joke!",
+        "next": "n1"
+       }
+      ],
+      "visual": "🃏"
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "… Du skrattar inte!",
+      "en": "… You're not laughing!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Förlåt! Jag förstår inte skämtet.",
+        "en": "Sorry! I don't get the joke.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Jag skrattar! Det var roligt!",
+        "en": "I'm laughing! It was funny!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Vad roligt! Jag älskar skämt.",
+        "en": "How fun! I love jokes.",
+        "feedback": "That answers \"I have a joke!\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv18_roliga_m2",
+    "requires": [
+     "sv_r_gift",
+     "sv18_fart",
+     "sv_r_fart",
+     "sv_r_rolig",
+     "sv18_skamt",
+     "sv18_skratta"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv_r_gift",
+   "visual": "💍☠️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Gift",
+     "en": "Married, or poison!",
+     "parts": [
+      [
+       "Gift",
+       "💍☠️"
+      ]
+     ]
+    }
+   ],
+   "note": "Means both “married” and “poison”."
+  },
+  {
+   "id": "sv18_fart",
+   "visual": "💨",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "fart",
+     "en": "speed"
+    }
+   ],
+   "gloss": "speed"
+  },
+  {
+   "id": "sv_r_fart",
+   "visual": "🏎️🚓📸",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Fartkontroll!",
+     "en": "Speed camera! (fart = speed)",
+     "parts": [
+      [
+       "Fart",
+       "🏎️"
+      ],
+      [
+       "kontroll!",
+       "🚓📸"
+      ]
+     ]
+    }
+   ],
+   "note": "“Fart” means speed."
+  },
+  {
+   "id": "sv_r_rolig",
+   "visual": "❗😂",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vad roligt!",
+     "en": "How fun!",
+     "parts": [
+      [
+       "Vad",
+       "❗"
+      ],
+      [
+       "roligt!",
+       "😂"
+      ]
+     ],
+     "spoken": "Va roligt!"
+    }
+   ],
+   "note": "“Rolig” means fun, not rolling.",
+   "also": [
+    "rolig",
+    "roliga"
+   ]
+  },
+  {
+   "id": "sv18_skamt",
+   "visual": "🃏",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "gloss": "joke",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "skämt",
+     "en": "a joke",
+     "stem": 5
+    },
+    {
+     "tag": "def_sg",
+     "text": "skämtet",
+     "en": "the joke",
+     "stem": 5
+    },
+    {
+     "tag": "indef_pl",
+     "text": "skämt",
+     "en": "jokes",
+     "stem": 5
+    },
+    {
+     "tag": "def_pl",
+     "text": "skämten",
+     "en": "the jokes",
+     "stem": 5
+    }
+   ]
+  },
+  {
+   "id": "sv18_skratta",
+   "visual": "😆",
+   "pos": "verb",
+   "gloss": "laugh",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "skrattar",
+     "en": "laughs (now)"
+    },
+    {
+     "tag": "past",
+     "text": "skrattade",
+     "en": "laughed (before)"
+    }
+   ],
+   "also": [
+    "skratta"
+   ]
+  },
+  {
+   "id": "sv_se",
+   "visual": "👀",
+   "pos": "verb",
+   "gloss": "see",
+   "also": [
+    "se",
+    "sett"
+   ],
+   "forms": [
+    {
+     "tag": "present",
+     "text": "ser",
+     "en": "sees (now)"
+    },
+    {
+     "tag": "past",
+     "text": "såg",
+     "en": "saw (before)"
+    }
+   ]
+  },
+  {
+   "id": "sv18_engelska",
+   "visual": "🇬🇧",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "engelska",
+     "en": "English (language)"
+    }
+   ],
+   "gloss": "English"
+  }
+ ]
+}

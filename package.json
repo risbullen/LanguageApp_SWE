@@ -1,10 +1,10 @@
 {
   "name": "language-app",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "description": "Evidence-based language learning prototype: English → Swedish, Punjabi-ready",
   "scripts": {
     "dev": "vite",
-    "validate": "tsx scripts/validate-packs.ts",
+    "validate": "tsx scripts/validate-packs.ts && tsx scripts/check-curriculum.ts",
     "typecheck": "tsc",
     "test": "vitest run",
     "build": "npm run validate && tsc && vite build",

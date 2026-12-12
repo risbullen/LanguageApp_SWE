@@ -1,0 +1,705 @@
+{
+ "unit": {
+  "id": "sv14_taget",
+  "title": "Kim missade tåget",
+  "visual": "🚉",
+  "phase": 3,
+  "about": "Story: a missed train in the rain. Listen, then answer",
+  "can_do": "I can follow a short story about a problem and say what happened.",
+  "lexicon_ids": [
+   "sv14_missa",
+   "sv14_vanta",
+   "sv14_ringa",
+   "sv14_regnar",
+   "sv14_glad",
+   "sv14_arg",
+   "sv14_sen",
+   "sv14_hem"
+  ],
+  "tip": "\"Hem\" is for going home (kommer hem); \"hemma\" is for being at home (är hemma). \"Sen\" also means late: Tåget är sent.",
+  "tip_examples": [
+   [
+    "Jag kommer hem sent.",
+    "I'm coming home late."
+   ],
+   [
+    "Jag är hemma.",
+    "I'm at home."
+   ]
+  ],
+  "story": {
+   "kind": "story",
+   "title": "Kim missade tåget",
+   "sentences": [
+    {
+     "text": "Igår var Kim i Göteborg.",
+     "en": "Yesterday Kim was in Gothenburg.",
+     "visual": "🏙️"
+    },
+    {
+     "text": "Kim och Maja drack kaffe och åt bullar.",
+     "en": "Kim and Maja drank coffee and ate buns.",
+     "visual": "☕🥐"
+    },
+    {
+     "text": "Klockan fem gick hon till stationen.",
+     "en": "At five she walked to the station.",
+     "visual": "🚶🚉"
+    },
+    {
+     "text": "Det regnade.",
+     "en": "It was raining.",
+     "visual": "🌧️"
+    },
+    {
+     "text": "Kim var trött, och hon missade tåget!",
+     "en": "Kim was tired, and she missed the train!",
+     "visual": "🚆💨"
+    },
+    {
+     "text": "Hon kom till stationen, men tåget gick klockan fem!",
+     "en": "She came to the station, but the train left at five!",
+     "visual": "🚆💨"
+    },
+    {
+     "text": "Hon var arg.",
+     "en": "She was angry.",
+     "visual": "😠"
+    },
+    {
+     "text": "Hon väntade på stationen.",
+     "en": "She waited at the station.",
+     "visual": "⏳"
+    },
+    {
+     "text": "Hon väntade och väntade.",
+     "en": "She waited and waited.",
+     "visual": "⏳⏳"
+    },
+    {
+     "text": "Hon drack kaffe och åt en bulle.",
+     "en": "She drank coffee and ate a bun.",
+     "visual": "☕🥐"
+    },
+    {
+     "text": "Sen ringde hon hem.",
+     "en": "Then she called home.",
+     "visual": "📞"
+    },
+    {
+     "text": "– Hej älskling! Jag missade tåget.",
+     "en": "– Hi darling! I missed the train.",
+     "visual": "🧑"
+    },
+    {
+     "text": "– Stackars dig! Kan du ta bussen?",
+     "en": "– Poor you! Can you take the bus?",
+     "visual": "💑"
+    },
+    {
+     "text": "– Nej, jag väntar på tåget. Jag kommer hem sent.",
+     "en": "– No, I'm waiting for the train. I'll be home late.",
+     "visual": "🧑"
+    },
+    {
+     "text": "Tåget var sent, men klockan sju kom det.",
+     "en": "The train was late, but at seven it came.",
+     "visual": "🚆"
+    },
+    {
+     "text": "Kim tog tåget hem.",
+     "en": "Kim took the train home.",
+     "visual": "🚆🏠"
+    },
+    {
+     "text": "Hemma lagade hon mat.",
+     "en": "At home she cooked.",
+     "visual": "🍲"
+    },
+    {
+     "text": "Maten var god, och Kim var glad igen.",
+     "en": "The food was good, and Kim was happy again.",
+     "visual": "😃"
+    }
+   ],
+   "questions": [
+    {
+     "text": "Vad missade Kim?",
+     "en": "What did Kim miss?",
+     "answers": [
+      "Tåget.",
+      "Hon missade tåget."
+     ]
+    },
+    {
+     "text": "Vad gjorde hon på stationen?",
+     "en": "What did she do at the station?",
+     "answers": [
+      "Hon väntade.",
+      "Hon väntade på tåget.",
+      "Hon drack kaffe."
+     ]
+    },
+    {
+     "text": "Regnade det?",
+     "en": "Was it raining?",
+     "answers": [
+      "Ja, det regnade.",
+      "Ja."
+     ]
+    },
+    {
+     "text": "Var Kim glad på kvällen?",
+     "en": "Was Kim happy in the evening?",
+     "answers": [
+      "Ja, hon var glad.",
+      "Ja."
+     ]
+    }
+   ]
+  },
+  "combos": [
+   {
+    "text": "Jag missade bussen igår.",
+    "en": "I missed the bus yesterday."
+   },
+   {
+    "text": "Vi väntar på tåget.",
+    "en": "We're waiting for the train."
+   },
+   {
+    "text": "Hon ringde hem klockan sex.",
+    "en": "She called home at six."
+   },
+   {
+    "text": "Det regnar idag. Jag är hemma.",
+    "en": "It's raining today. I'm at home."
+   },
+   {
+    "text": "Barnen är glada idag!",
+    "en": "The children are happy today!"
+   },
+   {
+    "text": "Jag är arg. Tåget är sent!",
+    "en": "I'm angry. The train is late!"
+   },
+   {
+    "text": "Kommer du hem sent?",
+    "en": "Are you coming home late?"
+   },
+   {
+    "text": "Vänta! Jag ringer Anna.",
+    "en": "Wait! I’m calling Anna."
+   },
+   {
+    "text": "Han missade tåget och var arg.",
+    "en": "He missed the train and was angry."
+   },
+   {
+    "text": "Det regnade, men jag var glad.",
+    "en": "It rained, but I was happy."
+   },
+   {
+    "text": "Bussen var sen igår.",
+    "en": "The bus was late yesterday."
+   },
+   {
+    "text": "Jag går hem.",
+    "en": "I'm going home."
+   },
+   {
+    "text": "Kan du ringa mig sen?",
+    "en": "Can you call me later?"
+   },
+   {
+    "text": "Vi väntade på bussen, men den var sen.",
+    "en": "We waited for the bus, but it was late."
+   }
+  ],
+  "dialogue": {
+   "scene": "Your husband calls: where are you?",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "💑",
+     "line": "Hej! Var är du?",
+     "en": "Hi! Where are you?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag är på stationen. Jag missade tåget!",
+       "en": "I'm at the station. I missed the train!",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag är på stationen. Jag missar tåget!",
+       "en": "I'm at the station. I miss the train!",
+       "feedback": "It already happened: missade.",
+       "recast": "Du missade tåget? Nej!",
+       "recast_en": "You missed the train? No!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Jag älskar dig!",
+       "en": "I love you!",
+       "feedback": "Tell him where you are first.",
+       "next": "n1"
+      }
+     ],
+     "visual": "📞🚉"
+    },
+    {
+     "id": "n2",
+     "speaker": "💑",
+     "line": "Nej! Är du arg?",
+     "en": "No! Are you angry?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Lite arg. Och det regnar!",
+       "en": "A little angry. And it's raining!",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Nej, inte så arg. Men det regnar.",
+       "en": "No, not so angry. But it's raining.",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Jag älskar dig också. Vi ses!",
+       "en": "I love you too. See you!",
+       "feedback": "That answers \"Good. I love you!\", not this.",
+       "next": "n2"
+      }
+     ],
+     "visual": "🌧️"
+    },
+    {
+     "id": "n3",
+     "speaker": "💑",
+     "line": "Stackars dig! Kan du ta bussen?",
+     "en": "Poor you! Can you take the bus?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Nej, jag väntar på tåget.",
+       "en": "No, I'm waiting for the train.",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Nej, jag väntar tåget.",
+       "en": "No, I wait the train.",
+       "feedback": "Wait FOR: vänta på.",
+       "recast": "Du väntar på tåget?",
+       "recast_en": "You're waiting for the train?",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Jag älskar dig också. Vi ses!",
+       "en": "I love you too. See you!",
+       "feedback": "That answers \"Good. I love you!\", not this.",
+       "next": "n3"
+      }
+     ]
+    },
+    {
+     "id": "n4",
+     "speaker": "💑",
+     "line": "Ska jag laga mat?",
+     "en": "Shall I cook?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Jag kommer hem sent.",
+       "en": "Yes, please! I'll be home late.",
+       "next": "n5"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, gärna! Jag kommer hemma sent.",
+       "en": "Yes, please! I come at home late.",
+       "feedback": "Going home: hem. Being at home: hemma.",
+       "recast": "Du kommer hem sent?",
+       "recast_en": "You're coming home late?",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Jag är på stationen. Jag missade tåget!",
+       "en": "I'm at the station. I missed the train!",
+       "feedback": "That answers \"Hi! Where are you?\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🍲"
+    },
+    {
+     "id": "n5",
+     "speaker": "💑",
+     "line": "Inte så sent, älskling!",
+     "en": "Not too late, darling!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag ringer dig från tåget.",
+       "en": "I'll call you from the train.",
+       "next": "n6"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag ringde dig från tåget.",
+       "en": "I called you from the train.",
+       "feedback": "Later = now-form: ringer.",
+       "recast": "Du ringer från tåget? Bra.",
+       "recast_en": "You'll call from the train? Good.",
+       "next": "n6"
+      },
+      {
+       "fit": "no",
+       "text": "Jag är på stationen. Jag missade tåget!",
+       "en": "I'm at the station. I missed the train!",
+       "feedback": "That answers \"Hi! Where are you?\", not this.",
+       "next": "n5"
+      }
+     ]
+    },
+    {
+     "id": "n6",
+     "speaker": "💑",
+     "line": "Bra. Jag älskar dig!",
+     "en": "Good. I love you!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag älskar dig också. Vi ses!",
+       "en": "I love you too. See you!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Jag också! Hej då!",
+       "en": "Me too! Bye!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Jag är på stationen. Jag missade tåget!",
+       "en": "I'm at the station. I missed the train!",
+       "feedback": "That answers \"Hi! Where are you?\", not this.",
+       "next": "n6"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Anna phones while you are on your way.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Hej! Var är du?",
+      "en": "Hi! Where are you?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag missade bussen! Jag väntar.",
+        "en": "I missed the bus! I'm waiting.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Jag missar bussen igår!",
+        "en": "I miss the bus yesterday!",
+        "feedback": "It already happened: missade.",
+        "recast": "Du missade bussen? Stackars dig!",
+        "recast_en": "You missed the bus? Poor you!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Tack för maten!",
+        "en": "Thanks for the meal!",
+        "feedback": "She asked where you are.",
+        "next": "n1"
+       }
+      ],
+      "visual": "📞"
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "Stackars dig! Kan du ringa mig sen?",
+      "en": "Poor you! Can you call me later?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, jag ringer dig sen.",
+        "en": "Yes, I'll call you later.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Ja, gärna. Hej då!",
+        "en": "Yes, gladly. Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag missade bussen! Jag väntar.",
+        "en": "I missed the bus! I'm waiting.",
+        "feedback": "That answers \"Hi! Where are you?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv14_taget_m1",
+    "requires": [
+     "sv14_missa",
+     "sv14_vanta",
+     "sv14_ringa"
+    ]
+   },
+   {
+    "scene": "Kim looks out of the window.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Det regnar! Är du arg?",
+      "en": "It's raining! Are you angry?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Nej, jag är glad. Vi är hemma!",
+        "en": "No, I'm happy. We're at home!",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Nej, jag är glatt.",
+        "en": "No, I'm happy.",
+        "feedback": "For a person: glad (en-form).",
+        "recast": "Du är glad? Bra!",
+        "recast_en": "You're happy? Good!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Kaffe eller te?",
+        "en": "Coffee or tea?",
+        "feedback": "Kim asked how you feel.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🌧️"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Bra! Vi ses!",
+      "en": "Good! See you!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Vi ses, Kim!",
+        "en": "See you, Kim!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Hej då, Kim!",
+        "en": "Bye, Kim!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Nej, jag är glad. Vi är hemma!",
+        "en": "No, I'm happy. We're at home!",
+        "feedback": "That answers \"It's raining! Are you angry?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv14_taget_m2",
+    "requires": [
+     "sv14_missa",
+     "sv14_vanta",
+     "sv14_ringa",
+     "sv14_regnar",
+     "sv14_glad",
+     "sv14_arg"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv14_missa",
+   "visual": "🏃💨",
+   "pos": "verb",
+   "gloss": "miss",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "missar",
+     "en": "misses (now)"
+    },
+    {
+     "tag": "past",
+     "text": "missade",
+     "en": "missed (before)"
+    }
+   ],
+   "also": [
+    "missa"
+   ]
+  },
+  {
+   "id": "sv14_vanta",
+   "visual": "⏳",
+   "pos": "verb",
+   "gloss": "wait",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "väntar",
+     "en": "waits (now)"
+    },
+    {
+     "tag": "past",
+     "text": "väntade",
+     "en": "waited (before)"
+    }
+   ],
+   "also": [
+    "vänta"
+   ]
+  },
+  {
+   "id": "sv14_ringa",
+   "visual": "📞",
+   "pos": "verb",
+   "gloss": "call",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "ringer",
+     "en": "calls (now)"
+    },
+    {
+     "tag": "past",
+     "text": "ringde",
+     "en": "called (before)"
+    }
+   ],
+   "also": [
+    "ringa"
+   ]
+  },
+  {
+   "id": "sv14_regnar",
+   "visual": "🌧️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Det regnar.",
+     "en": "It's raining."
+    }
+   ],
+   "also": [
+    "regnade",
+    "regn"
+   ]
+  },
+  {
+   "id": "sv14_glad",
+   "visual": "😃",
+   "pos": "adjective",
+   "gloss": "happy",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "glad",
+     "en": "happy (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "glatt",
+     "en": "happy (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "glada",
+     "en": "happy (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv14_arg",
+   "visual": "😠",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag är arg.",
+     "en": "I'm angry."
+    }
+   ],
+   "also": [
+    "arga",
+    "argt"
+   ]
+  },
+  {
+   "id": "sv14_sen",
+   "visual": "🐌⏰",
+   "pos": "adjective",
+   "gloss": "late",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "sen",
+     "en": "late (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "sent",
+     "en": "late (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "sena",
+     "en": "late (plural, or 'the')"
+    }
+   ],
+   "note": "Same word as \"sen\" (then): you hear which from the sentence."
+  },
+  {
+   "id": "sv14_hem",
+   "visual": "🏠⬅️",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "hem",
+     "en": "home (going there)"
+    }
+   ],
+   "gloss": "home"
+  }
+ ]
+}

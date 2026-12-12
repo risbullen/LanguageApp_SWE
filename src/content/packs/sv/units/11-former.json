@@ -1,0 +1,627 @@
+{
+ "unit": {
+  "id": "sv11_former",
+  "title": "Böjda former",
+  "visual": "🔀",
+  "phase": 2,
+  "about": "Grammar workshop: say the forms out loud (the dog, dogs, a big house)",
+  "can_do": "I can say \"the\", plurals and describing words in the right form.",
+  "lexicon_ids": [
+   "sv_hund",
+   "sv_katt",
+   "sv_hus",
+   "sv_barn",
+   "sv_stor",
+   "sv11_liten",
+   "sv_ny",
+   "sv_gammal"
+  ],
+  "tip_examples": [
+   [
+    "en hund → hunden → hundar",
+    "a dog → the dog → dogs"
+   ],
+   [
+    "ett hus → ett stort hus",
+    "a house → a big house"
+   ]
+  ],
+  "grammar_focus": {
+   "contrast": [
+    "indef_sg",
+    "def_sg"
+   ],
+   "rule": "\"The\" is an ending: hund → hunden, katt → katten (en-words add -en), hus → huset, barn → barnet (ett-words add -et)."
+  },
+  "combos": [
+   {
+    "text": "Huset är stort och gammalt.",
+    "en": "The house is big and old."
+   },
+   {
+    "text": "Hunden är liten.",
+    "en": "The dog is small."
+   },
+   {
+    "text": "Vi har två katter.",
+    "en": "We have two cats."
+   },
+   {
+    "text": "Barnen är hemma idag.",
+    "en": "The children are at home today."
+   },
+   {
+    "text": "Ett nytt hus! Vad bra!",
+    "en": "A new house! How great!"
+   },
+   {
+    "text": "Katten är gammal och trött.",
+    "en": "The cat is old and tired."
+   },
+   {
+    "text": "Har du barn?",
+    "en": "Do you have children?"
+   },
+   {
+    "text": "Två stora hundar och en liten katt.",
+    "en": "Two big dogs and a small cat."
+   },
+   {
+    "text": "Barnet är litet.",
+    "en": "The child is small."
+   },
+   {
+    "text": "Är huset nytt?",
+    "en": "Is the house new?"
+   },
+   {
+    "text": "Nej, huset är gammalt.",
+    "en": "No, the house is old."
+   },
+   {
+    "text": "Hundarna är nya.",
+    "en": "The dogs are new."
+   },
+   {
+    "text": "Jag har en ny katt!",
+    "en": "I have a new cat!"
+   },
+   {
+    "text": "Stora hus är dyra.",
+    "en": "Big houses are expensive."
+   }
+  ],
+  "dialogue": {
+   "scene": "Maja and her family move in next door.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑‍💼",
+     "line": "Hej! Vi har ett nytt hus här!",
+     "en": "Hi! We have a new house here!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vad bra! Är huset stort?",
+       "en": "How great! Is the house big?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Vad bra! Är huset stor?",
+       "en": "How great! Is the house big?",
+       "feedback": "Hus is an ett-word: huset är stort.",
+       "recast": "Stort? Ja!",
+       "recast_en": "Big? Yes!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "She just moved in.",
+       "next": "n1"
+      }
+     ],
+     "visual": "🏠✨"
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑‍💼",
+     "line": "Ja, stort och lite gammalt.",
+     "en": "Yes, big and a bit old.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Har du barn?",
+       "en": "Do you have children?",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Gammalt? Och har du barn?",
+       "en": "Old? And do you have children?",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Kan du skicka såsen?",
+       "en": "Can you pass the sauce?",
+       "feedback": "You are not at dinner.",
+       "next": "n2"
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑‍💼",
+     "line": "Ja, två barn och en hund.",
+     "en": "Yes, two children and a dog.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Är hunden stor?",
+       "en": "Is the dog big?",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Är hund stor?",
+       "en": "Is dog big?",
+       "feedback": "The dog: hunden.",
+       "recast": "Hunden? Nej!",
+       "recast_en": "The dog? No!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Nej, jag tar bussen.",
+       "en": "No, I take the bus.",
+       "feedback": "Maja is talking about her family.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🧒🧒🐕"
+    },
+    {
+     "id": "n4",
+     "speaker": "🧑‍💼",
+     "line": "Nej, hunden är liten. Och två katter!",
+     "en": "No, the dog is small. And two cats!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Jag älskar hundar och katter!",
+       "en": "I love dogs and cats!",
+       "next": "n5"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag älskar hund och katt!",
+       "en": "I love dog and cat!",
+       "feedback": "In general, use the plural: hundar och katter.",
+       "recast": "Hundar och katter! Bra!",
+       "recast_en": "Dogs and cats! Great!",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Vad bra! Är huset stort?",
+       "en": "How great! Is the house big?",
+       "feedback": "That answers \"Hi! We have a new house here!\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "🐕🐈🐈"
+    },
+    {
+     "id": "n5",
+     "speaker": "🧑‍💼",
+     "line": "Ska vi fika imorgon?",
+     "en": "Shall we have a fika tomorrow?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Vi ses imorgon.",
+       "en": "Yes, I'd love to! See you tomorrow.",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Klockan tre är bra.",
+       "en": "Yes, gladly! Three is good.",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Vad kostar det?",
+       "en": "What does it cost?",
+       "feedback": "She invited you for a fika.",
+       "next": "n5"
+      }
+     ],
+     "visual": "☕"
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Saga, the girl next door, shows you her pets.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👧",
+      "line": "Hej! Jag har en hund och en katt!",
+      "en": "Hi! I have a dog and a cat!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag älskar hundar och katter!",
+        "en": "I love dogs and cats!",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "En hund och ett katt! Bra!",
+        "en": "A dog and a cat! Great!",
+        "feedback": "Katt is an en-word: en katt.",
+        "recast": "En katt, ja!",
+        "recast_en": "A cat, yes!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Kan jag betala med kort?",
+        "en": "Can I pay by card?",
+        "feedback": "She is showing you her pets.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🐕🐈"
+     },
+     {
+      "id": "n2",
+      "speaker": "👧",
+      "line": "Katten är i huset.",
+      "en": "The cat is in the house.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "I huset? Vad bra!",
+        "en": "In the house? Great!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Bra! Hej då, Saga!",
+        "en": "Good! Bye, Saga!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag älskar hundar och katter!",
+        "en": "I love dogs and cats!",
+        "feedback": "That answers \"Hi! I have a dog and a cat!\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv11_former_m1",
+    "requires": [
+     "sv_hund",
+     "sv_katt",
+     "sv_hus"
+    ]
+   },
+   {
+    "scene": "Maja asks about your family.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍💼",
+      "line": "Har du barn?",
+      "en": "Do you have children?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Nej. Och du?",
+        "en": "No. And you?",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "Ja, två barn. Och du?",
+        "en": "Yes, two children. And you?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ja, två barnen.",
+        "en": "Yes, two the-children.",
+        "feedback": "After a number, no ending: två barn.",
+        "recast": "Två barn! Bra!",
+        "recast_en": "Two children! Great!",
+        "next": "n2"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍💼",
+      "line": "Ja, ett litet barn och en stor hund.",
+      "en": "Yes, a small child and a big dog.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ett litet barn! Vad bra!",
+        "en": "A small child! How great!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "En stor hund! Jag älskar hundar.",
+        "en": "A big dog! I love dogs.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Nej. Och du?",
+        "en": "No. And you?",
+        "feedback": "That answers \"Do you have children?\", not this.",
+        "next": "n2"
+       }
+      ],
+      "visual": "👶🐕"
+     }
+    ],
+    "id": "sv11_former_m2",
+    "requires": [
+     "sv_hund",
+     "sv_katt",
+     "sv_hus",
+     "sv_barn",
+     "sv_stor",
+     "sv11_liten"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv_hund",
+   "visual": "🐕",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "hund",
+     "ipa": "/hɵnd/",
+     "stem": 4,
+     "en": "a dog"
+    },
+    {
+     "tag": "def_sg",
+     "text": "hunden",
+     "stem": 4,
+     "en": "the dog"
+    },
+    {
+     "tag": "indef_pl",
+     "text": "hundar",
+     "stem": 4,
+     "en": "dogs"
+    },
+    {
+     "tag": "def_pl",
+     "text": "hundarna",
+     "stem": 4,
+     "en": "the dogs"
+    }
+   ],
+   "prosodic_class": "accent_1"
+  },
+  {
+   "id": "sv_katt",
+   "visual": "🐈",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "katt",
+     "ipa": "/kat/",
+     "stem": 4,
+     "en": "a cat"
+    },
+    {
+     "tag": "def_sg",
+     "text": "katten",
+     "stem": 4,
+     "en": "the cat"
+    },
+    {
+     "tag": "indef_pl",
+     "text": "katter",
+     "stem": 4,
+     "en": "cats"
+    },
+    {
+     "tag": "def_pl",
+     "text": "katterna",
+     "stem": 4,
+     "en": "the cats"
+    }
+   ],
+   "prosodic_class": "accent_1"
+  },
+  {
+   "id": "sv_hus",
+   "visual": "🏠",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "hus",
+     "ipa": "/hʉːs/",
+     "stem": 3,
+     "en": "a house"
+    },
+    {
+     "tag": "def_sg",
+     "text": "huset",
+     "stem": 3,
+     "en": "the house"
+    },
+    {
+     "tag": "indef_pl",
+     "text": "hus",
+     "stem": 3,
+     "en": "houses"
+    },
+    {
+     "tag": "def_pl",
+     "text": "husen",
+     "stem": 3,
+     "en": "the houses"
+    }
+   ],
+   "prosodic_class": "accent_1"
+  },
+  {
+   "id": "sv_barn",
+   "visual": "🧒",
+   "pos": "noun",
+   "gender": "neutrum",
+   "article": "ett",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "barn",
+     "ipa": "/bɑːɳ/",
+     "stem": 4,
+     "en": "a child"
+    },
+    {
+     "tag": "def_sg",
+     "text": "barnet",
+     "stem": 4,
+     "en": "the child"
+    },
+    {
+     "tag": "indef_pl",
+     "text": "barn",
+     "stem": 4,
+     "en": "children"
+    },
+    {
+     "tag": "def_pl",
+     "text": "barnen",
+     "stem": 4,
+     "en": "the children"
+    }
+   ],
+   "prosodic_class": "accent_1"
+  },
+  {
+   "id": "sv_stor",
+   "visual": "🐘",
+   "pos": "adjective",
+   "gloss": "big",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "stor",
+     "en": "big (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "stort",
+     "en": "big (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "stora",
+     "en": "big (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv11_liten",
+   "visual": "🐭",
+   "pos": "adjective",
+   "gloss": "small",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "liten",
+     "en": "small (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "litet",
+     "en": "small (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "små",
+     "en": "small (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv_ny",
+   "visual": "✨",
+   "pos": "adjective",
+   "gloss": "new",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "ny",
+     "en": "new (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "nytt",
+     "en": "new (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "nya",
+     "en": "new (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv_gammal",
+   "visual": "👴",
+   "pos": "adjective",
+   "gloss": "old",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "gammal",
+     "en": "old (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "gammalt",
+     "en": "old (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "gamla",
+     "en": "old (plural, or 'the')"
+    }
+   ]
+  }
+ ]
+}

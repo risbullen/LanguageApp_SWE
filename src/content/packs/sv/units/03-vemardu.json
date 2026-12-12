@@ -1,0 +1,428 @@
+{
+ "unit": {
+  "id": "sv03_vemardu",
+  "title": "Vem är du?",
+  "visual": "🤝",
+  "phase": 1,
+  "about": "Say your name, where you live and that you speak a little Swedish",
+  "can_do": "I can introduce myself and ask someone their name.",
+  "lexicon_ids": [
+   "sv03_vadheter",
+   "sv03_jagheter",
+   "sv03_trevligt",
+   "sv03_varifran",
+   "sv03_intesverige",
+   "sv03_sverige",
+   "sv03_bori",
+   "sv03_svenska"
+  ],
+  "tip": "\"Var\" means where; \"Var kommer du ifrån?\" is \"Where do you come from?\". \"Från\" is from and \"i\" is in: Jag bor i Sverige.",
+  "tip_examples": [
+   [
+    "Var kommer du ifrån?",
+    "Where are you from?"
+   ],
+   [
+    "Jag bor i Sverige.",
+    "I live in Sweden."
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Hej! Jag heter Kim.",
+    "en": "Hi! My name is Kim."
+   },
+   {
+    "text": "Vad heter du?",
+    "en": "What's your name?"
+   },
+   {
+    "text": "Trevligt att träffas, Kim!",
+    "en": "Nice to meet you, Kim!"
+   },
+   {
+    "text": "Var kommer du ifrån?",
+    "en": "Where are you from?"
+   },
+   {
+    "text": "Jag kommer inte från Sverige.",
+    "en": "I'm not from Sweden."
+   },
+   {
+    "text": "Jag bor i Sverige.",
+    "en": "I live in Sweden."
+   },
+   {
+    "text": "Pratar du svenska?",
+    "en": "Do you speak Swedish?"
+   },
+   {
+    "text": "Ja, jag pratar lite svenska.",
+    "en": "Yes, I speak a little Swedish."
+   },
+   {
+    "text": "Hej Anna! Hur mår du?",
+    "en": "Hi Anna! How are you?"
+   },
+   {
+    "text": "God morgon! Vad heter du?",
+    "en": "Good morning! What's your name?"
+   },
+   {
+    "text": "Jag bor i Sverige, och du?",
+    "en": "I live in Sweden, and you?"
+   },
+   {
+    "text": "Nej, jag kommer inte från Sverige.",
+    "en": "No, I'm not from Sweden."
+   },
+   {
+    "text": "Tack! Trevligt att träffas!",
+    "en": "Thanks! Nice to meet you!"
+   }
+  ],
+  "dialogue": {
+   "scene": "At a party you meet Kim.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "🧑",
+     "line": "Hej! Jag heter Kim.",
+     "en": "Hi! My name is Kim.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Hej Kim! Trevligt att träffas!",
+       "en": "Hi Kim! Nice to meet you!",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Trevligt träffas!",
+       "en": "Nice meet!",
+       "feedback": "Add \"att\": Trevligt att träffas.",
+       "recast": "Trevligt att träffas!",
+       "recast_en": "Nice to meet you!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då, Kim!",
+       "en": "Bye, Kim!",
+       "feedback": "You are just meeting.",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "🧑",
+     "line": "Kommer du från Sverige?",
+     "en": "Are you from Sweden?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Nej, inte från Sverige.",
+       "en": "No, not from Sweden.",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Nej. Jag bor i Sverige.",
+       "en": "No. I live in Sweden.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Nej, jag kommer inte Sverige.",
+       "en": "No, I come not Sweden.",
+       "feedback": "Add \"från\": från Sverige.",
+       "recast": "Inte från Sverige.",
+       "recast_en": "Not from Sweden.",
+       "next": "n3"
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "🧑",
+     "line": "Pratar du svenska?",
+     "en": "Do you speak Swedish?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, lite svenska!",
+       "en": "Yes, a little Swedish!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Ja, jag pratar lite svenska.",
+       "en": "Yes, I speak a little Swedish.",
+       "next": null
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, jag pratar svenska lite.",
+       "en": "Yes, I speak Swedish a little.",
+       "feedback": "\"Lite\" comes before the word: lite svenska.",
+       "recast": "Du pratar lite svenska. Bra!",
+       "recast_en": "You speak a little Swedish. Good!",
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Kim, a new friend, says hello.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "Hej! Vad heter du?",
+      "en": "Hi! What's your name?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag heter … Och du?",
+        "en": "My name is … And you?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Vad heter du?",
+        "en": "What's your name?",
+        "feedback": "Answer first: Jag heter …",
+        "recast": "Jag heter Kim. Och du?",
+        "recast_en": "My name is Kim. And you?",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "You just met.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Jag heter Kim.",
+      "en": "My name is Kim.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Trevligt att träffas, Kim!",
+        "en": "Nice to meet you, Kim!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Hej Kim! Trevligt att träffas!",
+        "en": "Hi Kim! Nice to meet you!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Vad heter du?",
+        "en": "What's your name?",
+        "feedback": "Kim just told you.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv03_vemardu_m1",
+    "requires": [
+     "sv03_vadheter",
+     "sv03_jagheter",
+     "sv03_trevligt"
+    ]
+   },
+   {
+    "scene": "Maja asks where you are from.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍💼",
+      "line": "Var kommer du ifrån?",
+      "en": "Where are you from?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag kommer inte från Sverige.",
+        "en": "I'm not from Sweden.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Jag kommer inte Sverige.",
+        "en": "I come not Sweden.",
+        "feedback": "Add \"från\" (from): från Sverige.",
+        "recast": "Inte från Sverige? Trevligt!",
+        "recast_en": "Not from Sweden? Nice!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Tack!",
+        "en": "Thanks!",
+        "feedback": "She asked where you are from.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍💼",
+      "line": "Trevligt att träffas!",
+      "en": "Nice to meet you!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Trevligt att träffas!",
+        "en": "Nice to meet you!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack! Hej då!",
+        "en": "Thanks! Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag kommer inte från Sverige.",
+        "en": "I'm not from Sweden.",
+        "feedback": "That answers \"Where are you from?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv03_vemardu_m2",
+    "requires": [
+     "sv03_vadheter",
+     "sv03_jagheter",
+     "sv03_trevligt",
+     "sv03_varifran",
+     "sv03_intesverige",
+     "sv03_sverige"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv03_vadheter",
+   "visual": "🏷️❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vad heter du?",
+     "en": "What's your name?",
+     "spoken": "Va heter du?"
+    }
+   ]
+  },
+  {
+   "id": "sv03_jagheter",
+   "visual": "🙋🏷️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag heter …",
+     "en": "My name is …",
+     "spoken": "Ja heter …",
+     "say": "Jag heter"
+    }
+   ]
+  },
+  {
+   "id": "sv03_trevligt",
+   "visual": "🤝",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Trevligt att träffas!",
+     "en": "Nice to meet you!",
+     "spoken": "Trevlit å träffas!"
+    }
+   ]
+  },
+  {
+   "id": "sv03_varifran",
+   "visual": "🗺️❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Var kommer du ifrån?",
+     "en": "Where are you from?"
+    }
+   ]
+  },
+  {
+   "id": "sv03_intesverige",
+   "visual": "🙋✈️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag kommer inte från Sverige.",
+     "en": "I'm not from Sweden.",
+     "spoken": "Ja kommer inte från Sverje."
+    }
+   ]
+  },
+  {
+   "id": "sv03_sverige",
+   "visual": "🇸🇪",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Sverige",
+     "en": "Sweden"
+    }
+   ],
+   "gloss": "Sweden"
+  },
+  {
+   "id": "sv03_bori",
+   "visual": "🏡🇸🇪",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag bor i Sverige.",
+     "en": "I live in Sweden.",
+     "spoken": "Ja bor i Sverje."
+    }
+   ]
+  },
+  {
+   "id": "sv03_svenska",
+   "visual": "🗣️🇸🇪",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag pratar lite svenska.",
+     "en": "I speak a little Swedish.",
+     "spoken": "Ja pratar lite svenska."
+    }
+   ]
+  }
+ ]
+}

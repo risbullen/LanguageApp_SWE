@@ -1,0 +1,429 @@
+{
+ "unit": {
+  "id": "sv02_hurmardu",
+  "title": "Hur mår du?",
+  "visual": "🙂",
+  "phase": 1,
+  "about": "Ask how someone is, and answer",
+  "can_do": "I can ask how someone is and say how I feel.",
+  "lexicon_ids": [
+   "sv02_hurmardu",
+   "sv02_jagmarbra",
+   "sv02_ochdu",
+   "sv02_intesabra",
+   "sv_p_trott",
+   "sv02_stackars",
+   "sv02_lite",
+   "sv02_barabra"
+  ],
+  "tip": "\"Hur mår du?\" is answered with \"Jag mår bra\" (I feel good). For tired, hungry and so on, Swedes use \"är\": \"Jag är trött\".",
+  "tip_examples": [
+   [
+    "Jag mår bra.",
+    "I'm fine."
+   ],
+   [
+    "Jag är trött.",
+    "I'm tired."
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Hej! Hur mår du?",
+    "en": "Hi! How are you?"
+   },
+   {
+    "text": "Jag mår bra, tack.",
+    "en": "I'm fine, thanks."
+   },
+   {
+    "text": "Bara bra! Och du?",
+    "en": "Just fine! And you?"
+   },
+   {
+    "text": "Inte så bra, tack.",
+    "en": "Not so good, thanks."
+   },
+   {
+    "text": "Jag är lite trött.",
+    "en": "I'm a little tired."
+   },
+   {
+    "text": "God morgon! Är du trött?",
+    "en": "Good morning! Are you tired?"
+   },
+   {
+    "text": "Ja, lite trött.",
+    "en": "Yes, a little tired."
+   },
+   {
+    "text": "Nej, jag är inte trött.",
+    "en": "No, I'm not tired."
+   },
+   {
+    "text": "Stackars dig! Lite trött?",
+    "en": "Poor you! A little tired?"
+   },
+   {
+    "text": "Du är trött. Stackars dig!",
+    "en": "You're tired. Poor you!"
+   },
+   {
+    "text": "Jag mår inte så bra.",
+    "en": "I'm not feeling so good."
+   },
+   {
+    "text": "Jag mår inte bra. Jag är trött.",
+    "en": "I don't feel good. I'm tired."
+   }
+  ],
+  "dialogue": {
+   "scene": "You meet Anna on your way home.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "👩",
+     "line": "Hej! Hur mår du?",
+     "en": "Hi! How are you?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Bara bra, tack! Och du?",
+       "en": "Just fine, thanks! And you?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Jag är bra, tack.",
+       "en": "I'm good, thanks.",
+       "feedback": "Swedes answer with \"mår\": Jag mår bra.",
+       "recast": "Du mår bra? Bra!",
+       "recast_en": "You're fine? Good!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "She is asking how you are.",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "👩",
+     "line": "Inte så bra. Lite trött.",
+     "en": "Not so good. A little tired.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Stackars dig!",
+       "en": "Poor you!",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Bra!",
+       "en": "Good!",
+       "feedback": "She is not well: show sympathy.",
+       "recast": "Nej, inte så bra!",
+       "recast_en": "No, not so good!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "God morgon!",
+       "en": "Good morning!",
+       "feedback": "You already said hello.",
+       "next": "n2"
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "👩",
+     "line": "Tack! Hej då!",
+     "en": "Thanks! Bye!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Hej då, Anna!",
+       "en": "Bye, Anna!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Hej då! Tack!",
+       "en": "Bye! Thanks!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Hur mår du?",
+       "en": "How are you?",
+       "feedback": "She is leaving: say goodbye.",
+       "next": "n3"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Anna says hello in the street.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Hej! Hur mår du?",
+      "en": "Hi! How are you?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag mår bra. Och du?",
+        "en": "I'm fine. And you?",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "Bra, tack! Och du?",
+        "en": "Fine, thanks! And you?",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hur mår du?",
+        "en": "How are you?",
+        "feedback": "Answer first, then ask back.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "Jag mår bra, tack!",
+      "en": "I'm fine, thanks!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Bra! Hej då!",
+        "en": "Good! Bye!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack! Hej då!",
+        "en": "Thanks! Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Jag mår bra. Och du?",
+        "en": "I'm fine. And you?",
+        "feedback": "That answers \"Hi! How are you?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv02_hurmardu_m1",
+    "requires": [
+     "sv02_hurmardu",
+     "sv02_jagmarbra",
+     "sv02_ochdu"
+    ]
+   },
+   {
+    "scene": "Kim looks tired this morning.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑",
+      "line": "God morgon! Hur mår du?",
+      "en": "Good morning! How are you?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Inte bra. Jag är trött.",
+        "en": "Not good. I'm tired.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Jag mår trött.",
+        "en": "I feel tired.",
+        "feedback": "Tired goes with \"är\": Jag är trött.",
+        "recast": "Är du trött?",
+        "recast_en": "Are you tired?",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "You are just meeting.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑",
+      "line": "Jag mår bra. Tack!",
+      "en": "I'm fine. Thanks!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Bra! Hej då!",
+        "en": "Good! Bye!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack! Hej då, Kim!",
+        "en": "Thanks! Bye, Kim!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Inte bra. Jag är trött.",
+        "en": "Not good. I'm tired.",
+        "feedback": "That answers \"Good morning! How are you?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv02_hurmardu_m2",
+    "requires": [
+     "sv02_hurmardu",
+     "sv02_jagmarbra",
+     "sv02_ochdu",
+     "sv02_intesabra",
+     "sv_p_trott"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv02_hurmardu",
+   "visual": "🙂❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Hur mår du?",
+     "en": "How are you?"
+    }
+   ]
+  },
+  {
+   "id": "sv02_jagmarbra",
+   "visual": "🙂👍",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag mår bra.",
+     "en": "I'm fine.",
+     "spoken": "Ja mår bra."
+    }
+   ]
+  },
+  {
+   "id": "sv02_ochdu",
+   "visual": "👉🙂",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Och du?",
+     "en": "And you?"
+    }
+   ]
+  },
+  {
+   "id": "sv02_intesabra",
+   "visual": "😕",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Inte så bra.",
+     "en": "Not so good."
+    }
+   ]
+  },
+  {
+   "id": "sv_p_trott",
+   "visual": "🙋🥱",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag är trött.",
+     "en": "I'm tired.",
+     "parts": [
+      [
+       "Jag",
+       "🙋"
+      ],
+      [
+       "är",
+       "="
+      ],
+      [
+       "trött.",
+       "🥱"
+      ]
+     ],
+     "spoken": "Ja e trött."
+    }
+   ]
+  },
+  {
+   "id": "sv02_stackars",
+   "visual": "🫂",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Stackars dig!",
+     "en": "Poor you!",
+     "spoken": "Stackars dej!"
+    }
+   ]
+  },
+  {
+   "id": "sv02_lite",
+   "visual": "🤏",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "lite",
+     "en": "a little"
+    }
+   ],
+   "gloss": "a little"
+  },
+  {
+   "id": "sv02_barabra",
+   "visual": "😊",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Bara bra!",
+     "en": "Just fine!"
+    }
+   ]
+  }
+ ]
+}

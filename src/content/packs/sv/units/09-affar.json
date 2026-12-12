@@ -1,0 +1,517 @@
+{
+ "unit": {
+  "id": "sv09_affar",
+  "title": "I affären",
+  "visual": "🛒",
+  "phase": 2,
+  "about": "Ask the price, count, and pay",
+  "can_do": "I can ask what something costs, understand prices and pay by card.",
+  "lexicon_ids": [
+   "sv09_kostar",
+   "sv09_kronor",
+   "sv09_fyra_tio",
+   "sv09_tjugo_hundra",
+   "sv09_tarden",
+   "sv09_dyr",
+   "sv09_kort",
+   "sv09_mycket"
+  ],
+  "tip": "Ett-words get -t on describing words: en dyr bulle, but ett dyrt tåg, and \"Det är dyrt\" (it’s expensive).",
+  "tip_examples": [
+   [
+    "Vad kostar det?",
+    "What does it cost?"
+   ],
+   [
+    "Det är dyrt!",
+    "It's expensive!"
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Vad kostar en kaffe?",
+    "en": "What does a coffee cost?"
+   },
+   {
+    "text": "Tjugo kronor, tack.",
+    "en": "Twenty crowns, please."
+   },
+   {
+    "text": "Femtio kronor? Det är dyrt!",
+    "en": "Fifty crowns? That's expensive!"
+   },
+   {
+    "text": "En bulle kostar tio kronor.",
+    "en": "A bun costs ten crowns."
+   },
+   {
+    "text": "Hundra kronor är lite dyrt.",
+    "en": "A hundred crowns is a bit expensive."
+   },
+   {
+    "text": "Fem bullar, tack!",
+    "en": "Five buns, please!"
+   },
+   {
+    "text": "Kan jag betala med kort?",
+    "en": "Can I pay by card?"
+   },
+   {
+    "text": "Bussen är inte dyr.",
+    "en": "The bus isn't expensive."
+   },
+   {
+    "text": "Jag tar den. Tack så mycket!",
+    "en": "I'll take it. Thanks a lot!"
+   },
+   {
+    "text": "Sex eller sju? Sju, tack.",
+    "en": "Six or seven? Seven, please."
+   },
+   {
+    "text": "Är tåget dyrt?",
+    "en": "Is the train expensive?"
+   },
+   {
+    "text": "Åtta kronor? Det är inte dyrt.",
+    "en": "Eight crowns? That's not expensive."
+   }
+  ],
+  "dialogue": {
+   "scene": "Strawberries at Lars’s market stall.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "👨‍🌾",
+     "line": "Hej! Varsågod?",
+     "en": "Hi! What would you like?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Hej! Vad kostar det?",
+       "en": "Hi! What does it cost?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Hej! Vad kostar?",
+       "en": "Hi! What cost?",
+       "feedback": "Add det: Vad kostar det?",
+       "recast": "Vad det kostar? Femtio!",
+       "recast_en": "What it costs? Fifty!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "Ask the price first.",
+       "next": "n1"
+      }
+     ],
+     "visual": "🍓"
+    },
+    {
+     "id": "n2",
+     "speaker": "👨‍🌾",
+     "line": "Femtio kronor.",
+     "en": "Fifty crowns.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Femtio? Det är lite dyrt.",
+       "en": "Fifty? That's a bit expensive.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Femtio? Det är lite dyr.",
+       "en": "Fifty? It is a bit expensive.",
+       "feedback": "After det: dyrt, with -t.",
+       "recast": "Dyrt? Nej!",
+       "recast_en": "Expensive? No!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Jag älskar dig!",
+       "en": "I love you!",
+       "feedback": "Not to the man at the market…",
+       "next": "n2"
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "👨‍🌾",
+     "line": "Tjugo kronor, då?",
+     "en": "Twenty crowns, then?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Bra, jag tar den!",
+       "en": "Good, I'll take it!",
+       "next": "n4"
+      },
+      {
+       "fit": "ok",
+       "text": "Ja tack, tjugo kronor.",
+       "en": "Yes please, twenty crowns.",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Vad kostar det?",
+       "en": "What does it cost?",
+       "feedback": "He just told you: twenty.",
+       "next": "n3"
+      }
+     ]
+    },
+    {
+     "id": "n4",
+     "speaker": "👨‍🌾",
+     "line": "Något mer?",
+     "en": "Anything else?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Nej tack. Kan jag betala med kort?",
+       "en": "No thanks. Can I pay by card?",
+       "next": "n5"
+      },
+      {
+       "fit": "meh",
+       "text": "Nej tack. Kan jag betala kort?",
+       "en": "No thanks. Can I pay card?",
+       "feedback": "Add med: betala med kort.",
+       "recast": "Med kort? Ja!",
+       "recast_en": "By card? Yes!",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Hej! Vad kostar det?",
+       "en": "Hi! What does it cost?",
+       "feedback": "That answers \"Hi! What would you like?\", not this.",
+       "next": "n4"
+      }
+     ],
+     "visual": "💳"
+    },
+    {
+     "id": "n5",
+     "speaker": "👨‍🌾",
+     "line": "Ja, varsågod!",
+     "en": "Yes, here you go!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack så mycket! Hej då!",
+       "en": "Thanks a lot! Bye!",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Tack! Hej då, Lars!",
+       "en": "Thanks! Bye, Lars!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Hej! Vad kostar det?",
+       "en": "Hi! What does it cost?",
+       "feedback": "That answers \"Hi! What would you like?\", not this.",
+       "next": "n5"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Buying a bun at Bosse’s.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "🧑‍🍳",
+      "line": "Hej! Varsågod?",
+      "en": "Hi! What would you like?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Vad kostar det?",
+        "en": "What does it cost?",
+        "next": "n2"
+       },
+       {
+        "fit": "ok",
+        "text": "En bulle. Vad kostar det?",
+        "en": "A bun. What does it cost?",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "Buy something first!",
+        "next": "n1"
+       }
+      ],
+      "visual": "🥐"
+     },
+     {
+      "id": "n2",
+      "speaker": "🧑‍🍳",
+      "line": "Tio kronor.",
+      "en": "Ten crowns.",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Tio kronor? Tack!",
+        "en": "Ten crowns? Thanks!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack! Hej då!",
+        "en": "Thanks! Bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Vad kostar det?",
+        "en": "What does it cost?",
+        "feedback": "That answers \"Hi! What would you like?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv09_affar_m1",
+    "requires": [
+     "sv09_kostar",
+     "sv09_kronor",
+     "sv09_fyra_tio"
+    ]
+   },
+   {
+    "scene": "Lars sells buns at the market.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👨‍🌾",
+      "line": "En bulle? Tjugo kronor!",
+      "en": "A bun? Twenty crowns!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Jag tar den, tack!",
+        "en": "I'll take it, thanks!",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Jag tar det, tack.",
+        "en": "I'll take that, thanks.",
+        "feedback": "Bulle is an en-word: den.",
+        "recast": "Den? Varsågod!",
+        "recast_en": "That one? Here you go!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "God morgon!",
+        "en": "Good morning!",
+        "feedback": "Answer about the bun.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🥐"
+     },
+     {
+      "id": "n2",
+      "speaker": "👨‍🌾",
+      "line": "Något mer?",
+      "en": "Anything else?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Nej tack. Det är lite dyrt.",
+        "en": "No thanks. It's a bit expensive.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Nej tack, hej då!",
+        "en": "No thanks, bye!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Femtio kronor.",
+        "en": "Fifty crowns.",
+        "feedback": "That is what the seller says.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv09_affar_m2",
+    "requires": [
+     "sv09_kostar",
+     "sv09_kronor",
+     "sv09_fyra_tio",
+     "sv09_tjugo_hundra",
+     "sv09_tarden",
+     "sv09_dyr"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv09_kostar",
+   "visual": "💰❓",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vad kostar det?",
+     "en": "What does it cost?",
+     "spoken": "Va kostar de?"
+    }
+   ],
+   "also": [
+    "kostar"
+   ]
+  },
+  {
+   "id": "sv09_kronor",
+   "visual": "🪙",
+   "pos": "noun",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "kronor",
+     "en": "crowns (Swedish money)"
+    }
+   ],
+   "also": [
+    "krona"
+   ],
+   "gloss": "crowns"
+  },
+  {
+   "id": "sv09_fyra_tio",
+   "visual": "4️⃣🔟",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "fyra, fem, sex, sju, åtta, nio, tio",
+     "en": "four, five, six, seven, eight, nine, ten"
+    }
+   ],
+   "also": [
+    "fyra",
+    "fem",
+    "sex",
+    "sju",
+    "åtta",
+    "nio",
+    "tio"
+   ]
+  },
+  {
+   "id": "sv09_tjugo_hundra",
+   "visual": "💯",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "tjugo, femtio, hundra",
+     "en": "twenty, fifty, a hundred"
+    }
+   ],
+   "also": [
+    "tjugo",
+    "femtio",
+    "hundra"
+   ]
+  },
+  {
+   "id": "sv09_tarden",
+   "visual": "🫴✅",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Jag tar den.",
+     "en": "I'll take it.",
+     "spoken": "Ja tar den."
+    }
+   ],
+   "also": [
+    "den"
+   ]
+  },
+  {
+   "id": "sv09_dyr",
+   "visual": "💸",
+   "pos": "adjective",
+   "gloss": "expensive",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "dyr",
+     "en": "expensive (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "dyrt",
+     "en": "expensive (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "dyra",
+     "en": "expensive (plural, or 'the')"
+    }
+   ]
+  },
+  {
+   "id": "sv09_kort",
+   "visual": "💳",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Kan jag betala med kort?",
+     "en": "Can I pay by card?"
+    }
+   ],
+   "also": [
+    "kort",
+    "betala"
+   ]
+  },
+  {
+   "id": "sv09_mycket",
+   "visual": "🙏🙏",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Tack så mycket!",
+     "en": "Thanks a lot!"
+    }
+   ],
+   "also": [
+    "mycket"
+   ]
+  }
+ ]
+}

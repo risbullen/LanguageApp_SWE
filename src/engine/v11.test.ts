@@ -3,6 +3,7 @@ import { PACKS } from '../content/index';
 import { buildSession, type Step } from './session';
 import { emptyProgress } from './store';
 import { sprintSentences } from './sprint';
+import { pathUnits } from './curriculum';
 
 const sv = PACKS.find((p) => p.target_language === 'sv')!;
 const pa = PACKS.find((p) => p.target_language === 'pa')!;
@@ -13,15 +14,11 @@ const dialoguesOf = (u: (typeof pa.units)[number]) => [
 ];
 
 describe('v0.11 Punjabi prototype mirrors the Swedish one', () => {
-  it('same syllabus shape: units per track, and at least as many mini-courses', () => {
-    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1'] as const) {
-      const s = sv.courses.find((c) => c.level === level)!.unit_ids.length;
-      const p = pa.courses.find((c) => c.level === level)!.unit_ids.length;
-      expect(p, level).toBe(s);
-    }
-    expect(pa.courses.filter((c) => c.level === 'mini').length).toBeGreaterThanOrEqual(sv.courses.filter((c) => c.level === 'mini').length);
-    const built = (p: typeof pa) => p.units.filter((u) => !u.planned && !u.id.startsWith('gur')).length;
-    expect(built(pa)).toBeGreaterThanOrEqual(built(sv));
+  // v0.14: Swedish moved to the 20-unit closed-loop path; Punjabi keeps its v0.11 shape until it is
+  // rebuilt on the same skeleton (docs/curriculum-skeleton.md).
+  it('Punjabi keeps a full track per level and its mini-courses', () => {
+    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1'] as const) expect(pa.courses.find((c) => c.level === level)!.unit_ids.length, level).toBeGreaterThanOrEqual(5);
+    expect(pa.courses.filter((c) => c.level === 'mini').length).toBeGreaterThanOrEqual(4);
   });
 
   for (const pack of [sv, pa])
@@ -30,9 +27,10 @@ describe('v0.11 Punjabi prototype mirrors the Swedish one', () => {
         const ds = dialoguesOf(u);
         expect(ds.filter((d) => d.finale).length, u.id).toBe(1);
         expect(ds.filter((d) => !d.finale).length, u.id).toBeGreaterThanOrEqual(2);
+        const onPath = pathUnits(pack).includes(u); // main path: lengths follow the dialogue ramp instead
         for (const { id, d, finale } of ds) {
           const turns = d.nodes.filter((n) => !n.id.endsWith('b')).length;
-          expect(turns, `${u.id}/${id}`).toBeGreaterThanOrEqual(finale ? 6 : 4);
+          expect(turns, `${u.id}/${id}`).toBeGreaterThanOrEqual(onPath ? (finale ? 3 : 2) : finale ? 6 : 4);
           for (const n of d.nodes) {
             expect(n.choices.length, `${u.id}/${id}/${n.id}`).toBeGreaterThanOrEqual(3);
             expect(n.en, n.line).toBeTruthy();

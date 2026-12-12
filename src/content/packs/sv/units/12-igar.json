@@ -1,0 +1,544 @@
+{
+ "unit": {
+  "id": "sv12_igar",
+  "title": "Igår",
+  "visual": "⏪",
+  "phase": 3,
+  "about": "Say what you did yesterday",
+  "can_do": "I can tell someone what I did yesterday, in a few short sentences.",
+  "lexicon_ids": [
+   "sv12_igar",
+   "sv12_gjorde",
+   "sv_ata",
+   "sv_dricka",
+   "sv_sova",
+   "sv12_traffa",
+   "sv12_sen",
+   "sv12_men"
+  ],
+  "tip_examples": [
+   [
+    "Igår träffade jag Anna.",
+    "Yesterday I met Anna."
+   ],
+   [
+    "Sen sov jag.",
+    "Then I slept."
+   ]
+  ],
+  "grammar_focus": {
+   "contrast": [
+    "present",
+    "past"
+   ],
+   "rule": "Past tense: many verbs add -de (träffar → träffade). Everyday ones change: äter → åt, dricker → drack, sover → sov. After \"Igår\" or \"Sen\" the verb comes second: Igår åt jag."
+  },
+  "combos": [
+   {
+    "text": "Igår träffade jag Anna.",
+    "en": "Yesterday I met Anna."
+   },
+   {
+    "text": "Vi drack kaffe och åt bullar.",
+    "en": "We drank coffee and ate buns."
+   },
+   {
+    "text": "Sen sov jag inte bra.",
+    "en": "Then I didn't sleep well."
+   },
+   {
+    "text": "Vad gjorde du igår?",
+    "en": "What did you do yesterday?"
+   },
+   {
+    "text": "Jag åt potatis, men inte sås.",
+    "en": "I ate potatoes, but not sauce."
+   },
+   {
+    "text": "Igår drack jag te, idag kaffe.",
+    "en": "Yesterday I drank tea, today coffee."
+   },
+   {
+    "text": "Hunden sover hemma.",
+    "en": "The dog is sleeping at home."
+   },
+   {
+    "text": "Vi träffar Kim imorgon.",
+    "en": "We're meeting Kim tomorrow."
+   },
+   {
+    "text": "Jag är trött, men jag mår bra.",
+    "en": "I'm tired, but I'm fine."
+   },
+   {
+    "text": "Sen tog vi bussen.",
+    "en": "Then we took the bus."
+   },
+   {
+    "text": "Igår sov barnen bra.",
+    "en": "Yesterday the children slept well."
+   },
+   {
+    "text": "Vad äter du idag?",
+    "en": "What are you eating today?"
+   },
+   {
+    "text": "Vi fikade, och sen träffade jag Kim.",
+    "en": "We had a fika, and then I met Kim."
+   },
+   {
+    "text": "Maten var god, men dyr.",
+    "en": "The food was good, but expensive."
+   },
+   {
+    "text": "Dricker du kaffe eller te?",
+    "en": "Do you drink coffee or tea?"
+   }
+  ],
+  "dialogue": {
+   "scene": "Breakfast the morning after a long day.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "💑",
+     "line": "God morgon! Du är trött idag.",
+     "en": "Good morning! You're tired today.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, jag sov inte bra.",
+       "en": "Yes, I didn't sleep well.",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, jag sover inte bra.",
+       "en": "Yes, I don't sleep well.",
+       "feedback": "It is about last night: sov.",
+       "recast": "Du sov inte bra? Stackars dig.",
+       "recast_en": "You didn't sleep well? Poor you.",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "It is breakfast.",
+       "next": "n1"
+      }
+     ]
+    },
+    {
+     "id": "n2",
+     "speaker": "💑",
+     "line": "Stackars dig! Vad gjorde du igår?",
+     "en": "Poor you! What did you do yesterday?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Igår träffade jag Anna.",
+       "en": "Yesterday I met Anna.",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Igår jag träffade Anna.",
+       "en": "Yesterday I met Anna.",
+       "feedback": "Verb second: Igår träffade jag.",
+       "recast": "Igår träffade du Anna? Bra!",
+       "recast_en": "Yesterday you met Anna? Good!",
+       "next": "n3"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, gärna! Med mjölk, tack.",
+       "en": "Yes, I'd love some! With milk, please.",
+       "feedback": "That answers \"Do you want coffee?\", not this.",
+       "next": "n2"
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "💑",
+     "line": "Vad bra! Och sen?",
+     "en": "How nice! And then?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Vi drack kaffe och åt bullar.",
+       "en": "We drank coffee and ate buns.",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Vi dricker kaffe och äter bullar.",
+       "en": "We drink coffee and eat buns.",
+       "feedback": "It was yesterday: drack, åt.",
+       "recast": "Kaffe och bullar igår? Bra!",
+       "recast_en": "Coffee and buns yesterday? Nice!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag sov inte bra.",
+       "en": "Yes, I didn't sleep well.",
+       "feedback": "That answers \"Good morning! You're tired today.\", not this.",
+       "next": "n3"
+      }
+     ],
+     "visual": "☕🥐"
+    },
+    {
+     "id": "n4",
+     "speaker": "💑",
+     "line": "Var det gott?",
+     "en": "Was it good?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, jättegott! Men sen sov jag inte.",
+       "en": "Yes, delicious! But then I didn't sleep.",
+       "next": "n5"
+      },
+      {
+       "fit": "ok",
+       "text": "Ja, det var gott. Men jag är trött.",
+       "en": "Yes, it was good. But I'm tired.",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Ja, jag sov inte bra.",
+       "en": "Yes, I didn't sleep well.",
+       "feedback": "That answers \"Good morning! You're tired today.\", not this.",
+       "next": "n4"
+      }
+     ]
+    },
+    {
+     "id": "n5",
+     "speaker": "💑",
+     "line": "Vill du ha kaffe?",
+     "en": "Do you want coffee?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, gärna! Med mjölk, tack.",
+       "en": "Yes, I'd love some! With milk, please.",
+       "next": null
+      },
+      {
+       "fit": "ok",
+       "text": "Ja tack, mycket kaffe!",
+       "en": "Yes please, lots of coffee!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Vad gjorde du igår?",
+       "en": "What did you do yesterday?",
+       "feedback": "He offered coffee.",
+       "next": "n5"
+      }
+     ],
+     "visual": "☕"
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Anna asks about your day.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👩",
+      "line": "Vad gjorde du igår?",
+      "en": "What did you do yesterday?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Igår åt jag potatis och sås.",
+        "en": "Yesterday I ate potatoes and sauce.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Igår jag åt potatis.",
+        "en": "Yesterday I ate potatoes.",
+        "feedback": "Verb second: Igår åt jag.",
+        "recast": "Igår åt du potatis? Bra!",
+        "recast_en": "Yesterday you ate potatoes? Good!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Ska vi fika?",
+        "en": "Shall we have a fika?",
+        "feedback": "Answer her question first.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "👩",
+      "line": "Var det gott?",
+      "en": "Was it good?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja, det var jättegott!",
+        "en": "Yes, it was delicious!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Ja, det var gott.",
+        "en": "Yes, it was good.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Igår åt jag potatis och sås.",
+        "en": "Yesterday I ate potatoes and sauce.",
+        "feedback": "That answers \"What did you do yesterday?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv12_igar_m1",
+    "requires": [
+     "sv12_igar",
+     "sv12_gjorde",
+     "sv_ata"
+    ]
+   },
+   {
+    "scene": "Morning: your husband sees you yawn.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "💑",
+      "line": "God morgon! Sov du bra?",
+      "en": "Good morning! Did you sleep well?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Nej, jag sov inte bra.",
+        "en": "No, I didn't sleep well.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Nej, jag sover inte bra igår.",
+        "en": "No, I don't sleep well yesterday.",
+        "feedback": "Last night is past: sov.",
+        "recast": "Du sov inte bra? Stackars dig!",
+        "recast_en": "You didn't sleep well? Poor you!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Vi ses imorgon!",
+        "en": "See you tomorrow!",
+        "feedback": "He asked how you slept.",
+        "next": "n1"
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "speaker": "💑",
+      "line": "Vill du ha kaffe?",
+      "en": "Do you want coffee?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja tack! Med mjölk.",
+        "en": "Yes please! With milk.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Ja, gärna! Tack, älskling.",
+        "en": "Yes, I'd love to! Thanks, darling.",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Nej, jag sov inte bra.",
+        "en": "No, I didn't sleep well.",
+        "feedback": "That answers \"Good morning! Did you sleep well?\", not this.",
+        "next": "n2"
+       }
+      ],
+      "visual": "☕"
+     }
+    ],
+    "id": "sv12_igar_m2",
+    "requires": [
+     "sv12_igar",
+     "sv12_gjorde",
+     "sv_ata",
+     "sv_dricka",
+     "sv_sova",
+     "sv12_traffa"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv12_igar",
+   "visual": "⏪📅",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "igår",
+     "en": "yesterday"
+    }
+   ],
+   "gloss": "yesterday"
+  },
+  {
+   "id": "sv12_gjorde",
+   "visual": "⏪🤔",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Vad gjorde du?",
+     "en": "What did you do?",
+     "spoken": "Va gjorde du?"
+    }
+   ],
+   "also": [
+    "gjorde"
+   ]
+  },
+  {
+   "id": "sv_ata",
+   "visual": "🍽️",
+   "pos": "verb",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "äter",
+     "ipa": "/ˈɛːtɛr/",
+     "en": "eats (now)"
+    },
+    {
+     "tag": "past",
+     "text": "åt",
+     "en": "ate (before)"
+    }
+   ],
+   "gloss": "eat",
+   "also": [
+    "äta",
+    "ät",
+    "ätit"
+   ]
+  },
+  {
+   "id": "sv_dricka",
+   "visual": "🥤",
+   "pos": "verb",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "dricker",
+     "ipa": "/ˈdrɪkːɛr/",
+     "en": "drinks (now)"
+    },
+    {
+     "tag": "past",
+     "text": "drack",
+     "en": "drank (before)"
+    }
+   ],
+   "gloss": "drink",
+   "also": [
+    "dricka",
+    "drick",
+    "druckit"
+   ]
+  },
+  {
+   "id": "sv_sova",
+   "visual": "😴",
+   "pos": "verb",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "sover",
+     "ipa": "/ˈsoːvɛr/",
+     "en": "sleeps (now)"
+    },
+    {
+     "tag": "past",
+     "text": "sov",
+     "en": "slept (before)"
+    }
+   ],
+   "gloss": "sleep",
+   "also": [
+    "sova",
+    "sovit"
+   ]
+  },
+  {
+   "id": "sv12_traffa",
+   "visual": "🤝",
+   "pos": "verb",
+   "gloss": "meet",
+   "forms": [
+    {
+     "tag": "present",
+     "text": "träffar",
+     "en": "meets (now)"
+    },
+    {
+     "tag": "past",
+     "text": "träffade",
+     "en": "met (before)"
+    }
+   ],
+   "also": [
+    "träffa"
+   ]
+  },
+  {
+   "id": "sv12_sen",
+   "visual": "➡️",
+   "pos": "adverb",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "sen",
+     "en": "then, afterwards"
+    }
+   ],
+   "gloss": "then"
+  },
+  {
+   "id": "sv12_men",
+   "visual": "↔️",
+   "pos": "particle",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "men",
+     "en": "but"
+    }
+   ],
+   "gloss": "but"
+  }
+ ]
+}

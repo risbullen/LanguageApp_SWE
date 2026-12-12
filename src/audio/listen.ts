@@ -165,6 +165,42 @@ export function listen(lang: string, onPartial?: (t: string) => void, onStart?: 
   return { stop: () => stopFn(), result };
 }
 
+/** Can this device record a clip on its own (for self-check when speech recognition is missing)? */
+export const canRecord = () => typeof MediaRecorder !== 'undefined' && !!navigator.mediaDevices?.getUserMedia;
+
+/** Record without recognition: start now, stop() gives the clip (or null if the mic was refused). */
+export async function recordClip(maxMs = 8000): Promise<{ stop: () => Promise<Blob | null> } | null> {
+  if (!canRecord()) return null;
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const rec = new MediaRecorder(stream);
+    const chunks: Blob[] = [];
+    rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+    rec.start();
+    let result: Promise<Blob | null> | null = null;
+    const stop = () =>
+      (result ??= new Promise((resolve) => {
+        const finish = () => {
+          stream.getTracks().forEach((t) => t.stop());
+          resolve(chunks.length ? new Blob(chunks, { type: rec.mimeType || 'audio/webm' }) : null);
+        };
+        if (rec.state === 'inactive') return finish();
+        rec.onstop = finish;
+        rec.stop();
+      }));
+    setTimeout(stop, maxMs);
+    return { stop };
+  } catch {
+    return null;
+  }
+}
+
+/** iPhone/iPad home-screen app: Safari gives web apps there no speech recognition. */
+export const isIosStandalone = () =>
+  typeof navigator !== 'undefined' &&
+  /iPhone|iPad|iPod/i.test(navigator.userAgent) &&
+  ((navigator as unknown as { standalone?: boolean }).standalone === true || (typeof matchMedia !== 'undefined' && matchMedia('(display-mode: standalone)').matches));
+
 export function playBlob(blob: Blob): Promise<void> {
   return new Promise((resolve) => {
     const url = URL.createObjectURL(blob);

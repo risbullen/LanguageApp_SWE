@@ -1,6 +1,10 @@
 import { Pack, type Lexeme, type Form, type ScriptId } from './schema';
-import sv from './packs/sv.json';
+import { assemblePack } from './assemble';
+import svMeta from './packs/sv/pack.json';
 import pa from './packs/pa.json';
+
+const svUnits = import.meta.glob<{ default: object }>('./packs/sv/units/*.json', { eager: true });
+const sv = assemblePack(svMeta, Object.entries(svUnits).map(([name, m]) => [name, m.default]));
 
 export const PACKS: Pack[] = [Pack.parse(sv), Pack.parse(pa)];
 
@@ -15,7 +19,7 @@ export function lexMap(pack: Pack): Map<string, Lexeme> {
 /** Text of a form (or anything with text/alt) in the chosen script. */
 export function inScript(f: { text: string; alt?: Form['alt'] }, script: ScriptId, primary: ScriptId): string {
   if (script === primary) return f.text;
-  return f.alt?.[script as 'Shahmukhi' | 'Latin'] ?? f.text;
+  return f.alt?.[script as 'Latin'] ?? f.text;
 }
 
 export function formVisual(pack: Pack, lex: Lexeme, tag: string): string {

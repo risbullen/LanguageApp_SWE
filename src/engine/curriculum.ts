@@ -1,0 +1,120 @@
+import type { Dialogue, Lexeme, Pack, Unit } from '../content/schema';
+import { tokens } from './vocab';
+
+/**
+ * Closed-loop curriculum checks (v0.14): every word a learner hears or says on the main path
+ * must have been taught by then. "Taught" = a form, an `also` inflection or the article of a
+ * lexeme in this unit or an earlier one, plus the pack's proper nouns and character names.
+ * Language-neutral: works on any script the tokenizer splits (\p{L}\p{M}).
+ */
+
+const words = (s: string) => tokens(s.replace(/…/g, ' ')).filter((t) => /[\p{L}\p{N}]/u.test(t));
+
+/** Main-path units in order (the levelled courses; not "extra" practice or mini-courses). */
+export function pathUnits(pack: Pack): Unit[] {
+  const levels = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'];
+  const byId = new Map(pack.units.map((u) => [u.id, u]));
+  const out: Unit[] = [];
+  for (const lv of levels)
+    for (const c of pack.courses.filter((x) => x.level === lv))
+      for (const id of c.unit_ids) {
+        const u = byId.get(id);
+        if (u && !u.planned && !out.includes(u)) out.push(u);
+      }
+  return out;
+}
+
+export function lexTokens(l: Lexeme): Set<string> {
+  const ts = new Set<string>();
+  for (const f of l.forms) for (const t of words(f.text)) ts.add(t);
+  for (const a of l.also ?? []) for (const t of words(a)) ts.add(t);
+  if (l.article) ts.add(l.article.toLowerCase());
+  return ts;
+}
+
+function baseTokens(pack: Pack): Set<string> {
+  const ts = new Set<string>();
+  for (const n of [...pack.proper_nouns, ...Object.values(pack.characters)]) for (const t of words(n)) ts.add(t);
+  return ts;
+}
+
+/** Tokens known after finishing main-path unit `index` (0-based). */
+export function knownTokensUpTo(pack: Pack, index: number): Set<string> {
+  const lex = new Map(pack.lexicon.map((l) => [l.id, l]));
+  const known = baseTokens(pack);
+  for (const u of pathUnits(pack).slice(0, index + 1))
+    for (const id of u.lexicon_ids) for (const t of lexTokens(lex.get(id)!)) known.add(t);
+  return known;
+}
+
+/** The ramp row for main-path unit `index` (0-based): max turns and words per line. */
+export function rampFor(pack: Pack, index: number): { turns: number; words: number } | undefined {
+  return pack.dialogue_ramp.find((r) => index + 1 <= r.upto);
+}
+
+export const dialogueTexts = (d: Dialogue) =>
+  d.nodes.flatMap((n) => [n.line, ...n.choices.flatMap((c) => [c.text, ...(c.recast ? [c.recast] : [])])]);
+
+/** Everything the learner hears or says in a unit, with where it comes from (mini-courses checked separately). */
+export function unitTexts(u: Unit): { where: string; text: string }[] {
+  const out: { where: string; text: string }[] = [];
+  const add = (where: string, text: string) => out.push({ where, text });
+  for (const c of u.combos) add('combo', c.text);
+  for (const ex of u.tip_examples ?? []) add('tip', ex[0]);
+  if (u.dialogue) for (const t of dialogueTexts(u.dialogue)) add('capstone', t);
+  if (u.story) {
+    add('story title', u.story.title);
+    for (const s of u.story.sentences) add('story', s.text);
+    for (const q of u.story.questions) {
+      add('question', q.text);
+      for (const a of q.answers) add('answer', a);
+    }
+  }
+  for (const p of u.prompts ?? []) {
+    add('prompt', p.text);
+    for (const m of p.models) add('model answer', m);
+  }
+  return out;
+}
+
+export type Untaught = { unit: string; where: string; text: string; words: string[] };
+
+/** Every untaught word on the main path. Empty = closed loop. */
+export function untaught(pack: Pack): Untaught[] {
+  const lex = new Map(pack.lexicon.map((l) => [l.id, l]));
+  const out: Untaught[] = [];
+  const path = pathUnits(pack);
+  path.forEach((u, i) => {
+    const known = knownTokensUpTo(pack, i);
+    const before = i > 0 ? knownTokensUpTo(pack, i - 1) : baseTokens(pack);
+    const check = (where: string, text: string, k: Set<string>) => {
+      const bad = words(text).filter((t) => !k.has(t));
+      if (bad.length) out.push({ unit: u.id, where, text, words: bad });
+    };
+    for (const { where, text } of unitTexts(u)) check(where, text, known);
+    // short conversations come mid-unit: earlier units plus only the words they require
+    for (const m of u.mini_dialogues ?? []) {
+      const k = new Set(before);
+      for (const id of m.requires) for (const t of lexTokens(lex.get(id)!)) k.add(t);
+      for (const t of dialogueTexts(m)) check(m.id, t, k);
+    }
+  });
+  return out;
+}
+
+/** Ramp breaches: too many turns or too long a line for the unit's position. */
+export function rampBreaches(pack: Pack): string[] {
+  const out: string[] = [];
+  pathUnits(pack).forEach((u, i) => {
+    const r = rampFor(pack, i);
+    if (!r) return;
+    for (const d of [...(u.dialogue ? [{ id: 'capstone', ...u.dialogue }] : []), ...(u.mini_dialogues ?? [])]) {
+      if (d.nodes.length > r.turns) out.push(`${u.id}/${d.id}: ${d.nodes.length} turns > ${r.turns}`);
+      for (const t of dialogueTexts(d)) if (words(t).length > r.words) out.push(`${u.id}/${d.id}: ${words(t).length} words > ${r.words}: ${t}`);
+    }
+  });
+  return out;
+}
+
+/** Word count of a story (for the 100–150 word check). */
+export const storyWords = (u: Unit) => (u.story ? u.story.sentences.reduce((n, s) => n + words(s.text).length, 0) : 0);

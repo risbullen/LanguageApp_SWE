@@ -172,13 +172,60 @@ async function speakDevice(text: string, lang: string, rate: number): Promise<bo
   });
 }
 
+const planned = new Map<string, number>();
+const offline = () => typeof navigator !== 'undefined' && navigator.onLine === false;
+const clipUrl = (base: string, key: string, i: number) => `./audio/${base}/${key}.${i}.mp3`;
+
+async function cachedVoice(base: string, key: string, avail: number | number[]): Promise<number | null> {
+  if (typeof caches === 'undefined') return null;
+  const list = Array.isArray(avail) ? avail : [...Array(avail).keys()];
+  for (const i of list) if (await caches.match(new URL(clipUrl(base, key, i), location.href).href)) return i;
+  return null;
+}
+
+/**
+ * Fetch a lesson's clips up front, in the voice each line will be played in, so the lesson
+ * also works if the connection drops halfway (the service worker keeps them in its cache).
+ */
+export async function prefetchTexts(texts: string[], lang: string): Promise<number> {
+  if (offline() || typeof fetch === 'undefined') return 0;
+  const base = lang.split('-')[0];
+  const entry = (await loadManifest()).get(base);
+  if (!entry) return 0;
+  const urls: string[] = [];
+  let last = lastIndex[base];
+  for (const text of new Set(texts.map((t) => t.normalize('NFC').trim()).filter(Boolean))) {
+    const key = audioKey(lang, text);
+    if (!entry.keys.has(key) || planned.has(key)) continue;
+    const i = pickSpeaker(entry.names, entry.partial[key] ?? entry.voices, last, voicesOff);
+    last = i;
+    planned.set(key, i);
+    urls.push(clipUrl(base, key, i));
+  }
+  let n = 0;
+  const worker = async () => {
+    while (urls.length) {
+      const url = urls.shift()!;
+      try {
+        if ((await fetch(url)).ok) n++;
+      } catch {
+        /* offline or missing: played later from another source */
+      }
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  return n;
+}
+
 /** Play a pre-generated file in a random speaker's voice (different speakers = better ear). */
 async function speakFile(text: string, lang: string, rate: number): Promise<boolean> {
   const base = lang.split('-')[0];
   const entry = (await loadManifest()).get(base);
   const key = audioKey(lang, text);
   if (!entry || !entry.keys.has(key)) return false;
-  const index = pickSpeaker(entry.names, entry.partial[key] ?? entry.voices, lastIndex[base], voicesOff);
+  const avail = entry.partial[key] ?? entry.voices;
+  // a voice picked when the lesson was prefetched (already cached); offline: any cached voice
+  const index = planned.get(key) ?? (offline() ? await cachedVoice(base, key, avail) : null) ?? pickSpeaker(entry.names, avail, lastIndex[base], voicesOff);
   lastIndex[base] = index;
   const url = `./audio/${base}/${key}.${index}.mp3`;
   lastSpeakerInfo = { index, total: entry.voices, name: shortVoiceName(entry.names[index] ?? '') };

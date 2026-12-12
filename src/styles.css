@@ -2250,3 +2250,27 @@ body {
 .guide-ex { white-space: nowrap; text-align: right; }
 .guide-ex small { display: block; color: var(--muted); }
 .guide-ex .voice-play { min-width: 36px; min-height: 32px; margin-right: 6px; }
+
+/* v0.14 · grid answers show their English only after answering */
+.option-en { font-size: 0.85rem; color: var(--muted); }
+
+/* v0.14 · transform: one form above, the form to say below */
+.transform { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.transform-from { display: flex; align-items: center; gap: 10px; font-size: 1.3rem; }
+.transform-arrow { font-size: 1.6rem; color: var(--muted); }
+.transform-to { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+
+/* v0.14 · self-check when the phone can't check speech */
+.selfcheck { display: flex; flex-direction: column; align-items: stretch; gap: 12px; margin-top: 12px; }
+.selfcheck .compare { justify-content: center; }
+.selfcheck-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.selfcheck-row button { flex: 1 1 140px; }
+
+/* v0.14 · stories, open talk */
+.story .card { gap: 10px; }
+.story .row, .exercise > .row { display: flex; gap: 12px; justify-content: space-between; align-items: center; margin-top: 12px; }
+.story .row .continue, .exercise > .row .continue { flex: 1; }
+.models { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+.model-line { display: flex; align-items: center; gap: 10px; text-align: left; }
+.hint.small { font-size: 0.85rem; }
+.selfcheck-answer { text-align: center; }

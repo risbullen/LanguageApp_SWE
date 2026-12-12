@@ -1,0 +1,559 @@
+{
+ "unit": {
+  "id": "sv10_middag",
+  "title": "Middag hos svärmor",
+  "visual": "🍽️",
+  "phase": 2,
+  "about": "Dinner with your mother-in-law: pass the sauce, say thanks for the meal",
+  "can_do": "I can take part in a family dinner and thank the cook the Swedish way.",
+  "lexicon_ids": [
+   "sv10_mat",
+   "sv_god",
+   "sv_sv_tack",
+   "sv10_detvar",
+   "sv10_skicka",
+   "sv10_potatis",
+   "sv10_sas",
+   "sv10_skal"
+  ],
+  "tip": "After a meal at someone’s home you always say \"Tack för maten!\" (thanks for the food). \"Det var …\" means \"it was …\".",
+  "tip_examples": [
+   [
+    "Tack för maten!",
+    "Thanks for the meal!"
+   ],
+   [
+    "Det var jättegott.",
+    "It was delicious."
+   ]
+  ],
+  "combos": [
+   {
+    "text": "Maten är jättegod!",
+    "en": "The food is delicious!"
+   },
+   {
+    "text": "Kan du skicka potatisen?",
+    "en": "Can you pass the potatoes?"
+   },
+   {
+    "text": "Kan du skicka såsen, tack?",
+    "en": "Can you pass the sauce, please?"
+   },
+   {
+    "text": "Potatis och sås, tack.",
+    "en": "Potatoes and sauce, please."
+   },
+   {
+    "text": "Tack för maten! Det var gott.",
+    "en": "Thanks for the meal! It was good."
+   },
+   {
+    "text": "Är såsen god?",
+    "en": "Is the sauce good?"
+   },
+   {
+    "text": "Ja, jättegod! Och potatisen också.",
+    "en": "Yes, delicious! And the potatoes too."
+   },
+   {
+    "text": "Skål, Birgitta!",
+    "en": "Cheers, Birgitta!"
+   },
+   {
+    "text": "Vill du ha mer mat?",
+    "en": "Do you want more food?"
+   },
+   {
+    "text": "Ja, gärna lite mer sås.",
+    "en": "Yes, a little more sauce, please."
+   },
+   {
+    "text": "Kaffet var gott.",
+    "en": "The coffee was good."
+   },
+   {
+    "text": "Mer potatis? Nej tack.",
+    "en": "More potatoes? No thanks."
+   },
+   {
+    "text": "Maten var jättegod, tack!",
+    "en": "The food was delicious, thanks!"
+   }
+  ],
+  "dialogue": {
+   "scene": "Sunday dinner at Birgitta’s, your mother-in-law.",
+   "start": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "👵",
+     "line": "Hej! Varsågod, här är maten.",
+     "en": "Hi! Here you go, here is the food.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack, Birgitta! Vad är det?",
+       "en": "Thanks, Birgitta! What is it?",
+       "next": "n2"
+      },
+      {
+       "fit": "meh",
+       "text": "Tack! Vad är den?",
+       "en": "Thanks! What is it?",
+       "feedback": "For \"what is it\" say det: Vad är det?",
+       "recast": "Vad det är? Potatis och sås!",
+       "recast_en": "What it is? Potatoes and sauce!",
+       "next": "n2"
+      },
+      {
+       "fit": "no",
+       "text": "Tack för maten!",
+       "en": "Thanks for the meal!",
+       "feedback": "That is for AFTER the meal.",
+       "next": "n1"
+      }
+     ],
+     "visual": "🍲"
+    },
+    {
+     "id": "n2",
+     "speaker": "👵",
+     "line": "Det är potatis och sås.",
+     "en": "It is potatoes and sauce.",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Kan du skicka såsen, tack?",
+       "en": "Can you pass the sauce, please?",
+       "next": "n3"
+      },
+      {
+       "fit": "ok",
+       "text": "Kan du skicka potatisen?",
+       "en": "Can you pass the potatoes?",
+       "next": "n3"
+      },
+      {
+       "fit": "meh",
+       "text": "Kan du skicka sås?",
+       "en": "Can you pass sauce?",
+       "feedback": "The sauce on the table: såsen.",
+       "recast": "Såsen? Varsågod!",
+       "recast_en": "The sauce? Here you go!",
+       "next": "n3"
+      }
+     ],
+     "visual": "🥔🫗"
+    },
+    {
+     "id": "n3",
+     "speaker": "👵",
+     "line": "Varsågod. Skål!",
+     "en": "Here you go. Cheers!",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Skål! Maten är jättegod.",
+       "en": "Cheers! The food is delicious.",
+       "next": "n4"
+      },
+      {
+       "fit": "meh",
+       "text": "Skål! Maten är jättegott.",
+       "en": "Cheers! The food is delicious.",
+       "feedback": "Mat is an en-word: maten är god.",
+       "recast": "Jättegod? Tack!",
+       "recast_en": "Delicious? Thanks!",
+       "next": "n4"
+      },
+      {
+       "fit": "no",
+       "text": "Hej då!",
+       "en": "Bye!",
+       "feedback": "Dinner has just started.",
+       "next": "n3"
+      }
+     ],
+     "visual": "🥂"
+    },
+    {
+     "id": "n4",
+     "speaker": "👵",
+     "line": "Vill du ha mer potatis?",
+     "en": "Would you like more potatoes?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Ja, gärna lite mer, tack.",
+       "en": "Yes, a little more, please.",
+       "next": "n5"
+      },
+      {
+       "fit": "ok",
+       "text": "Nej tack. Det är bra.",
+       "en": "No thanks. I'm fine.",
+       "next": "n5"
+      },
+      {
+       "fit": "no",
+       "text": "Tack, Birgitta! Vad är det?",
+       "en": "Thanks, Birgitta! What is it?",
+       "feedback": "That answers \"Hi! Here you go, here is the food.\", not this.",
+       "next": "n4"
+      }
+     ]
+    },
+    {
+     "id": "n5",
+     "speaker": "👵",
+     "line": "Var maten god?",
+     "en": "Was the food good?",
+     "choices": [
+      {
+       "fit": "ok",
+       "text": "Tack för maten! Det var jättegott.",
+       "en": "Thanks for the meal! It was delicious.",
+       "next": null
+      },
+      {
+       "fit": "meh",
+       "text": "Ja, det är jättegott.",
+       "en": "Yes, it is delicious.",
+       "feedback": "The meal is over: det var (was).",
+       "recast": "Det var gott? Tack!",
+       "recast_en": "It was good? Thanks!",
+       "next": null
+      },
+      {
+       "fit": "no",
+       "text": "Kan du skicka såsen?",
+       "en": "Can you pass the sauce?",
+       "feedback": "The meal is over.",
+       "next": "n5"
+      }
+     ]
+    }
+   ]
+  },
+  "mini_dialogues": [
+   {
+    "scene": "Birgitta serves dinner.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👵",
+      "line": "Varsågod, här är maten!",
+      "en": "Here you go, here is the food!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Tack! Maten är god.",
+        "en": "Thanks! The food is good.",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Tack! Maten är gott.",
+        "en": "Thanks! The food is good.",
+        "feedback": "Mat is an en-word: maten är god.",
+        "recast": "God? Tack!",
+        "recast_en": "Good? Thanks!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "You just sat down.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🍲"
+     },
+     {
+      "id": "n2",
+      "speaker": "👵",
+      "line": "Är maten god?",
+      "en": "Is the food good?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja! Tack för maten!",
+        "en": "Yes! Thanks for the meal!",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Ja, maten är jättegod!",
+        "en": "Yes, the food is delicious!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja, ett glas vatten.",
+        "en": "Yes, a glass of water.",
+        "feedback": "She asked if the food is good.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv10_middag_m1",
+    "requires": [
+     "sv10_mat",
+     "sv_god",
+     "sv_sv_tack"
+    ]
+   },
+   {
+    "scene": "Potatoes on the table.",
+    "start": "n1",
+    "nodes": [
+     {
+      "id": "n1",
+      "speaker": "👵",
+      "line": "Vill du ha potatis?",
+      "en": "Would you like potatoes?",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Ja tack! Kan du skicka potatisen?",
+        "en": "Yes please! Can you pass the potatoes?",
+        "next": "n2"
+       },
+       {
+        "fit": "meh",
+        "text": "Ja tack! Kan du skicka potatis?",
+        "en": "Yes please! Can you pass potato?",
+        "feedback": "The potatoes on the table: potatisen.",
+        "recast": "Potatisen? Varsågod!",
+        "recast_en": "The potatoes? Here you go!",
+        "next": "n2"
+       },
+       {
+        "fit": "no",
+        "text": "Hej då!",
+        "en": "Bye!",
+        "feedback": "She offered potatoes.",
+        "next": "n1"
+       }
+      ],
+      "visual": "🥔"
+     },
+     {
+      "id": "n2",
+      "speaker": "👵",
+      "line": "Varsågod!",
+      "en": "Here you go!",
+      "choices": [
+       {
+        "fit": "ok",
+        "text": "Tack! Det var gott.",
+        "en": "Thanks! It was good.",
+        "next": null
+       },
+       {
+        "fit": "ok",
+        "text": "Tack så mycket!",
+        "en": "Thanks a lot!",
+        "next": null
+       },
+       {
+        "fit": "no",
+        "text": "Ja tack! Kan du skicka potatisen?",
+        "en": "Yes please! Can you pass the potatoes?",
+        "feedback": "That answers \"Would you like potatoes?\", not this.",
+        "next": "n2"
+       }
+      ]
+     }
+    ],
+    "id": "sv10_middag_m2",
+    "requires": [
+     "sv10_mat",
+     "sv_god",
+     "sv_sv_tack",
+     "sv10_detvar",
+     "sv10_skicka",
+     "sv10_potatis"
+    ]
+   }
+  ]
+ },
+ "lexicon": [
+  {
+   "id": "sv10_mat",
+   "visual": "🍲",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "food",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "mat",
+     "en": "food",
+     "stem": 3
+    },
+    {
+     "tag": "def_sg",
+     "text": "maten",
+     "en": "the food",
+     "stem": 3
+    }
+   ]
+  },
+  {
+   "id": "sv_god",
+   "visual": "😋",
+   "pos": "adjective",
+   "gloss": "tasty",
+   "forms": [
+    {
+     "tag": "adj_utr",
+     "text": "god",
+     "en": "tasty (en-word)"
+    },
+    {
+     "tag": "adj_neu",
+     "text": "gott",
+     "en": "tasty (ett-word)"
+    },
+    {
+     "tag": "adj_pl",
+     "text": "goda",
+     "en": "tasty (plural, or 'the')"
+    }
+   ],
+   "also": [
+    "jättegod",
+    "jättegott",
+    "jättegoda"
+   ]
+  },
+  {
+   "id": "sv_sv_tack",
+   "visual": "🙏🍽️",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Tack för maten!",
+     "en": "Thanks for the meal!",
+     "parts": [
+      [
+       "Tack",
+       "🙏"
+      ],
+      [
+       "för maten!",
+       "🍽️"
+      ]
+     ]
+    }
+   ],
+   "note": "Always said after a meal at someone's home."
+  },
+  {
+   "id": "sv10_detvar",
+   "visual": "⏪😋",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Det var gott.",
+     "en": "It was good."
+    }
+   ],
+   "also": [
+    "var"
+   ]
+  },
+  {
+   "id": "sv10_skicka",
+   "visual": "🫴🍲",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Kan du skicka …?",
+     "en": "Can you pass …?",
+     "say": "Kan du skicka"
+    }
+   ],
+   "also": [
+    "skicka"
+   ]
+  },
+  {
+   "id": "sv10_potatis",
+   "visual": "🥔",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "potato",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "potatis",
+     "en": "a potato",
+     "stem": 7
+    },
+    {
+     "tag": "def_sg",
+     "text": "potatisen",
+     "en": "the potato",
+     "stem": 7
+    },
+    {
+     "tag": "indef_pl",
+     "text": "potatisar",
+     "en": "potatoes",
+     "stem": 7
+    },
+    {
+     "tag": "def_pl",
+     "text": "potatisarna",
+     "en": "the potatoes",
+     "stem": 7
+    }
+   ]
+  },
+  {
+   "id": "sv10_sas",
+   "visual": "🫗",
+   "pos": "noun",
+   "gender": "utrum",
+   "article": "en",
+   "gloss": "sauce",
+   "forms": [
+    {
+     "tag": "indef_sg",
+     "text": "sås",
+     "en": "sauce",
+     "stem": 3
+    },
+    {
+     "tag": "def_sg",
+     "text": "såsen",
+     "en": "the sauce",
+     "stem": 3
+    }
+   ]
+  },
+  {
+   "id": "sv10_skal",
+   "visual": "🥂",
+   "pos": "phrase",
+   "forms": [
+    {
+     "tag": "phrase",
+     "text": "Skål!",
+     "en": "Cheers!"
+    }
+   ]
+  }
+ ]
+}

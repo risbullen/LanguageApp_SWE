@@ -56,7 +56,7 @@ export const isContentWord = (l: Lexeme) => l.pos !== 'phrase' && l.pos !== 'let
 
 /** Units in learning order: the tracks first (A0 → C1), then the mini-courses. */
 export function unitOrder(pack: Pack): string[] {
-  const levels = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'mini'];
+  const levels = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'extra', 'mini'];
   const seen: string[] = [];
   for (const lv of levels)
     for (const c of pack.courses.filter((x) => x.level === lv)) for (const id of c.unit_ids) if (!seen.includes(id)) seen.push(id);

@@ -5,18 +5,24 @@ A prototype built from two deep-research documents on language acquisition. It t
 **Run it:** https://risbullen.github.io/LanguageApp_SWE/ in any browser, phone included. To get an app icon: in the browser menu choose *Add to Home Screen* (iPhone: Share → Add to Home Screen). It then works offline too.
 
 ## Courses
-Five tracks following the conversation-first curriculum research (CEFR-based):
+**Swedish (v0.14): a 20-unit path from zero, in 4 phases, with 0 untaught words.** Every conversation,
+reply, story and question only uses words taught by then (checked by `npm run validate` and the tests).
 
-| Track | Course | Content |
+| Phase | Course | Units |
 |---|---|---|
-| A1 · Spoken core | 🌱 Grunderna | Fika, Djur, Hemma, Familj, Ordföljd: nouns, en/ett, endings, verb-second word order |
-| A2 · Grammar in action | ⏪ Igår & idag | Verbs now vs. past, opinions and feelings |
-| B1 · Stories | 📖 Berättelser | coming soon |
-| B2 · News | 📰 Nyheter | coming soon |
-| C1 · Nuance | 🔥 Svenska på riktigt | Idioms, casual Swedish. Text hidden, full speed |
-| Shop | 🛍️ Mini-courses | 👵 Svärmor · 🎵 Barnsånger · ❤️ Kärleksord · 🤡 Roliga ord · 🍓 Midsommar |
+| 1 · Survival (A0 → A1) | 🌱 Överleva | Hej! · Hur mår du? · Vem är du? · Fika · Förstår inte |
+| 2 · Daily life (A1 → A2) | 🏡 Vardag | Hemma · Planer · Vägen dit · I affären · Middag hos svärmor · Böjda former (say the forms) |
+| 3 · Stories (A2) | 📖 Berättelser | Igår · Anna igår · Kim missade tåget · Katten är borta (100-word stories, questions answered out loud) |
+| 4 · News & culture (A2, B1 topics) | 📰 Nyheter & kultur | Nyheter · På jobbet · Roliga ord · Oskrivna regler · Vad tycker du? (open talk) |
+| Extra | 🧩 Extra övning | the earlier units: Fika, Djur, Hemma, Familj, Ordföljd, Verb, Åsikter, Idiom, Vardagssvenska, Roliga ord |
+| Shop | 🛍️ Mini-courses | 👵 Svärmor · 🎵 Barnsånger · ❤️ Kärleksord · 🍓 Midsommar |
 
-**Punjabi** follows the same syllabus (same tracks, unit counts and exercise mix) plus a Gurmukhi script course first: ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਚਾਹ ਪਾਣੀ, ਜਾਨਵਰ, ਘਰ, ਪਰਿਵਾਰ, ਸ਼ਬਦਾਂ ਦਾ ਕ੍ਰਮ (A1) · ਬੀਤਿਆ ਕੱਲ੍ਹ, ਹਫ਼ਤੇ ਦਾ ਅੰਤ, ਰਾਏ (A2) · ਮੁਹਾਵਰੇ, ਰੋਜ਼ਾਨਾ ਪੰਜਾਬੀ (C1) · mini-courses ਸੱਸ, two children's songs, ਪਿਆਰ ਦੇ ਬੋਲ, ਮਜ਼ੇਦਾਰ ਸ਼ਬਦ, ਵਿਸਾਖੀ. 45 conversations, every line with an easy phonetic spelling, a grammar "aha" per unit (gender agreement, ਨੇ in the past, ਮੈਨੂੰ for feelings, verb last, ਤੁਸੀਂ/ਜੀ politeness, tone letters). Planned units mirror the Swedish ones.
+Each unit adds 5–8 chunks. Conversations grow from 3 short turns in unit 1 to 6 turns in phase 4. Lessons mix
+about 40 % listening (the picture grid shows pictures only), 30 % speaking, 20 % building words and sentences
+and 10 % conversation. Honest level at the end: solid A2 speaking with B1 topics (see `docs/curriculum-design.md`).
+Progress on words that were kept carries over from earlier versions.
+
+**Punjabi** still follows the v0.11 syllabus (it will be rebuilt on the same 20-unit skeleton, `docs/curriculum-skeleton.md`) plus a Gurmukhi script course first: ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਚਾਹ ਪਾਣੀ, ਜਾਨਵਰ, ਘਰ, ਪਰਿਵਾਰ, ਸ਼ਬਦਾਂ ਦਾ ਕ੍ਰਮ (A1) · ਬੀਤਿਆ ਕੱਲ੍ਹ, ਹਫ਼ਤੇ ਦਾ ਅੰਤ, ਰਾਏ (A2) · ਮੁਹਾਵਰੇ, ਰੋਜ਼ਾਨਾ ਪੰਜਾਬੀ (C1) · mini-courses ਸੱਸ, two children's songs, ਪਿਆਰ ਦੇ ਬੋਲ, ਮਜ਼ੇਦਾਰ ਸ਼ਬਦ, ਵਿਸਾਖੀ. 45 conversations, every line with an easy phonetic spelling, a grammar "aha" per unit (gender agreement, ਨੇ in the past, ਮੈਨੂੰ for feelings, verb last, ਤੁਸੀਂ/ਜੀ politeness, tone letters). Planned units mirror the Swedish ones.
 
 Home is one scrolling list, a section per track. Each lesson says each new word on its own first, then uses it in conversation: 42 conversations of 3–6 turns, always 3 replies to choose from (one usually a grammar slip or off-topic), answered by voice or tap. Grammar slips get a hint and a second try before the partner recasts. Once all words of a unit are known, a **speaking sprint** comes before the final conversation: say as many short sentences as you can in 60 seconds (built from the unit's words, e.g. "Jag vill ha en kopp."), one point each, personal best saved. Casual **spoken forms** ("Ja e trött å hungri", "humårru") are shown and accepted. A ↶ button goes back a step (undoing its XP/coins). Optional: the mic can start by itself after the voice (Settings). Sessions are checked by a test to stay ≥ 70 % listening/speaking and ≤ 25 % explicit grammar.
 
@@ -36,10 +42,10 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | **Sound pairs** | Pairs spelled differently run with text-to-speech: Swedish vowel length (glas/glass, väg/vägg, tak/tack, ful/full), Punjabi tone (ਘਰ/ਕਰ, ਘੋੜਾ/ਕੋੜਾ), dental/retroflex (ਤਾਲ/ਟਾਲ), double consonant (ਪਕਾ/ਪੱਕਾ). Pairs spelled the same (*anden* 🦆/👻, pitch accent) need real recordings |
 | **Communicative tasks** | Short conversations using only words you know (mid-session and at the end), plus a capstone conversation once the whole unit is known. Answer by speaking or tapping; the other person recasts your mistakes |
 | **No hearts, no streaks** | Mistakes never lock you out. Light XP/levels; activity shown as active days in the last 30, not a streak |
-| **Script-aware typography** | Gurmukhi and Shahmukhi (RTL, Nastaliq) with their own line heights from the research |
+| **Script-aware typography** | Gurmukhi with its own line height from the research |
 
-## How a unit is built (v0.13)
-Each unit is one scene: its words plus a verb or describing word that make them combine, 10+ hand-written **combinations** (real sentences, max 8 words) that bend the words into their forms and reuse earlier units, and steps that use them (*Words together*: hear → meaning; *Build the sentence*: English → word tiles). Research basis, rules and audit: `docs/curriculum-design.md` (rules enforced by `src/engine/v13.test.ts`).
+## How a unit is built (v0.13, closed loop since v0.14)
+Since v0.14 the Swedish path is a **closed loop**: no word appears in a conversation before it is taught, conversations follow a length ramp, and lessons follow the 40/30/20/10 mix. New exercises: **Say the form** (see *en hund* + 🐕🐕, say *hundar*), **Story** (sentence by sentence with a picture), **Answer out loud** (questions about the story), **Open talk** (answer freely, then hear model answers). When the phone can't check speech (no recognition, or it missed twice) a **self-check** appears: record yourself, compare with the voice, and judge it. Each unit is one scene: its words plus a verb or describing word that make them combine, 10+ hand-written **combinations** (real sentences, max 8 words) that bend the words into their forms and reuse earlier units, and steps that use them (*Words together*: hear → meaning; *Build the sentence*: English → word tiles). Research basis, rules and audit: `docs/curriculum-design.md` (rules enforced by `src/engine/v13.test.ts`).
 
 ## Learners, flags and review export
 - **Learner names instead of a login:** on first open, type your name. Progress, settings and flags are kept per name on this device until erased (Settings). No password, no sync between devices yet.
@@ -47,9 +53,11 @@ Each unit is one scene: its words plus a verb or describing word that make them 
 - **Settings → Review & export:** the whole course (every word form, sentence, conversation line, reply, tip and song line) as **CSV** (Excel / Google Sheets), **JSON** (AI agents) or a **printable table** (Print → Save as PDF), with empty *verdict / correction / comment* columns. Deliberately wrong replies are marked `intended_error`. Flags appear on their rows. The deploy also publishes `export/sv-review.csv` / `export/pa-review.csv` (+ `.json`). A ready prompt for deep-research review: `docs/review-prompt.md`.
 
 ## Voice and speech
-- **Google Cloud voices (recommended, on):** with the GitHub secret `GOOGLE_TTS_API_KEY`, the deploy generates every Swedish *and* Punjabi line with 8 Google Chirp 3 HD voices (4 female, 4 male), played at random (switch any off in Settings → Voices) instead of Piper (`scripts/gen_audio_google.py`). A full run is well under 100k characters, inside Google's free monthly tier (1M characters for Chirp 3 HD); cached, so only new lines are ever billed. It paces itself under Google's per-minute quota and stops after 25 minutes; the next deploy continues where it stopped.
+- **Google Cloud voices (recommended, on):** with the GitHub secret `GOOGLE_TTS_API_KEY`, the deploy generates every Swedish *and* Punjabi line with 8 Google Chirp 3 HD voices (4 female, 4 male), played at random (switch any off in Settings → Voices) instead of Piper (`scripts/gen_audio_google.py`). With 8 voices every new line costs 8 × its length (the v0.14 Swedish path added about 185k characters), inside Google's free monthly tier (1M characters for Chirp 3 HD); cached, so only new lines are ever billed. It paces itself under Google's per-minute quota and stops after 25 minutes; the next deploy continues where it stopped.
 - **Choosing voices:** Settings → Voices plays a sample of every available speaker (made by `--samples`); star favourites and copy the list. Put the names in `scripts/tts-voices.json` (`{"sv": [...], "pa": [...]}`, empty = auto-pick) and redeploy: only that language is regenerated.
 - **Voice:** pre-generated audio files first (Google Chirp 3 HD, or **Piper** as the free fallback without the key, `scripts/gen_audio.py`), then Google Translate's voice online, then a device voice *only* if it is really Swedish. An English voice never reads Swedish; if no voice is available a warning shows instead.
+- **Budget:** the generator stops at 900k characters a month (`TTS_MONTH_CAP`, counted in `usage.json` next to the clips); the free tier is 1M. Lines without a clip use the Google Translate voice until the next month.
+- **Offline:** each lesson fetches its clips when it starts (in the voices it will use); the app keeps up to 6,000 clips. Offline it prefers a voice it already has.
 - **Push-to-talk:** hold the mic button and speak (or tap once; it stops when you go quiet). Uses the browser's speech recognition, so it works best in Chrome. It checks that you were *understood*, not your accent: speech-to-text auto-corrects towards real words.
 
 ## Not built yet
@@ -61,10 +69,10 @@ Each unit is one scene: its words plus a verb or describing word that make them 
 Full-stack Duolingo clones (Next.js + Postgres + auth + Stripe): too heavy for a local-first prototype; we borrowed their course/unit and shop patterns instead. AI voice tutors and LLM prompt kits: no AI engine by design. SM-2 schedulers: FSRS is better and already in use.
 
 ## Adding or changing content
-Everything language-specific lives in `src/content/packs/*.json`, validated by `src/content/schema.ts`. `npm run build` refuses to build a pack that doesn't match the schema. To make a Punjabi course, extend `pa.json` (have a native speaker check it; the demo is **not verified**).
+Everything language-specific lives in `src/content/packs/`, validated by `src/content/schema.ts`. Swedish is split into `sv/pack.json` (settings, courses, ramp, mix) and one file per unit in `sv/units/` (`01-hej.json` … `20-tycker.json`, each with its own words; `90-extra.json` holds the earlier units), put together by `src/content/assemble.ts`. Punjabi is still one file, `pa.json`. `npm run build` refuses to build a pack that doesn't match the schema, and `npm run validate` prints the Swedish difficulty curve and fails on any untaught word. To make a Punjabi course, extend `pa.json` (have a native speaker check it; the demo is **not verified**).
 
 ## Syllabus
-Home shows the whole program in order: built units, and planned ones as gray dashed frames (Swedish: 12 A1, 10 A2, 8 B1 stories, 8 B2 news, 6 C1 units; Punjabi: the same skeleton plus an A0 script course). Every unit has a small grammar "💡 Aha!" with examples.
+Home shows the whole program in order. Swedish: the 20-unit path, then Extra övning. Punjabi: built units plus planned ones as gray dashed frames, and an A0 script course. Every unit has a small grammar "💡 Aha!" with examples.
 
 ## Punjabi
 Every Gurmukhi text has an easy English-style spelling underneath (ਘੋੜਾ → *ghoraa · low tone*; can be switched off). The **A0 ਗੁਰਮੁਖੀ course** teaches the script in three units (10 letters + ਅ, the vowel signs on ਕ, first real words), with a **Read it** exercise: see the script, pick how it sounds. All Punjabi content is a demo, not yet checked by a native speaker.

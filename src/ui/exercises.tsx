@@ -130,12 +130,16 @@ export function ListenPick({ step, onDone }: P<'listen_pick'>) {
                 </ScriptText>
               ) : (
                 <>
-                  <Cue lex={l} size="md" />
-                  {/* after answering: what each meaning is called */}
+                  {/* pictures only: the sound has to carry the meaning (English comes after answering) */}
+                  <Cue lex={l} size="md" pictureOnly />
+                  {/* after answering: what each picture is called */}
                   {picked && (
                     <span className="option-word">
                       <ScriptText script={script}>{t(l.forms[0])}</ScriptText>
                       <Phonetic form={l.forms[0]} />
+                      <span className="option-en" lang="en">
+                        {l.forms[0].en ?? l.gloss}
+                      </span>
                     </span>
                   )}
                 </>
@@ -344,7 +348,7 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
         <Phonetic form={f} />
         <SpeakerButton audioId={audioId(l.id, step.tag)} text={sayOf(f)} auto />
       </div>
-      <div className={`slots ${wordMode ? "words" : ""}`} data-script={script} dir={script === 'Shahmukhi' ? 'rtl' : 'ltr'}>
+      <div className={`slots ${wordMode ? "words" : ""}`} data-script={script} dir="ltr">
         {target.map((_, k) => {
           const tile = placed[k] !== undefined ? tiles.find((x) => x.i === placed[k]) : undefined;
           return (
@@ -354,7 +358,7 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
           );
         })}
       </div>
-      <div className="tiles" dir={script === 'Shahmukhi' ? 'rtl' : 'ltr'}>
+      <div className="tiles" dir="ltr">
         {tiles.map(({ g, i }) => (
           // letter tiles never run out or gray out (tap again for a double letter); word tiles are used once
           <button type="button" key={i} className="tile" disabled={(wordMode && placed.includes(i)) || result !== null} onClick={() => tap(i)}>

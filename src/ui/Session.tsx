@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
-import { buildSession, insertRetry, lexOf, mutateForRetry, SCORED, type Step } from '../engine/session';
+import { buildSession, insertRetry, lexOf, mutateForRetry, SCORED, stepTexts, type Step } from '../engine/session';
 import { commitSession, ratingFromLatency, type ItemOutcome } from '../engine/scheduler';
 import { COINS, DAILY_GOAL, dayKey, levelOf, saveProgress, todayXp, XP } from '../engine/store';
-import { getVoiceSource } from '../audio/tts';
+import { getVoiceSource, prefetchTexts } from '../audio/tts';
 import { sfx } from '../audio/sfx';
 import { Badge } from './common';
 import { Ctx, useApp } from '../ctx';
@@ -12,6 +12,7 @@ import { Speak } from './Speak';
 import { Dialogue } from './Dialogue';
 import { SongFull, SongLine } from './Song';
 import { Fluency } from './Fluency';
+import { FreeTalk, Story, StoryQuestion } from './Story';
 import { lexMap } from '../content/index';
 
 const buzz = (ms: number) => {
@@ -32,8 +33,8 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
   const app = useApp();
   const { pack, progress, setProgress, settings } = app;
   const course = pack.courses.find((c) => c.unit_ids.includes(unitId));
-  const hard = course?.level === 'C1' || course?.level === 'B2';
-  // Hard courses: text hidden until asked for, natural speed
+  const hard = course?.level === 'C1';
+  // Hard (C1) courses: text hidden until asked for, natural speed. The phase-4 path stays in easy Swedish.
   const ctx = useMemo(
     () => (hard ? { ...app, settings: { ...settings, mode: 'associative' as const, rate: Math.max(settings.rate, 1) } } : app),
     [app, hard, settings],
@@ -115,6 +116,11 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
   useEffect(() => {
     if (summary) celebrate();
   }, [summary]);
+
+  // fetch this lesson's audio up front (in the voices it will use), so it survives a bad connection
+  useEffect(() => {
+    void prefetchTexts(stepTexts(pack, initial), pack.tts_lang);
+  }, [pack, initial]);
 
   const step = queue[i];
 
@@ -281,7 +287,10 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
           {step.kind === 'tiles' && <Tiles {...props} />}
           {step.kind === 'cloze' && <Cloze {...props} />}
           {step.kind === 'article' && <Article {...props} />}
-          {step.kind === 'speak' && <Speak {...props} />}
+          {(step.kind === 'speak' || step.kind === 'transform') && <Speak {...props} />}
+          {step.kind === 'story' && <Story {...props} />}
+          {step.kind === 'story_q' && <StoryQuestion {...props} />}
+          {step.kind === 'free_talk' && <FreeTalk {...props} />}
           {step.kind === 'dialogue' && <Dialogue {...props} />}
           {step.kind === 'song_line' && <SongLine {...props} />}
           {step.kind === 'song_full' && <SongFull {...props} />}
