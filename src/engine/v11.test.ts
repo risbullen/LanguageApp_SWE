@@ -4,6 +4,10 @@ import { buildSession, type Step } from './session';
 import { emptyProgress } from './store';
 import { sprintSentences } from './sprint';
 import { pathUnits } from './curriculum';
+import { assumedKnown } from './curriculum';
+import type { Pack } from '../content/schema';
+/** A learner who has done everything taught before this unit. */
+const ready = (pack: Pack, unitId: string) => ({ ...emptyProgress(), introduced: assumedKnown(pack, unitId) });
 
 const sv = PACKS.find((p) => p.target_language === 'sv')!;
 const pa = PACKS.find((p) => p.target_language === 'pa')!;
@@ -70,7 +74,7 @@ describe('v0.11 Punjabi prototype mirrors the Swedish one', () => {
 
   it('every Punjabi unit builds a session that ends in a conversation (or the song), within 15 steps', () => {
     for (const u of pa.units.filter((x) => !x.planned)) {
-      const steps = buildSession(pa, u.id, emptyProgress(), { rng: seeded(9) });
+      const steps = buildSession(pa, u.id, ready(pa, u.id), { rng: seeded(9) });
       expect(steps.length, u.id).toBeLessThanOrEqual(15);
       const last = steps.at(-1)!.kind;
       expect(last, u.id).toBe(u.song ? 'song_full' : u.id.startsWith('gur') ? last : 'dialogue');
@@ -95,7 +99,7 @@ describe('v0.11 Punjabi prototype mirrors the Swedish one', () => {
     const NOT_AUDIO = new Set(['tiles', 'cloze', 'article', 'read']);
     const sec = (s: Step) => (s.kind === 'dialogue' ? 100 : s.kind === 'prime' ? 15 * s.lexIds.length : s.kind === 'fluency' ? 180 : 15);
     for (const u of pa.units.filter((x) => !x.planned && !x.song && !x.id.startsWith('gur'))) {
-      const steps = buildSession(pa, u.id, emptyProgress(), { rng: seeded(11) });
+      const steps = buildSession(pa, u.id, ready(pa, u.id), { rng: seeded(11) });
       const total = steps.reduce((a, s) => a + sec(s), 0);
       const audio = steps.filter((s) => !NOT_AUDIO.has(s.kind)).reduce((a, s) => a + sec(s), 0);
       expect(audio / total, u.id).toBeGreaterThanOrEqual(0.7);

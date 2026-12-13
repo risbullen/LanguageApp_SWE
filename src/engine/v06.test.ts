@@ -3,6 +3,10 @@ import { PACKS } from '../content/index';
 import { buildSession, type Step } from './session';
 import { emptyProgress } from './store';
 import { matchSpeech, passes } from './match';
+import { assumedKnown } from './curriculum';
+import type { Pack } from '../content/schema';
+/** A learner who has done everything taught before this unit. */
+const ready = (pack: Pack, unitId: string) => ({ ...emptyProgress(), introduced: assumedKnown(pack, unitId) });
 
 const sv = PACKS[0];
 const seeded = (seed = 1) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
@@ -35,7 +39,7 @@ function budget(steps: Step[]) {
 describe('Four Strands budget (research: ≥70% listening/speaking, ≤25% explicit language focus)', () => {
   for (const u of sv.units.filter((x) => !x.song && !x.planned)) {
     it(`${u.id}: first session and a later session`, () => {
-      for (const p of [emptyProgress(), { ...emptyProgress(), introduced: u.lexicon_ids, rulesSeen: [u.id] }]) {
+      for (const p of [ready(sv, u.id), { ...ready(sv, u.id), introduced: [...ready(sv, u.id).introduced, ...u.lexicon_ids], rulesSeen: [u.id] }]) {
         const b = budget(buildSession(sv, u.id, p, { rng: seeded(11) }));
         expect(b.audio, 'audio-oral share').toBeGreaterThanOrEqual(0.7);
         expect(b.lfl, 'language-focus share').toBeLessThanOrEqual(0.25);
@@ -46,8 +50,8 @@ describe('Four Strands budget (research: ≥70% listening/speaking, ≤25% expli
 
 describe('speaking sprint (4-3-2)', () => {
   it('only once all words of the unit are known, right before the final conversation', () => {
-    expect(buildSession(sv, 'fika', emptyProgress(), { rng: seeded(2) }).some((s) => s.kind === 'fluency')).toBe(false);
-    const known = { ...emptyProgress(), introduced: sv.units.find((u) => u.id === 'fika')!.lexicon_ids };
+    expect(buildSession(sv, 'fika', ready(sv, 'fika'), { rng: seeded(2) }).some((s) => s.kind === 'fluency')).toBe(false);
+    const known = { ...ready(sv, 'fika'), introduced: [...ready(sv, 'fika').introduced, ...sv.units.find((u) => u.id === 'fika')!.lexicon_ids] };
     const steps = buildSession(sv, 'fika', known, { rng: seeded(2) });
     const at = steps.findIndex((s) => s.kind === 'fluency');
     expect(at).toBeGreaterThan(0);
@@ -57,9 +61,9 @@ describe('speaking sprint (4-3-2)', () => {
 
 describe('sound pairs', () => {
   it('pairs spelled differently (väg/vägg) run with text-to-speech; identical ones (anden) do not', () => {
-    const hemma = buildSession(sv, 'hemma', { ...emptyProgress(), rulesSeen: ['hemma'] }, { rng: seeded(3) });
+    const hemma = buildSession(sv, 'hemma', { ...ready(sv, 'hemma'), rulesSeen: ['hemma'] }, { rng: seeded(3) });
     expect(hemma.some((s) => s.kind === 'minimal_pair')).toBe(true);
-    const djur = buildSession(sv, 'djur', emptyProgress(), { rng: seeded(3) });
+    const djur = buildSession(sv, 'djur', ready(sv, 'djur'), { rng: seeded(3) });
     expect(djur.some((s) => s.kind === 'minimal_pair')).toBe(false);
   });
 });
@@ -78,7 +82,7 @@ describe('spoken Swedish', () => {
 describe('v0.7 lesson order', () => {
   it('every word is said on its own before a conversation uses it', () => {
     for (const u of sv.units.filter((x) => !x.song && x.lexicon_ids.length)) {
-      for (const p of [emptyProgress(), { ...emptyProgress(), introduced: u.lexicon_ids }]) {
+      for (const p of [ready(sv, u.id), { ...ready(sv, u.id), introduced: [...ready(sv, u.id).introduced, ...u.lexicon_ids] }]) {
         const steps = buildSession(sv, u.id, p, { rng: seeded(5) });
         const lastSpeak = steps.map((s) => s.kind).lastIndexOf('speak');
         const firstDialogue = steps.findIndex((s) => s.kind === 'dialogue');
@@ -112,7 +116,7 @@ describe('v0.7 sentence sprint', () => {
 describe('v0.8 "Read it" (script → phonetic)', () => {
   it('letter lessons read each new letter, with the right spelling among the options, and skip tiles/speaking', async () => {
     const pa = PACKS.find((p) => p.target_language === 'pa')!;
-    const steps = buildSession(pa, 'gur1', emptyProgress(), { rng: seeded(2) });
+    const steps = buildSession(pa, 'gur1', ready(pa, 'gur1'), { rng: seeded(2) });
     const reads = steps.filter((s) => s.kind === 'read') as { lexId: string; options: string[] }[];
     expect(reads.length).toBe(3);
     for (const r of reads) {
@@ -123,6 +127,6 @@ describe('v0.8 "Read it" (script → phonetic)', () => {
     expect(steps.some((s) => s.kind === 'tiles' || s.kind === 'speak')).toBe(false);
   });
   it('Swedish lessons have no "Read it" (Latin script)', () => {
-    expect(buildSession(sv, 'fika', emptyProgress(), { rng: seeded(2) }).some((s) => s.kind === 'read')).toBe(false);
+    expect(buildSession(sv, 'fika', ready(sv, 'fika'), { rng: seeded(2) }).some((s) => s.kind === 'read')).toBe(false);
   });
 });

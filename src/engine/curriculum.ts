@@ -38,6 +38,35 @@ function baseTokens(pack: Pack): Set<string> {
   return ts;
 }
 
+/**
+ * Runtime guard: words in a conversation the learner hasn't been taught yet, given the lexemes
+ * they know (introduced + this lesson's new ones). Empty = safe to offer.
+ * Conversations never introduce vocabulary.
+ */
+export function dialogueUnknown(pack: Pack, d: Dialogue, knownLexIds: Iterable<string>): string[] {
+  const lex = new Map(pack.lexicon.map((l) => [l.id, l]));
+  const known = baseTokens(pack);
+  for (const id of knownLexIds) {
+    const l = lex.get(id);
+    if (l) for (const t of lexTokens(l)) known.add(t);
+  }
+  return [...new Set(dialogueTexts(d).flatMap((t) => words(t)).filter((t) => !known.has(t)))];
+}
+
+/**
+ * Lexemes a learner is expected to know before starting a unit: the main-path units before it,
+ * or, for Extra practice and mini-courses, the whole main path (plus a mini's `requires`).
+ */
+export function assumedKnown(pack: Pack, unitId: string): string[] {
+  const path = pathUnits(pack);
+  const at = path.findIndex((u) => u.id === unitId);
+  if (at >= 0) return [...new Set(path.slice(0, at).flatMap((u) => u.lexicon_ids))];
+  const extras = extraUnits(pack);
+  const j = extras.findIndex((u) => u.id === unitId);
+  const before = [...path, ...(j >= 0 ? extras.slice(0, j) : [])];
+  return [...new Set(before.flatMap((u) => u.lexicon_ids))];
+}
+
 /** Tokens known after finishing main-path unit `index` (0-based). */
 export function knownTokensUpTo(pack: Pack, index: number): Set<string> {
   const lex = new Map(pack.lexicon.map((l) => [l.id, l]));
@@ -78,6 +107,62 @@ export function unitTexts(u: Unit): { where: string; text: string }[] {
 }
 
 export type Untaught = { unit: string; where: string; text: string; words: string[] };
+
+/** Extra-practice units in course order (they build on the whole main path, and on each other). */
+export function extraUnits(pack: Pack): Unit[] {
+  const byId = new Map(pack.units.map((u) => [u.id, u]));
+  return pack.courses
+    .filter((c) => c.level === 'extra')
+    .flatMap((c) => c.unit_ids.map((id) => byId.get(id)!))
+    .filter((u) => u && !u.planned);
+}
+
+/** Mini-course units (each builds on the main path only). Songs are fixed lyrics and are skipped. */
+export function miniUnits(pack: Pack): Unit[] {
+  const byId = new Map(pack.units.map((u) => [u.id, u]));
+  return pack.courses
+    .filter((c) => c.level === 'mini')
+    .flatMap((c) => c.unit_ids.map((id) => byId.get(id)!))
+    .filter((u) => u && !u.planned && !u.song);
+}
+
+/**
+ * Every untaught word in Extra practice and mini-courses. Extra unit k may use the main path,
+ * Extra units before it and its own words; a mini-course the main path and its own words.
+ * Short conversations inside them: the same, but only the unit words they `require`.
+ */
+export function untaughtOffPath(pack: Pack): Untaught[] {
+  const lex = new Map(pack.lexicon.map((l) => [l.id, l]));
+  const out: Untaught[] = [];
+  const path = pathUnits(pack);
+  const pathKnown = path.length ? knownTokensUpTo(pack, path.length - 1) : baseTokens(pack);
+  const add = (k: Set<string>, ids: string[]) => {
+    for (const id of ids) {
+      const l = lex.get(id);
+      if (l) for (const t of lexTokens(l)) k.add(t);
+    }
+  };
+  const checkUnit = (u: Unit, before: string[]) => {
+    const base = new Set(pathKnown);
+    add(base, before);
+    const own = new Set(base);
+    add(own, u.lexicon_ids);
+    const check = (where: string, text: string, k: Set<string>) => {
+      const bad = words(text).filter((t) => !k.has(t));
+      if (bad.length) out.push({ unit: u.id, where, text, words: bad });
+    };
+    for (const { where, text } of unitTexts(u)) check(where, text, own);
+    for (const m of u.mini_dialogues ?? []) {
+      const k = new Set(base);
+      add(k, m.requires);
+      for (const t of dialogueTexts(m)) check(m.id, t, k);
+    }
+  };
+  const extras = extraUnits(pack);
+  extras.forEach((u, j) => checkUnit(u, extras.slice(0, j).flatMap((x) => x.lexicon_ids)));
+  for (const u of miniUnits(pack)) checkUnit(u, []);
+  return out;
+}
 
 /** Every untaught word on the main path. Empty = closed loop. */
 export function untaught(pack: Pack): Untaught[] {

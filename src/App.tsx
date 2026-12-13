@@ -7,6 +7,8 @@ import { SoundGuide } from './ui/SoundGuide';
 import { Ctx } from './ctx';
 import { Home } from './ui/Home';
 import { Session } from './ui/Session';
+import { UnitIntro } from './ui/UnitIntro';
+import { nextUnit } from './engine/progress';
 import { SettingsScreen } from './ui/Settings';
 import { Shop } from './ui/Shop';
 import { onVoiceSource, setVoicesOff, unlockAudio, type VoiceSource } from './audio/tts';
@@ -28,6 +30,13 @@ export default function App() {
   const [progress, setProgress] = useState<Progress>(() => loadProgress(pack.pack_id));
   const [tab, setTab] = useState<Tab>('home');
   const [unit, setUnit] = useState<string | null>(null);
+  // a unit opens on its intro page (all its words), then runs lesson after lesson
+  const [inLesson, setInLesson] = useState(false);
+  const [run, setRun] = useState(0);
+  const openUnit = (id: string | null) => {
+    setUnit(id);
+    setInLesson(false);
+  };
 
   const [voice, setVoice] = useState<VoiceSource | null>(null);
 
@@ -89,11 +98,26 @@ export default function App() {
         )}
         {!learner || picking ? (
           <Learners onPick={pickLearner} current={learner} />
+        ) : unit && !inLesson ? (
+          <UnitIntro
+            unitId={unit}
+            onBack={() => openUnit(null)}
+            onStart={() => {
+              setRun((r) => r + 1);
+              setInLesson(true);
+            }}
+          />
         ) : unit ? (
-          <Session unitId={unit} onExit={() => setUnit(null)} />
+          <Session
+            key={run}
+            unitId={unit}
+            onExit={() => openUnit(null)}
+            onNextLesson={() => setRun((r) => r + 1)}
+            onNextUnit={nextUnit(pack, unit) ? () => openUnit(nextUnit(pack, unit)) : undefined}
+          />
         ) : (
           <>
-            {tab === 'home' && <Home onStart={setUnit} onShop={() => setTab('shop')} />}
+            {tab === 'home' && <Home onStart={openUnit} onShop={() => setTab('shop')} />}
             {tab === 'shop' && (
               <Shop onOpen={() => setTab('home')} />
             )}

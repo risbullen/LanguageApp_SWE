@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import confetti from 'canvas-confetti';
 import { buildSession, insertRetry, lexOf, mutateForRetry, SCORED, stepTexts, type Step } from '../engine/session';
 import { commitSession, ratingFromLatency, type ItemOutcome } from '../engine/scheduler';
-import { COINS, DAILY_GOAL, dayKey, levelOf, saveProgress, todayXp, XP } from '../engine/store';
+import { COINS, DAILY_GOAL, dayKey, levelOf, saveProgress, todayXp, XP, type Progress } from '../engine/store';
+import { lessonInfo, type LessonInfo } from '../engine/progress';
 import { getVoiceSource, prefetchTexts } from '../audio/tts';
 import { sfx } from '../audio/sfx';
 import { Badge } from './common';
@@ -29,7 +30,17 @@ export function celebrate() {
   confetti({ particleCount: 90, spread: 75, origin: { y: 0.7 }, colors: ['#005293', '#fecb00', '#10b981', '#ffffff'] });
 }
 
-export function Session({ unitId, onExit }: { unitId: string; onExit: () => void }) {
+export function Session({
+  unitId,
+  onExit,
+  onNextLesson,
+  onNextUnit,
+}: {
+  unitId: string;
+  onExit: () => void;
+  onNextLesson: () => void;
+  onNextUnit?: () => void;
+}) {
   const app = useApp();
   const { pack, progress, setProgress, settings } = app;
   const course = pack.courses.find((c) => c.unit_ids.includes(unitId));
@@ -45,6 +56,8 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
   const [i, setI] = useState(0);
   const [combo, setCombo] = useState(0);
   const [summary, setSummary] = useState<{
+    lesson: LessonInfo;
+    lessonDone: number;
     words: number;
     retried: number;
     firstTry: number;
@@ -123,41 +136,100 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
   }, [pack, initial]);
 
   const step = queue[i];
+  const unit = pack.units.find((u) => u.id === unitId)!;
+  const lesson = useMemo(() => lessonInfo(unit, progress), [unit]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const finish = (q: Step[]) => {
+  // progress as last saved: a lesson left half-way is saved, so finishing later only adds the rest
+  const base = useRef<Progress>(progress);
+
+  /**
+   * Save what the learner did in steps `done`. A finished lesson also counts the session, its
+   * bonus and the sprint; a partial one (✕ or the app closed) keeps the words met, the reviews,
+   * XP and coins earned so far — so leaving never loses work.
+   */
+  const commit = (done: Step[], partial: boolean): Progress => {
+    const p0 = base.current;
     const now = new Date();
-    const introduced = new Set(progress.introduced);
-    for (const s of q) if (s.kind === 'prime') s.lexIds.forEach((id) => introduced.add(id));
-    const unit = pack.units.find((u) => u.id === unitId)!;
-    const rulesSeen = new Set(progress.rulesSeen);
-    if (q.some((s) => s.kind === 'rule')) rulesSeen.add(unit.id);
-    const gained = xp.current + XP.session;
-    const earned = coins.current + COINS.session;
-    const dailyBefore = todayXp(progress, now);
-    const next = {
-      ...progress,
-      cards: commitSession(progress.cards, outcomes.current, now),
+    const introduced = new Set(p0.introduced);
+    for (const s of done) if (s.kind === 'prime') s.lexIds.forEach((id) => introduced.add(id));
+    const rulesSeen = new Set(p0.rulesSeen);
+    if (done.some((s) => s.kind === 'rule')) rulesSeen.add(unit.id);
+    const gained = xp.current + (partial ? 0 : XP.session);
+    const earned = coins.current + (partial ? 0 : COINS.session);
+    const dailyBefore = todayXp(p0, now);
+    const next: Progress = {
+      ...p0,
+      cards: commitSession(p0.cards, outcomes.current, now),
       introduced: [...introduced],
       rulesSeen: [...rulesSeen],
-      activeDays: [...new Set([...progress.activeDays, dayKey(now)])].slice(-120),
-      recent: [...progress.recent, ...recent.current].slice(-30),
-      sessions: { ...progress.sessions, [unitId]: (progress.sessions[unitId] ?? 0) + 1 },
-      dialogues: { ...progress.dialogues },
-      xp: progress.xp + gained,
-      coins: progress.coins + earned,
+      activeDays: [...new Set([...p0.activeDays, dayKey(now)])].slice(-120),
+      recent: [...p0.recent, ...recent.current].slice(-30),
+      sessions: partial ? p0.sessions : { ...p0.sessions, [unitId]: (p0.sessions[unitId] ?? 0) + 1 },
+      dialogues: { ...p0.dialogues },
+      xp: p0.xp + gained,
+      coins: p0.coins + earned,
       daily: { day: dayKey(now), xp: dailyBefore + gained },
     };
     for (const d of dialoguesDone.current) next.dialogues[d] = (next.dialogues[d] ?? 0) + 1;
-    if (sprintBest.current !== null)
-      next.sprintBest = { ...(progress.sprintBest ?? {}), [unitId]: Math.max(progress.sprintBest?.[unitId] ?? 0, sprintBest.current) };
+    if (!partial && sprintBest.current !== null)
+      next.sprintBest = { ...(p0.sprintBest ?? {}), [unitId]: Math.max(p0.sprintBest?.[unitId] ?? 0, sprintBest.current) };
     saveProgress(pack.pack_id, next);
     setProgress(next);
+    base.current = next;
+    return next;
+  };
+
+  // a partial save: afterwards the counters start from zero again (so nothing is counted twice),
+  // and going back past the save isn't possible
+  const savedUpTo = useRef(0);
+  const savePartial = () => {
+    if (summary || i <= savedUpTo.current) return;
+    commit(queue.slice(savedUpTo.current, i), true);
+    savedUpTo.current = i;
+    outcomes.current = {};
+    recent.current = [];
+    xp.current = 0;
+    coins.current = 0;
+    dialoguesDone.current = [];
+    history.current = [];
+    setCanGoBack(false);
+  };
+  const saveRef = useRef(savePartial);
+  saveRef.current = savePartial;
+  // closing the app or switching away mid-lesson saves too
+  useEffect(() => {
+    const onHide = () => {
+      if (document.visibilityState === 'hidden') saveRef.current();
+    };
+    const onPageHide = () => saveRef.current();
+    document.addEventListener('visibilitychange', onHide);
+    window.addEventListener('pagehide', onPageHide);
+    return () => {
+      document.removeEventListener('visibilitychange', onHide);
+      window.removeEventListener('pagehide', onPageHide);
+    };
+  }, []);
+  const leave = () => {
+    savePartial();
+    onExit();
+  };
+
+  const finish = (q: Step[]) => {
+    const now = new Date();
+    const dailyBefore = todayXp(base.current, now);
+    const xpBefore = base.current.xp;
+    const gained = xp.current + XP.session;
+    const earned = coins.current + COINS.session;
+    const next = commit(q.slice(savedUpTo.current), false);
+    const after = lessonInfo(unit, next);
     setSummary({
+      lesson: after,
+      lessonDone: lesson.current,
       words: Object.keys(outcomes.current).length,
       retried: Object.values(outcomes.current).filter((o) => o.lapsed).length,
       ...stats.current,
       xp: gained,
-      xpBefore: progress.xp,
+      xpBefore,
       coins: earned,
       bestCombo: bestCombo.current,
       dailyBefore,
@@ -246,8 +318,29 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
           </div>
           <XpGain before={summary.xpBefore} gained={summary.xp} />
           <DailyGoalLine before={summary.dailyBefore} gained={summary.xp} />
-          <button type="button" className="primary" onClick={onExit}>
-            Back
+          {summary.lesson.complete ? (
+            <div className="unit-complete">
+              <h3>🎉 Unit complete: {unit.title}</h3>
+              {unit.can_do && <p>Now you can: {unit.can_do}</p>}
+              {onNextUnit && (
+                <button type="button" className="primary" onClick={onNextUnit}>
+                  Next unit →
+                </button>
+              )}
+            </div>
+          ) : (
+            <div className="unit-next">
+              <p className="muted">
+                Lesson {summary.lessonDone} of {summary.lesson.total} done. Lesson {summary.lesson.current} brings the next words
+                {summary.lesson.current === summary.lesson.total && unit.dialogue ? ' and the conversation' : ''}.
+              </p>
+              <button type="button" className="primary" onClick={onNextLesson}>
+                Next lesson →
+              </button>
+            </div>
+          )}
+          <button type="button" className={summary.lesson.complete && onNextUnit ? '' : 'secondary'} onClick={onExit}>
+            Back home
           </button>
         </div>
       </div>
@@ -265,11 +358,16 @@ export function Session({ unitId, onExit }: { unitId: string; onExit: () => void
           <button type="button" className="icon-btn" onClick={goBack} disabled={!canGoBack} aria-label="Go back one step" title="Go back one step">
             ↶
           </button>
-          <button type="button" className="icon-btn" onClick={onExit} aria-label="Leave session">
+          <button type="button" className="icon-btn" onClick={leave} aria-label="Leave session (your progress is saved)" title="Leave (progress is saved)">
             ✕
           </button>
-          <div className="bar" role="progressbar" aria-valuenow={progressPct} aria-valuemin={0} aria-valuemax={100}>
-            <div style={{ width: `${progressPct}%` }} />
+          <div className="session-bar">
+            <span className="lesson-of">
+              Lesson {lesson.current} of {lesson.total} · {unit.title}
+            </span>
+            <div className="bar" role="progressbar" aria-valuenow={progressPct} aria-valuemin={0} aria-valuemax={100}>
+              <div style={{ width: `${progressPct}%` }} />
+            </div>
           </div>
           {combo >= 3 && (
             <span className="combo" key={combo} aria-label={`${combo} in a row`}>

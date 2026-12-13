@@ -1,0 +1,81 @@
+import { audioId, lexMap, sayOf, singlePicture } from '../content/index';
+import { lessonInfo } from '../engine/progress';
+import { useApp } from '../ctx';
+import { Phonetic, ScriptText, SpeakerButton, useText } from './common';
+
+/**
+ * The first page of a unit: what you'll be able to do, and every word and phrase it teaches
+ * (picture, text, English, sound). Conversations only use these and earlier words.
+ */
+export function UnitIntro({ unitId, onStart, onBack }: { unitId: string; onStart: () => void; onBack: () => void }) {
+  const { pack, progress, script } = useApp();
+  const t = useText();
+  const unit = pack.units.find((u) => u.id === unitId)!;
+  const course = pack.courses.find((c) => c.unit_ids.includes(unitId));
+  const lex = lexMap(pack);
+  const known = new Set(progress.introduced);
+  const li = lessonInfo(unit, progress);
+  const items = unit.lexicon_ids.map((id) => lex.get(id)!).filter(Boolean);
+  const canDo = unit.can_do ?? unit.about ?? course?.tagline;
+  return (
+    <div className="screen unit-intro">
+      <header className="intro-head">
+        <button type="button" className="icon-btn" onClick={onBack} aria-label="Back home">
+          ←
+        </button>
+        <span className="muted small">{course?.title}</span>
+      </header>
+      <div className="intro-title">
+        <span className="intro-visual" aria-hidden="true">
+          {unit.visual}
+        </span>
+        <h2>{unit.title}</h2>
+      </div>
+      {canDo && (
+        <p className="can-do">
+          <strong>You’ll be able to:</strong> {canDo}
+        </p>
+      )}
+      {items.length > 0 && (
+        <>
+          <h3 className="intro-sub">
+            In this unit · {items.length} {items.length === 1 ? 'word' : 'words and phrases'}
+          </h3>
+          <ul className="intro-words">
+            {items.map((l) => {
+              const f = l.forms[0];
+              const pic = singlePicture(l);
+              return (
+                <li key={l.id} className={known.has(l.id) ? 'met' : ''}>
+                  <span className="intro-pic" aria-hidden="true">
+                    {pic ?? '💬'}
+                  </span>
+                  <span className="intro-text">
+                    <ScriptText script={script}>{t(f)}</ScriptText>
+                    <Phonetic form={f} />
+                    <span className="intro-en">{f.en}</span>
+                  </span>
+                  {known.has(l.id) && (
+                    <span className="intro-met" aria-label="already met">
+                      ✓
+                    </span>
+                  )}
+                  <SpeakerButton audioId={audioId(l.id, f.tag)} text={sayOf(f)} label={`Listen: ${f.en}`} />
+                </li>
+              );
+            })}
+          </ul>
+          <p className="muted small">The conversations in this unit only use these words and ones you’ve learnt before.</p>
+        </>
+      )}
+      <div className="intro-start">
+        <span className="muted">
+          {li.complete ? `All ${li.total} lessons done. Practise again any time.` : `Lesson ${li.current} of ${li.total}`}
+        </span>
+        <button type="button" className="primary" onClick={onStart}>
+          {li.complete ? 'Practise' : li.current > 1 || items.some((l) => known.has(l.id)) ? 'Continue lesson' : 'Start lesson'} →
+        </button>
+      </div>
+    </div>
+  );
+}

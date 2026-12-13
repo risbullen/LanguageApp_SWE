@@ -3,6 +3,7 @@ import { lexMap } from '../content/index';
 import type { Progress } from './store';
 import { isDue } from './scheduler';
 import { usableCombos } from './vocab';
+import { dialogueUnknown } from './curriculum';
 
 /**
  * The session loop from the research, in order:
@@ -334,8 +335,10 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   // Two per session whenever two different ones are possible.
   const known = new Set([...introduced, ...fresh]);
   const capstoneReady = !!unit.dialogue && unit.lexicon_ids.every((id) => known.has(id));
-  const minis = eligibleMinis(unit, known, fresh, progress.dialogues);
-  const endDialogue: Exercise | null = capstoneReady
+  // guard: a conversation is only offered when every word in it has been taught
+  const capstoneSafe = capstoneReady && dialogueUnknown(pack, unit.dialogue!, known).length === 0;
+  const minis = eligibleMinis(unit, known, fresh, progress.dialogues).filter((m) => dialogueUnknown(pack, m, known).length === 0);
+  const endDialogue: Exercise | null = capstoneSafe
     ? { kind: 'dialogue', unitId: unit.id }
     : minis.length
       ? { kind: 'dialogue', unitId: unit.id, dialogueId: minis[0].id }
@@ -356,7 +359,7 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   }
 
   // … and only then used in a conversation
-  const midMini = capstoneReady ? minis[0] : minis[1];
+  const midMini = capstoneSafe ? minis[0] : minis[1];
   if (midMini) ex.push({ kind: 'dialogue', unitId: unit.id, dialogueId: midMini.id });
 
   // fluency: once every word of the unit is known, a timed speaking sprint (no corrections)

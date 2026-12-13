@@ -1,6 +1,6 @@
 import type { Course } from '../content/schema';
 import { DAILY_GOAL, levelOf, todayXp } from '../engine/store';
-import { courseProgress, unitProgress } from '../engine/progress';
+import { courseProgress, lessonInfo, unitProgress } from '../engine/progress';
 import { useApp } from '../ctx';
 import { lexMap } from '../content/index';
 import { useText } from './common';
@@ -44,7 +44,10 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
   const trackUnits = tracks.flatMap((c) => c.unit_ids).filter((id) => !isPlanned(id));
   const prog = new Map(pack.units.map((u) => [u.id, unitProgress(u, progress)]));
   const suggested =
-    trackUnits.find((id) => (prog.get(id)?.seen ?? 1) < 1) ??
+    trackUnits.find((id) => {
+      const u = pack.units.find((x) => x.id === id);
+      return u && pack.courses.find((c) => c.unit_ids.includes(id))?.level !== 'extra' && !lessonInfo(u, progress).complete;
+    }) ??
     [...trackUnits].sort((a, b) => (prog.get(b)?.due ?? 0) - (prog.get(a)?.due ?? 0))[0];
 
   const unitRow = (uid: string) => {
@@ -70,17 +73,18 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
       .filter((l) => l && l.pos !== 'phrase')
       .slice(0, 4)
       .map((l) => t(l!.forms[0]));
+    const li = lessonInfo(u, progress);
     const status = u.song
       ? p.seen
         ? 'Sing it again'
         : 'Learn the song'
-      : p.seen < 1
+      : !li.complete
         ? p.seen > 0
-          ? 'New words left'
-          : 'Start'
+          ? `Lesson ${li.current} of ${li.total}`
+          : `Start · ${li.total} lesson${li.total > 1 ? 's' : ''}`
         : p.due
-          ? `${p.due} to review`
-          : 'Practise again';
+          ? `✓ Done · ${p.due} to review`
+          : '✓ Done · practise again';
     const isNext = uid === suggested;
     return (
       <li key={uid}>

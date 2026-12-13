@@ -1,7 +1,7 @@
 // Prints the difficulty curve of each pack's main path and fails if any word is used before it's taught.
 // Usage: npx tsx scripts/check-curriculum.ts
 import { Pack } from '../src/content/schema';
-import { knownTokensUpTo, pathUnits, rampBreaches, rampFor, storyWords, untaught } from '../src/engine/curriculum';
+import { knownTokensUpTo, pathUnits, rampBreaches, rampFor, storyWords, untaught, untaughtOffPath } from '../src/engine/curriculum';
 import { rawPacks } from './load-packs';
 
 let failed = false;
@@ -30,10 +30,11 @@ for (const [name, raw] of rawPacks()) {
     console.log(cols.join(''));
   });
   const bad = untaught(pack);
+  const off = untaughtOffPath(pack);
   const ramp = rampBreaches(pack);
-  for (const b of bad) console.error(`✗ ${b.unit} ${b.where}: untaught ${b.words.join(', ')} in “${b.text}”`);
+  for (const b of [...bad, ...off]) console.error(`✗ ${b.unit} ${b.where}: untaught ${b.words.join(', ')} in “${b.text}”`);
   for (const r of ramp) console.error(`✗ ramp ${r}`);
-  console.log(`${bad.length} untaught, ${ramp.length} ramp breaches\n`);
-  if (bad.length || ramp.length) failed = true;
+  console.log(`${bad.length} untaught, ${ramp.length} ramp breaches; extra practice & mini-courses: ${off.length} untaught\n`);
+  if (bad.length || off.length || ramp.length) failed = true;
 }
 process.exit(failed ? 1 : 0);
