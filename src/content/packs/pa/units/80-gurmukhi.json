@@ -1,0 +1,495 @@
+{
+  "units": [
+    {
+      "id": "gur1",
+      "title": "Letters 1",
+      "visual": "ਕ",
+      "about": "Ten letters and how they sound: ਸ ਹ ਕ ਗ ਤ ਦ ਨ ਮ ਰ ਲ",
+      "lexicon_ids": [
+        "pa_l_sassa",
+        "pa_l_haha",
+        "pa_l_kakka",
+        "pa_l_gagga",
+        "pa_l_tatta",
+        "pa_l_dadda",
+        "pa_l_nanna",
+        "pa_l_mamma",
+        "pa_l_rarra",
+        "pa_l_lalla",
+        "pa_l_aira"
+      ],
+      "tip": "Every Gurmukhi letter carries a built-in short \"a\": ਕ is ka, ਮ is ma. To write a different vowel you add a vowel sign.",
+      "tip_examples": [
+        [
+          "ਕ",
+          "ka",
+          "ka"
+        ],
+        [
+          "ਮ",
+          "ma",
+          "ma"
+        ],
+        [
+          "ਕਮ",
+          "kam (less)",
+          "kam"
+        ]
+      ]
+    },
+    {
+      "id": "gur2",
+      "title": "Vowel signs",
+      "visual": "ਕਾ",
+      "about": "The vowel signs: ਕਾ ਕਿ ਕੀ ਕੁ ਕੂ ਕੇ ਕੈ ਕੋ ਕੌ",
+      "lexicon_ids": [
+        "pa_v_0",
+        "pa_v_1",
+        "pa_v_2",
+        "pa_v_3",
+        "pa_v_4",
+        "pa_v_5",
+        "pa_v_6",
+        "pa_v_7",
+        "pa_v_8"
+      ],
+      "tip": "Vowel signs sit around the letter, and one of them is written before it but said after: ਿ in ਕਿ (ki).",
+      "tip_examples": [
+        [
+          "ਕਾ",
+          "kaa",
+          "kaa"
+        ],
+        [
+          "ਕਿ",
+          "ki (sign before, sound after!)",
+          "ki"
+        ],
+        [
+          "ਕੀ",
+          "kee",
+          "kee"
+        ]
+      ]
+    },
+    {
+      "id": "gur3",
+      "title": "First words",
+      "visual": "ਘਰ",
+      "about": "Read real words: ਘਰ ਮਾਂ ਨਾਮ ਦਿਲ ਕੰਮ",
+      "lexicon_ids": [
+        "pa_w_ghar",
+        "pa_w_maan",
+        "pa_w_naam",
+        "pa_w_dil",
+        "pa_w_kamm"
+      ],
+      "tip": "ਘ at the start of a word is not \"gh\": say k with a low, dipping tone. ਘਰ sounds like kàr.",
+      "tip_examples": [
+        [
+          "ਘਰ",
+          "ghar → kàr (low tone)",
+          "ghar · low tone"
+        ],
+        [
+          "ਕੰਮ",
+          "kamm: ੰ adds an n/m sound",
+          "kamm"
+        ],
+        [
+          "ਮਾਂ",
+          "maan: ਂ makes the vowel nasal",
+          "maan (nasal)"
+        ]
+      ]
+    }
+  ],
+  "lexicon": [
+    {
+      "id": "pa_l_sassa",
+      "visual": "ਸ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਸ",
+          "alt": {
+            "Phonetic": "sa (sassa)"
+          },
+          "en": "s, as in sun",
+          "say": "ਸੱਸਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_haha",
+      "visual": "ਹ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਹ",
+          "alt": {
+            "Phonetic": "ha (haha)"
+          },
+          "en": "h, as in hat",
+          "say": "ਹਾਹਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_kakka",
+      "visual": "ਕ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕ",
+          "alt": {
+            "Phonetic": "ka (kakka)"
+          },
+          "en": "k, as in skate (no puff of air)",
+          "say": "ਕੱਕਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_gagga",
+      "visual": "ਗ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਗ",
+          "alt": {
+            "Phonetic": "ga (gagga)"
+          },
+          "en": "g, as in go",
+          "say": "ਗੱਗਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_tatta",
+      "visual": "ਤ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਤ",
+          "alt": {
+            "Phonetic": "ta (soft) (tatta)"
+          },
+          "en": "soft t: tongue on the teeth",
+          "say": "ਤੱਤਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_dadda",
+      "visual": "ਦ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਦ",
+          "alt": {
+            "Phonetic": "da (soft) (dadda)"
+          },
+          "en": "soft d: tongue on the teeth",
+          "say": "ਦੱਦਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_nanna",
+      "visual": "ਨ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਨ",
+          "alt": {
+            "Phonetic": "na (nanna)"
+          },
+          "en": "n, as in no",
+          "say": "ਨੱਨਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_mamma",
+      "visual": "ਮ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਮ",
+          "alt": {
+            "Phonetic": "ma (mamma)"
+          },
+          "en": "m, as in mum",
+          "say": "ਮੱਮਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_rarra",
+      "visual": "ਰ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਰ",
+          "alt": {
+            "Phonetic": "ra (rarra)"
+          },
+          "en": "r, tapped",
+          "say": "ਰਾਰਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_lalla",
+      "visual": "ਲ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਲ",
+          "alt": {
+            "Phonetic": "la (lalla)"
+          },
+          "en": "l, as in love",
+          "say": "ਲੱਲਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_l_aira",
+      "visual": "ਅ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਅ",
+          "alt": {
+            "Phonetic": "a / aa (aira)"
+          },
+          "en": "carrier for a-vowels at the start of a word",
+          "say": "ਐੜਾ"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_0",
+      "visual": "ਕਾ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕਾ",
+          "alt": {
+            "Phonetic": "kaa"
+          },
+          "en": "long aa: ਾ comes after"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_1",
+      "visual": "ਕਿ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕਿ",
+          "alt": {
+            "Phonetic": "ki"
+          },
+          "en": "short i: ਿ is written BEFORE, said after"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_2",
+      "visual": "ਕੀ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕੀ",
+          "alt": {
+            "Phonetic": "kee"
+          },
+          "en": "long ee: ੀ after"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_3",
+      "visual": "ਕੁ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕੁ",
+          "alt": {
+            "Phonetic": "ku"
+          },
+          "en": "short u: ੁ underneath"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_4",
+      "visual": "ਕੂ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕੂ",
+          "alt": {
+            "Phonetic": "koo"
+          },
+          "en": "long oo: ੂ underneath"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_5",
+      "visual": "ਕੇ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕੇ",
+          "alt": {
+            "Phonetic": "ke"
+          },
+          "en": "e as in café: ੇ on top"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_6",
+      "visual": "ਕੈ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕੈ",
+          "alt": {
+            "Phonetic": "kai"
+          },
+          "en": "ai as in 'Kate' said open: ੈ on top"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_7",
+      "visual": "ਕੋ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕੋ",
+          "alt": {
+            "Phonetic": "ko"
+          },
+          "en": "o as in 'go': ੋ on top"
+        }
+      ]
+    },
+    {
+      "id": "pa_v_8",
+      "visual": "ਕੌ",
+      "pos": "letter",
+      "forms": [
+        {
+          "tag": "letter",
+          "text": "ਕੌ",
+          "alt": {
+            "Phonetic": "kau"
+          },
+          "en": "au as in 'caught': ੌ on top"
+        }
+      ]
+    },
+    {
+      "id": "pa_w_ghar",
+      "visual": "🏠",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਘਰ",
+          "alt": {
+            "Phonetic": "ghar · low tone"
+          },
+          "en": "house / home"
+        }
+      ]
+    },
+    {
+      "id": "pa_w_maan",
+      "visual": "👩",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਮਾਂ",
+          "alt": {
+            "Phonetic": "maan (nasal n)"
+          },
+          "en": "mother"
+        }
+      ]
+    },
+    {
+      "id": "pa_w_naam",
+      "visual": "🏷️",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਨਾਮ",
+          "alt": {
+            "Phonetic": "naam"
+          },
+          "en": "name"
+        }
+      ]
+    },
+    {
+      "id": "pa_w_dil",
+      "visual": "❤️",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਦਿਲ",
+          "alt": {
+            "Phonetic": "dil (soft d)"
+          },
+          "en": "heart"
+        }
+      ]
+    },
+    {
+      "id": "pa_w_kamm",
+      "visual": "💼",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਕੰਮ",
+          "alt": {
+            "Phonetic": "kamm (hold the m)"
+          },
+          "en": "work"
+        }
+      ]
+    }
+  ]
+}

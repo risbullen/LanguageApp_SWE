@@ -1,0 +1,945 @@
+{
+  "unit": {
+    "id": "pa15_billi",
+    "title": "Jasleen di billi",
+    "visual": "🐈",
+    "phase": 3,
+    "about": "Story: Jasleen's cat is gone. Say where things are.",
+    "can_do": "I can say where things are (under, behind, in) and follow a search story.",
+    "lexicon_ids": [
+      "pa15_guaach",
+      "pa15_labhna",
+      "pa_manja",
+      "pa15_hetth",
+      "pa15_pichhe",
+      "pa15_bagicha",
+      "pa15_pata"
+    ],
+    "tip": "Place words come AFTER the thing: ਮੰਜੇ ਹੇਠਾਂ (under the bed), ਘਰ ਦੇ ਪਿੱਛੇ (behind the house), ਬਗ਼ੀਚੇ ਵਿੱਚ (in the garden). The word before often changes: ਮੰਜਾ → ਮੰਜੇ ਹੇਠਾਂ.",
+    "tip_examples": [
+      [
+        "ਮੰਜੇ ਹੇਠਾਂ",
+        "under the bed",
+        "manje hethaan"
+      ],
+      [
+        "ਘਰ ਦੇ ਪਿੱਛੇ",
+        "behind the house",
+        "kàr de pichhe"
+      ],
+      [
+        "ਬਗ਼ੀਚੇ ਵਿੱਚ",
+        "in the garden",
+        "bagheeche vich"
+      ]
+    ],
+    "story": {
+      "kind": "story",
+      "title": "ਜਸਲੀਨ ਦੀ ਬਿੱਲੀ",
+      "sentences": [
+        {
+          "text": "ਜਸਲੀਨ ਦੀ ਇੱਕ ਛੋਟੀ ਬਿੱਲੀ ਹੈ।",
+          "en": "Jasleen has a small cat.",
+          "visual": "👧🐈",
+          "alt": {
+            "Phonetic": "Jasleen di ikk chhoti billi hai."
+          }
+        },
+        {
+          "text": "ਬਿੱਲੀ ਦਾ ਨਾਮ ਮੋਤੀ ਹੈ।",
+          "en": "The cat's name is Moti.",
+          "visual": "🐈",
+          "alt": {
+            "Phonetic": "billi daa naam Moti hai."
+          }
+        },
+        {
+          "text": "ਮੋਤੀ ਬਹੁਤ ਸੋਹਣੀ ਹੈ।",
+          "en": "Moti is very pretty.",
+          "visual": "😍",
+          "alt": {
+            "Phonetic": "Moti bahut sohni hai."
+          }
+        },
+        {
+          "text": "ਕੱਲ੍ਹ ਮੋਤੀ ਗੁਆਚ ਗਈ!",
+          "en": "Yesterday Moti was lost!",
+          "visual": "❓",
+          "alt": {
+            "Phonetic": "kallh Moti guaach gai!"
+          }
+        },
+        {
+          "text": "ਜਸਲੀਨ ਨੇ ਘਰ ਵਿੱਚ ਲੱਭਿਆ।",
+          "en": "Jasleen looked in the house.",
+          "visual": "🏠🔍",
+          "alt": {
+            "Phonetic": "Jasleen ne kàr vich labbiaa."
+          }
+        },
+        {
+          "text": "ਉਸ ਨੇ ਮੰਜੇ ਹੇਠਾਂ ਲੱਭਿਆ।",
+          "en": "She looked under the bed.",
+          "visual": "🛏️",
+          "alt": {
+            "Phonetic": "us ne manje hethaan labbiaa."
+          }
+        },
+        {
+          "text": "ਉਸ ਨੇ ਮੰਜੇ ਦੇ ਪਿੱਛੇ ਵੀ ਲੱਭਿਆ।",
+          "en": "She looked behind the bed too.",
+          "visual": "🛏️🔍",
+          "alt": {
+            "Phonetic": "us ne manje de pichhe vi labbiaa."
+          }
+        },
+        {
+          "text": "ਮੋਤੀ ਉੱਥੇ ਨਹੀਂ ਸੀ।",
+          "en": "Moti was not there.",
+          "visual": "🚫",
+          "alt": {
+            "Phonetic": "Moti utthe nahin si."
+          }
+        },
+        {
+          "text": "ਫਿਰ ਉਸ ਨੇ ਬਗ਼ੀਚੇ ਵਿੱਚ ਲੱਭਿਆ।",
+          "en": "Then she looked in the garden.",
+          "visual": "🌳",
+          "alt": {
+            "Phonetic": "phir us ne bagheeche vich labbiaa."
+          }
+        },
+        {
+          "text": "ਮੋਤੀ ਬਗ਼ੀਚੇ ਵਿੱਚ ਵੀ ਨਹੀਂ ਸੀ।",
+          "en": "Moti was not in the garden either.",
+          "visual": "🚫",
+          "alt": {
+            "Phonetic": "Moti bagheeche vich vi nahin si."
+          }
+        },
+        {
+          "text": "ਜਸਲੀਨ ਖ਼ੁਸ਼ ਨਹੀਂ ਸੀ।",
+          "en": "Jasleen was not happy.",
+          "visual": "😢",
+          "alt": {
+            "Phonetic": "Jasleen khush nahin si."
+          }
+        },
+        {
+          "text": "ਉਸ ਨੇ ਦਾਦਾ ਜੀ ਨੂੰ ਫ਼ੋਨ ਕੀਤਾ।",
+          "en": "She called Dadaji.",
+          "visual": "📞",
+          "alt": {
+            "Phonetic": "us ne daadaa ji nu phone keetaa."
+          }
+        },
+        {
+          "text": "– ਦਾਦਾ ਜੀ, ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+          "en": "– Dadaji, my cat is lost!",
+          "visual": "👧",
+          "alt": {
+            "Phonetic": "– daadaa ji, meri billi guaach gai hai!"
+          }
+        },
+        {
+          "text": "– ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ, ਪਰ ਮੈਂ ਆਉਂਦਾ ਹਾਂ!",
+          "en": "– I don't know, but I'm coming!",
+          "visual": "👴",
+          "alt": {
+            "Phonetic": "– mainu nahin pataa, par main aaundaa haan!"
+          }
+        },
+        {
+          "text": "ਦਾਦਾ ਜੀ ਆਏ।",
+          "en": "Dadaji came.",
+          "visual": "👴🚶",
+          "alt": {
+            "Phonetic": "daadaa ji aae."
+          }
+        },
+        {
+          "text": "ਦਾਦਾ ਜੀ ਨੇ ਚਾਹ ਬਣਾਈ।",
+          "en": "Dadaji made tea.",
+          "visual": "🍵",
+          "alt": {
+            "Phonetic": "daadaa ji ne chaah banaai."
+          }
+        },
+        {
+          "text": "ਫਿਰ ਮੋਤੀ ਆਈ!",
+          "en": "Then Moti came!",
+          "visual": "🐈",
+          "alt": {
+            "Phonetic": "phir Moti aai!"
+          }
+        },
+        {
+          "text": "ਮੋਤੀ ਦਾਦਾ ਜੀ ਦੇ ਪਿੱਛੇ ਆਈ ਸੀ!",
+          "en": "Moti had come behind Dadaji!",
+          "visual": "👴🐈",
+          "alt": {
+            "Phonetic": "Moti daadaa ji de pichhe aai si!"
+          }
+        },
+        {
+          "text": "ਮੋਤੀ ਨੇ ਥੋੜ੍ਹਾ ਪਾਣੀ ਪੀਤਾ।",
+          "en": "Moti drank a little water.",
+          "visual": "🐈💧",
+          "alt": {
+            "Phonetic": "Moti ne thorhaa paani peetaa."
+          }
+        },
+        {
+          "text": "ਜਸਲੀਨ ਬਹੁਤ ਖ਼ੁਸ਼ ਸੀ।",
+          "en": "Jasleen was very happy.",
+          "visual": "😃",
+          "alt": {
+            "Phonetic": "Jasleen bahut khush si."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "text": "ਬਿੱਲੀ ਦਾ ਨਾਮ ਕੀ ਹੈ?",
+          "en": "What is the cat's name?",
+          "answers": [
+            "ਮੋਤੀ",
+            "ਉਸ ਦਾ ਨਾਮ ਮੋਤੀ ਹੈ"
+          ],
+          "alt": {
+            "Phonetic": "billi daa naam ki hai?"
+          }
+        },
+        {
+          "text": "ਮੋਤੀ ਮੰਜੇ ਹੇਠਾਂ ਸੀ?",
+          "en": "Was Moti under the bed?",
+          "answers": [
+            "ਨਹੀਂ",
+            "ਨਹੀਂ ਜੀ",
+            "ਨਹੀਂ, ਉੱਥੇ ਨਹੀਂ ਸੀ"
+          ],
+          "alt": {
+            "Phonetic": "Moti manje hethaan si?"
+          }
+        },
+        {
+          "text": "ਜਸਲੀਨ ਨੇ ਦਾਦਾ ਜੀ ਨੂੰ ਫ਼ੋਨ ਕੀਤਾ ਜਾਂ ਮੰਮੀ ਜੀ ਨੂੰ?",
+          "en": "Did Jasleen call Dadaji or Mummy ji?",
+          "answers": [
+            "ਦਾਦਾ ਜੀ ਨੂੰ",
+            "ਦਾਦਾ ਜੀ"
+          ],
+          "alt": {
+            "Phonetic": "Jasleen ne daadaa ji nu phone keetaa jaan Mummy ji nu?"
+          }
+        },
+        {
+          "text": "ਦਾਦਾ ਜੀ ਨੇ ਕੀ ਬਣਾਇਆ?",
+          "en": "What did Dadaji make?",
+          "answers": [
+            "ਚਾਹ",
+            "ਉਸ ਨੇ ਚਾਹ ਬਣਾਈ"
+          ],
+          "alt": {
+            "Phonetic": "daadaa ji ne ki banaaiaa?"
+          }
+        },
+        {
+          "text": "ਜਸਲੀਨ ਖ਼ੁਸ਼ ਸੀ?",
+          "en": "Was Jasleen happy?",
+          "answers": [
+            "ਹਾਂ",
+            "ਹਾਂ ਜੀ",
+            "ਹਾਂ, ਬਹੁਤ ਖ਼ੁਸ਼"
+          ],
+          "alt": {
+            "Phonetic": "Jasleen khush si?"
+          }
+        }
+      ]
+    },
+    "combos": [
+      {
+        "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+        "en": "My cat is lost!",
+        "alt": {
+          "Phonetic": "meri billi guaach gai hai!"
+        }
+      },
+      {
+        "text": "ਮੰਜੇ ਹੇਠਾਂ ਲੱਭੋ!",
+        "en": "Look under the bed!",
+        "alt": {
+          "Phonetic": "manje hethaan labbo!"
+        }
+      },
+      {
+        "text": "ਮੇਰੀਆਂ ਚਾਬੀਆਂ ਕਿੱਥੇ ਹਨ? ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ।",
+        "en": "Where are my keys? I don't know.",
+        "alt": {
+          "Phonetic": "meriaan chaabiaan kitthe han? mainu nahin pataa."
+        }
+      },
+      {
+        "text": "ਕੁੱਤਾ ਬਗ਼ੀਚੇ ਵਿੱਚ ਹੈ।",
+        "en": "The dog is in the garden.",
+        "alt": {
+          "Phonetic": "kuttaa bagheeche vich hai."
+        }
+      },
+      {
+        "text": "ਬਿੱਲੀ ਮੰਜੇ ਦੇ ਪਿੱਛੇ ਹੈ।",
+        "en": "The cat is behind the bed.",
+        "alt": {
+          "Phonetic": "billi manje de pichhe hai."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਘਰ ਵਿੱਚ ਲੱਭਿਆ, ਪਰ ਨਹੀਂ ਲੱਭੀ।",
+        "en": "I looked in the house, but didn't find it.",
+        "alt": {
+          "Phonetic": "main kàr vich labbiaa, par nahin labbi."
+        }
+      },
+      {
+        "text": "ਚਾਬੀ ਮੰਜੇ ਹੇਠਾਂ ਸੀ!",
+        "en": "The key was under the bed!",
+        "alt": {
+          "Phonetic": "chaabi manje hethaan si!"
+        }
+      },
+      {
+        "text": "ਬਗ਼ੀਚਾ ਬਹੁਤ ਵੱਡਾ ਹੈ।",
+        "en": "The garden is very big.",
+        "alt": {
+          "Phonetic": "bagheechaa bahut vaddaa hai."
+        }
+      },
+      {
+        "text": "ਪਤਾ ਨਹੀਂ, ਬਗ਼ੀਚੇ ਵਿੱਚ ਲੱਭੋ।",
+        "en": "Don't know, look in the garden.",
+        "alt": {
+          "Phonetic": "pataa nahin, bagheeche vich labbo."
+        }
+      },
+      {
+        "text": "ਨਵਾਂ ਮੰਜਾ ਬਹੁਤ ਸੋਹਣਾ ਹੈ।",
+        "en": "The new bed is very nice.",
+        "alt": {
+          "Phonetic": "navaan manjaa bahut sohnaa hai."
+        }
+      },
+      {
+        "text": "ਘਰ ਦੇ ਪਿੱਛੇ ਇੱਕ ਬਗ਼ੀਚਾ ਹੈ।",
+        "en": "There's a garden behind the house.",
+        "alt": {
+          "Phonetic": "kàr de pichhe ikk bagheechaa hai."
+        }
+      },
+      {
+        "text": "ਹੇਠਾਂ ਨਹੀਂ, ਪਿੱਛੇ ਲੱਭੋ!",
+        "en": "Not under, look behind!",
+        "alt": {
+          "Phonetic": "hethaan nahin, pichhe labbo!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Jasleen's cat is gone. Help her look.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👧",
+          "line": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+          "en": "My cat is lost!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ, ਅਸੀਂ ਲੱਭਾਂਗੇ!",
+              "en": "Don't worry, we'll find her!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "koi gall nahin, asin labbaange!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਬਹੁਤ ਵਧੀਆ!",
+              "en": "Great!",
+              "feedback": "A lost cat is not great!",
+              "recast": "ਵਧੀਆ ਨਹੀਂ! ਮੋਤੀ ਕਿੱਥੇ ਹੈ?",
+              "recast_en": "Not great! Where is Moti?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "bahut vadhiaa!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "en": "How much is this?",
+              "feedback": "She is worried about her cat.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "eh kinne daa hai?"
+              }
+            }
+          ],
+          "visual": "🐈❓",
+          "alt": {
+            "Phonetic": "meri billi guaach gai hai!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👧",
+          "line": "ਮੈਂ ਘਰ ਵਿੱਚ ਲੱਭਿਆ, ਪਰ ਉਹ ਉੱਥੇ ਨਹੀਂ।",
+          "en": "I looked in the house, but she isn't there.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੰਜੇ ਹੇਠਾਂ ਲੱਭਿਆ?",
+              "en": "Did you look under the bed?",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "manje hethaan labbiaa?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੰਜਾ ਹੇਠਾਂ?",
+              "en": "Bed under?",
+              "feedback": "Under the bed: ਮੰਜੇ ਹੇਠਾਂ (ਮੰਜਾ → ਮੰਜੇ).",
+              "recast": "ਮੰਜੇ ਹੇਠਾਂ? ਹਾਂ, ਲੱਭਿਆ!",
+              "recast_en": "Under the bed? Yes, I looked!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "manjaa hethaan?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "en": "I'm tired.",
+              "feedback": "Help her look!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "main thakk giaa haan."
+              }
+            }
+          ],
+          "visual": "🏠🔍",
+          "alt": {
+            "Phonetic": "main kàr vich labbiaa, par oh utthe nahin."
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👧",
+          "line": "ਹਾਂ, ਮੰਜੇ ਹੇਠਾਂ ਵੀ ਨਹੀਂ ਹੈ।",
+          "en": "Yes, she isn't under the bed either.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਗ਼ੀਚੇ ਵਿੱਚ ਲੱਭੋ!",
+              "en": "Look in the garden!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "bagheeche vich labbo!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਘਰ ਦੇ ਪਿੱਛੇ? ਬਗ਼ੀਚੇ ਵਿੱਚ?",
+              "en": "Behind the house? In the garden?",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "kàr de pichhe? bagheeche vich?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+              "en": "How do we get to the station?",
+              "feedback": "You are looking for the cat.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "station kiven jaaiye?"
+              }
+            }
+          ],
+          "visual": "🛏️🚫",
+          "alt": {
+            "Phonetic": "haan, manje hethaan vi nahin hai."
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👧",
+          "line": "ਬਗ਼ੀਚੇ ਵਿੱਚ ਨਹੀਂ। ਹੁਣ ਕੀ ਕਰੀਏ?",
+          "en": "Not in the garden. What do we do now?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ। ਦਾਦਾ ਜੀ ਨੂੰ ਫ਼ੋਨ ਕਰੋ!",
+              "en": "I don't know. Call Dadaji!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "mainu nahin pataa. daadaa ji nu phone karo!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਪਤਾ ਨਹੀਂ।",
+              "en": "Don't know.",
+              "feedback": "True, but help her: suggest something.",
+              "recast": "ਪਤਾ ਨਹੀਂ? ਦਾਦਾ ਜੀ ਨੂੰ ਫ਼ੋਨ ਕਰੀਏ?",
+              "recast_en": "You don't know? Shall we call Dadaji?",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "pataa nahin."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਹੋਰ ਖਾਓ!",
+              "en": "Eat more!",
+              "feedback": "She asked what to do.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "hor khaao!"
+              }
+            }
+          ],
+          "visual": "🌳🚫",
+          "alt": {
+            "Phonetic": "bagheeche vich nahin. hun ki kariye?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👧",
+          "line": "ਦਾਦਾ ਜੀ! … ਮੋਤੀ ਦਾਦਾ ਜੀ ਦੇ ਘਰ ਵਿੱਚ ਹੈ!",
+          "en": "Dadaji! … Moti is at Dadaji's house!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਵਧੀਆ! ਬਿੱਲੀ ਲੱਭ ਗਈ!",
+              "en": "Great! The cat is found!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "bahut vadhiaa! billi labb gai!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹੁਣ ਤੁਸੀਂ ਖ਼ੁਸ਼ ਹੋ!",
+              "en": "Now you are happy!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "hun tusin khush ho!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+              "en": "My cat is lost!",
+              "feedback": "The cat is found!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "meri billi guaach gai hai!"
+              }
+            }
+          ],
+          "visual": "👴🐈",
+          "alt": {
+            "Phonetic": "daadaa ji! … Moti daadaa ji de kàr vich hai!"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👧",
+          "line": "ਹਾਂ! ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ!",
+          "en": "Yes! Thank you so much!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ, ਜਸਲੀਨ!",
+              "en": "You're welcome, Jasleen!",
+              "next": null,
+              "alt": {
+                "Phonetic": "koi gall nahin, Jasleen!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਵਧੀਆ! ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "Great! See you again!",
+              "next": null,
+              "alt": {
+                "Phonetic": "bahut vadhiaa! phir milaange!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਬਗ਼ੀਚੇ ਵਿੱਚ ਲੱਭੋ!",
+              "en": "Look in the garden!",
+              "feedback": "Moti is found already.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "bagheeche vich labbo!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "haan! bahut bahut tànnvaad!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Your darling cannot find the keys.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "💑",
+            "line": "ਮੇਰੀਆਂ ਚਾਬੀਆਂ ਗੁਆਚ ਗਈਆਂ!",
+            "en": "My keys are lost!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੰਜੇ ਤੇ ਲੱਭੋ!",
+                "en": "Look on the bed!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "manje te labbo!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਲੱਭਦਾ ਹਾਂ, ਮੇਰੀ ਜਾਨ!",
+                "en": "I'll look, darling!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main labbdaa haan, meri jaan!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Great!",
+                "feedback": "Lost keys are not great!",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa!"
+                }
+              }
+            ],
+            "visual": "🔑❓",
+            "alt": {
+              "Phonetic": "meriaan chaabiaan guaach gaiaan!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "💑",
+            "line": "ਆਹ! ਮੰਜੇ ਤੇ ਸੀ!",
+            "en": "Ah! They were on the bed!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਲੱਭ ਗਈਆਂ!",
+                "en": "Great! Found them!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! labb gaiaan!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ, ਹੁਣ ਚੱਲੋ!",
+                "en": "Great, now let's go!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut vadhiaa, hun challo!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੰਜੇ ਤੇ ਲੱਭੋ!",
+                "en": "Look on the bed!",
+                "feedback": "That answers \"My keys are lost!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "manje te labbo!"
+                }
+              }
+            ],
+            "visual": "🛏️🔑",
+            "alt": {
+              "Phonetic": "aah! manje te si!"
+            }
+          }
+        ],
+        "id": "pa15_billi_m1",
+        "requires": [
+          "pa15_guaach",
+          "pa15_labhna",
+          "pa_manja"
+        ]
+      },
+      {
+        "scene": "Biji is looking for her key.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👵",
+            "line": "ਮੇਰੀ ਚਾਬੀ ਕਿੱਥੇ ਹੈ?",
+            "en": "Where is my key?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ, ਬੀਜੀ।",
+                "en": "I don't know, Biji.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "mainu nahin pataa, Biji."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਮੰਜੇ ਦੇ ਪਿੱਛੇ ਲੱਭੋ!",
+                "en": "Look behind the bed!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "manje de pichhe labbo!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਦਸ ਵਜੇ।",
+                "en": "At ten o'clock.",
+                "feedback": "She asked where her key is.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "das vaje."
+                }
+              }
+            ],
+            "visual": "🔑",
+            "alt": {
+              "Phonetic": "meri chaabi kitthe hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👵",
+            "line": "ਪਿੱਛੇ ਨਹੀਂ… ਹੇਠਾਂ ਹੈ!",
+            "en": "Not behind… it is under!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਲੱਭ ਗਈ! ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Found it! Great!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "labb gai! bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ, ਬੀਜੀ!",
+                "en": "Great, Biji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut vadhiaa, Biji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ, ਬੀਜੀ।",
+                "en": "I don't know, Biji.",
+                "feedback": "That answers \"Where is my key?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "mainu nahin pataa, Biji."
+                }
+              }
+            ],
+            "visual": "⬇️🔑",
+            "alt": {
+              "Phonetic": "pichhe nahin… hethaan hai!"
+            }
+          }
+        ],
+        "id": "pa15_billi_m2",
+        "requires": [
+          "pa15_guaach",
+          "pa15_labhna",
+          "pa_manja",
+          "pa15_hetth",
+          "pa15_pichhe",
+          "pa15_bagicha",
+          "pa15_pata"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa15_guaach",
+      "visual": "❓🐈",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+          "en": "My cat is lost!",
+          "alt": {
+            "Phonetic": "meri billi guaach gai hai!"
+          }
+        }
+      ],
+      "also": [
+        "ਗੁਆਚ",
+        "ਗਈਆਂ"
+      ]
+    },
+    {
+      "id": "pa15_labhna",
+      "visual": "🔍",
+      "pos": "verb",
+      "gloss": "look for, find",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਲੱਭਦਾ ਹੈ",
+          "en": "he looks for (now)",
+          "alt": {
+            "Phonetic": "oh labbdaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਸ ਨੇ ਲੱਭਿਆ",
+          "en": "he looked for (before)",
+          "alt": {
+            "Phonetic": "us ne labbiaa"
+          }
+        }
+      ],
+      "also": [
+        "ਲੱਭਦੀ",
+        "ਲੱਭੀ",
+        "ਲੱਭ",
+        "ਲੱਭੋ",
+        "ਲੱਭਾਂਗੇ"
+      ],
+      "note": "ਲੱਭ ਗਈ! = found it! (it got found)"
+    },
+    {
+      "id": "pa_manja",
+      "visual": "🛏️",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "bed (charpai)",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਮੰਜਾ",
+          "en": "a bed (charpai)",
+          "alt": {
+            "Phonetic": "manjaa"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਮੰਜੇ",
+          "en": "beds",
+          "alt": {
+            "Phonetic": "manje"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa15_hetth",
+      "visual": "⬇️",
+      "pos": "adverb",
+      "gloss": "under, below",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਹੇਠਾਂ",
+          "en": "under, below",
+          "alt": {
+            "Phonetic": "hethaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa15_pichhe",
+      "visual": "🔙",
+      "pos": "adverb",
+      "gloss": "behind",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਪਿੱਛੇ",
+          "en": "behind",
+          "alt": {
+            "Phonetic": "pichhe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa15_bagicha",
+      "visual": "🌳",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "garden",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਬਗ਼ੀਚਾ",
+          "en": "a garden",
+          "alt": {
+            "Phonetic": "bagheechaa"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਬਗ਼ੀਚੇ",
+          "en": "gardens",
+          "alt": {
+            "Phonetic": "bagheeche"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa15_pata",
+      "visual": "🤷‍♀️",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ।",
+          "en": "I don't know.",
+          "alt": {
+            "Phonetic": "mainu nahin pataa."
+          }
+        }
+      ],
+      "also": [
+        "ਪਤਾ"
+      ]
+    }
+  ]
+}

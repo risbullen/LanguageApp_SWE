@@ -18,11 +18,14 @@ const dialoguesOf = (u: (typeof pa.units)[number]) => [
 ];
 
 describe('v0.11 Punjabi prototype mirrors the Swedish one', () => {
-  // v0.14: Swedish moved to the 20-unit closed-loop path; Punjabi keeps its v0.11 shape until it is
-  // rebuilt on the same skeleton (docs/curriculum-skeleton.md).
-  it('Punjabi keeps a full track per level and its mini-courses', () => {
-    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1'] as const) expect(pa.courses.find((c) => c.level === level)!.unit_ids.length, level).toBeGreaterThanOrEqual(5);
-    expect(pa.courses.filter((c) => c.level === 'mini').length).toBeGreaterThanOrEqual(4);
+  // v0.15: Punjabi is rebuilt on the same 20-unit skeleton as Swedish (docs/curriculum-skeleton.md),
+  // phonetics first; reading Gurmukhi is a bonus course.
+  it('Punjabi has the same 20-unit path as Swedish, plus the bonus script course and the songs', () => {
+    expect(pathUnits(pa).length).toBe(20);
+    for (const level of ['A1', 'A2', 'B1', 'B2'] as const)
+      expect(pa.courses.find((c) => c.level === level)!.unit_ids.length, level).toBe(sv.courses.find((c) => c.level === level)!.unit_ids.length);
+    expect(pa.courses.find((c) => c.unit_ids.includes('gur1'))!.level).toBe('extra');
+    expect(pa.courses.find((c) => c.level === 'mini')!.unit_ids).toEqual(['pa_makkri', 'pa_bhed']);
   });
 
   for (const pack of [sv, pa])
@@ -92,7 +95,7 @@ describe('v0.11 Punjabi prototype mirrors the Swedish one', () => {
         expect(x.phonetic).not.toMatch(/[{}·]/);
       }
     }
-    expect(sprintSentences(pa, 'pa_beete').map((x) => x.text)).toContain('ਕੱਲ੍ਹ ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ।');
+    expect(sprintSentences(pa, 'pa12_kall').map((x) => x.text)).toContain('ਕੱਲ੍ਹ ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ।');
   });
 
   it('Four Strands budget holds for Punjabi too (≥70% listening/speaking)', () => {

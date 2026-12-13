@@ -1,0 +1,601 @@
+{
+  "unit": {
+    "id": "pa04_chaah",
+    "title": "Chaah",
+    "visual": "☕",
+    "phase": 1,
+    "about": "Order tea and a snack",
+    "can_do": "I can order tea and a samosa and answer \"anything else?\".",
+    "lexicon_ids": [
+      "pa_chah",
+      "pa04_dedio",
+      "pa_pani",
+      "pa_samosa",
+      "pa04_jaan",
+      "pa_garam",
+      "pa04_horkujh",
+      "pa04_bas"
+    ],
+    "tip": "Ask with ਦੇ ਦਿਓ (de dio), \"please give\": ਇੱਕ ਚਾਹ ਦੇ ਦਿਓ. Words are masculine or feminine: ਸਮੋਸਾ (masc.) becomes ਸਮੋਸੇ for more than one.",
+    "tip_examples": [
+      [
+        "ਇੱਕ ਚਾਹ ਦੇ ਦਿਓ ਜੀ।",
+        "A tea, please.",
+        "ikk chaah de dio ji."
+      ],
+      [
+        "ਗਰਮ ਸਮੋਸੇ",
+        "hot samosas",
+        "garam samose"
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਇੱਕ ਗਰਮ ਚਾਹ ਦੇ ਦਿਓ।",
+        "en": "A hot tea, please.",
+        "alt": {
+          "Phonetic": "ikk garam chaah de dio."
+        }
+      },
+      {
+        "text": "ਚਾਹ ਜਾਂ ਪਾਣੀ?",
+        "en": "Tea or water?",
+        "alt": {
+          "Phonetic": "chaah jaan paani?"
+        }
+      },
+      {
+        "text": "ਸਮੋਸਾ ਜਾਂ ਚਾਹ, ਜੀ?",
+        "en": "A samosa or tea?",
+        "alt": {
+          "Phonetic": "samosaa jaan chaah, ji?"
+        }
+      },
+      {
+        "text": "ਇੱਕ ਸਮੋਸਾ ਦੇ ਦਿਓ ਜੀ।",
+        "en": "A samosa, please.",
+        "alt": {
+          "Phonetic": "ikk samosaa de dio ji."
+        }
+      },
+      {
+        "text": "ਹਾਂ ਜੀ, ਇੱਕ ਗਰਮ ਸਮੋਸਾ।",
+        "en": "Yes, a hot samosa.",
+        "alt": {
+          "Phonetic": "haan ji, ikk garam samosaa."
+        }
+      },
+      {
+        "text": "ਨਹੀਂ ਜੀ, ਬੱਸ, ਧੰਨਵਾਦ।",
+        "en": "No, that's all, thanks.",
+        "alt": {
+          "Phonetic": "nahin ji, bass, tànnvaad."
+        }
+      },
+      {
+        "text": "ਹੋਰ ਕੁਝ? ਪਾਣੀ?",
+        "en": "Anything else? Water?",
+        "alt": {
+          "Phonetic": "hor kujh? paani?"
+        }
+      },
+      {
+        "text": "ਚਾਹ ਬਹੁਤ ਗਰਮ ਹੈ!",
+        "en": "The tea is very hot!",
+        "alt": {
+          "Phonetic": "chaah bahut garam hai!"
+        }
+      },
+      {
+        "text": "ਆਹ ਲਓ, ਗਰਮ ਚਾਹ!",
+        "en": "Here you go, hot tea!",
+        "alt": {
+          "Phonetic": "aah lao, garam chaah!"
+        }
+      },
+      {
+        "text": "ਥੋੜ੍ਹਾ ਪਾਣੀ ਦੇ ਦਿਓ ਜੀ।",
+        "en": "A little water, please.",
+        "alt": {
+          "Phonetic": "thorhaa paani de dio ji."
+        }
+      },
+      {
+        "text": "ਚਾਹ ਜਾਂ ਸਮੋਸਾ? ਹੋਰ ਕੁਝ?",
+        "en": "Tea or a samosa? Anything else?",
+        "alt": {
+          "Phonetic": "chaah jaan samosaa? hor kujh?"
+        }
+      },
+      {
+        "text": "ਸਮੋਸਾ ਬਹੁਤ ਵਧੀਆ ਹੈ!",
+        "en": "The samosa is very good!",
+        "alt": {
+          "Phonetic": "samosaa bahut vadhiaa hai!"
+        }
+      },
+      {
+        "text": "ਇੱਕ ਚਾਹ ਤੇ ਇੱਕ ਸਮੋਸਾ।",
+        "en": "A tea and a samosa.",
+        "alt": {
+          "Phonetic": "ikk chaah te ikk samosaa."
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "At Bittu's tea stall: order chaah and a snack.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "🧑‍🍳",
+          "line": "ਹਾਂ ਜੀ? ਚਾਹ?",
+          "en": "Yes? Tea?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਇੱਕ ਚਾਹ।",
+              "en": "Yes, one tea.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "haan ji, ikk chaah."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਚਾਹ।",
+              "en": "Tea.",
+              "feedback": "Add ਜੀ and ਦੇ ਦਿਓ to be polite.",
+              "recast": "ਇੱਕ ਚਾਹ ਦੇ ਦਿਓ ਜੀ।",
+              "recast_en": "A tea, please.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "chaah."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "en": "I'm tired.",
+              "feedback": "He asked if you want tea.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "main thakk giaa haan."
+              }
+            }
+          ],
+          "visual": "🍵",
+          "alt": {
+            "Phonetic": "haan ji? chaah?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "🧑‍🍳",
+          "line": "ਹੋਰ ਕੁਝ? ਸਮੋਸਾ?",
+          "en": "Anything else? A samosa?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਇੱਕ ਸਮੋਸਾ।",
+              "en": "Yes, one samosa.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan ji, ikk samosaa."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਇੱਕ ਸਮੋਸੇ।",
+              "en": "One samosas.",
+              "feedback": "ਸਮੋਸੇ is more than one. One samosa: ਇੱਕ ਸਮੋਸਾ.",
+              "recast": "ਇੱਕ ਸਮੋਸਾ, ਹਾਂ ਜੀ!",
+              "recast_en": "One samosa, yes!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "ikk samose."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "See you again!",
+              "feedback": "You are still ordering.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "phir milaange!"
+              }
+            }
+          ],
+          "visual": "🥟",
+          "alt": {
+            "Phonetic": "hor kujh? samosaa?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "🧑‍🍳",
+          "line": "ਆਹ ਲਓ, ਗਰਮ ਗਰਮ!",
+          "en": "Here you go, nice and hot!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬੱਸ, ਧੰਨਵਾਦ ਜੀ!",
+              "en": "That's all, thank you!",
+              "next": null,
+              "alt": {
+                "Phonetic": "bass, tànnvaad ji!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਸ਼ੁਕਰੀਆ, ਬਹੁਤ ਵਧੀਆ!",
+              "en": "Thanks, great!",
+              "next": null,
+              "alt": {
+                "Phonetic": "shukriaa, bahut vadhiaa!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਚਾਹ ਜਾਂ ਪਾਣੀ?",
+              "en": "Tea or water?",
+              "feedback": "He is the one who asks that.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "chaah jaan paani?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "aah lao, garam garam!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Bittu asks: tea? water?",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "🧑‍🍳",
+            "line": "ਚਾਹ? ਪਾਣੀ?",
+            "en": "Tea? Water?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਇੱਕ ਚਾਹ ਦੇ ਦਿਓ ਜੀ।",
+                "en": "A tea, please.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "ikk chaah de dio ji."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਪਾਣੀ ਦੇ ਦਿਓ ਜੀ।",
+                "en": "Water, please.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "paani de dio ji."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+                "en": "Hello!",
+                "feedback": "He asked: tea or water?",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "sat sri akaal!"
+                }
+              }
+            ],
+            "visual": "🍵💧",
+            "alt": {
+              "Phonetic": "chaah? paani?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "🧑‍🍳",
+            "line": "ਆਹ ਲਓ ਜੀ!",
+            "en": "Here you go!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ!",
+                "en": "Thank you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਸ਼ੁਕਰੀਆ ਜੀ!",
+                "en": "Thank you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "shukriaa ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਇੱਕ ਚਾਹ ਦੇ ਦਿਓ ਜੀ।",
+                "en": "A tea, please.",
+                "feedback": "That answers \"Tea? Water?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "ikk chaah de dio ji."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "aah lao ji!"
+            }
+          }
+        ],
+        "id": "pa04_chaah_m1",
+        "requires": [
+          "pa_chah",
+          "pa04_dedio",
+          "pa_pani"
+        ]
+      },
+      {
+        "scene": "A samosa and a hot tea.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "🧑‍🍳",
+            "line": "ਗਰਮ ਸਮੋਸਾ? ਹੋਰ ਕੁਝ?",
+            "en": "A hot samosa? Anything else?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਬੱਸ, ਧੰਨਵਾਦ।",
+                "en": "No, that's all, thanks.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "nahin ji, bass, tànnvaad."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹਾ ਪਾਣੀ।",
+                "en": "Yes, a little water.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, thorhaa paani."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "en": "Where are you from?",
+                "feedback": "He asked if you want anything else.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tusin kitthon ho?"
+                }
+              }
+            ],
+            "visual": "🥟",
+            "alt": {
+              "Phonetic": "garam samosaa? hor kujh?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "🧑‍🍳",
+            "line": "ਆਹ ਲਓ, ਗਰਮ ਚਾਹ!",
+            "en": "Here you go, hot tea!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Thank you, great!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji, bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਚਾਹ ਗਰਮ ਨਹੀਂ।",
+                "en": "The tea is not hot.",
+                "feedback": "It IS hot! Say thanks.",
+                "recast": "ਗਰਮ ਚਾਹ! ਸ਼ੁਕਰੀਆ!",
+                "recast_en": "Hot tea! Thanks!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "chaah garam nahin."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਨਹੀਂ ਜੀ, ਬੱਸ, ਧੰਨਵਾਦ।",
+                "en": "No, that's all, thanks.",
+                "feedback": "That answers \"A hot samosa? Anything else?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "nahin ji, bass, tànnvaad."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "aah lao, garam chaah!"
+            }
+          }
+        ],
+        "id": "pa04_chaah_m2",
+        "requires": [
+          "pa_chah",
+          "pa_samosa",
+          "pa_pani",
+          "pa04_dedio",
+          "pa04_jaan",
+          "pa_garam",
+          "pa04_horkujh",
+          "pa04_bas"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa_chah",
+      "visual": "🍵",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "tea",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਚਾਹ",
+          "en": "tea",
+          "alt": {
+            "Phonetic": "chaah"
+          }
+        }
+      ],
+      "note": "In Punjab chaah is made with milk, sugar and spices."
+    },
+    {
+      "id": "pa04_dedio",
+      "visual": "🫴",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਇੱਕ ਚਾਹ ਦੇ ਦਿਓ ਜੀ।",
+          "en": "A tea, please. (lit. give one tea)",
+          "alt": {
+            "Phonetic": "ikk chaah de dio ji."
+          }
+        }
+      ],
+      "also": [
+        "ਦਿਓ",
+        "ਦੇ",
+        "ਇੱਕ"
+      ]
+    },
+    {
+      "id": "pa_pani",
+      "visual": "💧",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "water",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਪਾਣੀ",
+          "en": "water",
+          "alt": {
+            "Phonetic": "paani"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa_samosa",
+      "visual": "🥟",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "samosa",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਸਮੋਸਾ",
+          "en": "a samosa",
+          "alt": {
+            "Phonetic": "samosaa"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਸਮੋਸੇ",
+          "en": "samosas",
+          "alt": {
+            "Phonetic": "samose"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa04_jaan",
+      "visual": "↔️",
+      "pos": "particle",
+      "gloss": "or",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਜਾਂ",
+          "en": "or",
+          "alt": {
+            "Phonetic": "jaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa_garam",
+      "visual": "🔥",
+      "pos": "adjective",
+      "gloss": "hot",
+      "forms": [
+        {
+          "tag": "adj",
+          "text": "ਗਰਮ",
+          "en": "hot",
+          "alt": {
+            "Phonetic": "garam"
+          }
+        }
+      ],
+      "note": "Same form for every word: ਗਰਮ ਚਾਹ, ਗਰਮ ਸਮੋਸੇ."
+    },
+    {
+      "id": "pa04_horkujh",
+      "visual": "➕❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਹੋਰ ਕੁਝ?",
+          "en": "Anything else?",
+          "alt": {
+            "Phonetic": "hor kujh?"
+          }
+        }
+      ],
+      "also": [
+        "ਹੋਰ",
+        "ਕੁਝ"
+      ]
+    },
+    {
+      "id": "pa04_bas",
+      "visual": "✋",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਬੱਸ, ਧੰਨਵਾਦ।",
+          "en": "That's all, thanks.",
+          "alt": {
+            "Phonetic": "bass, tànnvaad."
+          }
+        }
+      ],
+      "also": [
+        "ਬੱਸ"
+      ]
+    }
+  ]
+}

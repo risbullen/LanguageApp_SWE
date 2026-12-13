@@ -1,0 +1,646 @@
+{
+  "unit": {
+    "id": "pa08_raah",
+    "title": "Raah",
+    "visual": "🧭",
+    "phase": 2,
+    "about": "Ask the way and take the bus or the train",
+    "can_do": "I can ask the way to the station, understand left, right and straight on, and choose bus or train.",
+    "lexicon_ids": [
+      "pa08_kivenjaiye",
+      "pa08_station",
+      "pa08_bus",
+      "pa08_gaddi",
+      "pa08_pharo",
+      "pa08_khabbe",
+      "pa08_sajje",
+      "pa08_sidha"
+    ],
+    "tip": "Directions use polite -ੋ (-o) commands: ਜਾਓ (go), ਮੁੜੋ (turn), ਫੜੋ (catch). ਬੱਸ is the bus, and also \"enough!\"",
+    "tip_examples": [
+      [
+        "ਸਿੱਧਾ ਜਾਓ।",
+        "Go straight on.",
+        "siddaa jaao."
+      ],
+      [
+        "ਖੱਬੇ ਮੁੜੋ।",
+        "Turn left.",
+        "khabbe muro."
+      ],
+      [
+        "ਬੱਸ ਫੜੋ।",
+        "Take the bus.",
+        "bass pharo."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ, ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+        "en": "Excuse me, how do we get to the station?",
+        "alt": {
+          "Phonetic": "maaf karnaa ji, station kiven jaaiye?"
+        }
+      },
+      {
+        "text": "ਸਿੱਧਾ ਜਾਓ, ਫਿਰ ਖੱਬੇ ਮੁੜੋ।",
+        "en": "Go straight, then turn left.",
+        "alt": {
+          "Phonetic": "siddaa jaao, phir khabbe muro."
+        }
+      },
+      {
+        "text": "ਸਟੇਸ਼ਨ ਸੱਜੇ ਹੈ।",
+        "en": "The station is on the right.",
+        "alt": {
+          "Phonetic": "station sajje hai."
+        }
+      },
+      {
+        "text": "ਬੱਸ ਜਾਂ ਗੱਡੀ?",
+        "en": "Bus or train?",
+        "alt": {
+          "Phonetic": "bass jaan gaddi?"
+        }
+      },
+      {
+        "text": "ਗੱਡੀ ਤਿੰਨ ਵਜੇ ਹੈ।",
+        "en": "The train is at three.",
+        "alt": {
+          "Phonetic": "gaddi tinn vaje hai."
+        }
+      },
+      {
+        "text": "ਬੱਸ ਉੱਥੇ ਹੈ, ਖੱਬੇ।",
+        "en": "The bus is there, on the left.",
+        "alt": {
+          "Phonetic": "bass utthe hai, khabbe."
+        }
+      },
+      {
+        "text": "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਬੱਸ ਕਿੱਥੇ ਹੈ?",
+        "en": "Where is the Amritsar bus?",
+        "alt": {
+          "Phonetic": "Amritsar di bass kitthe hai?"
+        }
+      },
+      {
+        "text": "ਸੱਜੇ ਮੁੜੋ, ਸਟੇਸ਼ਨ ਉੱਥੇ ਹੈ।",
+        "en": "Turn right, the station is there.",
+        "alt": {
+          "Phonetic": "sajje muro, station utthe hai."
+        }
+      },
+      {
+        "text": "ਕੱਲ੍ਹ ਅਸੀਂ ਗੱਡੀ ਵਿੱਚ ਜਾਵਾਂਗੇ।",
+        "en": "Tomorrow we'll go by train.",
+        "alt": {
+          "Phonetic": "kallh asin gaddi vich jaavaange."
+        }
+      },
+      {
+        "text": "ਖੱਬੇ ਜਾਂ ਸੱਜੇ?",
+        "en": "Left or right?",
+        "alt": {
+          "Phonetic": "khabbe jaan sajje?"
+        }
+      },
+      {
+        "text": "ਦੋ ਬੱਸਾਂ ਉੱਥੇ ਹਨ।",
+        "en": "Two buses are there.",
+        "alt": {
+          "Phonetic": "do bassaan utthe han."
+        }
+      },
+      {
+        "text": "ਸਿੱਧਾ ਜਾਓ ਜੀ, ਇੱਥੇ ਨਹੀਂ।",
+        "en": "Go straight on, not here.",
+        "alt": {
+          "Phonetic": "siddaa jaao ji, itthe nahin."
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "In Amritsar you ask Arjun the way to the station.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👦",
+          "line": "ਹਾਂ ਜੀ? ਤੁਹਾਨੂੰ ਮਦਦ ਚਾਹੀਦੀ ਹੈ?",
+          "en": "Yes? Do you need help?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+              "en": "Yes, how do we get to the station?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "haan ji, station kiven jaaiye?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਸਟੇਸ਼ਨ?",
+              "en": "Station?",
+              "feedback": "Ask the whole question, politely.",
+              "recast": "ਸਟੇਸ਼ਨ? ਹਾਂ ਜੀ, ਸਿੱਧਾ ਜਾਓ।",
+              "recast_en": "The station? Yes, go straight.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "station?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ।",
+              "en": "I love you.",
+              "feedback": "Not to a stranger in the street!",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "main tainu pyaar kardaa haan."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "haan ji? tuhaanu madad chaaheedi hai?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👦",
+          "line": "ਸਿੱਧਾ ਜਾਓ, ਫਿਰ ਖੱਬੇ ਮੁੜੋ।",
+          "en": "Go straight, then turn left.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਸਿੱਧਾ, ਫਿਰ ਖੱਬੇ। ਧੰਨਵਾਦ!",
+              "en": "Straight, then left. Thanks!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "siddaa, phir khabbe. tànnvaad!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਸਿੱਧਾ, ਫਿਰ ਸੱਜੇ।",
+              "en": "Straight, then right.",
+              "feedback": "He said left (ਖੱਬੇ), not right.",
+              "recast": "ਨਹੀਂ ਜੀ, ਖੱਬੇ! ਫਿਰ ਸਟੇਸ਼ਨ।",
+              "recast_en": "No, left! Then the station.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "siddaa, phir sajje."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤਿੰਨ ਵਜੇ।",
+              "en": "At three o'clock.",
+              "feedback": "He told you the way.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "tinn vaje."
+              }
+            }
+          ],
+          "visual": "⬆️⬅️",
+          "alt": {
+            "Phonetic": "siddaa jaao, phir khabbe muro."
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👦",
+          "line": "ਬੱਸ ਜਾਂ ਗੱਡੀ?",
+          "en": "Bus or train?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਗੱਡੀ, ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਗੱਡੀ।",
+              "en": "The train, the Amritsar train.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "gaddi, Amritsar di gaddi."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਗੱਡੀਆਂ।",
+              "en": "Trains.",
+              "feedback": "Just one train: ਗੱਡੀ.",
+              "recast": "ਇੱਕ ਗੱਡੀ? ਤਿੰਨ ਵਜੇ ਹੈ।",
+              "recast_en": "One train? It is at three.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "gaddiaan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਖੱਬੇ ਜਾਂ ਸੱਜੇ?",
+              "en": "Left or right?",
+              "feedback": "He asked: bus or train?",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "khabbe jaan sajje?"
+              }
+            }
+          ],
+          "visual": "🚌🚆",
+          "alt": {
+            "Phonetic": "bass jaan gaddi?"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👦",
+          "line": "ਗੱਡੀ ਤਿੰਨ ਵਜੇ ਹੈ। ਸਟੇਸ਼ਨ ਉੱਥੇ ਹੈ!",
+          "en": "The train is at three. The station is there!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ ਜੀ!",
+              "en": "Thank you so much!",
+              "next": null,
+              "alt": {
+                "Phonetic": "bahut bahut tànnvaad ji!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਸ਼ੁਕਰੀਆ! ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "Thanks! See you again!",
+              "next": null,
+              "alt": {
+                "Phonetic": "shukriaa! phir milaange!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+              "en": "How do we get to the station?",
+              "feedback": "He just told you.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "station kiven jaaiye?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "gaddi tinn vaje hai. station utthe hai!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Bittu sees you looking lost.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "🧑‍🍳",
+            "line": "ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ?",
+            "en": "What do you need?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+                "en": "How do we get to the station?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "station kiven jaaiye?"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਬੱਸ ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+                "en": "How do we get to the bus station?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bass station kiven jaaiye?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Great!",
+                "feedback": "He asked what you need.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tuhaanu ki chaaheedaa hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "🧑‍🍳",
+            "line": "ਬੱਸ ਉੱਥੇ ਹੈ!",
+            "en": "The bus is there!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਧੰਨਵਾਦ ਜੀ!",
+                "en": "Thank you very much!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut tànnvaad ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਉੱਥੇ? ਸ਼ੁਕਰੀਆ ਜੀ!",
+                "en": "There? Thank you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "utthe? shukriaa ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+                "en": "How do we get to the station?",
+                "feedback": "That answers \"What do you need?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "station kiven jaaiye?"
+                }
+              }
+            ],
+            "visual": "🚌",
+            "alt": {
+              "Phonetic": "bass utthe hai!"
+            }
+          }
+        ],
+        "id": "pa08_raah_m1",
+        "requires": [
+          "pa08_kivenjaiye",
+          "pa08_station",
+          "pa08_bus"
+        ]
+      },
+      {
+        "scene": "Simran is not sure where the station is.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਸਟੇਸ਼ਨ ਖੱਬੇ ਹੈ ਜਾਂ ਸੱਜੇ?",
+            "en": "Is the station on the left or the right?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਸੱਜੇ ਹੈ, ਸਿੱਧਾ ਜਾਓ।",
+                "en": "It's on the right, go straight.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sajje hai, siddaa jaao."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਖੱਬੇ ਮੁੜੋ, ਫਿਰ ਸਿੱਧਾ।",
+                "en": "Turn left, then straight.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "khabbe muro, phir siddaa."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬੱਸ ਫੜੋ।",
+                "en": "Take the bus.",
+                "feedback": "She asked: left or right?",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "bass pharo."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "station khabbe hai jaan sajje?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਧੰਨਵਾਦ! ਗੱਡੀ ਤਿੰਨ ਵਜੇ ਹੈ।",
+            "en": "Thanks! The train is at three.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਚੱਲੋ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+                "en": "OK, see you then!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "challo, phir milde haan!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਜ਼ਰੂਰ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "Sure, see you again!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "zaroor, phir milaange!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸੱਜੇ ਹੈ, ਸਿੱਧਾ ਜਾਓ।",
+                "en": "It's on the right, go straight.",
+                "feedback": "That answers \"Is the station on the left or the right?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sajje hai, siddaa jaao."
+                }
+              }
+            ],
+            "visual": "🚆",
+            "alt": {
+              "Phonetic": "tànnvaad! gaddi tinn vaje hai."
+            }
+          }
+        ],
+        "id": "pa08_raah_m2",
+        "requires": [
+          "pa08_kivenjaiye",
+          "pa08_station",
+          "pa08_bus",
+          "pa08_gaddi",
+          "pa08_pharo",
+          "pa08_khabbe",
+          "pa08_sajje",
+          "pa08_sidha"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa08_kivenjaiye",
+      "visual": "🚉❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+          "en": "How do we get to the station?",
+          "alt": {
+            "Phonetic": "station kiven jaaiye?"
+          }
+        }
+      ],
+      "also": [
+        "ਜਾਈਏ"
+      ]
+    },
+    {
+      "id": "pa08_station",
+      "visual": "🚉",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "station",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਸਟੇਸ਼ਨ",
+          "en": "a station",
+          "alt": {
+            "Phonetic": "station"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa08_bus",
+      "visual": "🚌",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "bus",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਬੱਸ",
+          "en": "a bus",
+          "alt": {
+            "Phonetic": "bass"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਬੱਸਾਂ",
+          "en": "buses",
+          "alt": {
+            "Phonetic": "bassaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa08_gaddi",
+      "visual": "🚆",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "train (or car)",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਗੱਡੀ",
+          "en": "a train (or car)",
+          "alt": {
+            "Phonetic": "gaddi"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਗੱਡੀਆਂ",
+          "en": "trains (or cars)",
+          "alt": {
+            "Phonetic": "gaddiaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa08_pharo",
+      "visual": "🚌🫴",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਬੱਸ ਫੜੋ।",
+          "en": "Take (catch) the bus.",
+          "alt": {
+            "Phonetic": "bass pharo."
+          }
+        }
+      ],
+      "also": [
+        "ਫੜੋ"
+      ]
+    },
+    {
+      "id": "pa08_khabbe",
+      "visual": "⬅️",
+      "pos": "adverb",
+      "gloss": "left, on the left",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਖੱਬੇ",
+          "en": "left, on the left",
+          "alt": {
+            "Phonetic": "khabbe"
+          }
+        }
+      ],
+      "also": [
+        "ਮੁੜੋ"
+      ],
+      "note": "ਖੱਬੇ ਮੁੜੋ = turn left."
+    },
+    {
+      "id": "pa08_sajje",
+      "visual": "➡️",
+      "pos": "adverb",
+      "gloss": "right, on the right",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸੱਜੇ",
+          "en": "right, on the right",
+          "alt": {
+            "Phonetic": "sajje"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa08_sidha",
+      "visual": "⬆️",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸਿੱਧਾ ਜਾਓ।",
+          "en": "Go straight on.",
+          "alt": {
+            "Phonetic": "siddaa jaao."
+          }
+        }
+      ],
+      "also": [
+        "ਸਿੱਧਾ",
+        "ਜਾਓ"
+      ]
+    }
+  ]
+}

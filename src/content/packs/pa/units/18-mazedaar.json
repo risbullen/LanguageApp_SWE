@@ -1,0 +1,778 @@
+{
+  "unit": {
+    "id": "pa18_mazedaar",
+    "title": "Mazedaar shabad",
+    "visual": "😂",
+    "phase": 4,
+    "about": "Fun words: Punjabi English that means something else",
+    "can_do": "I can understand and joke with Punjabi-English words like \"hotel\", \"tension\" and \"timepass\".",
+    "lexicon_ids": [
+      "pa18_hotel",
+      "pa18_timepass",
+      "pa18_tension",
+      "pa18_line",
+      "pa18_mazaak",
+      "pa18_hassna",
+      "pa18_angrezi",
+      "pa_f_jugaad"
+    ],
+    "tip": "Punjabi borrows English, with a twist: a \"hotel\" (ਹੋਟਲ) is often just a place to eat, \"tension\" (ਟੈਨਸ਼ਨ) means worry, \"timepass\" means killing time, and \"line maarna\" is flirting. ਜੁਗਾੜ is a clever make-do fix.",
+    "tip_examples": [
+      [
+        "ਟੈਨਸ਼ਨ ਨਾ ਲਓ!",
+        "Don't worry!",
+        "tension naa lao!"
+      ],
+      [
+        "ਬੱਸ ਟਾਈਮ ਪਾਸ!",
+        "Just killing time!",
+        "bass time paas!"
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਚੱਲੋ, ਹੋਟਲ ਵਿੱਚ ਰੋਟੀ ਖਾਈਏ!",
+        "en": "Come on, let's eat at the \"hotel\"!",
+        "alt": {
+          "Phonetic": "challo, hotel vich roti khaaiye!"
+        }
+      },
+      {
+        "text": "ਟੈਨਸ਼ਨ ਨਾ ਲਓ, ਕੋਈ ਗੱਲ ਨਹੀਂ!",
+        "en": "Don't worry, never mind!",
+        "alt": {
+          "Phonetic": "tension naa lao, koi gall nahin!"
+        }
+      },
+      {
+        "text": "ਕੀ ਕਰ ਰਹੇ ਹੋ? ਬੱਸ ਟਾਈਮ ਪਾਸ!",
+        "en": "What are you doing? Just killing time!",
+        "alt": {
+          "Phonetic": "ki kar rahe ho? bass time paas!"
+        }
+      },
+      {
+        "text": "ਉਹ ਸਿਮਰਨ ਤੇ ਲਾਈਨ ਮਾਰਦਾ ਹੈ!",
+        "en": "He's flirting with Simran!",
+        "alt": {
+          "Phonetic": "oh Simran te line maardaa hai!"
+        }
+      },
+      {
+        "text": "ਇਹ ਮਜ਼ਾਕ ਬਹੁਤ ਵਧੀਆ ਸੀ!",
+        "en": "That joke was great!",
+        "alt": {
+          "Phonetic": "eh mazaak bahut vadhiaa si!"
+        }
+      },
+      {
+        "text": "ਅਸੀਂ ਬਹੁਤ ਹੱਸੇ।",
+        "en": "We laughed a lot.",
+        "alt": {
+          "Phonetic": "asin bahut hasse."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਹਾਂ, ਪਰ ਪੰਜਾਬੀ ਵੀ।",
+        "en": "I speak English, but Punjabi too.",
+        "alt": {
+          "Phonetic": "main angrezi boldaa haan, par Punjabi vi."
+        }
+      },
+      {
+        "text": "ਹੋਟਲ ਦਾ ਮਤਲਬ ਖਾਣਾ ਹੈ!",
+        "en": "\"Hotel\" means food!",
+        "alt": {
+          "Phonetic": "hotel daa matlab khaanaa hai!"
+        }
+      },
+      {
+        "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+        "en": "That's a real jugaad!",
+        "alt": {
+          "Phonetic": "eh taan pooraa jugaar hai!"
+        }
+      },
+      {
+        "text": "ਮਜ਼ਾਕ ਨਾ ਕਰੋ!",
+        "en": "Don't joke! / Stop kidding!",
+        "alt": {
+          "Phonetic": "mazaak naa karo!"
+        }
+      },
+      {
+        "text": "ਉਹ ਹੱਸਦੀ ਹੈ, ਮੈਂ ਵੀ ਹੱਸਦਾ ਹਾਂ।",
+        "en": "She laughs, I laugh too.",
+        "alt": {
+          "Phonetic": "oh hassdi hai, main vi hassdaa haan."
+        }
+      },
+      {
+        "text": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਟੈਨਸ਼ਨ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+        "en": "What does \"tension\" mean in English?",
+        "alt": {
+          "Phonetic": "angrezi vich tension daa ki matlab hai?"
+        }
+      },
+      {
+        "text": "ਹੋਟਲ ਛੋਟਾ ਹੈ, ਪਰ ਖਾਣਾ ਵਧੀਆ!",
+        "en": "The \"hotel\" is small, but the food is good!",
+        "alt": {
+          "Phonetic": "hotel chhotaa hai, par khaanaa vadhiaa!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Arjun takes you to a roadside \"hotel\" and teaches you Punjabi-English.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👦",
+          "line": "ਚੱਲੋ, ਹੋਟਲ ਵਿੱਚ ਰੋਟੀ ਖਾਈਏ!",
+          "en": "Come on, let's eat at the \"hotel\"!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹੋਟਲ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "en": "What does \"hotel\" mean?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "hotel daa ki matlab hai?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹੋਟਲ ਵਿੱਚ ਸੌਂਵਾਂਗੇ?",
+              "en": "Shall we sleep at the hotel?",
+              "feedback": "In Punjab a \"hotel\" is mostly for eating!",
+              "recast": "ਨਹੀਂ! ਹੋਟਲ ਵਿੱਚ ਖਾਣਾ ਖਾਂਦੇ ਹਾਂ!",
+              "recast_en": "No! At a hotel we eat!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "hotel vich saunvaange?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਕੂਲ ਬੰਦ ਹਨ।",
+              "en": "The schools are closed.",
+              "feedback": "He invited you to eat.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "school band han."
+              }
+            }
+          ],
+          "visual": "🍛🏠",
+          "alt": {
+            "Phonetic": "challo, hotel vich roti khaaiye!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👦",
+          "line": "ਇੱਥੇ ਹੋਟਲ ਦਾ ਮਤਲਬ ਖਾਣਾ ਹੈ!",
+          "en": "Here \"hotel\" means food!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹੁਣ ਸਮਝ ਆਈ! ਚੱਲੋ, ਹੋਟਲ ਚੱਲੀਏ!",
+              "en": "Now I get it! Let's go to the hotel!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "hun samajh aai! challo, hotel challiye!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਨਹੀਂ!",
+              "en": "Not in English!",
+              "feedback": "True! But say yes to the food.",
+              "recast": "ਹਾਂ, ਪੰਜਾਬੀ ਵਿੱਚ ਹੋਟਲ = ਖਾਣਾ!",
+              "recast_en": "Yes, in Punjabi hotel = food!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "angrezi vich nahin!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਹੈ।",
+              "en": "Friday is a day off.",
+              "feedback": "He explained the word.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "shukkarvaar nu chhutti hai."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "itthe hotel daa matlab khaanaa hai!"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👦",
+          "line": "ਖਾਣਾ ਲੇਟ ਹੈ। ਟੈਨਸ਼ਨ ਨਾ ਲਓ!",
+          "en": "The food is late. Don't worry!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ, ਬੱਸ ਟਾਈਮ ਪਾਸ!",
+              "en": "Never mind, just killing time!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "koi gall nahin, bass time paas!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਟੈਨਸ਼ਨ ਲਵਾਂਗਾ।",
+              "en": "I'll take tension.",
+              "feedback": "\"Take tension\" = worry. He says don't!",
+              "recast": "ਨਹੀਂ ਨਹੀਂ, ਟੈਨਸ਼ਨ ਨਾ ਲਓ!",
+              "recast_en": "No no, don't worry!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "main tension lavaangaa."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+              "en": "I missed my bus!",
+              "feedback": "You are at the hotel.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "meri bass chhutt gai!"
+              }
+            }
+          ],
+          "visual": "⏳",
+          "alt": {
+            "Phonetic": "khaanaa late hai. tension naa lao!"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👦",
+          "line": "ਉਹ ਮੁੰਡਾ ਸਿਮਰਨ ਤੇ ਲਾਈਨ ਮਾਰਦਾ ਹੈ!",
+          "en": "That boy is flirting with Simran!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਲਾਈਨ ਮਾਰਦਾ ਹੈ? ਇਹ ਤਾਂ ਮਜ਼ਾਕ ਹੈ!",
+              "en": "He's flirting? That's a joke!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "line maardaa hai? eh taan mazaak hai!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਤੇ ਸਿਮਰਨ ਹੱਸਦੀ ਹੈ!",
+              "en": "And Simran is laughing!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "te Simran hassdi hai!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਸੀ!",
+              "en": "The food was delicious!",
+              "feedback": "The food has not come yet.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "khaanaa bahut suaad si!"
+              }
+            }
+          ],
+          "visual": "😏",
+          "alt": {
+            "Phonetic": "oh mundaa Simran te line maardaa hai!"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👦",
+          "line": "ਖਾਣਾ ਆਇਆ! ਹੋਟਲ ਛੋਟਾ, ਪਰ ਖਾਣਾ ਵਧੀਆ!",
+          "en": "The food is here! Small \"hotel\", but good food!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "en": "Yes, the daal is delicious!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "haan ji, daal bahut suaad hai!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ! ਬਹੁਤ ਵਧੀਆ ਹੋਟਲ!",
+              "en": "Yes! A great hotel!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "haan ji! bahut vadhiaa hotel!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਹੋਟਲ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "en": "What does \"hotel\" mean?",
+              "feedback": "He already told you.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "hotel daa ki matlab hai?"
+              }
+            }
+          ],
+          "visual": "🍲🫓",
+          "alt": {
+            "Phonetic": "khaanaa aaiaa! hotel chhotaa, par khaanaa vadhiaa!"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👦",
+          "line": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਮਜ਼ਾਕ ਕਰਦੇ ਹੋ?",
+          "en": "Do you joke in English?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ, ਪਰ ਹੁਣ ਪੰਜਾਬੀ ਵਿੱਚ ਵੀ!",
+              "en": "Yes, but now in Punjabi too!",
+              "next": "n7",
+              "alt": {
+                "Phonetic": "haan, par hun Punjabi vich vi!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਹਾਂ।",
+              "en": "Yes, I am English.",
+              "feedback": "You speak English: ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਹਾਂ.",
+              "recast": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦੇ ਹੋ, ਹਾਂ!",
+              "recast_en": "You speak English, yes!",
+              "next": "n7",
+              "alt": {
+                "Phonetic": "haan, main angrezi haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਟੈਨਸ਼ਨ ਨਾ ਲਓ!",
+              "en": "Don't worry!",
+              "feedback": "He asked about jokes.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "tension naa lao!"
+              }
+            }
+          ],
+          "visual": "🃏",
+          "alt": {
+            "Phonetic": "tusin angrezi vich mazaak karde ho?"
+          }
+        },
+        {
+          "id": "n7",
+          "speaker": "👦",
+          "line": "ਬਹੁਤ ਵਧੀਆ! ਅੱਜ ਅਸੀਂ ਬਹੁਤ ਹੱਸੇ!",
+          "en": "Great! We laughed a lot today!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਮਜ਼ਾ ਆਇਆ!",
+              "en": "Yes, it was great fun!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, bahut mazaa aaiaa!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਅਰਜੁਨ! ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "Thanks Arjun! See you again!",
+              "next": null,
+              "alt": {
+                "Phonetic": "tànnvaad Arjun! phir milaange!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਚੱਲੋ, ਹੋਟਲ ਵਿੱਚ ਰੋਟੀ ਖਾਈਏ!",
+              "en": "Let's eat at the hotel!",
+              "feedback": "You just ate.",
+              "next": "n7",
+              "alt": {
+                "Phonetic": "challo, hotel vich roti khaaiye!"
+              }
+            }
+          ],
+          "visual": "😆",
+          "alt": {
+            "Phonetic": "bahut vadhiaa! ajj asin bahut hasse!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Simran finds you sitting around.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+            "en": "What are you doing?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬੱਸ ਟਾਈਮ ਪਾਸ!",
+                "en": "Just killing time!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bass time paas!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਕੁਝ ਨਹੀਂ, ਬੱਸ ਟਾਈਮ ਪਾਸ।",
+                "en": "Nothing, just killing time.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "kujh nahin, bass time paas."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਹਾਂ।",
+                "en": "See you on Monday.",
+                "feedback": "She asked what you are doing.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "somvaar nu milde haan."
+                }
+              }
+            ],
+            "visual": "😎",
+            "alt": {
+              "Phonetic": "tusin ki kar rahe ho?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਚੱਲੋ, ਹੋਟਲ ਵਿੱਚ ਚਾਹ ਪੀਏ!",
+            "en": "Come on, let's have tea at the \"hotel\"!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਜ਼ਰੂਰ! ਹੋਟਲ ਚੱਲੋ!",
+                "en": "Sure! Let's go to the hotel!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "zaroor! hotel challo!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Yes, great!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬੱਸ ਟਾਈਮ ਪਾਸ!",
+                "en": "Just killing time!",
+                "feedback": "That answers \"What are you doing?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bass time paas!"
+                }
+              }
+            ],
+            "visual": "🍛🏠",
+            "alt": {
+              "Phonetic": "challo, hotel vich chaah piye!"
+            }
+          }
+        ],
+        "id": "pa18_mazedaar_m1",
+        "requires": [
+          "pa18_hotel",
+          "pa18_timepass",
+          "pa18_tension"
+        ]
+      },
+      {
+        "scene": "Gurpreet's car works again.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👨",
+            "line": "ਗੱਡੀ ਬੰਦ ਸੀ, ਪਰ ਹੁਣ ਠੀਕ ਹੈ!",
+            "en": "The car had stopped, but now it works!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+                "en": "That's a real jugaad!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "eh taan pooraa jugaar hai!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਜੁਗਾੜ? ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Jugaad? Great!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "jugaar? bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਹਾਂ।",
+                "en": "I speak English.",
+                "feedback": "He fixed his car.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "main angrezi boldaa haan."
+                }
+              }
+            ],
+            "visual": "🚗🔧",
+            "alt": {
+              "Phonetic": "gaddi band si, par hun theek hai!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👨",
+            "line": "ਹਾਂ! ਮਜ਼ਾਕ ਨਹੀਂ, ਜੁਗਾੜ ਹੈ!",
+            "en": "Yes! No joke, it is jugaad!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਟੈਨਸ਼ਨ ਨਹੀਂ!",
+                "en": "Great! No worries!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! tension nahin!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਤੁਸੀਂ ਬਹੁਤ ਹੱਸਦੇ ਹੋ!",
+                "en": "You laugh a lot!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tusin bahut hassde ho!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+                "en": "That's a real jugaad!",
+                "feedback": "That answers \"The car had stopped, but now it works!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "eh taan pooraa jugaar hai!"
+                }
+              }
+            ],
+            "visual": "😆",
+            "alt": {
+              "Phonetic": "haan! mazaak nahin, jugaar hai!"
+            }
+          }
+        ],
+        "id": "pa18_mazedaar_m2",
+        "requires": [
+          "pa18_hotel",
+          "pa18_timepass",
+          "pa18_tension",
+          "pa18_line",
+          "pa18_mazaak",
+          "pa18_hassna",
+          "pa18_angrezi",
+          "pa_f_jugaad"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa18_hotel",
+      "visual": "🍛🏠",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "\"hotel\" (often: a place to eat)",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਹੋਟਲ",
+          "en": "a \"hotel\" (often: a place to eat)",
+          "alt": {
+            "Phonetic": "hotel"
+          }
+        }
+      ],
+      "note": "In Punjab a \"hotel\" is often just a roadside restaurant."
+    },
+    {
+      "id": "pa18_timepass",
+      "visual": "⏳😎",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਬੱਸ ਟਾਈਮ ਪਾਸ!",
+          "en": "Just killing time! (lit. time-pass)",
+          "alt": {
+            "Phonetic": "bass time paas!"
+          }
+        }
+      ],
+      "also": [
+        "ਟਾਈਮ",
+        "ਪਾਸ"
+      ]
+    },
+    {
+      "id": "pa18_tension",
+      "visual": "😌",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਟੈਨਸ਼ਨ ਨਾ ਲਓ!",
+          "en": "Don't worry! (lit. don't take tension)",
+          "alt": {
+            "Phonetic": "tension naa lao!"
+          }
+        }
+      ],
+      "also": [
+        "ਟੈਨਸ਼ਨ",
+        "ਨਾ",
+        "ਲਵਾਂਗਾ"
+      ]
+    },
+    {
+      "id": "pa18_line",
+      "visual": "😏",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਉਹ ਲਾਈਨ ਮਾਰਦਾ ਹੈ!",
+          "en": "He's flirting! (lit. he hits a line)",
+          "alt": {
+            "Phonetic": "oh line maardaa hai!"
+          }
+        }
+      ],
+      "also": [
+        "ਲਾਈਨ",
+        "ਮਾਰਦਾ",
+        "ਮਾਰਦੀ"
+      ]
+    },
+    {
+      "id": "pa18_mazaak",
+      "visual": "🃏",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "joke",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਮਜ਼ਾਕ",
+          "en": "a joke",
+          "alt": {
+            "Phonetic": "mazaak"
+          }
+        }
+      ],
+      "note": "ਮਜ਼ਾਕ ਕਰਨਾ = to joke."
+    },
+    {
+      "id": "pa18_hassna",
+      "visual": "😆",
+      "pos": "verb",
+      "gloss": "laugh",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਹੱਸਦਾ ਹੈ",
+          "en": "he laughs (now)",
+          "alt": {
+            "Phonetic": "oh hassdaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਹ ਹੱਸਿਆ",
+          "en": "he laughed (before)",
+          "alt": {
+            "Phonetic": "oh hassiaa"
+          }
+        }
+      ],
+      "also": [
+        "ਹੱਸਦੀ",
+        "ਹੱਸਦੇ",
+        "ਹੱਸੀ",
+        "ਹੱਸੇ"
+      ]
+    },
+    {
+      "id": "pa18_angrezi",
+      "visual": "🇬🇧",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "English (the language)",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਅੰਗਰੇਜ਼ੀ",
+          "en": "English (the language)",
+          "alt": {
+            "Phonetic": "angrezi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa_f_jugaad",
+      "visual": "🔧",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+          "en": "That's a real jugaad (a clever make-do fix)!",
+          "alt": {
+            "Phonetic": "eh taan pooraa jugaar hai!"
+          }
+        }
+      ],
+      "also": [
+        "ਤਾਂ",
+        "ਪੂਰਾ",
+        "ਜੁਗਾੜ"
+      ]
+    }
+  ]
+}

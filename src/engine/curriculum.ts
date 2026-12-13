@@ -158,7 +158,12 @@ export function untaughtOffPath(pack: Pack): Untaught[] {
       for (const t of dialogueTexts(m)) check(m.id, t, k);
     }
   };
-  const extras = extraUnits(pack);
+  // a script course (letters, sounds, words to read) teaches reading, not vocabulary: not checked
+  const letters = new Set(pack.lexicon.filter((l) => l.pos === 'letter').map((l) => l.id));
+  const scriptCourse = new Set(
+    pack.courses.filter((c) => c.unit_ids.some((id) => pack.units.find((u) => u.id === id)?.lexicon_ids.some((l) => letters.has(l)))).flatMap((c) => c.unit_ids),
+  );
+  const extras = extraUnits(pack).filter((u) => !scriptCourse.has(u.id));
   extras.forEach((u, j) => checkUnit(u, extras.slice(0, j).flatMap((x) => x.lexicon_ids)));
   for (const u of miniUnits(pack)) checkUnit(u, []);
   return out;

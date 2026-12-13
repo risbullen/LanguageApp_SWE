@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { PACKS } from '../content/index';
+import { PACKS, phoneticFirst } from '../content/index';
 import { emptyProgress, eraseLearner, saveProgress } from '../engine/store';
 import { builtInVoices, deviceVoicesFor, getVoiceSource, lastSpeaker, playClip, shortVoiceName, speak, type VoiceSource } from '../audio/tts';
 import { canRecordAlongside, recognitionSupported, type ListenResult } from '../audio/listen';
@@ -197,7 +197,7 @@ export function SettingsScreen() {
           value={settings.packId}
           onChange={(e) => {
             const p = PACKS.find((x) => x.pack_id === e.target.value)!;
-            setSettings({ ...settings, packId: p.pack_id, script: p.script_metadata.primary_script });
+            setSettings({ ...settings, packId: p.pack_id, script: p.script_metadata.default_script ?? p.script_metadata.primary_script });
           }}
         >
           {PACKS.map((p) => (
@@ -241,13 +241,23 @@ export function SettingsScreen() {
       {pack.script_metadata.supported_scripts.length > 1 && (
         <label className="field">
           <span>Script</span>
-          <select value={script} onChange={(e) => setSettings({ ...settings, script: e.target.value })}>
+          <select value={script} onChange={(e) => setSettings({ ...settings, script: e.target.value, scripts: { ...settings.scripts, [pack.pack_id]: e.target.value } })}>
             {pack.script_metadata.supported_scripts.map((s) => (
               <option key={s} value={s}>
-                {s}
+                {s === 'Latin' && pack.script_metadata.primary_script !== 'Latin' ? 'Easy spelling first (e.g. kàr)' : s === pack.script_metadata.primary_script ? `${s} first (e.g. ਘਰ)` : s}
               </option>
             ))}
           </select>
+        </label>
+      )}
+
+      {phoneticFirst(pack, script) && (
+        <label className="radio">
+          <input type="checkbox" checked={settings.gurmukhi !== false} onChange={(e) => setSettings({ ...settings, gurmukhi: e.target.checked })} />
+          <span>
+            <strong>Show {pack.script_metadata.primary_script} under the spelling</strong>
+            <small>The real script, small, under each easy spelling: kàr with ਘਰ underneath. Turn off to see only the spelling.</small>
+          </span>
         </label>
       )}
 
@@ -259,7 +269,7 @@ export function SettingsScreen() {
         </span>
       </label>
 
-      {pack.script_metadata.primary_script !== 'Latin' && (
+      {pack.script_metadata.primary_script !== 'Latin' && !phoneticFirst(pack, script) && (
         <label className="radio">
           <input type="checkbox" checked={settings.phonetic !== false} onChange={(e) => setSettings({ ...settings, phonetic: e.target.checked })} />
           <span>

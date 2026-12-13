@@ -40,11 +40,11 @@ describe('buildSession', () => {
 
   it('builds a valid session for the Punjabi demo pack', () => {
     const pa = PACKS[1];
-    // (a lesson after the first: the first one shows the grammar tip instead of a sound pair)
-    const steps = buildSession(pa, 'pa_jaanvar', { ...ready(pa, 'pa_jaanvar'), rulesSeen: ['pa_jaanvar'] }, { rng: seeded() });
-    // ਘੋੜਾ / ਕੋੜਾ are spelled differently, so text-to-speech can voice the tone pair
-    expect(steps.some((s) => s.kind === 'minimal_pair')).toBe(true);
+    const steps = buildSession(pa, 'pa04_chaah', ready(pa, 'pa04_chaah'), { rng: seeded() });
+    expect(steps.filter((s) => s.kind === 'prime').length).toBeGreaterThan(0);
     expect(steps.at(-1)!.kind).toBe('dialogue');
+    // reading drills belong to the bonus script course, not the phonetic path
+    expect(steps.some((s) => s.kind === 'read')).toBe(false);
   });
 });
 

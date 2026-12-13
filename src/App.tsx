@@ -62,9 +62,11 @@ export default function App() {
     return () => window.removeEventListener('pointerdown', unlock);
   }, []);
 
-  const script = (pack.script_metadata.supported_scripts.includes(settings.script as ScriptId)
-    ? settings.script
-    : pack.script_metadata.primary_script) as ScriptId;
+  const sm = pack.script_metadata;
+  const chosen = settings.scripts?.[pack.pack_id];
+  const script = (chosen && sm.supported_scripts.includes(chosen as ScriptId)
+    ? chosen
+    : (sm.default_script ?? (sm.supported_scripts.includes(settings.script as ScriptId) ? settings.script : sm.primary_script))) as ScriptId;
 
   const ctx = useMemo(
     () => ({

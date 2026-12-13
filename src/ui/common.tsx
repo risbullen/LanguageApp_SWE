@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Children, cloneElement, isValidElement, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Form, Lexeme, ScriptId } from '../content/schema';
-import { formVisual, inScript, singlePicture } from '../content/index';
+import { formVisual, inScript, mixedPhonetic, phoneticFirst, phoneticOf, singlePicture } from '../content/index';
+import { isGurmukhi } from '../content/translit';
 import { speak, stopSpeaking, whenQuiet } from '../audio/tts';
 import { myFlags, toggleFlag } from '../engine/store';
 import { listen, markRecorderConflict, recognitionSupported, type ListenResult } from '../audio/listen';
@@ -18,6 +19,26 @@ export function ScriptText({
   className?: string;
   big?: boolean;
 }) {
+  const { pack, settings } = useApp();
+  if (phoneticFirst(pack, script)) {
+    // phonetics first: the easy spelling big, the real script small underneath
+    const original: string[] = [];
+    const spelled = spell(children, (t) => {
+      original.push(t);
+      return isGurmukhi(t) ? phoneticOf(pack, t) : t;
+    });
+    const under = original.join('').trim();
+    return (
+      <span className={`script-text ph-first ${big ? 'big' : ''} ${className}`} data-script="Latin" dir="ltr" lang="en">
+        <span className="ph-main">{spelled}</span>
+        {under && isGurmukhi(under) && settings.gurmukhi !== false && (
+          <small className="script-under" lang="pa-Guru" data-script={pack.script_metadata.primary_script}>
+            {under}
+          </small>
+        )}
+      </span>
+    );
+  }
   return (
     <span
       className={`script-text ${big ? 'big' : ''} ${className}`}
@@ -28,6 +49,21 @@ export function ScriptText({
       {children}
     </span>
   );
+}
+
+/** The same tree with every string in plain elements passed through `f` (components are left alone). */
+function spell(node: ReactNode, f: (t: string) => string): ReactNode {
+  if (typeof node === 'string') return f(node);
+  if (Array.isArray(node)) return Children.map(node, (n) => spell(n, f));
+  if (isValidElement<{ children?: ReactNode }>(node) && typeof node.type === 'string' && node.props.children !== undefined)
+    return cloneElement(node, undefined, spell(node.props.children, f));
+  return node;
+}
+
+/** English with target-language words in it (tips, feedback): phonetic-first packs spell those words out. */
+export function Mixed({ text }: { text: string }) {
+  const { pack, script } = useApp();
+  return <>{phoneticFirst(pack, script) ? mixedPhonetic(pack, text) : text}</>;
 }
 
 /** Returns a function that plays an item and a flag for "currently playing". */
@@ -423,9 +459,10 @@ export function FaintText({ text, onReveal, form }: { text: string; onReveal?: (
  * learner can read it aloud before they know the script. Nothing for Latin-script packs.
  */
 export function Phonetic({ form }: { form?: { alt?: { Phonetic?: string } } }) {
-  const { pack, settings } = useApp();
+  const { pack, settings, script } = useApp();
   const ph = form?.alt?.Phonetic;
-  if (!ph || pack.script_metadata.primary_script === 'Latin' || settings.phonetic === false) return null;
+  // phonetic-first: the spelling is already the main text
+  if (!ph || pack.script_metadata.primary_script === 'Latin' || settings.phonetic === false || phoneticFirst(pack, script)) return null;
   return (
     <span className="phonetic" lang="en">
       🗣 {ph}

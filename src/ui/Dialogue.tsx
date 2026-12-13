@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { graphemes } from '../content/index';
-import { Continue, English, FlagButton, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, useText } from './common';
+import { Continue, English, FlagButton, Mixed, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, useText } from './common';
 import type { Done } from './exercises';
 import { speak } from '../audio/tts';
 import { recognitionSupported, type ListenResult } from '../audio/listen';
@@ -154,7 +154,11 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
                 {(!isCurrent || (pack.dialogue_support === 'english' && !hide)) && <English text={line.en} />}
                 {line.heard && <p className="bubble-note">🎤 “{line.heard}”</p>}
                 {line.register && <span className="register-tag">{line.register}</span>}
-                {line.note && <p className="bubble-note">{line.note}</p>}
+                {line.note && (
+                  <p className="bubble-note">
+                    <Mixed text={line.note} />
+                  </p>
+                )}
                 {!isCurrent && <FlagButton id={line.rowId} text={line.text} />}
               </div>
             </div>

@@ -1,0 +1,973 @@
+{
+  "unit": {
+    "id": "pa13_simran",
+    "title": "Simran da din",
+    "visual": "📖",
+    "phase": 3,
+    "about": "Story: Simran's day. Listen, then answer out loud.",
+    "can_do": "I can follow a short story about someone's day and answer questions about it.",
+    "lexicon_ids": [
+      "pa13_utthna",
+      "pa13_naashta",
+      "pa13_kamm",
+      "pa13_din",
+      "pa13_banauna",
+      "pa13_shaam",
+      "pa13_aauna",
+      "pa13_savere"
+    ],
+    "tip": "In a story about a woman the past ends in -ੀ (-i): ਉਹ ਉੱਠੀ (she got up), ਉਹ ਆਈ (she came). For a man: ਉੱਠਿਆ, ਆਇਆ.",
+    "tip_examples": [
+      [
+        "ਉਹ ਸਵੇਰੇ ਉੱਠੀ।",
+        "She got up in the morning.",
+        "oh savere utthi."
+      ],
+      [
+        "ਉਹ ਸ਼ਾਮ ਨੂੰ ਘਰ ਆਇਆ।",
+        "He came home in the evening.",
+        "oh shaam nu kàr aaiaa."
+      ]
+    ],
+    "story": {
+      "kind": "story",
+      "title": "ਸਿਮਰਨ ਦਾ ਦਿਨ",
+      "sentences": [
+        {
+          "text": "ਸਿਮਰਨ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।",
+          "en": "Simran lives in Amritsar.",
+          "visual": "🏙️",
+          "alt": {
+            "Phonetic": "Simran Amritsar vich rehndi hai."
+          }
+        },
+        {
+          "text": "ਉਸ ਦਾ ਨਵਾਂ ਕੰਮ ਹੈ।",
+          "en": "She has a new job.",
+          "visual": "💼✨",
+          "alt": {
+            "Phonetic": "us daa navaan kamm hai."
+          }
+        },
+        {
+          "text": "ਕੱਲ੍ਹ ਸਿਮਰਨ ਬਹੁਤ ਸਵੇਰੇ ਉੱਠੀ।",
+          "en": "Yesterday Simran got up very early.",
+          "visual": "⏰",
+          "alt": {
+            "Phonetic": "kallh Simran bahut savere utthi."
+          }
+        },
+        {
+          "text": "ਉਹ ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਸੀ।",
+          "en": "She was a little tired.",
+          "visual": "🥱",
+          "alt": {
+            "Phonetic": "oh thorhi thakk gai si."
+          }
+        },
+        {
+          "text": "ਨਾਸ਼ਤੇ ਵਿੱਚ ਉਸ ਨੇ ਗਰਮ ਚਾਹ ਪੀਤੀ ਤੇ ਇੱਕ ਰੋਟੀ ਖਾਧੀ।",
+          "en": "For breakfast she drank hot tea and ate a roti.",
+          "visual": "🍵🫓",
+          "alt": {
+            "Phonetic": "naashte vich us ne garam chaah peeti te ikk roti khaadi."
+          }
+        },
+        {
+          "text": "ਫਿਰ ਉਹ ਬੱਸ ਵਿੱਚ ਕੰਮ ਤੇ ਗਈ।",
+          "en": "Then she went to work by bus.",
+          "visual": "🚌",
+          "alt": {
+            "Phonetic": "phir oh bass vich kamm te gai."
+          }
+        },
+        {
+          "text": "ਬੱਸ ਛੋਟੀ ਸੀ, ਪਰ ਨਵੀਂ ਸੀ।",
+          "en": "The bus was small, but new.",
+          "visual": "🚌✨",
+          "alt": {
+            "Phonetic": "bass chhoti si, par naveen si."
+          }
+        },
+        {
+          "text": "ਕੰਮ ਤੇ ਉਹ ਗੁਰਪ੍ਰੀਤ ਨੂੰ ਮਿਲੀ।",
+          "en": "At work she met Gurpreet.",
+          "visual": "🤝",
+          "alt": {
+            "Phonetic": "kamm te oh Gurpreet nu mili."
+          }
+        },
+        {
+          "text": "– ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਸਿਮਰਨ! ਕੀ ਹਾਲ ਹੈ?",
+          "en": "– Hello Simran! How's it going?",
+          "visual": "👨",
+          "alt": {
+            "Phonetic": "– sat sri akaal Simran! ki haal hai?"
+          }
+        },
+        {
+          "text": "– ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਹਾਂ, ਪਰ ਠੀਕ ਹਾਂ!",
+          "en": "– A little tired, but fine!",
+          "visual": "👩",
+          "alt": {
+            "Phonetic": "– thorhi thakk gai haan, par theek haan!"
+          }
+        },
+        {
+          "text": "ਦਸ ਵਜੇ ਸਿਮਰਨ ਤੇ ਗੁਰਪ੍ਰੀਤ ਨੇ ਚਾਹ ਪੀਤੀ।",
+          "en": "At ten Simran and Gurpreet drank tea.",
+          "visual": "🍵🍵",
+          "alt": {
+            "Phonetic": "das vaje Simran te Gurpreet ne chaah peeti."
+          }
+        },
+        {
+          "text": "ਸ਼ਾਮ ਨੂੰ ਉਹ ਬੱਸ ਵਿੱਚ ਘਰ ਆਈ।",
+          "en": "In the evening she came home by bus.",
+          "visual": "🌆🚌",
+          "alt": {
+            "Phonetic": "shaam nu oh bass vich kàr aai."
+          }
+        },
+        {
+          "text": "ਘਰ ਵਿੱਚ ਉਸ ਨੇ ਦਾਲ ਤੇ ਸਬਜ਼ੀ ਬਣਾਈ।",
+          "en": "At home she made daal and curry.",
+          "visual": "🍲🥘",
+          "alt": {
+            "Phonetic": "kàr vich us ne daal te sabzi banaai."
+          }
+        },
+        {
+          "text": "ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਸੀ!",
+          "en": "The food was delicious!",
+          "visual": "😋",
+          "alt": {
+            "Phonetic": "khaanaa bahut suaad si!"
+          }
+        },
+        {
+          "text": "ਫਿਰ ਜਸਲੀਨ ਆਈ।",
+          "en": "Then Jasleen came.",
+          "visual": "👧",
+          "alt": {
+            "Phonetic": "phir Jasleen aai."
+          }
+        },
+        {
+          "text": "ਜਸਲੀਨ ਨੇ ਦੋ ਰੋਟੀਆਂ ਖਾਧੀਆਂ!",
+          "en": "Jasleen ate two rotis!",
+          "visual": "🫓🫓",
+          "alt": {
+            "Phonetic": "Jasleen ne do rotiaan khaadiaan!"
+          }
+        },
+        {
+          "text": "ਦਸ ਵਜੇ ਸਿਮਰਨ ਸੌਂ ਗਈ।",
+          "en": "At ten Simran went to sleep.",
+          "visual": "😴",
+          "alt": {
+            "Phonetic": "das vaje Simran saun gai."
+          }
+        },
+        {
+          "text": "ਦਿਨ ਬਹੁਤ ਵਧੀਆ ਸੀ!",
+          "en": "It was a very good day!",
+          "visual": "☀️",
+          "alt": {
+            "Phonetic": "din bahut vadhiaa si!"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "text": "ਸਿਮਰਨ ਕਿੱਥੇ ਰਹਿੰਦੀ ਹੈ?",
+          "en": "Where does Simran live?",
+          "answers": [
+            "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ",
+            "ਅੰਮ੍ਰਿਤਸਰ",
+            "ਉਹ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ"
+          ],
+          "alt": {
+            "Phonetic": "Simran kitthe rehndi hai?"
+          }
+        },
+        {
+          "text": "ਨਾਸ਼ਤੇ ਵਿੱਚ ਉਸ ਨੇ ਕੀ ਪੀਤਾ?",
+          "en": "What did she drink for breakfast?",
+          "answers": [
+            "ਚਾਹ",
+            "ਗਰਮ ਚਾਹ",
+            "ਉਸ ਨੇ ਚਾਹ ਪੀਤੀ"
+          ],
+          "alt": {
+            "Phonetic": "naashte vich us ne ki peetaa?"
+          }
+        },
+        {
+          "text": "ਕੰਮ ਤੇ ਉਹ ਗੁਰਪ੍ਰੀਤ ਨੂੰ ਮਿਲੀ ਜਾਂ ਅਰਜੁਨ ਨੂੰ?",
+          "en": "At work, did she meet Gurpreet or Arjun?",
+          "answers": [
+            "ਗੁਰਪ੍ਰੀਤ ਨੂੰ",
+            "ਗੁਰਪ੍ਰੀਤ"
+          ],
+          "alt": {
+            "Phonetic": "kamm te oh Gurpreet nu mili jaan Arjun nu?"
+          }
+        },
+        {
+          "text": "ਸ਼ਾਮ ਨੂੰ ਉਸ ਨੇ ਕੀ ਬਣਾਇਆ?",
+          "en": "What did she make in the evening?",
+          "answers": [
+            "ਦਾਲ ਤੇ ਸਬਜ਼ੀ",
+            "ਦਾਲ",
+            "ਸਬਜ਼ੀ"
+          ],
+          "alt": {
+            "Phonetic": "shaam nu us ne ki banaaiaa?"
+          }
+        },
+        {
+          "text": "ਜਸਲੀਨ ਨੇ ਕਿੰਨੀਆਂ ਰੋਟੀਆਂ ਖਾਧੀਆਂ?",
+          "en": "How many rotis did Jasleen eat?",
+          "answers": [
+            "ਦੋ",
+            "ਦੋ ਰੋਟੀਆਂ"
+          ],
+          "alt": {
+            "Phonetic": "Jasleen ne kinniaan rotiaan khaadiaan?"
+          }
+        }
+      ]
+    },
+    "combos": [
+      {
+        "text": "ਮੈਂ ਸਵੇਰੇ ਉੱਠਿਆ ਤੇ ਚਾਹ ਪੀਤੀ।",
+        "en": "I got up in the morning and drank tea.",
+        "alt": {
+          "Phonetic": "main savere utthiaa te chaah peeti."
+        }
+      },
+      {
+        "text": "ਨਾਸ਼ਤੇ ਵਿੱਚ ਰੋਟੀ ਤੇ ਦਾਲ।",
+        "en": "Roti and daal for breakfast.",
+        "alt": {
+          "Phonetic": "naashte vich roti te daal."
+        }
+      },
+      {
+        "text": "ਉਹ ਕੰਮ ਤੇ ਗਈ।",
+        "en": "She went to work.",
+        "alt": {
+          "Phonetic": "oh kamm te gai."
+        }
+      },
+      {
+        "text": "ਸ਼ਾਮ ਨੂੰ ਉਹ ਘਰ ਆਇਆ।",
+        "en": "In the evening he came home.",
+        "alt": {
+          "Phonetic": "shaam nu oh kàr aaiaa."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਨਾਸ਼ਤਾ ਬਣਾਇਆ।",
+        "en": "I made breakfast.",
+        "alt": {
+          "Phonetic": "main naashtaa banaaiaa."
+        }
+      },
+      {
+        "text": "ਅੱਜ ਬਹੁਤ ਕੰਮ ਹੈ!",
+        "en": "There's a lot of work today!",
+        "alt": {
+          "Phonetic": "ajj bahut kamm hai!"
+        }
+      },
+      {
+        "text": "ਉਸ ਨੇ ਸਬਜ਼ੀ ਬਣਾਈ, ਬਹੁਤ ਸੁਆਦ!",
+        "en": "She made curry, very tasty!",
+        "alt": {
+          "Phonetic": "us ne sabzi banaai, bahut suaad!"
+        }
+      },
+      {
+        "text": "ਸਵੇਰੇ ਕੰਮ, ਸ਼ਾਮ ਨੂੰ ਘਰ।",
+        "en": "Work in the morning, home in the evening.",
+        "alt": {
+          "Phonetic": "savere kamm, shaam nu kàr."
+        }
+      },
+      {
+        "text": "ਤੁਸੀਂ ਕਿੰਨੇ ਵਜੇ ਉੱਠੇ?",
+        "en": "What time did you get up?",
+        "alt": {
+          "Phonetic": "tusin kinne vaje utthe?"
+        }
+      },
+      {
+        "text": "ਵਧੀਆ ਦਿਨ ਸੀ!",
+        "en": "It was a good day!",
+        "alt": {
+          "Phonetic": "vadhiaa din si!"
+        }
+      },
+      {
+        "text": "ਸਿਮਰਨ ਦਾ ਦਿਨ ਵਧੀਆ ਸੀ।",
+        "en": "Simran's day was good.",
+        "alt": {
+          "Phonetic": "Simran daa din vadhiaa si."
+        }
+      },
+      {
+        "text": "ਅੱਜ ਬਹੁਤ ਵਧੀਆ ਦਿਨ ਹੈ!",
+        "en": "Today is a very good day!",
+        "alt": {
+          "Phonetic": "ajj bahut vadhiaa din hai!"
+        }
+      },
+      {
+        "text": "ਕੱਲ੍ਹ ਸ਼ਾਮ ਨੂੰ ਗੁਰਪ੍ਰੀਤ ਆਇਆ।",
+        "en": "Gurpreet came yesterday evening.",
+        "alt": {
+          "Phonetic": "kallh shaam nu Gurpreet aaiaa."
+        }
+      },
+      {
+        "text": "ਅੱਜ ਕੰਮ ਨਹੀਂ, ਬਹੁਤ ਵਧੀਆ ਦਿਨ!",
+        "en": "No work today, a great day!",
+        "alt": {
+          "Phonetic": "ajj kamm nahin, bahut vadhiaa din!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Simran tells you about her morning.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👩",
+          "line": "ਅੱਜ ਮੈਂ ਬਹੁਤ ਸਵੇਰੇ ਉੱਠੀ!",
+          "en": "Today I got up very early!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਸਵੇਰੇ? ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+              "en": "Very early? Are you tired?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "bahut savere? tusin thakk gae ho?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਵੀ ਉੱਠੀ।",
+              "en": "I got up too.",
+              "feedback": "A man says ਉੱਠਿਆ; ਉੱਠੀ is for a woman.",
+              "recast": "ਤੁਸੀਂ ਵੀ ਉੱਠੇ? ਵਧੀਆ!",
+              "recast_en": "You got up too? Nice!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "main vi utthi."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "en": "How much is this?",
+              "feedback": "She told you about her morning.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "eh kinne daa hai?"
+              }
+            }
+          ],
+          "visual": "⏰",
+          "alt": {
+            "Phonetic": "ajj main bahut savere utthi!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👩",
+          "line": "ਹਾਂ, ਥੋੜ੍ਹੀ। ਤੁਸੀਂ ਨਾਸ਼ਤਾ ਕੀਤਾ?",
+          "en": "Yes, a little. Did you have breakfast?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ, ਮੈਂ ਚਾਹ ਪੀਤੀ ਤੇ ਰੋਟੀ ਖਾਧੀ।",
+              "en": "Yes, I drank tea and ate a roti.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan, main chaah peeti te roti khaadi."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਮੈਂ ਨਾਸ਼ਤਾ ਕਰਦਾ ਹਾਂ।",
+              "en": "Yes, I have breakfast.",
+              "feedback": "She asked about this morning: use the past, ਕੀਤਾ.",
+              "recast": "ਨਾਸ਼ਤਾ ਕੀਤਾ? ਵਧੀਆ!",
+              "recast_en": "You had breakfast? Nice!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan, main naashtaa kardaa haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਿੱਧਾ ਜਾਓ।",
+              "en": "Go straight on.",
+              "feedback": "She asked about breakfast.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "siddaa jaao."
+              }
+            }
+          ],
+          "visual": "🍳",
+          "alt": {
+            "Phonetic": "haan, thorhi. tusin naashtaa keetaa?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👩",
+          "line": "ਅੱਜ ਕੰਮ ਹੈ?",
+          "en": "Is there work today?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਕੰਮ ਹੈ!",
+              "en": "Yes, there's a lot of work!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "haan ji, bahut kamm hai!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ, ਅੱਜ ਕੰਮ ਨਹੀਂ ਹੈ।",
+              "en": "No, there is no work today.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "nahin, ajj kamm nahin hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ।",
+              "en": "I don't understand.",
+              "feedback": "You know these words!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "mainu samajh nahin aai."
+              }
+            }
+          ],
+          "visual": "💼",
+          "alt": {
+            "Phonetic": "ajj kamm hai?"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👩",
+          "line": "ਸ਼ਾਮ ਨੂੰ ਮੇਰੇ ਘਰ ਆਓ!",
+          "en": "Come to my place in the evening!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਜ਼ਰੂਰ! ਕਿੰਨੇ ਵਜੇ?",
+              "en": "Sure! What time?",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "zaroor! kinne vaje?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਸਵੇਰੇ!",
+              "en": "Yes, in the morning!",
+              "feedback": "She said evening (ਸ਼ਾਮ), not morning.",
+              "recast": "ਸ਼ਾਮ ਨੂੰ, ਸਵੇਰੇ ਨਹੀਂ!",
+              "recast_en": "In the evening, not the morning!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan, savere!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ ਗਿਆ।",
+              "en": "I went to the market yesterday.",
+              "feedback": "She invited you.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "main kallh baazaar giaa."
+              }
+            }
+          ],
+          "visual": "🌆",
+          "alt": {
+            "Phonetic": "shaam nu mere kàr aao!"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👩",
+          "line": "ਤਿੰਨ ਵਜੇ। ਮੈਂ ਦਾਲ ਬਣਾਵਾਂਗੀ।",
+          "en": "At three. I'll make daal.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਵਧੀਆ! ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਹਾਂ।",
+              "en": "Great! See you at three.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "bahut vadhiaa! tinn vaje milde haan."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਦਾਲ ਬਣਾਈ।",
+              "en": "I made daal.",
+              "feedback": "She will make it: ਬਣਾਵਾਂਗੀ = I will make.",
+              "recast": "ਤੁਸੀਂ ਨਹੀਂ, ਮੈਂ ਬਣਾਵਾਂਗੀ!",
+              "recast_en": "Not you, I will make it!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "main daal banaai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਦੋ ਵਜੇ ਜਾਂ ਤਿੰਨ ਵਜੇ?",
+              "en": "At two or at three?",
+              "feedback": "She already said three.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "do vaje jaan tinn vaje?"
+              }
+            }
+          ],
+          "visual": "🍲",
+          "alt": {
+            "Phonetic": "tinn vaje. main daal banaavaangi."
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👩",
+          "line": "ਠੀਕ ਹੈ! ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+          "en": "OK! See you then!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਸ਼ਾਮ ਨੂੰ ਮਿਲਦੇ ਹਾਂ!",
+              "en": "Yes, see you in the evening!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, shaam nu milde haan!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਸਿਮਰਨ! ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "Thanks Simran! See you!",
+              "next": null,
+              "alt": {
+                "Phonetic": "tànnvaad Simran! phir milaange!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਅੱਜ ਕੰਮ ਹੈ?",
+              "en": "Is there work today?",
+              "feedback": "She is saying goodbye.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "ajj kamm hai?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "theek hai! phir milde haan!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Your darling wakes you up.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "💑",
+            "line": "ਤੁਸੀਂ ਉੱਠ ਗਏ? ਨਾਸ਼ਤਾ?",
+            "en": "Are you up? Breakfast?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਨਾਸ਼ਤਾ ਚਾਹੀਦਾ ਹੈ!",
+                "en": "Yes, I want breakfast!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, naashtaa chaaheedaa hai!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ, ਬੱਸ ਚਾਹ।",
+                "en": "No, just tea.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "nahin, bass chaah."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਖੱਬੇ ਜਾਂ ਸੱਜੇ?",
+                "en": "Left or right?",
+                "feedback": "She asked about breakfast.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "khabbe jaan sajje?"
+                }
+              }
+            ],
+            "visual": "🍳",
+            "alt": {
+              "Phonetic": "tusin utth gae? naashtaa?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "💑",
+            "line": "ਆਹ ਲਓ! ਅੱਜ ਕੰਮ ਹੈ?",
+            "en": "Here you go! Is there work today?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ, ਅੱਜ ਬਹੁਤ ਕੰਮ ਹੈ।",
+                "en": "Yes, there's a lot of work today.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan, ajj bahut kamm hai."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ, ਅੱਜ ਕੰਮ ਨਹੀਂ!",
+                "en": "No, no work today!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "nahin, ajj kamm nahin!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹਾਂ ਜੀ, ਨਾਸ਼ਤਾ ਚਾਹੀਦਾ ਹੈ!",
+                "en": "Yes, I want breakfast!",
+                "feedback": "That answers \"Are you up? Breakfast?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, naashtaa chaaheedaa hai!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "aah lao! ajj kamm hai?"
+            }
+          }
+        ],
+        "id": "pa13_simran_m1",
+        "requires": [
+          "pa13_utthna",
+          "pa13_naashta",
+          "pa13_kamm"
+        ]
+      },
+      {
+        "scene": "Gurpreet asks about your evening.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👨",
+            "line": "ਸ਼ਾਮ ਨੂੰ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
+            "en": "What did you do in the evening?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਦਾਲ ਤੇ ਸਬਜ਼ੀ ਬਣਾਈ।",
+                "en": "I made daal and curry.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main daal te sabzi banaai."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਘਰ ਆਇਆ ਤੇ ਸੌਂ ਗਿਆ।",
+                "en": "I came home and went to sleep.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main kàr aaiaa te saun giaa."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸੌ ਰੁਪਏ।",
+                "en": "A hundred rupees.",
+                "feedback": "He asked about your evening.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "sau rupae."
+                }
+              }
+            ],
+            "visual": "🌆",
+            "alt": {
+              "Phonetic": "shaam nu tusin ki keetaa?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👨",
+            "line": "ਮੈਂ ਵੀ ਸਵੇਰੇ ਉੱਠਿਆ। ਬਹੁਤ ਥੱਕ ਗਿਆ!",
+            "en": "I got up early too. So tired!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਤੁਸੀਂ ਬਹੁਤ ਥੱਕ ਗਏ ਸੀ!",
+                "en": "You were very tired!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tusin bahut thakk gae si!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਵਧੀਆ! ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+                "en": "OK! See you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "vadhiaa! phir milde haan!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਦਾਲ ਤੇ ਸਬਜ਼ੀ ਬਣਾਈ।",
+                "en": "I made daal and curry.",
+                "feedback": "That answers \"What did you do in the evening?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main daal te sabzi banaai."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "main vi savere utthiaa. bahut thakk giaa!"
+            }
+          }
+        ],
+        "id": "pa13_simran_m2",
+        "requires": [
+          "pa13_utthna",
+          "pa13_naashta",
+          "pa13_kamm",
+          "pa13_din",
+          "pa13_banauna",
+          "pa13_shaam",
+          "pa13_aauna",
+          "pa13_savere"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa13_utthna",
+      "visual": "⏰",
+      "pos": "verb",
+      "gloss": "get up, wake up",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਉੱਠਦਾ ਹੈ",
+          "en": "he gets up (now)",
+          "alt": {
+            "Phonetic": "oh utthdaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਹ ਉੱਠਿਆ",
+          "en": "he got up (before)",
+          "alt": {
+            "Phonetic": "oh utthiaa"
+          }
+        }
+      ],
+      "also": [
+        "ਉੱਠਦੀ",
+        "ਉੱਠੀ",
+        "ਉੱਠੇ",
+        "ਉੱਠ"
+      ]
+    },
+    {
+      "id": "pa13_naashta",
+      "visual": "🍳",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "breakfast",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਨਾਸ਼ਤਾ",
+          "en": "breakfast",
+          "alt": {
+            "Phonetic": "naashtaa"
+          }
+        }
+      ],
+      "also": [
+        "ਨਾਸ਼ਤੇ"
+      ],
+      "note": "ਨਾਸ਼ਤੇ ਵਿੱਚ = for breakfast."
+    },
+    {
+      "id": "pa13_kamm",
+      "visual": "💼",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "work",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਕੰਮ",
+          "en": "work",
+          "alt": {
+            "Phonetic": "kamm"
+          }
+        }
+      ],
+      "note": "ਕੰਮ ਤੇ = at work, to work."
+    },
+    {
+      "id": "pa13_din",
+      "visual": "☀️",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "day",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਦਿਨ",
+          "en": "a day",
+          "alt": {
+            "Phonetic": "din"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa13_banauna",
+      "visual": "👩‍🍳",
+      "pos": "verb",
+      "gloss": "make, cook",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਬਣਾਉਂਦਾ ਹੈ",
+          "en": "he makes (now)",
+          "alt": {
+            "Phonetic": "oh banaaundaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਸ ਨੇ ਬਣਾਇਆ",
+          "en": "he made (before)",
+          "alt": {
+            "Phonetic": "us ne banaaiaa"
+          }
+        }
+      ],
+      "also": [
+        "ਬਣਾਉਂਦੀ",
+        "ਬਣਾਈ",
+        "ਬਣਾਏ",
+        "ਬਣਾ",
+        "ਬਣਾਵਾਂਗੀ",
+        "ਬਣਾਵਾਂਗਾ",
+        "ਬਣਾਈਏ"
+      ]
+    },
+    {
+      "id": "pa13_shaam",
+      "visual": "🌆",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "evening",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਸ਼ਾਮ",
+          "en": "an evening",
+          "alt": {
+            "Phonetic": "shaam"
+          }
+        }
+      ],
+      "note": "ਸ਼ਾਮ ਨੂੰ = in the evening."
+    },
+    {
+      "id": "pa13_aauna",
+      "visual": "🏃‍♀️",
+      "pos": "verb",
+      "gloss": "come",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਆਉਂਦਾ ਹੈ",
+          "en": "he comes (now)",
+          "alt": {
+            "Phonetic": "oh aaundaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਹ ਆਇਆ",
+          "en": "he came (before)",
+          "alt": {
+            "Phonetic": "oh aaiaa"
+          }
+        }
+      ],
+      "also": [
+        "ਆਉਂਦੀ",
+        "ਆਏ",
+        "ਆਓ"
+      ]
+    },
+    {
+      "id": "pa13_savere",
+      "visual": "🌅",
+      "pos": "adverb",
+      "gloss": "in the morning, early",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸਵੇਰੇ",
+          "en": "in the morning, early",
+          "alt": {
+            "Phonetic": "savere"
+          }
+        }
+      ]
+    }
+  ]
+}

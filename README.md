@@ -22,7 +22,21 @@ about 40 % listening (the picture grid shows pictures only), 30 % speaking, 20 %
 and 10 % conversation. Honest level at the end: solid A2 speaking with B1 topics (see `docs/curriculum-design.md`).
 Progress on words that were kept carries over from earlier versions.
 
-**Punjabi** still follows the v0.11 syllabus (it will be rebuilt on the same 20-unit skeleton, `docs/curriculum-skeleton.md`) plus a Gurmukhi script course first: ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਚਾਹ ਪਾਣੀ, ਜਾਨਵਰ, ਘਰ, ਪਰਿਵਾਰ, ਸ਼ਬਦਾਂ ਦਾ ਕ੍ਰਮ (A1) · ਬੀਤਿਆ ਕੱਲ੍ਹ, ਹਫ਼ਤੇ ਦਾ ਅੰਤ, ਰਾਏ (A2) · ਮੁਹਾਵਰੇ, ਰੋਜ਼ਾਨਾ ਪੰਜਾਬੀ (C1) · mini-courses ਸੱਸ, two children's songs, ਪਿਆਰ ਦੇ ਬੋਲ, ਮਜ਼ੇਦਾਰ ਸ਼ਬਦ, ਵਿਸਾਖੀ. 45 conversations, every line with an easy phonetic spelling, a grammar "aha" per unit (gender agreement, ਨੇ in the past, ਮੈਨੂੰ for feelings, verb last, ਤੁਸੀਂ/ਜੀ politeness, tone letters). Planned units mirror the Swedish ones.
+**Punjabi (v0.15): the same 20-unit closed-loop path, phonetics first.** Every word and line is shown in an easy
+English-style spelling (ਘਰ → *kàr*, the grave accent marks the low tone), with the Gurmukhi small underneath
+(Settings can hide it, or switch back to Gurmukhi first). Audio still reads the Gurmukhi.
+
+| Phase | Course | Units |
+|---|---|---|
+| 1 · Survival | 🌱 Pehle kadam | Sat sri akaal! · Ki haal hai? · Meraa naam · Chaah · Samajh nahin aayi |
+| 2 · Daily life | 🏡 Rozaana zindagi | Ghar vich · Plan · Raah · Bazaar · Mummy ji de ghar · Roop badlo (say the forms: gender and number) |
+| 3 · Stories | 📖 Kahaaniaan | Kallh (the past with ਨੇ) · Simran da din · Gurpreet di bas · Jasleen di billi (100-word stories) |
+| 4 · News & talk | 📰 Khabraan te gall-baat | Khabraan (fog in Punjab) · Daftar vich · Mazedaar shabad · Tameez (good manners) · Tuhaadaa ki khiaal hai? (open talk) |
+| Bonus | ✍️ Read Gurmukhi | the script course: 10 letters, the vowel signs, first words to read |
+| Shop | 🎵 Bachchiaan de geet | two children's songs |
+
+The earlier Punjabi units (animals, family, word order, idioms…) and the mini-courses ਸੱਸ, ਪਿਆਰ ਦੇ ਬੋਲ, ਮਜ਼ੇਦਾਰ ਸ਼ਬਦ
+and ਵਿਸਾਖੀ were retired: they used many words the path never teaches. Not checked by a native speaker yet.
 
 Home is one scrolling list, a section per track. Each lesson says each new word on its own first, then uses it in conversation: 42 conversations of 3–6 turns, always 3 replies to choose from (one usually a grammar slip or off-topic), answered by voice or tap. Grammar slips get a hint and a second try before the partner recasts. Once all words of a unit are known, a **speaking sprint** comes before the final conversation: say as many short sentences as you can in 60 seconds (built from the unit's words, e.g. "Jag vill ha en kopp."), one point each, personal best saved. Casual **spoken forms** ("Ja e trött å hungri", "humårru") are shown and accepted. A ↶ button goes back a step (undoing its XP/coins). Optional: the mic can start by itself after the voice (Settings). Sessions are checked by a test to stay ≥ 70 % listening/speaking and ≤ 25 % explicit grammar.
 
@@ -69,13 +83,17 @@ Since v0.14 the Swedish path is a **closed loop**: no word appears in a conversa
 Full-stack Duolingo clones (Next.js + Postgres + auth + Stripe): too heavy for a local-first prototype; we borrowed their course/unit and shop patterns instead. AI voice tutors and LLM prompt kits: no AI engine by design. SM-2 schedulers: FSRS is better and already in use.
 
 ## Adding or changing content
-Everything language-specific lives in `src/content/packs/`, validated by `src/content/schema.ts`. Swedish is split into `sv/pack.json` (settings, courses, ramp, mix) and one file per unit in `sv/units/` (`01-hej.json` … `20-tycker.json`, each with its own words; `90-extra.json` holds the earlier units), put together by `src/content/assemble.ts`. Punjabi is still one file, `pa.json`. `npm run build` refuses to build a pack that doesn't match the schema, and `npm run validate` prints the Swedish difficulty curve and fails on any untaught word. To make a Punjabi course, extend `pa.json` (have a native speaker check it; the demo is **not verified**).
+Everything language-specific lives in `src/content/packs/`, validated by `src/content/schema.ts`. Swedish is split into `sv/pack.json` (settings, courses, ramp, mix) and one file per unit in `sv/units/` (`01-hej.json` … `20-tycker.json`, each with its own words; `90-extra.json` holds the earlier units), put together by `src/content/assemble.ts`. Punjabi is split the same way (`pa/pack.json`, `pa/units/01-salaam.json` … `20-khiaal.json`, `80-gurmukhi.json`, `85-geet.json`); after editing it, run `npx tsx scripts/fill-phonetic.ts` to add the easy spelling to new lines (fix words it spells wrong in `EXCEPTIONS` in `src/content/translit.ts`). `npm run build` refuses to build a pack that doesn't match the schema, and `npm run validate` prints each language's difficulty curve and fails on any untaught word (have a native speaker check Punjabi; it is **not verified**).
 
 ## Syllabus
-Home shows the whole program in order. Swedish: the 20-unit path, then Extra övning. Punjabi: built units plus planned ones as gray dashed frames, and an A0 script course. Every unit has a small grammar "💡 Aha!" with examples.
+Home shows the whole program in order. Swedish: the 20-unit path, then Extra övning. Punjabi: the same 20-unit path, then the bonus script course. Every unit has a small grammar "💡 Aha!" with examples.
 
 ## Punjabi
-Every Gurmukhi text has an easy English-style spelling underneath (ਘੋੜਾ → *ghoraa · low tone*; can be switched off). The **A0 ਗੁਰਮੁਖੀ course** teaches the script in three units (10 letters + ਅ, the vowel signs on ਕ, first real words), with a **Read it** exercise: see the script, pick how it sounds. All Punjabi content is a demo, not yet checked by a native speaker.
+Phonetics first: the easy spelling is the main text and the Gurmukhi sits small underneath (Settings → Script →
+*Gurmukhi first* swaps them back; *Show Gurmukhi under the spelling* hides it). The path never asks you to spell
+with Gurmukhi letters. The bonus **Read Gurmukhi** course teaches the script in three units (10 letters + ਅ,
+the vowel signs on ਕ, first real words), with a **Read it** exercise: see the script, pick how it sounds. All
+Punjabi content is a demo, not yet checked by a native speaker.
 
 ## Curriculum
 `docs/curriculum-prompt.md` is a ready prompt for Gemini Deep Research: a language-neutral, CEFR-anchored curriculum that each language pack fills in with its own words, grammar and culture.

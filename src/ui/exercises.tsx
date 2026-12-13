@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Lexeme } from '../content/schema';
-import { audioId, graphemes, lexMap, sayOf, singlePicture } from '../content/index';
+import { audioId, graphemes, languageName, lexMap, sayOf, singlePicture } from '../content/index';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { sfx } from '../audio/sfx';
 import { buildTiles, spells } from '../engine/tiles';
-import { Continue, Cue, Details, DontKnow, English, FaintText, FlagButton, Inflected, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
+import { Continue, Cue, Details, DontKnow, English, FaintText, FlagButton, Inflected, Mixed, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
 
 const IDK = '__idk__';
 
@@ -203,7 +203,9 @@ export function Rule({ step, onDone }: P<'rule'>) {
       <div className="exercise">
         <p className="instruction">💡 Aha!</p>
         <div className="card rule aha">
-          <p>{unit.tip}</p>
+          <p>
+            <Mixed text={unit.tip ?? ''} />
+          </p>
           {unit.tip_examples && (
             <ul className="aha-examples">
               {unit.tip_examples.map(([sv, en, ph], i) => (
@@ -228,7 +230,9 @@ export function Rule({ step, onDone }: P<'rule'>) {
     <div className="exercise">
       <p className="instruction">💡 Aha! You've been hearing a pattern.</p>
       <div className="card rule">
-        <p>{gf.rule}</p>
+        <p>
+          <Mixed text={gf.rule} />
+        </p>
         <table>
           <tbody>
             {examples.map((l) => (
@@ -576,7 +580,7 @@ export function ComboBuild({ step, onDone }: P<'combo_build'>) {
   };
   return (
     <div className="exercise">
-      <p className="instruction">Say it in {pack.name}: build the sentence.</p>
+      <p className="instruction">Say it in {languageName(pack, script)}: build the sentence.</p>
       <div className="center">
         <div className="cue cue-lg">
           <span className="cue-en" lang="en">

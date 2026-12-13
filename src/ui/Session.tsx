@@ -14,7 +14,7 @@ import { Dialogue } from './Dialogue';
 import { SongFull, SongLine } from './Song';
 import { Fluency } from './Fluency';
 import { FreeTalk, Story, StoryQuestion } from './Story';
-import { lexMap } from '../content/index';
+import { isScriptUnit, lexMap } from '../content/index';
 
 const buzz = (ms: number) => {
   try {
@@ -46,10 +46,13 @@ export function Session({
   const course = pack.courses.find((c) => c.unit_ids.includes(unitId));
   const hard = course?.level === 'C1';
   // Hard (C1) courses: text hidden until asked for, natural speed. The phase-4 path stays in easy Swedish.
-  const ctx = useMemo(
-    () => (hard ? { ...app, settings: { ...settings, mode: 'associative' as const, rate: Math.max(settings.rate, 1) } } : app),
-    [app, hard, settings],
-  );
+  // the bonus script course is about reading the script itself: shown in Gurmukhi, with the spelling under it
+  const scriptUnit = isScriptUnit(pack, unitId);
+  const ctx = useMemo(() => {
+    let c = hard ? { ...app, settings: { ...settings, mode: 'associative' as const, rate: Math.max(settings.rate, 1) } } : app;
+    if (scriptUnit) c = { ...c, script: pack.script_metadata.primary_script };
+    return c;
+  }, [app, hard, settings, scriptUnit, pack]);
 
   const initial = useMemo(() => buildSession(pack, unitId, progress, { accentAudio: getVoiceSource() !== 'device' }), [pack, unitId]); // eslint-disable-line react-hooks/exhaustive-deps
   const [queue, setQueue] = useState<Step[]>(initial);
@@ -268,7 +271,7 @@ export function Session({
         // sticky buffer: comes back a few items later, in a different format, at most once
         // per session (a second miss is left to the long-term scheduler, no endless loops)
         if (!step.retry) {
-          q = insertRetry(queue, i, mutateForRetry(pack, step));
+          q = insertRetry(queue, i, mutateForRetry(pack, step, Math.random, unitId));
           setQueue(q);
         }
       }

@@ -1,0 +1,643 @@
+{
+  "unit": {
+    "id": "pa06_ghar",
+    "title": "Ghar vich",
+    "visual": "🏡",
+    "phase": 2,
+    "about": "Talk at home with your partner: keys, here and there, \"do you want…?\"",
+    "can_do": "I can talk at home with my partner: say I love you, ask where things are and offer a drink.",
+    "lexicon_ids": [
+      "pa06_jaan",
+      "pa_p_pyaar",
+      "pa06_ghar",
+      "pa06_chaabi",
+      "pa06_ithe",
+      "pa06_utthe",
+      "pa06_kitthe",
+      "pa06_chahidi"
+    ],
+    "tip": "Punjabi has no \"a\" or \"the\": ਚਾਬੀ = a key or the key. \"Do you want?\" is \"is it needed to you?\": ਤੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ? ਚਾਹੀਦਾ follows the thing: ਪਾਣੀ ਚਾਹੀਦਾ, ਚਾਹ ਚਾਹੀਦੀ.",
+    "tip_examples": [
+      [
+        "ਤੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ?",
+        "Do you want water?",
+        "tainu paani chaaheedaa hai?"
+      ],
+      [
+        "ਮੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ।",
+        "I want tea.",
+        "mainu chaah chaaheedi hai."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਮੇਰੀ ਜਾਨ, ਚਾਬੀਆਂ ਕਿੱਥੇ ਹਨ?",
+        "en": "Darling, where are the keys?",
+        "alt": {
+          "Phonetic": "meri jaan, chaabiaan kitthe han?"
+        }
+      },
+      {
+        "text": "ਚਾਬੀਆਂ ਇੱਥੇ ਹਨ!",
+        "en": "The keys are here!",
+        "alt": {
+          "Phonetic": "chaabiaan itthe han!"
+        }
+      },
+      {
+        "text": "ਮੇਰੀ ਚਾਬੀ ਉੱਥੇ ਹੈ।",
+        "en": "My key is there.",
+        "alt": {
+          "Phonetic": "meri chaabi utthe hai."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ, ਮੇਰੀ ਜਾਨ!",
+        "en": "I love you, my darling!",
+        "alt": {
+          "Phonetic": "main tainu pyaar kardaa haan, meri jaan!"
+        }
+      },
+      {
+        "text": "ਤੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ?",
+        "en": "Do you want water?",
+        "alt": {
+          "Phonetic": "tainu paani chaaheedaa hai?"
+        }
+      },
+      {
+        "text": "ਹਾਂ, ਮੈਨੂੰ ਵੀ ਚਾਹ ਚਾਹੀਦੀ ਹੈ।",
+        "en": "Yes, I want tea too.",
+        "alt": {
+          "Phonetic": "haan, mainu vi chaah chaaheedi hai."
+        }
+      },
+      {
+        "text": "ਘਰ ਵਿੱਚ ਚਾਹ ਹੈ?",
+        "en": "Is there tea at home?",
+        "alt": {
+          "Phonetic": "kàr vich chaah hai?"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ, ਮੇਰੀ ਜਾਨ।",
+        "en": "I'm at home, darling.",
+        "alt": {
+          "Phonetic": "main kàr vich haan, meri jaan."
+        }
+      },
+      {
+        "text": "ਸਮੋਸੇ ਉੱਥੇ ਹਨ, ਮੇਰੀ ਜਾਨ।",
+        "en": "The samosas are there, darling.",
+        "alt": {
+          "Phonetic": "samose utthe han, meri jaan."
+        }
+      },
+      {
+        "text": "ਤੈਨੂੰ ਹੋਰ ਕੁਝ ਚਾਹੀਦਾ ਹੈ?",
+        "en": "Do you want anything else?",
+        "alt": {
+          "Phonetic": "tainu hor kujh chaaheedaa hai?"
+        }
+      },
+      {
+        "text": "ਚਾਬੀ ਘਰ ਵਿੱਚ ਹੈ, ਇੱਥੇ!",
+        "en": "The key is in the house, here!",
+        "alt": {
+          "Phonetic": "chaabi kàr vich hai, itthe!"
+        }
+      },
+      {
+        "text": "ਨਹੀਂ, ਚਾਬੀਆਂ ਉੱਥੇ ਨਹੀਂ ਹਨ।",
+        "en": "No, the keys aren't there.",
+        "alt": {
+          "Phonetic": "nahin, chaabiaan utthe nahin han."
+        }
+      },
+      {
+        "text": "ਇੱਥੇ ਨਹੀਂ, ਉੱਥੇ! ਘਰ ਵਿੱਚ!",
+        "en": "Not here, there! In the house!",
+        "alt": {
+          "Phonetic": "itthe nahin, utthe! kàr vich!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Leaving the house: where are the keys?",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "💑",
+          "line": "ਮੇਰੀ ਜਾਨ, ਚਾਬੀਆਂ ਕਿੱਥੇ ਹਨ?",
+          "en": "Darling, where are the keys?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਚਾਬੀਆਂ ਉੱਥੇ ਹਨ, ਮੇਰੀ ਜਾਨ।",
+              "en": "The keys are there, darling.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "chaabiaan utthe han, meri jaan."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਚਾਬੀ ਉੱਥੇ ਹਨ।",
+              "en": "Key are there.",
+              "feedback": "One key: ਚਾਬੀ ਹੈ. Keys: ਚਾਬੀਆਂ ਹਨ.",
+              "recast": "ਚਾਬੀਆਂ ਉੱਥੇ ਹਨ? ਕਿੱਥੇ?",
+              "recast_en": "The keys are there? Where?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "chaabi utthe han."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "en": "I'm from Sweden.",
+              "feedback": "She is looking for the keys.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "main Sweden ton haan."
+              }
+            }
+          ],
+          "visual": "🔑",
+          "alt": {
+            "Phonetic": "meri jaan, chaabiaan kitthe han?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "💑",
+          "line": "ਉੱਥੇ ਨਹੀਂ ਹਨ! ਇੱਥੇ?",
+          "en": "They're not there! Here?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ, ਇੱਥੇ ਹਨ! ਆਹ ਲਓ!",
+              "en": "Yes, they're here! Here you go!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan, itthe han! aah lao!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਉੱਥੇ ਹਨ!",
+              "en": "Yes, they're there!",
+              "feedback": "She is pointing here: ਇੱਥੇ.",
+              "recast": "ਇੱਥੇ ਹਨ! ਧੰਨਵਾਦ!",
+              "recast_en": "They're here! Thanks!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan, utthe han!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+              "en": "What's your name?",
+              "feedback": "You know her name!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "tuhaadaa naam ki hai?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "utthe nahin han! itthe?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "💑",
+          "line": "ਧੰਨਵਾਦ! ਤੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ?",
+          "en": "Thanks! Do you want tea?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ, ਮੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ।",
+              "en": "Yes, I want tea.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "haan, mainu chaah chaaheedi hai."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਮੈਨੂੰ ਚਾਹ ਚਾਹੀਦਾ ਹੈ।",
+              "en": "Yes, I want tea.",
+              "feedback": "ਚਾਹ is feminine: ਚਾਹੀਦੀ.",
+              "recast": "ਤੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ! ਆਹ ਲਓ।",
+              "recast_en": "You want tea! Here you go.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "haan, mainu chaah chaaheedaa hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ।",
+              "en": "Excuse me.",
+              "feedback": "She is offering you tea.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "maaf karnaa ji."
+              }
+            }
+          ],
+          "visual": "🍵",
+          "alt": {
+            "Phonetic": "tànnvaad! tainu chaah chaaheedi hai?"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "💑",
+          "line": "ਆਹ ਲਓ। ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦੀ ਹਾਂ!",
+          "en": "Here you go. I love you!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ, ਮੇਰੀ ਜਾਨ! ਮੈਂ ਵੀ!",
+              "en": "Thanks, darling! Me too!",
+              "next": null,
+              "alt": {
+                "Phonetic": "tànnvaad, meri jaan! main vi!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਮੈਂ ਵੀ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ!",
+              "en": "I love you too!",
+              "next": null,
+              "alt": {
+                "Phonetic": "main vi tainu pyaar kardaa haan!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਚਾਬੀਆਂ ਕਿੱਥੇ ਹਨ?",
+              "en": "Where are the keys?",
+              "feedback": "You found them already.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "chaabiaan kitthe han?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "aah lao. main tainu pyaar kardi haan!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Your darling calls out from the kitchen.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "💑",
+            "line": "ਮੇਰੀ ਜਾਨ, ਤੁਸੀਂ ਘਰ ਵਿੱਚ ਹੋ?",
+            "en": "Darling, are you home?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ, ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।",
+                "en": "Yes, I'm home.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan, main kàr vich haan."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "feedback": "You just got home.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਵੀ, ਮੇਰੀ ਜਾਨ!",
+                "en": "Me too, my darling!",
+                "feedback": "That answers \"I love you!\", not this.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "main vi, meri jaan!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "meri jaan, tusin kàr vich ho?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "💑",
+            "line": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦੀ ਹਾਂ!",
+            "en": "I love you!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਵੀ, ਮੇਰੀ ਜਾਨ!",
+                "en": "Me too, my darling!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "main vi, meri jaan!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਵੀ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ!",
+                "en": "I love you too!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "main vi tainu pyaar kardaa haan!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹਾਂ, ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।",
+                "en": "Yes, I'm home.",
+                "feedback": "That answers \"Darling, are you home?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan, main kàr vich haan."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "main tainu pyaar kardi haan!"
+            }
+          }
+        ],
+        "id": "pa06_ghar_m1",
+        "requires": [
+          "pa06_jaan",
+          "pa_p_pyaar",
+          "pa06_ghar"
+        ]
+      },
+      {
+        "scene": "Something to drink?",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "💑",
+            "line": "ਤੈਨੂੰ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ?",
+            "en": "Do you want water?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ, ਥੋੜ੍ਹਾ ਪਾਣੀ, ਧੰਨਵਾਦ।",
+                "en": "Yes, a little water, thanks.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan, thorhaa paani, tànnvaad."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ, ਮੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ।",
+                "en": "No, I want tea.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "nahin, mainu chaah chaaheedi hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਚਾਬੀਆਂ ਇੱਥੇ ਹਨ!",
+                "en": "The keys are here!",
+                "feedback": "She asked if you want water.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "chaabiaan itthe han!"
+                }
+              }
+            ],
+            "visual": "💧",
+            "alt": {
+              "Phonetic": "tainu paani chaaheedaa hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "💑",
+            "line": "ਚਾਹ ਉੱਥੇ ਹੈ।",
+            "en": "The tea is there.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਉੱਥੇ? ਧੰਨਵਾਦ, ਮੇਰੀ ਜਾਨ!",
+                "en": "There? Thanks, darling!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "utthe? tànnvaad, meri jaan!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ, ਇੱਥੇ ਹੈ! ਸ਼ੁਕਰੀਆ!",
+                "en": "Yes, it's here! Thanks!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan, itthe hai! shukriaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹਾਂ, ਥੋੜ੍ਹਾ ਪਾਣੀ, ਧੰਨਵਾਦ।",
+                "en": "Yes, a little water, thanks.",
+                "feedback": "That answers \"Do you want water?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan, thorhaa paani, tànnvaad."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "chaah utthe hai."
+            }
+          }
+        ],
+        "id": "pa06_ghar_m2",
+        "requires": [
+          "pa06_jaan",
+          "pa_p_pyaar",
+          "pa06_ghar",
+          "pa06_chaabi",
+          "pa06_ithe",
+          "pa06_utthe",
+          "pa06_kitthe",
+          "pa06_chahidi"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa06_jaan",
+      "visual": "💕",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੇਰੀ ਜਾਨ",
+          "en": "my darling (lit. my life)",
+          "alt": {
+            "Phonetic": "meri jaan"
+          }
+        }
+      ],
+      "also": [
+        "ਜਾਨ"
+      ]
+    },
+    {
+      "id": "pa_p_pyaar",
+      "visual": "❤️",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ।",
+          "en": "I love you. (a man speaking)",
+          "alt": {
+            "Phonetic": "main tainu pyaar kardaa haan."
+          }
+        }
+      ],
+      "also": [
+        "ਕਰਦੀ",
+        "ਕਰਦਾ",
+        "ਤੈਨੂੰ",
+        "ਪਿਆਰ"
+      ],
+      "note": "A woman says ਪਿਆਰ ਕਰਦੀ ਹਾਂ (kardi haan). ਤੈਨੂੰ is the close \"you\", for a partner or a child."
+    },
+    {
+      "id": "pa06_ghar",
+      "visual": "🏠",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "house, home",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਘਰ",
+          "en": "a house, home",
+          "alt": {
+            "Phonetic": "kàr"
+          }
+        }
+      ],
+      "note": "ਘਰ (kàr): written gh, said k with a low tone. ਘਰ ਵਿੱਚ = at home."
+    },
+    {
+      "id": "pa06_chaabi",
+      "visual": "🔑",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "key",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਚਾਬੀ",
+          "en": "a key",
+          "alt": {
+            "Phonetic": "chaabi"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਚਾਬੀਆਂ",
+          "en": "keys",
+          "alt": {
+            "Phonetic": "chaabiaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa06_ithe",
+      "visual": "👇",
+      "pos": "adverb",
+      "gloss": "here",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਇੱਥੇ",
+          "en": "here",
+          "alt": {
+            "Phonetic": "itthe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa06_utthe",
+      "visual": "👉",
+      "pos": "adverb",
+      "gloss": "there",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਉੱਥੇ",
+          "en": "there",
+          "alt": {
+            "Phonetic": "utthe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa06_kitthe",
+      "visual": "📍❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਕਿੱਥੇ ਹੈ?",
+          "en": "Where is it?",
+          "alt": {
+            "Phonetic": "kitthe hai?"
+          }
+        }
+      ],
+      "also": [
+        "ਕਿੱਥੇ"
+      ]
+    },
+    {
+      "id": "pa06_chahidi",
+      "visual": "🍵❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੈਨੂੰ ਚਾਹ ਚਾਹੀਦੀ ਹੈ?",
+          "en": "Do you want tea?",
+          "alt": {
+            "Phonetic": "tainu chaah chaaheedi hai?"
+          }
+        }
+      ],
+      "also": [
+        "ਚਾਹੀਦਾ",
+        "ਚਾਹੀਦੇ",
+        "ਚਾਹੀਦੀ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "units": [
+    {
+      "id": "pa_makkri",
+      "title": "ਨਿੱਕੀ ਜਿਹੀ ਮੱਕੜੀ",
+      "visual": "🕷️",
+      "about": "Sing the little spider song",
+      "lexicon_ids": [],
+      "tip": "Past-tense verbs show the gender of who did it: the spider (ਮੱਕੜੀ, feminine) ਚੜ੍ਹੀ, ਡਿੱਗ ਪਈ; the rain (ਮੀਂਹ, masculine) ਆਇਆ.",
+      "tip_examples": [
+        [
+          "ਮੱਕੜੀ ਚੜ੍ਹੀ।",
+          "The spider climbed. (feminine)",
+          "makkri charhi."
+        ],
+        [
+          "ਮੀਂਹ ਆਇਆ।",
+          "The rain came. (masculine)",
+          "meenh aaiaa."
+        ],
+        [
+          "ਧੁੱਪ ਨਿਕਲੀ।",
+          "The sun came out. (ਧੁੱਪ, sunshine, is feminine)",
+          "dhupp nikli."
+        ]
+      ],
+      "song": {
+        "title": "ਨਿੱਕੀ ਜਿਹੀ ਮੱਕੜੀ",
+        "lines": [
+          {
+            "text": "ਨਿੱਕੀ ਜਿਹੀ ਮੱਕੜੀ ਪਾਈਪ ਉੱਤੇ ਚੜ੍ਹੀ।",
+            "gap": "ਮੱਕੜੀ",
+            "visual": "🕷️",
+            "en": "The itsy bitsy spider climbed up the pipe.",
+            "alt": {
+              "Phonetic": "nikki jihi makkri paaip utte charhi."
+            }
+          },
+          {
+            "text": "ਮੀਂਹ ਆਇਆ ਤੇ ਮੱਕੜੀ ਥੱਲੇ ਡਿੱਗ ਪਈ।",
+            "gap": "ਮੀਂਹ",
+            "visual": "🌧️",
+            "en": "Down came the rain and the spider fell down.",
+            "alt": {
+              "Phonetic": "meenh aaiaa te makkri thalle digg payi."
+            }
+          },
+          {
+            "text": "ਧੁੱਪ ਨਿਕਲੀ ਤੇ ਸਾਰਾ ਮੀਂਹ ਸੁੱਕ ਗਿਆ।",
+            "gap": "ਧੁੱਪ",
+            "visual": "☀️",
+            "en": "Out came the sun and dried up all the rain.",
+            "alt": {
+              "Phonetic": "dhupp nikli te saaraa meenh sukk giaa."
+            }
+          },
+          {
+            "text": "ਨਿੱਕੀ ਜਿਹੀ ਮੱਕੜੀ ਫਿਰ ਉੱਤੇ ਚੜ੍ਹੀ।",
+            "gap": "ਫਿਰ",
+            "visual": "🕷️",
+            "en": "And the itsy bitsy spider climbed up again.",
+            "alt": {
+              "Phonetic": "nikki jihi makkri phir utte charhi."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa_bhed",
+      "title": "ਬਾ ਬਾ ਕਾਲੀ ਭੇਡ",
+      "visual": "🐑",
+      "about": "Sing Baa baa black sheep in Punjabi",
+      "lexicon_ids": [],
+      "tip": "Punjabi has no verb 'to have': ਤੇਰੇ ਕੋਲ ਉੱਨ ਹੈ = near you, wool is. And 'for' comes after the word: ਮਾਲਕ ਲਈ = master for.",
+      "tip_examples": [
+        [
+          "ਤੇਰੇ ਕੋਲ ਉੱਨ ਹੈ?",
+          "Have you any wool? (lit. near you wool is?)",
+          "tere kol unn hai?"
+        ],
+        [
+          "ਮੇਰੇ ਕੋਲ ਇੱਕ ਬਿੱਲੀ ਹੈ।",
+          "I have a cat. (lit. near me a cat is)",
+          "mere kol ikk billi hai."
+        ],
+        [
+          "ਬੱਚੇ ਲਈ",
+          "for the child (ਬੱਚਾ → ਬੱਚੇ before ਲਈ)",
+          "bachche layi"
+        ]
+      ],
+      "song": {
+        "title": "ਬਾ ਬਾ ਕਾਲੀ ਭੇਡ",
+        "lines": [
+          {
+            "text": "ਬਾ ਬਾ ਕਾਲੀ ਭੇਡ, ਤੇਰੇ ਕੋਲ ਉੱਨ ਹੈ?",
+            "gap": "ਭੇਡ",
+            "visual": "🐑",
+            "en": "Baa baa black sheep, have you any wool?",
+            "alt": {
+              "Phonetic": "baa baa kaali ped, tere kol unn hai?"
+            }
+          },
+          {
+            "text": "ਹਾਂ ਜੀ, ਹਾਂ ਜੀ, ਤਿੰਨ ਥੈਲੇ ਭਰੇ।",
+            "gap": "ਥੈਲੇ",
+            "visual": "🧺",
+            "en": "Yes sir, yes sir, three bags full.",
+            "alt": {
+              "Phonetic": "haan ji, haan ji, tinn thaile pare."
+            }
+          },
+          {
+            "text": "ਇੱਕ ਮਾਲਕ ਲਈ, ਇੱਕ ਮਾਲਕਣ ਲਈ,",
+            "gap": "ਮਾਲਕਣ",
+            "visual": "👫",
+            "en": "One for the master, one for the dame,",
+            "alt": {
+              "Phonetic": "ikk maalak layi, ikk maalkan layi,"
+            }
+          },
+          {
+            "text": "ਤੇ ਇੱਕ ਨਿੱਕੇ ਬੱਚੇ ਲਈ, ਜੋ ਗਲੀ ਵਿੱਚ ਰਹਿੰਦਾ।",
+            "gap": "ਬੱਚੇ",
+            "visual": "👦",
+            "en": "And one for the little boy who lives down the lane.",
+            "alt": {
+              "Phonetic": "te ikk nikke bachche layi, jo gali vich rahindaa."
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "lexicon": []
+}

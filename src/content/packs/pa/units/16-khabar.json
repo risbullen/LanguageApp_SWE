@@ -1,0 +1,883 @@
+{
+  "unit": {
+    "id": "pa16_khabar",
+    "title": "Khabraan",
+    "visual": "📰",
+    "phase": 4,
+    "about": "Easy news: fog and cold in Punjab. Talk about the weather.",
+    "can_do": "I can follow a short easy news item and talk about the weather.",
+    "lexicon_ids": [
+      "pa16_khabar",
+      "pa16_mausam",
+      "pa16_dhund",
+      "pa_thanda",
+      "pa16_digri",
+      "pa16_school",
+      "pa16_band"
+    ],
+    "tip": "\"Is closed\" is just ਬੰਦ ਹੈ (one) or ਬੰਦ ਹਨ (several). \"Was done\" uses ਗਈ/ਗਿਆ: ਚਾਹ ਪੀਤੀ ਗਈ (tea was drunk). The future of \"be\" is ਹੋਵੇਗਾ/ਹੋਵੇਗੀ (will be).",
+    "tip_examples": [
+      [
+        "ਸਕੂਲ ਬੰਦ ਹਨ।",
+        "The schools are closed.",
+        "school band han."
+      ],
+      [
+        "ਕੱਲ੍ਹ ਵੀ ਧੁੰਦ ਹੋਵੇਗੀ।",
+        "Tomorrow there will be fog too.",
+        "kallh vi tùnd hovegi."
+      ]
+    ],
+    "story": {
+      "kind": "news",
+      "title": "ਪੰਜਾਬ ਵਿੱਚ ਧੁੰਦ",
+      "sentences": [
+        {
+          "text": "ਅੱਜ ਦੀ ਖ਼ਬਰ: ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਧੁੰਦ ਹੈ।",
+          "en": "Today's news: there is a lot of fog in Punjab.",
+          "visual": "📰🌫️",
+          "alt": {
+            "Phonetic": "ajj di khabar: Punjab vich bahut tùnd hai."
+          }
+        },
+        {
+          "text": "ਮੌਸਮ ਬਹੁਤ ਠੰਢਾ ਹੈ।",
+          "en": "The weather is very cold.",
+          "visual": "🥶",
+          "alt": {
+            "Phonetic": "mausam bahut thandaa hai."
+          }
+        },
+        {
+          "text": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਤਿੰਨ ਡਿਗਰੀ ਹੈ।",
+          "en": "In Amritsar it is three degrees.",
+          "visual": "🌡️",
+          "alt": {
+            "Phonetic": "Amritsar vich tinn digri hai."
+          }
+        },
+        {
+          "text": "ਦਿੱਲੀ ਵਿੱਚ ਦਸ ਡਿਗਰੀ ਹੈ।",
+          "en": "In Delhi it is ten degrees.",
+          "visual": "🌡️",
+          "alt": {
+            "Phonetic": "Delhi vich das digri hai."
+          }
+        },
+        {
+          "text": "ਅੱਜ ਸਕੂਲ ਬੰਦ ਹਨ।",
+          "en": "Today the schools are closed.",
+          "visual": "🏫🔒",
+          "alt": {
+            "Phonetic": "ajj school band han."
+          }
+        },
+        {
+          "text": "ਮੁੰਡੇ ਤੇ ਕੁੜੀਆਂ ਘਰ ਵਿੱਚ ਹਨ।",
+          "en": "The boys and girls are at home.",
+          "visual": "👦👧🏠",
+          "alt": {
+            "Phonetic": "munde te kuriaan kàr vich han."
+          }
+        },
+        {
+          "text": "ਉਹ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ!",
+          "en": "They are very happy!",
+          "visual": "😃",
+          "alt": {
+            "Phonetic": "oh bahut khush han!"
+          }
+        },
+        {
+          "text": "ਬੱਸਾਂ ਤੇ ਗੱਡੀਆਂ ਲੇਟ ਹਨ।",
+          "en": "Buses and trains are late.",
+          "visual": "🚌🚆🐌",
+          "alt": {
+            "Phonetic": "bassaan te gaddiaan late han."
+          }
+        },
+        {
+          "text": "ਦਿੱਲੀ ਦੀ ਗੱਡੀ ਤਿੰਨ ਵਜੇ ਨਹੀਂ, ਦਸ ਵਜੇ ਆਈ।",
+          "en": "The Delhi train came not at three, but at ten.",
+          "visual": "🚆",
+          "alt": {
+            "Phonetic": "Delhi di gaddi tinn vaje nahin, das vaje aai."
+          }
+        },
+        {
+          "text": "ਸਟੇਸ਼ਨ ਤੇ ਬਹੁਤ ਚਾਹ ਪੀਤੀ ਗਈ!",
+          "en": "A lot of tea was drunk at the station!",
+          "visual": "🍵🍵🍵",
+          "alt": {
+            "Phonetic": "station te bahut chaah peeti gai!"
+          }
+        },
+        {
+          "text": "ਕੱਲ੍ਹ ਵੀ ਧੁੰਦ ਤੇ ਠੰਢ ਹੋਵੇਗੀ।",
+          "en": "Tomorrow there will be fog and cold too.",
+          "visual": "🌫️🥶",
+          "alt": {
+            "Phonetic": "kallh vi tùnd te thand hovegi."
+          }
+        },
+        {
+          "text": "ਗਰਮ ਚਾਹ ਪੀਓ, ਤੇ ਘਰ ਵਿੱਚ ਰਹੋ!",
+          "en": "Drink hot tea, and stay at home!",
+          "visual": "🍵🏠",
+          "alt": {
+            "Phonetic": "garam chaah pio, te kàr vich raho!"
+          }
+        }
+      ],
+      "questions": [
+        {
+          "text": "ਪੰਜਾਬ ਵਿੱਚ ਮੌਸਮ ਕਿਵੇਂ ਹੈ?",
+          "en": "How is the weather in Punjab?",
+          "answers": [
+            "ਬਹੁਤ ਠੰਢਾ",
+            "ਠੰਢਾ",
+            "ਧੁੰਦ ਹੈ",
+            "ਮੌਸਮ ਬਹੁਤ ਠੰਢਾ ਹੈ"
+          ],
+          "alt": {
+            "Phonetic": "Punjab vich mausam kiven hai?"
+          }
+        },
+        {
+          "text": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਕਿੰਨੀਆਂ ਡਿਗਰੀਆਂ ਹਨ?",
+          "en": "How many degrees is it in Amritsar?",
+          "answers": [
+            "ਤਿੰਨ",
+            "ਤਿੰਨ ਡਿਗਰੀ"
+          ],
+          "alt": {
+            "Phonetic": "Amritsar vich kinniaan digriaan han?"
+          }
+        },
+        {
+          "text": "ਅੱਜ ਸਕੂਲ ਬੰਦ ਹਨ?",
+          "en": "Are the schools closed today?",
+          "answers": [
+            "ਹਾਂ",
+            "ਹਾਂ ਜੀ",
+            "ਹਾਂ, ਸਕੂਲ ਬੰਦ ਹਨ"
+          ],
+          "alt": {
+            "Phonetic": "ajj school band han?"
+          }
+        },
+        {
+          "text": "ਦਿੱਲੀ ਦੀ ਗੱਡੀ ਕਿੰਨੇ ਵਜੇ ਆਈ?",
+          "en": "What time did the Delhi train come?",
+          "answers": [
+            "ਦਸ ਵਜੇ",
+            "ਦਸ"
+          ],
+          "alt": {
+            "Phonetic": "Delhi di gaddi kinne vaje aai?"
+          }
+        }
+      ]
+    },
+    "combos": [
+      {
+        "text": "ਅੱਜ ਦੀ ਖ਼ਬਰ ਕੀ ਹੈ?",
+        "en": "What's today's news?",
+        "alt": {
+          "Phonetic": "ajj di khabar ki hai?"
+        }
+      },
+      {
+        "text": "ਮੌਸਮ ਬਹੁਤ ਠੰਢਾ ਹੈ।",
+        "en": "The weather is very cold.",
+        "alt": {
+          "Phonetic": "mausam bahut thandaa hai."
+        }
+      },
+      {
+        "text": "ਬਹੁਤ ਧੁੰਦ ਹੈ, ਹੌਲੀ ਜਾਓ!",
+        "en": "There's a lot of fog, go slowly!",
+        "alt": {
+          "Phonetic": "bahut tùnd hai, hauli jaao!"
+        }
+      },
+      {
+        "text": "ਅੱਜ ਤਿੰਨ ਡਿਗਰੀ ਹੈ।",
+        "en": "It's three degrees today.",
+        "alt": {
+          "Phonetic": "ajj tinn digri hai."
+        }
+      },
+      {
+        "text": "ਸਕੂਲ ਬੰਦ ਹਨ!",
+        "en": "The schools are closed!",
+        "alt": {
+          "Phonetic": "school band han!"
+        }
+      },
+      {
+        "text": "ਚਾਹ ਠੰਢੀ ਹੈ।",
+        "en": "The tea is cold.",
+        "alt": {
+          "Phonetic": "chaah thandi hai."
+        }
+      },
+      {
+        "text": "ਠੰਢਾ ਪਾਣੀ ਨਹੀਂ, ਗਰਮ ਚਾਹ!",
+        "en": "Not cold water, hot tea!",
+        "alt": {
+          "Phonetic": "thandaa paani nahin, garam chaah!"
+        }
+      },
+      {
+        "text": "ਬਾਜ਼ਾਰ ਅੱਜ ਬੰਦ ਹੈ।",
+        "en": "The market is closed today.",
+        "alt": {
+          "Phonetic": "baazaar ajj band hai."
+        }
+      },
+      {
+        "text": "ਖ਼ਬਰਾਂ ਵਿੱਚ ਧੁੰਦ ਦੀ ਗੱਲ ਹੈ।",
+        "en": "The news is about the fog.",
+        "alt": {
+          "Phonetic": "khabraan vich tùnd di gall hai."
+        }
+      },
+      {
+        "text": "ਸਵੀਡਨ ਵਿੱਚ ਬਹੁਤ ਠੰਢ ਹੈ!",
+        "en": "It's very cold in Sweden!",
+        "alt": {
+          "Phonetic": "Sweden vich bahut thand hai!"
+        }
+      },
+      {
+        "text": "ਸਕੂਲ ਬੰਦ, ਕੁੜੀਆਂ ਖ਼ੁਸ਼!",
+        "en": "School's closed, the girls are happy!",
+        "alt": {
+          "Phonetic": "school band, kuriaan khush!"
+        }
+      },
+      {
+        "text": "ਮੌਸਮ ਵਧੀਆ ਹੈ, ਧੁੰਦ ਨਹੀਂ।",
+        "en": "The weather is nice, no fog.",
+        "alt": {
+          "Phonetic": "mausam vadhiaa hai, tùnd nahin."
+        }
+      },
+      {
+        "text": "ਦਸ ਡਿਗਰੀ? ਬਹੁਤ ਠੰਢ!",
+        "en": "Ten degrees? So cold!",
+        "alt": {
+          "Phonetic": "das digri? bahut thand!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Dadaji has read the morning news.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👴",
+          "line": "ਅੱਜ ਦੀ ਖ਼ਬਰ ਪਤਾ ਹੈ?",
+          "en": "Do you know today's news?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ ਦਾਦਾ ਜੀ, ਕੀ ਖ਼ਬਰ ਹੈ?",
+              "en": "No Dadaji, what's the news?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "nahin daadaa ji, ki khabar hai?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ।",
+              "en": "Yes, I don't know.",
+              "feedback": "Yes or no? Say ਨਹੀਂ and ask.",
+              "recast": "ਪਤਾ ਨਹੀਂ? ਬਹੁਤ ਧੁੰਦ ਹੈ!",
+              "recast_en": "You don't know? There's lots of fog!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "haan, mainu nahin pataa."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "en": "How much is this?",
+              "feedback": "He asked about the news.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "eh kinne daa hai?"
+              }
+            }
+          ],
+          "visual": "📰",
+          "alt": {
+            "Phonetic": "ajj di khabar pataa hai?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👴",
+          "line": "ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਧੁੰਦ ਹੈ। ਸਕੂਲ ਬੰਦ ਹਨ!",
+          "en": "Lots of fog in Punjab. The schools are closed!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਸਕੂਲ ਬੰਦ? ਜਸਲੀਨ ਬਹੁਤ ਖ਼ੁਸ਼ ਹੋਵੇਗੀ!",
+              "en": "Schools closed? Jasleen will be very happy!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "school band? Jasleen bahut khush hovegi!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਸਕੂਲ ਖ਼ੁਸ਼ ਹਨ!",
+              "en": "The schools are happy!",
+              "feedback": "The schools are closed; the children are happy.",
+              "recast": "ਸਕੂਲ ਬੰਦ ਹਨ, ਤੇ ਕੁੜੀਆਂ ਖ਼ੁਸ਼!",
+              "recast_en": "Schools are closed, and the girls are happy!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "school khush han!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+              "en": "My cat is lost!",
+              "feedback": "He told you the news.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "meri billi guaach gai hai!"
+              }
+            }
+          ],
+          "visual": "🌫️🏫",
+          "alt": {
+            "Phonetic": "Punjab vich bahut tùnd hai. school band han!"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👴",
+          "line": "ਹਾਂ! ਮੌਸਮ ਬਹੁਤ ਠੰਢਾ ਹੈ। ਤਿੰਨ ਡਿਗਰੀ!",
+          "en": "Yes! The weather is very cold. Three degrees!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਤਿੰਨ ਡਿਗਰੀ? ਸਵੀਡਨ ਵਿੱਚ ਵੀ ਠੰਢ ਹੈ।",
+              "en": "Three degrees? It's cold in Sweden too.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "tinn digri? Sweden vich vi thand hai."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੌਸਮ ਬਹੁਤ ਠੰਢੀ ਹੈ।",
+              "en": "The weather is very cold.",
+              "feedback": "ਮੌਸਮ is masculine: ਠੰਢਾ.",
+              "recast": "ਹਾਂ, ਮੌਸਮ ਬਹੁਤ ਠੰਢਾ ਹੈ।",
+              "recast_en": "Yes, the weather is very cold.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "mausam bahut thandi hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸੌ ਰੁਪਏ।",
+              "en": "A hundred rupees.",
+              "feedback": "He is talking about the weather.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "sau rupae."
+              }
+            }
+          ],
+          "visual": "🥶🌡️",
+          "alt": {
+            "Phonetic": "haan! mausam bahut thandaa hai. tinn digri!"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👴",
+          "line": "ਗੱਡੀਆਂ ਵੀ ਲੇਟ ਹਨ। ਕੱਲ੍ਹ ਅਸੀਂ ਦਿੱਲੀ ਜਾਵਾਂਗੇ?",
+          "en": "The trains are late too. Shall we still go to Delhi tomorrow?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ ਜੀ, ਗੱਡੀਆਂ ਲੇਟ ਹਨ। ਘਰ ਵਿੱਚ ਰਹਾਂਗੇ।",
+              "en": "No, the trains are late. We'll stay home.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "nahin ji, gaddiaan late han. kàr vich rahaange."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਬੱਸ ਵਿੱਚ!",
+              "en": "Yes, by bus!",
+              "feedback": "In the fog the buses are late too.",
+              "recast": "ਬੱਸਾਂ ਵੀ ਲੇਟ ਹਨ!",
+              "recast_en": "The buses are late too!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan, bass vich!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "en": "I'm tired.",
+              "feedback": "He asked about tomorrow.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "main thakk giaa haan."
+              }
+            }
+          ],
+          "visual": "🚆🐌",
+          "alt": {
+            "Phonetic": "gaddiaan vi late han. kallh asin Delhi jaavaange?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👴",
+          "line": "ਠੀਕ ਹੈ। ਫਿਰ ਚਾਹ ਬਣਾਈਏ?",
+          "en": "OK. Then shall we make tea?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਜ਼ਰੂਰ! ਠੰਢ ਵਿੱਚ ਗਰਮ ਚਾਹ ਬਹੁਤ ਵਧੀਆ!",
+              "en": "Sure! Hot tea is great in the cold!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "zaroor! thand vich garam chaah bahut vadhiaa!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਮੈਂ ਚਾਹ ਬਣਾਉਂਦਾ ਹਾਂ।",
+              "en": "Yes, I'll make the tea.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "haan ji, main chaah banaaundaa haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਕੂਲ ਬੰਦ ਹਨ!",
+              "en": "The schools are closed!",
+              "feedback": "He asked about tea.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "school band han!"
+              }
+            }
+          ],
+          "visual": "🍵",
+          "alt": {
+            "Phonetic": "theek hai. phir chaah banaaiye?"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👴",
+          "line": "ਬਹੁਤ ਵਧੀਆ! ਤੇ ਦੋ ਸਮੋਸੇ ਵੀ!",
+          "en": "Great! And two samosas too!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ ਦਾਦਾ ਜੀ! ਗਰਮ ਗਰਮ ਸਮੋਸੇ!",
+              "en": "Yes Dadaji! Nice hot samosas!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji daadaa ji! garam garam samose!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਠੀਕ ਹੈ, ਚਾਹ ਤੇ ਸਮੋਸੇ!",
+              "en": "OK, tea and samosas!",
+              "next": null,
+              "alt": {
+                "Phonetic": "theek hai, chaah te samose!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਅੱਜ ਦੀ ਖ਼ਬਰ ਪਤਾ ਹੈ?",
+              "en": "Do you know today's news?",
+              "feedback": "He already told you.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "ajj di khabar pataa hai?"
+              }
+            }
+          ],
+          "visual": "🥟🥟",
+          "alt": {
+            "Phonetic": "bahut vadhiaa! te do samose vi!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Simran checks the weather.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਅੱਜ ਮੌਸਮ ਕਿਵੇਂ ਹੈ?",
+            "en": "How is the weather today?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਧੁੰਦ ਹੈ।",
+                "en": "There's a lot of fog.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut tùnd hai."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਖ਼ਬਰਾਂ ਵਿੱਚ ਬਹੁਤ ਧੁੰਦ ਹੈ।",
+                "en": "The news says lots of fog.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "khabraan vich bahut tùnd hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਦੋ ਸਮੋਸੇ।",
+                "en": "Two samosas.",
+                "feedback": "She asked about the weather.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "do samose."
+                }
+              }
+            ],
+            "visual": "🌫️",
+            "alt": {
+              "Phonetic": "ajj mausam kiven hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਧੁੰਦ? ਮੈਂ ਘਰ ਵਿੱਚ ਰਹਾਂਗੀ!",
+            "en": "Fog? I'll stay at home!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ, ਘਰ ਵਿੱਚ ਰਹੋ।",
+                "en": "Yes, stay at home.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan, kàr vich raho."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਵੀ ਘਰ ਵਿੱਚ ਰਹਾਂਗਾ।",
+                "en": "I'll stay at home too.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "main vi kàr vich rahaangaa."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬਹੁਤ ਧੁੰਦ ਹੈ।",
+                "en": "There's a lot of fog.",
+                "feedback": "That answers \"How is the weather today?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut tùnd hai."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tùnd? main kàr vich rahaangi!"
+            }
+          }
+        ],
+        "id": "pa16_khabar_m1",
+        "requires": [
+          "pa16_khabar",
+          "pa16_mausam",
+          "pa16_dhund"
+        ]
+      },
+      {
+        "scene": "Jasleen's school is closed.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👧",
+            "line": "ਅੱਜ ਸਕੂਲ ਬੰਦ ਹੈ!",
+            "en": "School is closed today!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਬਹੁਤ ਠੰਢ ਹੈ।",
+                "en": "Great! It's very cold.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! bahut thand hai."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ, ਖ਼ਬਰਾਂ ਵਿੱਚ ਵੀ ਹੈ।",
+                "en": "Yes, it's in the news too.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan, khabraan vich vi hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਖੱਬੇ ਮੁੜੋ।",
+                "en": "Turn left.",
+                "feedback": "She told you her school is closed.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "khabbe muro."
+                }
+              }
+            ],
+            "visual": "🏫🔒",
+            "alt": {
+              "Phonetic": "ajj school band hai!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👧",
+            "line": "ਹਾਂ! ਤਿੰਨ ਡਿਗਰੀ ਹੈ!",
+            "en": "Yes! It's three degrees!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਤਿੰਨ ਡਿਗਰੀ? ਬਹੁਤ ਠੰਢਾ!",
+                "en": "Three degrees? Very cold!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tinn digri? bahut thandaa!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਗਰਮ ਚਾਹ ਪੀਓ, ਜਸਲੀਨ!",
+                "en": "Drink hot tea, Jasleen!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "garam chaah pio, Jasleen!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਬਹੁਤ ਠੰਢ ਹੈ।",
+                "en": "Great! It's very cold.",
+                "feedback": "That answers \"School is closed today!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! bahut thand hai."
+                }
+              }
+            ],
+            "visual": "🌡️",
+            "alt": {
+              "Phonetic": "haan! tinn digri hai!"
+            }
+          }
+        ],
+        "id": "pa16_khabar_m2",
+        "requires": [
+          "pa16_khabar",
+          "pa16_mausam",
+          "pa16_dhund",
+          "pa_thanda",
+          "pa16_digri",
+          "pa16_school",
+          "pa16_band"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa16_khabar",
+      "visual": "📰",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "piece of news",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਖ਼ਬਰ",
+          "en": "a piece of news",
+          "alt": {
+            "Phonetic": "khabar"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਖ਼ਬਰਾਂ",
+          "en": "the news",
+          "alt": {
+            "Phonetic": "khabraan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa16_mausam",
+      "visual": "🌦️",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "weather",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਮੌਸਮ",
+          "en": "weather",
+          "alt": {
+            "Phonetic": "mausam"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa16_dhund",
+      "visual": "🌫️",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "fog",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਧੁੰਦ",
+          "en": "fog",
+          "alt": {
+            "Phonetic": "tùnd"
+          }
+        }
+      ],
+      "also": [
+        "ਹੋਵੇਗੀ",
+        "ਹੋਵੇਗਾ"
+      ],
+      "note": "Winter fog is big news in Punjab: buses and trains run late."
+    },
+    {
+      "id": "pa_thanda",
+      "visual": "🥶",
+      "pos": "adjective",
+      "gloss": "cold",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਠੰਢਾ",
+          "en": "cold (with a masculine word)",
+          "alt": {
+            "Phonetic": "thandaa"
+          }
+        },
+        {
+          "tag": "adj_f",
+          "text": "ਠੰਢੀ",
+          "en": "cold (with a feminine word)",
+          "alt": {
+            "Phonetic": "thandi"
+          }
+        },
+        {
+          "tag": "adj_pl",
+          "text": "ਠੰਢੇ",
+          "en": "cold (masculine plural, or polite)",
+          "alt": {
+            "Phonetic": "thande"
+          }
+        }
+      ],
+      "also": [
+        "ਠੰਢ"
+      ],
+      "note": "ਠੰਢ = the cold: ਬਹੁਤ ਠੰਢ ਹੈ (it is very cold)."
+    },
+    {
+      "id": "pa16_digri",
+      "visual": "🌡️",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "degree",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਡਿਗਰੀ",
+          "en": "a degree",
+          "alt": {
+            "Phonetic": "digri"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਡਿਗਰੀਆਂ",
+          "en": "degrees",
+          "alt": {
+            "Phonetic": "digriaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa16_school",
+      "visual": "🏫",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "school",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਸਕੂਲ",
+          "en": "a school",
+          "alt": {
+            "Phonetic": "school"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa16_band",
+      "visual": "🔒",
+      "pos": "adjective",
+      "gloss": "closed",
+      "forms": [
+        {
+          "tag": "adj",
+          "text": "ਬੰਦ",
+          "en": "closed",
+          "alt": {
+            "Phonetic": "band"
+          }
+        }
+      ]
+    }
+  ]
+}

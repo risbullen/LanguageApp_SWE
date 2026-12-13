@@ -1,0 +1,937 @@
+{
+  "unit": {
+    "id": "pa14_bus",
+    "title": "Gurpreet di bas",
+    "visual": "🚌",
+    "phase": 3,
+    "about": "Story: Gurpreet misses the bus. Listen, then answer out loud.",
+    "can_do": "I can follow a story about a problem and say what went wrong.",
+    "lexicon_ids": [
+      "pa14_chhutt",
+      "pa14_udeek",
+      "pa14_phone",
+      "pa14_meeh",
+      "pa_c_koina",
+      "pa14_naraaz",
+      "pa14_khush",
+      "pa14_late"
+    ],
+    "tip": "\"Was …ing\" is ਰਿਹਾ ਸੀ: ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ (it was raining). \"No worries\" is ਕੋਈ ਗੱਲ ਨਹੀਂ, you'll hear it all the time.",
+    "tip_examples": [
+      [
+        "ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ।",
+        "It's raining.",
+        "meenh pai rehaa hai."
+      ],
+      [
+        "ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ।",
+        "It was raining.",
+        "meenh pai rehaa si."
+      ],
+      [
+        "ਕੋਈ ਗੱਲ ਨਹੀਂ!",
+        "No worries!",
+        "koi gall nahin!"
+      ]
+    ],
+    "story": {
+      "kind": "story",
+      "title": "ਗੁਰਪ੍ਰੀਤ ਦੀ ਬੱਸ",
+      "sentences": [
+        {
+          "text": "ਕੱਲ੍ਹ ਗੁਰਪ੍ਰੀਤ ਦਿੱਲੀ ਵਿੱਚ ਸੀ।",
+          "en": "Yesterday Gurpreet was in Delhi.",
+          "visual": "🏙️",
+          "alt": {
+            "Phonetic": "kallh Gurpreet Delhi vich si."
+          }
+        },
+        {
+          "text": "ਉਹ ਤੇ ਅਰਜੁਨ ਚਾਹ ਪੀ ਰਹੇ ਸੀ।",
+          "en": "He and Arjun were drinking tea.",
+          "visual": "🍵🍵",
+          "alt": {
+            "Phonetic": "oh te Arjun chaah pi rahe si."
+          }
+        },
+        {
+          "text": "ਤਿੰਨ ਵਜੇ ਉਹ ਬੱਸ ਸਟੇਸ਼ਨ ਗਿਆ।",
+          "en": "At three he went to the bus station.",
+          "visual": "🚉",
+          "alt": {
+            "Phonetic": "tinn vaje oh bass station giaa."
+          }
+        },
+        {
+          "text": "ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ।",
+          "en": "It was raining.",
+          "visual": "🌧️",
+          "alt": {
+            "Phonetic": "meenh pai rehaa si."
+          }
+        },
+        {
+          "text": "ਗੁਰਪ੍ਰੀਤ ਥੋੜ੍ਹਾ ਲੇਟ ਸੀ, ਤੇ ਉਸ ਦੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+          "en": "Gurpreet was a bit late, and he missed his bus!",
+          "visual": "🚌💨",
+          "alt": {
+            "Phonetic": "Gurpreet thorhaa late si, te us di bass chhutt gai!"
+          }
+        },
+        {
+          "text": "ਉਹ ਬਹੁਤ ਨਾਰਾਜ਼ ਸੀ।",
+          "en": "He was very upset.",
+          "visual": "😠",
+          "alt": {
+            "Phonetic": "oh bahut naaraaz si."
+          }
+        },
+        {
+          "text": "ਉਸ ਨੇ ਸਟੇਸ਼ਨ ਤੇ ਉਡੀਕਿਆ।",
+          "en": "He waited at the station.",
+          "visual": "⏳",
+          "alt": {
+            "Phonetic": "us ne station te udeekiaa."
+          }
+        },
+        {
+          "text": "ਉਸ ਨੇ ਉਡੀਕਿਆ ਤੇ ਉਡੀਕਿਆ।",
+          "en": "He waited and waited.",
+          "visual": "⏳⏳",
+          "alt": {
+            "Phonetic": "us ne udeekiaa te udeekiaa."
+          }
+        },
+        {
+          "text": "ਉਸ ਨੇ ਚਾਹ ਪੀਤੀ ਤੇ ਇੱਕ ਸਮੋਸਾ ਖਾਧਾ।",
+          "en": "He drank tea and ate a samosa.",
+          "visual": "🍵🥟",
+          "alt": {
+            "Phonetic": "us ne chaah peeti te ikk samosaa khaadaa."
+          }
+        },
+        {
+          "text": "ਫਿਰ ਉਸ ਨੇ ਘਰ ਫ਼ੋਨ ਕੀਤਾ।",
+          "en": "Then he called home.",
+          "visual": "📞",
+          "alt": {
+            "Phonetic": "phir us ne kàr phone keetaa."
+          }
+        },
+        {
+          "text": "– ਮੇਰੀ ਜਾਨ, ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+          "en": "– Darling, I missed my bus!",
+          "visual": "👨",
+          "alt": {
+            "Phonetic": "– meri jaan, meri bass chhutt gai!"
+          }
+        },
+        {
+          "text": "– ਕੋਈ ਗੱਲ ਨਹੀਂ! ਗੱਡੀ ਫੜੋ।",
+          "en": "– No worries! Take the train.",
+          "visual": "💑",
+          "alt": {
+            "Phonetic": "– koi gall nahin! gaddi pharo."
+          }
+        },
+        {
+          "text": "ਦਸ ਵਜੇ ਗੱਡੀ ਆਈ।",
+          "en": "At ten the train came.",
+          "visual": "🚆",
+          "alt": {
+            "Phonetic": "das vaje gaddi aai."
+          }
+        },
+        {
+          "text": "ਗੱਡੀ ਵੀ ਲੇਟ ਸੀ!",
+          "en": "The train was late too!",
+          "visual": "🚆🐌",
+          "alt": {
+            "Phonetic": "gaddi vi late si!"
+          }
+        },
+        {
+          "text": "ਗੁਰਪ੍ਰੀਤ ਬਹੁਤ ਥੱਕ ਗਿਆ ਸੀ, ਪਰ ਹੁਣ ਖ਼ੁਸ਼ ਸੀ।",
+          "en": "Gurpreet was very tired, but now he was happy.",
+          "visual": "😃",
+          "alt": {
+            "Phonetic": "Gurpreet bahut thakk giaa si, par hun khush si."
+          }
+        },
+        {
+          "text": "ਬਹੁਤ ਲੇਟ ਉਹ ਘਰ ਆਇਆ।",
+          "en": "Very late he came home.",
+          "visual": "🏠🌙",
+          "alt": {
+            "Phonetic": "bahut late oh kàr aaiaa."
+          }
+        },
+        {
+          "text": "ਉਸ ਦੀ ਜਾਨ ਨੇ ਗਰਮ ਦਾਲ ਬਣਾਈ ਸੀ।",
+          "en": "His darling had made hot daal.",
+          "visual": "🍲",
+          "alt": {
+            "Phonetic": "us di jaan ne garam daal banaai si."
+          }
+        }
+      ],
+      "questions": [
+        {
+          "text": "ਕੱਲ੍ਹ ਗੁਰਪ੍ਰੀਤ ਕਿੱਥੇ ਸੀ?",
+          "en": "Where was Gurpreet yesterday?",
+          "answers": [
+            "ਦਿੱਲੀ ਵਿੱਚ",
+            "ਦਿੱਲੀ",
+            "ਉਹ ਦਿੱਲੀ ਵਿੱਚ ਸੀ"
+          ],
+          "alt": {
+            "Phonetic": "kallh Gurpreet kitthe si?"
+          }
+        },
+        {
+          "text": "ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ?",
+          "en": "Was it raining?",
+          "answers": [
+            "ਹਾਂ",
+            "ਹਾਂ ਜੀ",
+            "ਹਾਂ, ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ"
+          ],
+          "alt": {
+            "Phonetic": "meenh pai rehaa si?"
+          }
+        },
+        {
+          "text": "ਗੁਰਪ੍ਰੀਤ ਖ਼ੁਸ਼ ਸੀ ਜਾਂ ਨਾਰਾਜ਼?",
+          "en": "Was Gurpreet happy or upset?",
+          "answers": [
+            "ਨਾਰਾਜ਼",
+            "ਉਹ ਨਾਰਾਜ਼ ਸੀ",
+            "ਬਹੁਤ ਨਾਰਾਜ਼"
+          ],
+          "alt": {
+            "Phonetic": "Gurpreet khush si jaan naaraaz?"
+          }
+        },
+        {
+          "text": "ਉਸ ਨੇ ਸਟੇਸ਼ਨ ਤੇ ਕੀ ਖਾਧਾ?",
+          "en": "What did he eat at the station?",
+          "answers": [
+            "ਸਮੋਸਾ",
+            "ਇੱਕ ਸਮੋਸਾ"
+          ],
+          "alt": {
+            "Phonetic": "us ne station te ki khaadaa?"
+          }
+        },
+        {
+          "text": "ਗੱਡੀ ਕਿੰਨੇ ਵਜੇ ਆਈ?",
+          "en": "What time did the train come?",
+          "answers": [
+            "ਦਸ ਵਜੇ",
+            "ਦਸ"
+          ],
+          "alt": {
+            "Phonetic": "gaddi kinne vaje aai?"
+          }
+        }
+      ]
+    },
+    "combos": [
+      {
+        "text": "ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+        "en": "I missed my bus!",
+        "alt": {
+          "Phonetic": "meri bass chhutt gai!"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਥੋੜ੍ਹਾ ਲੇਟ ਹਾਂ।",
+        "en": "I'm a bit late.",
+        "alt": {
+          "Phonetic": "main thorhaa late haan."
+        }
+      },
+      {
+        "text": "ਅੱਜ ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ।",
+        "en": "It's raining today.",
+        "alt": {
+          "Phonetic": "ajj meenh pai rehaa hai."
+        }
+      },
+      {
+        "text": "ਉਡੀਕ ਕਰੋ ਜੀ!",
+        "en": "Please wait!",
+        "alt": {
+          "Phonetic": "udeek karo ji!"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਘਰ ਫ਼ੋਨ ਕੀਤਾ।",
+        "en": "I called home.",
+        "alt": {
+          "Phonetic": "main kàr phone keetaa."
+        }
+      },
+      {
+        "text": "ਉਹ ਬਹੁਤ ਨਾਰਾਜ਼ ਸੀ।",
+        "en": "He was very upset.",
+        "alt": {
+          "Phonetic": "oh bahut naaraaz si."
+        }
+      },
+      {
+        "text": "ਹੁਣ ਮੈਂ ਖ਼ੁਸ਼ ਹਾਂ!",
+        "en": "Now I'm happy!",
+        "alt": {
+          "Phonetic": "hun main khush haan!"
+        }
+      },
+      {
+        "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ, ਮੈਂ ਉਡੀਕਦਾ ਹਾਂ।",
+        "en": "No worries, I'll wait.",
+        "alt": {
+          "Phonetic": "koi gall nahin, main udeekdaa haan."
+        }
+      },
+      {
+        "text": "ਗੱਡੀ ਦਸ ਵਜੇ ਆਈ, ਬਹੁਤ ਲੇਟ!",
+        "en": "The train came at ten, very late!",
+        "alt": {
+          "Phonetic": "gaddi das vaje aai, bahut late!"
+        }
+      },
+      {
+        "text": "ਮੈਨੂੰ ਫ਼ੋਨ ਕਰੋ ਜੀ।",
+        "en": "Please call me.",
+        "alt": {
+          "Phonetic": "mainu phone karo ji."
+        }
+      },
+      {
+        "text": "ਨਾਰਾਜ਼ ਨਹੀਂ, ਬੱਸ ਥੱਕ ਗਿਆ।",
+        "en": "Not upset, just tired.",
+        "alt": {
+          "Phonetic": "naaraaz nahin, bass thakk giaa."
+        }
+      },
+      {
+        "text": "ਉਹ ਖ਼ੁਸ਼ ਹੈ, ਬੱਸ ਲੇਟ ਨਹੀਂ ਸੀ।",
+        "en": "He's happy, the bus wasn't late.",
+        "alt": {
+          "Phonetic": "oh khush hai, bass late nahin si."
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Gurpreet calls you from the bus station.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👨",
+          "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+          "en": "Hello! I missed my bus!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ! ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ?",
+              "en": "No worries! Where are you?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "koi gall nahin! tusin kitthe ho?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਬਹੁਤ ਵਧੀਆ!",
+              "en": "Great!",
+              "feedback": "Missing the bus is not great!",
+              "recast": "ਵਧੀਆ ਨਹੀਂ! ਮੈਂ ਬਹੁਤ ਨਾਰਾਜ਼ ਹਾਂ।",
+              "recast_en": "Not great! I'm very upset.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "bahut vadhiaa!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਰੋਟੀ ਫੜਾਓ ਜੀ।",
+              "en": "Pass the roti, please.",
+              "feedback": "He told you he missed the bus.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "roti pharaao ji."
+              }
+            }
+          ],
+          "visual": "🚌💨",
+          "alt": {
+            "Phonetic": "sat sri akaal! meri bass chhutt gai!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👨",
+          "line": "ਮੈਂ ਸਟੇਸ਼ਨ ਤੇ ਹਾਂ। ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ।",
+          "en": "I'm at the station. It's raining.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੀਂਹ? ਤੁਸੀਂ ਗਰਮ ਚਾਹ ਪੀਓ!",
+              "en": "Rain? Have a hot tea!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "meenh? tusin garam chaah pio!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ।",
+              "en": "It was raining.",
+              "feedback": "It is raining now: ਹੈ, not ਸੀ.",
+              "recast": "ਹਾਂ, ਹੁਣ ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ।",
+              "recast_en": "Yes, it's raining now.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "meenh pai rehaa si."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗਾ।",
+              "en": "I'll take it.",
+              "feedback": "He told you where he is.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "main eh lai lavaangaa."
+              }
+            }
+          ],
+          "visual": "🌧️",
+          "alt": {
+            "Phonetic": "main station te haan. meenh pai rehaa hai."
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👨",
+          "line": "ਹਾਂ, ਪਰ ਮੈਂ ਬਹੁਤ ਨਾਰਾਜ਼ ਹਾਂ!",
+          "en": "Yes, but I'm very upset!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ। ਗੱਡੀ ਕਿੰਨੇ ਵਜੇ ਹੈ?",
+              "en": "Never mind. What time is the train?",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "koi gall nahin. gaddi kinne vaje hai?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਵੀ ਖ਼ੁਸ਼ ਹਾਂ!",
+              "en": "I'm happy too!",
+              "feedback": "He is upset, not happy.",
+              "recast": "ਖ਼ੁਸ਼ ਨਹੀਂ! ਮੈਂ ਨਾਰਾਜ਼ ਹਾਂ!",
+              "recast_en": "Not happy! I'm upset!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "main vi khush haan!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਖੱਬੇ ਮੁੜੋ।",
+              "en": "Turn left.",
+              "feedback": "He is upset: comfort him.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "khabbe muro."
+              }
+            }
+          ],
+          "visual": "😠",
+          "alt": {
+            "Phonetic": "haan, par main bahut naaraaz haan!"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👨",
+          "line": "ਗੱਡੀ ਦਸ ਵਜੇ ਹੈ। ਬਹੁਤ ਲੇਟ!",
+          "en": "The train is at ten. Very late!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਠੀਕ ਹੈ, ਮੈਂ ਘਰ ਉਡੀਕਦਾ ਹਾਂ।",
+              "en": "OK, I'll wait at home.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "theek hai, main kàr udeekdaa haan."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਦਸ ਵਜੇ? ਬਹੁਤ ਸਵੇਰੇ!",
+              "en": "At ten? Very early!",
+              "feedback": "Ten at night is late, not early.",
+              "recast": "ਦਸ ਵਜੇ ਬਹੁਤ ਲੇਟ ਹੈ!",
+              "recast_en": "Ten is very late!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "das vaje? bahut savere!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+              "en": "Where are you from?",
+              "feedback": "He told you the time.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "tusin kitthon ho?"
+              }
+            }
+          ],
+          "visual": "🚆",
+          "alt": {
+            "Phonetic": "gaddi das vaje hai. bahut late!"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👨",
+          "line": "ਧੰਨਵਾਦ! ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ ਤੇ ਉਡੀਕਦਾ ਹਾਂ।",
+          "en": "Thanks! I'll drink tea and wait.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਤੇ ਮੈਨੂੰ ਫ਼ੋਨ ਕਰੋ।",
+              "en": "Yes, and call me.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "haan ji, te mainu phone karo."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਠੀਕ ਹੈ! ਗੱਡੀ ਵਿੱਚ ਫ਼ੋਨ ਕਰੋ।",
+              "en": "OK! Call from the train.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "theek hai! gaddi vich phone karo."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+              "en": "I missed my bus!",
+              "feedback": "He missed it, not you.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "meri bass chhutt gai!"
+              }
+            }
+          ],
+          "visual": "🍵⏳",
+          "alt": {
+            "Phonetic": "tànnvaad! main chaah peendaa haan te udeekdaa haan."
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👨",
+          "line": "ਠੀਕ ਹੈ! ਹੁਣ ਮੈਂ ਥੋੜ੍ਹਾ ਖ਼ੁਸ਼ ਹਾਂ।",
+          "en": "OK! Now I'm a bit happier.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਵਧੀਆ! ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+              "en": "Great! See you!",
+              "next": null,
+              "alt": {
+                "Phonetic": "bahut vadhiaa! phir milde haan!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ! ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "No worries! See you again!",
+              "next": null,
+              "alt": {
+                "Phonetic": "koi gall nahin! phir milaange!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਗੱਡੀ ਕਿੰਨੇ ਵਜੇ ਹੈ?",
+              "en": "What time is the train?",
+              "feedback": "He already told you.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "gaddi kinne vaje hai?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "theek hai! hun main thorhaa khush haan."
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Simran is waiting for you.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ?",
+            "en": "Where are you?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+                "en": "I missed my bus!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "meri bass chhutt gai!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Great!",
+                "feedback": "She is waiting for you: tell her what happened.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਧੰਨਵਾਦ! ਮੈਂ ਫ਼ੋਨ ਕਰਦਾ ਹਾਂ।",
+                "en": "Thanks! I'll call.",
+                "feedback": "That answers \"OK, I'll wait.\", not this.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tànnvaad! main phone kardaa haan."
+                }
+              }
+            ],
+            "visual": "📞",
+            "alt": {
+              "Phonetic": "tusin kitthe ho?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਠੀਕ ਹੈ, ਮੈਂ ਉਡੀਕਦੀ ਹਾਂ।",
+            "en": "OK, I'll wait.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ! ਮੈਂ ਫ਼ੋਨ ਕਰਦਾ ਹਾਂ।",
+                "en": "Thanks! I'll call.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad! main phone kardaa haan."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਸ਼ੁਕਰੀਆ, ਸਿਮਰਨ ਜੀ!",
+                "en": "Thank you, Simran!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "shukriaa, Simran ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+                "en": "I missed my bus!",
+                "feedback": "That answers \"Where are you?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "meri bass chhutt gai!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "theek hai, main udeekdi haan."
+            }
+          }
+        ],
+        "id": "pa14_bus_m1",
+        "requires": [
+          "pa14_chhutt",
+          "pa14_udeek",
+          "pa14_phone"
+        ]
+      },
+      {
+        "scene": "Mummy ji sees your face.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩‍🦳",
+            "line": "ਤੁਸੀਂ ਨਾਰਾਜ਼ ਹੋ?",
+            "en": "Are you upset?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਖ਼ੁਸ਼ ਹਾਂ!",
+                "en": "No, I'm happy!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "nahin ji, main khush haan!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਥੋੜ੍ਹਾ। ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ।",
+                "en": "A little. I missed my bus.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "thorhaa. meri bass chhutt gai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਰੋਟੀ ਫੜਾਓ ਜੀ।",
+                "en": "Pass the roti, please.",
+                "feedback": "She asked if you are upset.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "roti pharaao ji."
+                }
+              }
+            ],
+            "visual": "😠",
+            "alt": {
+              "Phonetic": "tusin naaraaz ho?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩‍🦳",
+            "line": "ਕੋਈ ਗੱਲ ਨਹੀਂ! ਚਾਹ ਪੀਓ।",
+            "en": "Never mind! Have some tea.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਹੁਣ ਮੈਂ ਖ਼ੁਸ਼ ਹਾਂ।",
+                "en": "Thank you Mummy ji! Now I'm happy.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad Mummy ji! hun main khush haan."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਗਰਮ ਚਾਹ, ਧੰਨਵਾਦ!",
+                "en": "Yes, hot tea, thanks!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, garam chaah, tànnvaad!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਖ਼ੁਸ਼ ਹਾਂ!",
+                "en": "No, I'm happy!",
+                "feedback": "That answers \"Are you upset?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "nahin ji, main khush haan!"
+                }
+              }
+            ],
+            "visual": "🍵",
+            "alt": {
+              "Phonetic": "koi gall nahin! chaah pio."
+            }
+          }
+        ],
+        "id": "pa14_bus_m2",
+        "requires": [
+          "pa14_chhutt",
+          "pa14_udeek",
+          "pa14_phone",
+          "pa14_meeh",
+          "pa_c_koina",
+          "pa14_naraaz",
+          "pa14_khush",
+          "pa14_late"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa14_chhutt",
+      "visual": "🚌💨",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੇਰੀ ਬੱਸ ਛੁੱਟ ਗਈ!",
+          "en": "I missed my bus! (lit. my bus left)",
+          "alt": {
+            "Phonetic": "meri bass chhutt gai!"
+          }
+        }
+      ],
+      "also": [
+        "ਛੁੱਟ"
+      ]
+    },
+    {
+      "id": "pa14_udeek",
+      "visual": "⏳",
+      "pos": "verb",
+      "gloss": "wait",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਉਡੀਕਦਾ ਹੈ",
+          "en": "he waits (now)",
+          "alt": {
+            "Phonetic": "oh udeekdaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਸ ਨੇ ਉਡੀਕਿਆ",
+          "en": "he waited (before)",
+          "alt": {
+            "Phonetic": "us ne udeekiaa"
+          }
+        }
+      ],
+      "also": [
+        "ਉਡੀਕ",
+        "ਉਡੀਕਦੀ",
+        "ਉਡੀਕੀ"
+      ],
+      "note": "ਉਡੀਕ ਕਰੋ = please wait."
+    },
+    {
+      "id": "pa14_phone",
+      "visual": "📞",
+      "pos": "verb",
+      "gloss": "call (phone)",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਫ਼ੋਨ ਕਰਦਾ ਹੈ",
+          "en": "he calls (now)",
+          "alt": {
+            "Phonetic": "oh phone kardaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਸ ਨੇ ਫ਼ੋਨ ਕੀਤਾ",
+          "en": "he called (before)",
+          "alt": {
+            "Phonetic": "us ne phone keetaa"
+          }
+        }
+      ],
+      "also": [
+        "ਫ਼ੋਨ"
+      ]
+    },
+    {
+      "id": "pa14_meeh",
+      "visual": "🌧️",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੀਂਹ ਪੈ ਰਿਹਾ ਹੈ।",
+          "en": "It's raining.",
+          "alt": {
+            "Phonetic": "meenh pai rehaa hai."
+          }
+        }
+      ],
+      "also": [
+        "ਮੀਂਹ",
+        "ਪੈ"
+      ]
+    },
+    {
+      "id": "pa_c_koina",
+      "visual": "🤗",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਕੋਈ ਗੱਲ ਨਹੀਂ!",
+          "en": "No worries! / Never mind!",
+          "alt": {
+            "Phonetic": "koi gall nahin!"
+          }
+        }
+      ],
+      "also": [
+        "ਕੋਈ",
+        "ਗੱਲ"
+      ]
+    },
+    {
+      "id": "pa14_naraaz",
+      "visual": "😠",
+      "pos": "adjective",
+      "gloss": "upset, angry",
+      "forms": [
+        {
+          "tag": "adj",
+          "text": "ਨਾਰਾਜ਼",
+          "en": "upset, angry",
+          "alt": {
+            "Phonetic": "naaraaz"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa14_khush",
+      "visual": "😃",
+      "pos": "adjective",
+      "gloss": "happy",
+      "forms": [
+        {
+          "tag": "adj",
+          "text": "ਖ਼ੁਸ਼",
+          "en": "happy",
+          "alt": {
+            "Phonetic": "khush"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa14_late",
+      "visual": "🐌⏰",
+      "pos": "adverb",
+      "gloss": "late",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਲੇਟ",
+          "en": "late",
+          "alt": {
+            "Phonetic": "late"
+          }
+        }
+      ]
+    }
+  ]
+}

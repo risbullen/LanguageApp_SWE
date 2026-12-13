@@ -1,11 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { PACKS } from '../content/index';
-import { buildSession } from './session';
+import { PACKS, phoneticOf } from '../content/index';
+import { toPhonetic } from '../content/translit';
+import { buildSession, spellsInScript } from './session';
 import { emptyProgress, type Progress } from './store';
-import { assumedKnown, dialogueTexts, dialogueUnknown, extraUnits, miniUnits, untaughtOffPath } from './curriculum';
+import { assumedKnown, dialogueTexts, dialogueUnknown, extraUnits, miniUnits, pathUnits, untaught, untaughtOffPath } from './curriculum';
 import { lessonInfo, nextUnit } from './progress';
 
 const sv = PACKS[0];
+const ready = (pack: (typeof PACKS)[number], unitId: string): Progress => ({ ...emptyProgress(), introduced: assumedKnown(pack, unitId) });
 const seeded = (seed = 1) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
 const allText = (pack = sv) =>
   pack.units.flatMap((u) => [
@@ -94,5 +96,33 @@ describe('v0.15 a unit is a series of lessons', () => {
     const last = p1.unit_ids.at(-1)!;
     expect(nextUnit(sv, last)).toBe(sv.courses[1].unit_ids[0]);
     expect(nextUnit(sv, 'midsommar')).toBeNull();
+  });
+});
+
+describe('v0.15 Punjabi: phonetics first, on the same path as Swedish', () => {
+  const pa = PACKS.find((p) => p.target_language === 'pa')!;
+  it('the path is closed-loop: 0 untaught words, on the path and off it', () => {
+    expect(untaught(pa)).toEqual([]);
+    expect(untaughtOffPath(pa)).toEqual([]);
+  });
+  it('no letter-by-letter spelling or script reading on the path; the bonus script course keeps them', () => {
+    const lessonKinds = (id: string) => {
+      let p = ready(pa, id);
+      const kinds: string[] = [];
+      for (let k = 0; k < 4; k++) {
+        const steps = buildSession(pa, id, p, { rng: () => 0.3 });
+        kinds.push(...steps.map((s) => s.kind));
+        p = { ...p, introduced: [...new Set([...p.introduced, ...steps.flatMap((s) => (s.kind === 'prime' ? s.lexIds : []))])] };
+      }
+      return kinds;
+    };
+    for (const u of pathUnits(pa)) for (const k of ['tiles', 'cloze', 'read']) expect(lessonKinds(u.id), u.id).not.toContain(k);
+    expect(spellsInScript(pa, 'gur1')).toBe(true);
+    expect(spellsInScript(pa, 'pa01_salaam')).toBe(false);
+  });
+  it('every Punjabi text on the path has an easy spelling, and the rules spell names with a capital', () => {
+    for (const u of pathUnits(pa)) for (const c of u.combos) expect(c.alt?.Phonetic, c.text).toBeTruthy();
+    expect(toPhonetic('ਸਿਮਰਨ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।')).toBe('Simran Amritsar vich rehndi hai.');
+    expect(phoneticOf(pa, 'ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?')).toBe('tusin kiven ho?');
   });
 });

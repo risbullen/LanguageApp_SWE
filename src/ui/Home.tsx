@@ -2,7 +2,7 @@ import type { Course } from '../content/schema';
 import { DAILY_GOAL, levelOf, todayXp } from '../engine/store';
 import { courseProgress, lessonInfo, unitProgress } from '../engine/progress';
 import { useApp } from '../ctx';
-import { lexMap } from '../content/index';
+import { isScriptUnit, lexMap, phoneticFirst, phoneticOf } from '../content/index';
 import { useText } from './common';
 import { versionLabel } from '../version';
 
@@ -32,7 +32,7 @@ function Ring({ value, size = 76, children }: { value: number; size?: number; ch
 }
 
 export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; onShop: () => void }) {
-  const { pack, progress, learner, switchLearner } = useApp();
+  const { pack, progress, learner, switchLearner, script } = useApp();
   const t = useText();
   const lex = lexMap(pack);
   const lvl = levelOf(progress.xp);
@@ -72,7 +72,7 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
       .map((id) => lex.get(id))
       .filter((l) => l && l.pos !== 'phrase')
       .slice(0, 4)
-      .map((l) => t(l!.forms[0]));
+      .map((l) => (phoneticFirst(pack, script) && !isScriptUnit(pack, uid) ? phoneticOf(pack, l!.forms[0].text) : t(l!.forms[0])));
     const li = lessonInfo(u, progress);
     const status = u.song
       ? p.seen

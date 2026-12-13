@@ -179,6 +179,8 @@ export const Pack = z
     script_metadata: z.object({
       primary_script: ScriptId,
       supported_scripts: z.array(ScriptId).min(1),
+      /** The script shown first. For Punjabi: Latin = the easy phonetic spelling, with Gurmukhi small underneath. */
+      default_script: ScriptId.optional(),
       has_pitch_or_tone: z.boolean(),
       tone_type: z.enum(['none', 'lexical_pitch_accent', 'contour_tone']),
     }),

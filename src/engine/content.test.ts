@@ -100,9 +100,13 @@ describe('v0.8 Punjabi: phonetic spelling and the script course', () => {
         }
     }
   });
-  it('a script course (A0) comes first, with letters, vowel signs and words', () => {
-    const a0 = pa.courses.find((c) => c.level === 'A0')!;
-    expect(a0.unit_ids).toEqual(['gur1', 'gur2', 'gur3']);
+  it('phonetics first: the easy spelling is shown by default, reading Gurmukhi is a bonus course after the path', () => {
+    expect(pa.script_metadata.default_script).toBe('Latin');
+    expect(pa.script_metadata.primary_script).toBe('Gurmukhi'); // the text itself (and the voice) stay Gurmukhi
+    const bonus = pa.courses.find((c) => c.unit_ids.includes('gur1'))!;
+    expect(bonus.unit_ids).toEqual(['gur1', 'gur2', 'gur3']);
+    expect(bonus.level).toBe('extra');
+    expect(pa.courses.indexOf(bonus)).toBeGreaterThan(pa.courses.findIndex((c) => c.level === 'B2'));
     expect(pa.lexicon.filter((l) => l.pos === 'letter').length).toBeGreaterThanOrEqual(20);
   });
 });

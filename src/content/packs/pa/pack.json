@@ -1,0 +1,180 @@
+{
+  "pack_id": "en-pa-0.1.0",
+  "name": "ਪੰਜਾਬੀ",
+  "flag": "🟠",
+  "source_language": "en",
+  "target_language": "pa",
+  "tts_lang": "pa-IN",
+  "verified_by_native": false,
+  "form_visuals": {
+    "direct_sg": "{v}",
+    "direct_pl": "{v}{v}{v}",
+    "letter": "{v}",
+    "big": "⬆️{v}",
+    "at": "📍{v}",
+    "my": "🙋{v}",
+    "present": "▶️{v}",
+    "past": "⏪{v}",
+    "phrase": "{v}",
+    "adj": "{v}",
+    "adj_m": "{v}",
+    "adj_f": "{v}",
+    "adj_pl": "{v}{v}"
+  },
+  "script_metadata": {
+    "primary_script": "Gurmukhi",
+    "supported_scripts": [
+      "Gurmukhi",
+      "Latin"
+    ],
+    "has_pitch_or_tone": true,
+    "tone_type": "contour_tone",
+    "default_script": "Latin"
+  },
+  "characters": {
+    "👴": "Dadaji",
+    "👵": "Biji",
+    "👩": "Simran",
+    "👨": "Gurpreet",
+    "👦": "Arjun",
+    "👧": "Jasleen",
+    "🧑‍🍳": "Bittu",
+    "👩‍🦳": "Mummy ji",
+    "💑": "Jaan"
+  },
+  "sprint_frames": [],
+  "dialogue_support": "english",
+  "proper_nouns": [
+    "ਸਿਮਰਨ",
+    "ਗੁਰਪ੍ਰੀਤ",
+    "ਅਰਜੁਨ",
+    "ਜਸਲੀਨ",
+    "ਬਿੱਟੂ",
+    "ਬੀਜੀ",
+    "ਦਾਦਾ",
+    "ਮੰਮੀ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਪੰਜਾਬ",
+    "ਦਿੱਲੀ",
+    "ਸਵੀਡਨ",
+    "ਕੈਨੇਡਾ",
+    "ਇੰਗਲੈਂਡ",
+    "ਮੋਤੀ"
+  ],
+  "dialogue_ramp": [
+    {
+      "upto": 4,
+      "turns": 3,
+      "words": 5
+    },
+    {
+      "upto": 8,
+      "turns": 4,
+      "words": 7
+    },
+    {
+      "upto": 11,
+      "turns": 5,
+      "words": 9
+    },
+    {
+      "upto": 15,
+      "turns": 6,
+      "words": 10
+    },
+    {
+      "upto": 20,
+      "turns": 8,
+      "words": 12
+    }
+  ],
+  "exercise_mix": {
+    "listen": 0.4,
+    "speak": 0.3,
+    "build": 0.2,
+    "talk": 0.1
+  },
+  "courses": [
+    {
+      "id": "p1",
+      "title": "Pehle kadam",
+      "emoji": "🌱",
+      "level": "A1",
+      "tagline": "Phase 1 · Survival: hello, how are you, who you are, chaah and your safety-net phrases.",
+      "unit_ids": [
+        "pa01_salaam",
+        "pa02_haal",
+        "pa03_naam",
+        "pa04_chaah",
+        "pa05_samajh"
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Rozaana zindagi",
+      "emoji": "🏡",
+      "level": "A2",
+      "tagline": "Phase 2 · Daily life: home, plans, the way, the bazaar, dinner with family, and saying the forms.",
+      "unit_ids": [
+        "pa06_ghar",
+        "pa07_plan",
+        "pa08_raah",
+        "pa09_bazaar",
+        "pa10_khaana",
+        "pa11_roop"
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Kahaaniaan",
+      "emoji": "📖",
+      "level": "B1",
+      "tagline": "Phase 3 · Yesterday and short stories: listen, then answer out loud.",
+      "unit_ids": [
+        "pa12_kall",
+        "pa13_simran",
+        "pa14_bus",
+        "pa15_billi"
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "Khabraan te gall-baat",
+      "emoji": "📰",
+      "level": "B2",
+      "tagline": "Phase 4 · Easy news, work talk, humour and good manners (in simple Punjabi).",
+      "unit_ids": [
+        "pa16_khabar",
+        "pa17_daftar",
+        "pa18_mazedaar",
+        "pa19_tameez",
+        "pa20_khiaal"
+      ]
+    },
+    {
+      "id": "a0",
+      "title": "Read Gurmukhi (bonus)",
+      "emoji": "✍️",
+      "level": "extra",
+      "tagline": "Bonus: learn to read the Gurmukhi script, letter by letter. Not needed for the path.",
+      "unit_ids": [
+        "gur1",
+        "gur2",
+        "gur3"
+      ]
+    },
+    {
+      "id": "mini_geet",
+      "title": "Bachchiaan de geet",
+      "emoji": "🎵",
+      "level": "mini",
+      "price": 60,
+      "tagline": "Two children's songs, line by line.",
+      "unit_ids": [
+        "pa_makkri",
+        "pa_bhed"
+      ]
+    }
+  ]
+}

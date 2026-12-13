@@ -1,0 +1,704 @@
+{
+  "unit": {
+    "id": "pa09_bazaar",
+    "title": "Bazaar",
+    "visual": "🛍️",
+    "phase": 2,
+    "about": "Shop and pay: prices, rupees, too expensive",
+    "can_do": "I can ask what something costs, understand the price, bargain a little and pay.",
+    "lexicon_ids": [
+      "pa09_kinne",
+      "pa09_rupaye",
+      "pa09_das",
+      "pa09_panjah",
+      "pa09_sau",
+      "pa09_laina",
+      "pa09_mehnga",
+      "pa09_card"
+    ],
+    "tip": "Describing words ending in -ਾ (-aa) change: ਮਹਿੰਗਾ (with a masculine word), ਮਹਿੰਗੀ (feminine), ਮਹਿੰਗੇ (plural). Bargaining is normal in the bazaar.",
+    "tip_examples": [
+      [
+        "ਇਹ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ!",
+        "This is very expensive!",
+        "eh bahut mehngaa hai!"
+      ],
+      [
+        "ਚਾਬੀ ਮਹਿੰਗੀ ਹੈ।",
+        "The key is expensive.",
+        "chaabi mehngi hai."
+      ],
+      [
+        "ਸਮੋਸੇ ਮਹਿੰਗੇ ਹਨ।",
+        "The samosas are expensive.",
+        "samose mehnge han."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ, ਜੀ?",
+        "en": "How much is this?",
+        "alt": {
+          "Phonetic": "eh kinne daa hai, ji?"
+        }
+      },
+      {
+        "text": "ਪੰਜਾਹ ਰੁਪਏ, ਜੀ।",
+        "en": "Fifty rupees.",
+        "alt": {
+          "Phonetic": "panjaah rupae, ji."
+        }
+      },
+      {
+        "text": "ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ!",
+        "en": "It's very expensive!",
+        "alt": {
+          "Phonetic": "bahut mehngaa hai!"
+        }
+      },
+      {
+        "text": "ਸੌ ਰੁਪਏ? ਨਹੀਂ, ਪੰਜਾਹ!",
+        "en": "A hundred rupees? No, fifty!",
+        "alt": {
+          "Phonetic": "sau rupae? nahin, panjaah!"
+        }
+      },
+      {
+        "text": "ਚਾਹ ਦਸ ਰੁਪਏ ਦੀ ਹੈ।",
+        "en": "Tea is ten rupees.",
+        "alt": {
+          "Phonetic": "chaah das rupae di hai."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗਾ, ਧੰਨਵਾਦ।",
+        "en": "I'll take it, thanks.",
+        "alt": {
+          "Phonetic": "main eh lai lavaangaa, tànnvaad."
+        }
+      },
+      {
+        "text": "ਕਾਰਡ ਨਾਲ ਦੇ ਸਕਦਾ ਹਾਂ?",
+        "en": "Can I pay by card?",
+        "alt": {
+          "Phonetic": "card naal de sakdaa haan?"
+        }
+      },
+      {
+        "text": "ਇਹ ਚਾਬੀ ਮਹਿੰਗੀ ਨਹੀਂ ਹੈ।",
+        "en": "This key isn't expensive.",
+        "alt": {
+          "Phonetic": "eh chaabi mehngi nahin hai."
+        }
+      },
+      {
+        "text": "ਦੋ ਸਮੋਸੇ, ਦਸ ਰੁਪਏ।",
+        "en": "Two samosas, ten rupees.",
+        "alt": {
+          "Phonetic": "do samose, das rupae."
+        }
+      },
+      {
+        "text": "ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ ਜੀ!",
+        "en": "Thanks a lot!",
+        "alt": {
+          "Phonetic": "bahut bahut tànnvaad ji!"
+        }
+      },
+      {
+        "text": "ਸਮੋਸੇ ਮਹਿੰਗੇ ਨਹੀਂ ਹਨ।",
+        "en": "The samosas aren't expensive.",
+        "alt": {
+          "Phonetic": "samose mehnge nahin han."
+        }
+      },
+      {
+        "text": "ਇੱਕ ਸੌ ਪੰਜਾਹ ਰੁਪਏ।",
+        "en": "A hundred and fifty rupees.",
+        "alt": {
+          "Phonetic": "ikk sau panjaah rupae."
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "At a stall in the bazaar, Bittu sells you a cup.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "🧑‍🍳",
+          "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ! ਤੁਹਾਨੂੰ ਕੀ ਚਾਹੀਦਾ ਹੈ?",
+          "en": "Hello! What would you like?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ, ਜੀ?",
+              "en": "How much is this?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "eh kinne daa hai, ji?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਇਹ ਕਿੰਨਾ?",
+              "en": "This how much?",
+              "feedback": "Ask the full question: ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "recast": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ? ਇਹ?",
+              "recast_en": "How much is this? This one?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "eh kinnaa?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "en": "I'm tired.",
+              "feedback": "He asked what you would like.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "main thakk giaa haan."
+              }
+            }
+          ],
+          "visual": "☕🛍️",
+          "alt": {
+            "Phonetic": "sat sri akaal ji! tuhaanu ki chaaheedaa hai?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "🧑‍🍳",
+          "line": "ਇਹ? ਸੌ ਰੁਪਏ।",
+          "en": "This? A hundred rupees.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਸੌ ਰੁਪਏ? ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ!",
+              "en": "A hundred rupees? Very expensive!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "sau rupae? bahut mehngaa hai!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਸੌ? ਠੀਕ ਹੈ।",
+              "en": "A hundred? OK.",
+              "feedback": "Bargain! In the bazaar you don't pay the first price.",
+              "recast": "ਸੌ ਰੁਪਏ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ?",
+              "recast_en": "A hundred rupees is too expensive?",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "sau? theek hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਖੱਬੇ ਮੁੜੋ।",
+              "en": "Turn left.",
+              "feedback": "He told you the price.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "khabbe muro."
+              }
+            }
+          ],
+          "visual": "💯",
+          "alt": {
+            "Phonetic": "eh? sau rupae."
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "🧑‍🍳",
+          "line": "ਠੀਕ ਹੈ, ਪੰਜਾਹ ਰੁਪਏ!",
+          "en": "OK, fifty rupees!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਪੰਜਾਹ? ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗਾ।",
+              "en": "Fifty? I'll take it.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "panjaah? main eh lai lavaangaa."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗਾ।",
+              "en": "Yes, I'll take it.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "haan ji, main eh lai lavaangaa."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "en": "How much is this?",
+              "feedback": "He just said: fifty.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "eh kinne daa hai?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "theek hai, panjaah rupae!"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "🧑‍🍳",
+          "line": "ਹੋਰ ਕੁਝ? ਚਾਹ ਦਸ ਰੁਪਏ ਦੀ।",
+          "en": "Anything else? Tea is ten rupees.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ ਜੀ, ਬੱਸ। ਕਾਰਡ ਨਾਲ ਦੇ ਸਕਦਾ ਹਾਂ?",
+              "en": "No, that's all. Can I pay by card?",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "nahin ji, bass. card naal de sakdaa haan?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਕਾਰਡ?",
+              "en": "Card?",
+              "feedback": "Ask the whole question: ਕਾਰਡ ਨਾਲ ਦੇ ਸਕਦਾ ਹਾਂ?",
+              "recast": "ਕਾਰਡ ਨਾਲ? ਨਹੀਂ ਜੀ।",
+              "recast_en": "By card? No.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "card?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸੌ ਰੁਪਏ।",
+              "en": "A hundred rupees.",
+              "feedback": "You already agreed on fifty.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "sau rupae."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "hor kujh? chaah das rupae di."
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "🧑‍🍳",
+          "line": "ਨਹੀਂ ਜੀ, ਕਾਰਡ ਨਹੀਂ। ਪੰਜਾਹ ਰੁਪਏ।",
+          "en": "No, no cards. Fifty rupees.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਠੀਕ ਹੈ, ਆਹ ਲਓ ਪੰਜਾਹ ਰੁਪਏ।",
+              "en": "OK, here are fifty rupees.",
+              "next": null,
+              "alt": {
+                "Phonetic": "theek hai, aah lao panjaah rupae."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਆਹ ਲਓ! ਬਹੁਤ ਬਹੁਤ ਧੰਨਵਾਦ!",
+              "en": "Here you go! Thanks a lot!",
+              "next": null,
+              "alt": {
+                "Phonetic": "aah lao! bahut bahut tànnvaad!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸੌ ਰੁਪਏ? ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ!",
+              "en": "A hundred rupees? Very expensive!",
+              "feedback": "He said fifty.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "sau rupae? bahut mehngaa hai!"
+              }
+            }
+          ],
+          "visual": "💵",
+          "alt": {
+            "Phonetic": "nahin ji, card nahin. panjaah rupae."
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "How much is a tea?",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "🧑‍🍳",
+            "line": "ਹਾਂ ਜੀ? ਚਾਹ?",
+            "en": "Yes? Tea?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ। ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+                "en": "Yes. How much is it?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji. eh kinne daa hai?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਟੇਸ਼ਨ ਸੱਜੇ ਹੈ।",
+                "en": "The station is on the right.",
+                "feedback": "He asked if you want tea.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "station sajje hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਆਹ ਲਓ ਦਸ ਰੁਪਏ।",
+                "en": "Here are ten rupees.",
+                "feedback": "That answers \"Ten rupees.\", not this.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "aah lao das rupae."
+                }
+              }
+            ],
+            "visual": "🍵",
+            "alt": {
+              "Phonetic": "haan ji? chaah?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "🧑‍🍳",
+            "line": "ਦਸ ਰੁਪਏ ਜੀ।",
+            "en": "Ten rupees.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਆਹ ਲਓ ਦਸ ਰੁਪਏ।",
+                "en": "Here are ten rupees.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "aah lao das rupae."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਠੀਕ ਹੈ, ਧੰਨਵਾਦ ਜੀ!",
+                "en": "OK, thank you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "theek hai, tànnvaad ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹਾਂ ਜੀ। ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+                "en": "Yes. How much is it?",
+                "feedback": "That answers \"Yes? Tea?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji. eh kinne daa hai?"
+                }
+              }
+            ],
+            "visual": "💵",
+            "alt": {
+              "Phonetic": "das rupae ji."
+            }
+          }
+        ],
+        "id": "pa09_bazaar_m1",
+        "requires": [
+          "pa09_kinne",
+          "pa09_rupaye",
+          "pa09_das"
+        ]
+      },
+      {
+        "scene": "Simran found something she likes.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਇਹ ਸੌ ਰੁਪਏ ਦਾ ਹੈ!",
+            "en": "This is a hundred rupees!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਸੌ? ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ!",
+                "en": "A hundred? Very expensive!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sau? bahut mehngaa hai!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਸੌ ਰੁਪਏ? ਮਹਿੰਗਾ ਨਹੀਂ ਹੈ।",
+                "en": "A hundred rupees? It isn't expensive.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sau rupae? mehngaa nahin hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਖੱਬੇ ਜਾਂ ਸੱਜੇ?",
+                "en": "Left or right?",
+                "feedback": "She told you the price.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "khabbe jaan sajje?"
+                }
+              }
+            ],
+            "visual": "🧣",
+            "alt": {
+              "Phonetic": "eh sau rupae daa hai!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗੀ!",
+            "en": "I'll take it!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਕਾਰਡ ਨਾਲ ਦੇ ਸਕਦੇ ਹੋ।",
+                "en": "You can pay by card.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "card naal de sakde ho."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਮਹਿੰਗਾ ਨਹੀਂ ਹੈ।",
+                "en": "Great! It isn't expensive.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! mehngaa nahin hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸੌ? ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ!",
+                "en": "A hundred? Very expensive!",
+                "feedback": "That answers \"This is a hundred rupees!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sau? bahut mehngaa hai!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "main eh lai lavaangi!"
+            }
+          }
+        ],
+        "id": "pa09_bazaar_m2",
+        "requires": [
+          "pa09_kinne",
+          "pa09_rupaye",
+          "pa09_das",
+          "pa09_panjah",
+          "pa09_sau",
+          "pa09_laina",
+          "pa09_mehnga",
+          "pa09_card"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa09_kinne",
+      "visual": "💰❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+          "en": "How much is this?",
+          "alt": {
+            "Phonetic": "eh kinne daa hai?"
+          }
+        }
+      ],
+      "also": [
+        "ਇਹ",
+        "ਕਿੰਨੇ",
+        "ਕਿੰਨਾ",
+        "ਕਿੰਨੀ",
+        "ਕਿੰਨੀਆਂ"
+      ]
+    },
+    {
+      "id": "pa09_rupaye",
+      "visual": "💵",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "rupee",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਰੁਪਈਆ",
+          "en": "a rupee",
+          "alt": {
+            "Phonetic": "rupaiaa"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਰੁਪਏ",
+          "en": "rupees",
+          "alt": {
+            "Phonetic": "rupae"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa09_das",
+      "visual": "🔟",
+      "pos": "particle",
+      "gloss": "ten",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਦਸ",
+          "en": "ten",
+          "alt": {
+            "Phonetic": "das"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa09_panjah",
+      "visual": "5️⃣0️⃣",
+      "pos": "particle",
+      "gloss": "fifty",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਪੰਜਾਹ",
+          "en": "fifty",
+          "alt": {
+            "Phonetic": "panjaah"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa09_sau",
+      "visual": "💯",
+      "pos": "particle",
+      "gloss": "a hundred",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸੌ",
+          "en": "a hundred",
+          "alt": {
+            "Phonetic": "sau"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa09_laina",
+      "visual": "🛍️👍",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗਾ।",
+          "en": "I'll take it. (a man)",
+          "alt": {
+            "Phonetic": "main eh lai lavaangaa."
+          }
+        }
+      ],
+      "also": [
+        "ਲੈ",
+        "ਲਵਾਂਗਾ",
+        "ਲਵਾਂਗੀ"
+      ],
+      "note": "A woman says ਲੈ ਲਵਾਂਗੀ (lai lavaangi)."
+    },
+    {
+      "id": "pa09_mehnga",
+      "visual": "💸",
+      "pos": "adjective",
+      "gloss": "expensive",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਮਹਿੰਗਾ",
+          "en": "expensive (with a masculine word)",
+          "alt": {
+            "Phonetic": "mehngaa"
+          }
+        },
+        {
+          "tag": "adj_f",
+          "text": "ਮਹਿੰਗੀ",
+          "en": "expensive (with a feminine word)",
+          "alt": {
+            "Phonetic": "mehngi"
+          }
+        },
+        {
+          "tag": "adj_pl",
+          "text": "ਮਹਿੰਗੇ",
+          "en": "expensive (masculine plural, or polite)",
+          "alt": {
+            "Phonetic": "mehnge"
+          }
+        }
+      ],
+      "also": [
+        "ਮਹਿੰਗੀਆਂ"
+      ]
+    },
+    {
+      "id": "pa09_card",
+      "visual": "💳",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਕਾਰਡ ਨਾਲ ਦੇ ਸਕਦਾ ਹਾਂ?",
+          "en": "Can I pay by card? (a man)",
+          "alt": {
+            "Phonetic": "card naal de sakdaa haan?"
+          }
+        }
+      ],
+      "also": [
+        "ਕਾਰਡ",
+        "ਨਾਲ",
+        "ਸਕਦਾ",
+        "ਸਕਦੀ",
+        "ਸਕਦੇ"
+      ],
+      "note": "A woman says ਦੇ ਸਕਦੀ ਹਾਂ? ਨਾਲ = with."
+    }
+  ]
+}

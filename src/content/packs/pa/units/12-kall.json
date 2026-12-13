@@ -1,0 +1,821 @@
+{
+  "unit": {
+    "id": "pa12_kall",
+    "title": "Kallh",
+    "visual": "⏪",
+    "phase": 3,
+    "about": "Say what you did yesterday",
+    "can_do": "I can tell someone what I did yesterday, in a few short sentences.",
+    "lexicon_ids": [
+      "pa_khaana",
+      "pa_peena",
+      "pa_sauna",
+      "pa12_karna",
+      "pa12_jaana",
+      "pa12_milna",
+      "pa12_phir",
+      "pa12_par"
+    ],
+    "tip_examples": [
+      [
+        "ਕੱਲ੍ਹ ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ।",
+        "Yesterday I ate two samosas.",
+        "kallh main do samose khaade."
+      ],
+      [
+        "ਉਸ ਨੇ ਚਾਹ ਪੀਤੀ।",
+        "She drank tea.",
+        "us ne chaah peeti."
+      ]
+    ],
+    "grammar_focus": {
+      "contrast": [
+        "present",
+        "past"
+      ],
+      "rule": "Past: ਖਾਂਦਾ → ਖਾਧਾ, ਪੀਂਦਾ → ਪੀਤਾ, ਜਾਂਦਾ → ਗਿਆ. With eat, drink and do, the verb follows the THING: ਮੈਂ ਰੋਟੀ ਖਾਧੀ (roti is feminine), ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ. He/she becomes ਉਸ ਨੇ: ਉਸ ਨੇ ਚਾਹ ਪੀਤੀ."
+    },
+    "combos": [
+      {
+        "text": "ਕੱਲ੍ਹ ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ।",
+        "en": "Yesterday I ate two samosas.",
+        "alt": {
+          "Phonetic": "kallh main do samose khaade."
+        }
+      },
+      {
+        "text": "ਫਿਰ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
+        "en": "Then what did you do?",
+        "alt": {
+          "Phonetic": "phir tusin ki keetaa?"
+        }
+      },
+      {
+        "text": "ਚਾਹ ਗਰਮ ਸੀ, ਪਰ ਵਧੀਆ ਸੀ।",
+        "en": "The tea was hot, but good.",
+        "alt": {
+          "Phonetic": "chaah garam si, par vadhiaa si."
+        }
+      },
+      {
+        "text": "ਕੱਲ੍ਹ ਮੈਂ ਬਹੁਤ ਚਾਹ ਪੀਤੀ।",
+        "en": "Yesterday I drank a lot of tea.",
+        "alt": {
+          "Phonetic": "kallh main bahut chaah peeti."
+        }
+      },
+      {
+        "text": "ਫਿਰ ਮੈਂ ਬਾਜ਼ਾਰ ਗਿਆ।",
+        "en": "Then I went to the market.",
+        "alt": {
+          "Phonetic": "phir main baazaar giaa."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਸਿਮਰਨ ਨੂੰ ਮਿਲਿਆ।",
+        "en": "I met Simran.",
+        "alt": {
+          "Phonetic": "main Simran nu miliaa."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਸੀ, ਪਰ ਠੀਕ ਸੀ।",
+        "en": "I was tired, but fine.",
+        "alt": {
+          "Phonetic": "main thakk giaa si, par theek si."
+        }
+      },
+      {
+        "text": "ਕੱਲ੍ਹ ਮੈਂ ਦਸ ਵਜੇ ਸੁੱਤਾ।",
+        "en": "Yesterday I slept at ten.",
+        "alt": {
+          "Phonetic": "kallh main das vaje suttaa."
+        }
+      },
+      {
+        "text": "ਉਸ ਨੇ ਰੋਟੀ ਖਾਧੀ, ਫਿਰ ਚਾਹ ਪੀਤੀ।",
+        "en": "She ate roti, then drank tea.",
+        "alt": {
+          "Phonetic": "us ne roti khaadi, phir chaah peeti."
+        }
+      },
+      {
+        "text": "ਤੁਸੀਂ ਕੱਲ੍ਹ ਕੀ ਖਾਧਾ?",
+        "en": "What did you eat yesterday?",
+        "alt": {
+          "Phonetic": "tusin kallh ki khaadaa?"
+        }
+      },
+      {
+        "text": "ਅਸੀਂ ਗੁਰਪ੍ਰੀਤ ਨੂੰ ਮਿਲੇ।",
+        "en": "We met Gurpreet.",
+        "alt": {
+          "Phonetic": "asin Gurpreet nu mile."
+        }
+      },
+      {
+        "text": "ਉਹ ਅੰਮ੍ਰਿਤਸਰ ਗਈ, ਪਰ ਮੈਂ ਘਰ ਸੀ।",
+        "en": "She went to Amritsar, but I was home.",
+        "alt": {
+          "Phonetic": "oh Amritsar gai, par main kàr si."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਪਾਣੀ ਪੀਤਾ ਤੇ ਸੌਂ ਗਿਆ।",
+        "en": "I drank water and went to sleep.",
+        "alt": {
+          "Phonetic": "main paani peetaa te saun giaa."
+        }
+      },
+      {
+        "text": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
+        "en": "What did you do yesterday?",
+        "alt": {
+          "Phonetic": "kallh tusin ki keetaa?"
+        }
+      },
+      {
+        "text": "ਅੱਜ ਮੈਂ ਰੋਟੀ ਖਾਂਦਾ ਹਾਂ।",
+        "en": "Today I eat roti.",
+        "alt": {
+          "Phonetic": "ajj main roti khaandaa haan."
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Simran wants to know about your yesterday.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👩",
+          "line": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
+          "en": "What did you do yesterday?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੈਂ ਬਾਜ਼ਾਰ ਗਿਆ, ਫਿਰ ਸਮੋਸੇ ਖਾਧੇ।",
+              "en": "I went to the market, then ate samosas.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "main baazaar giaa, phir samose khaade."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਬਾਜ਼ਾਰ ਜਾਂਦਾ ਹਾਂ।",
+              "en": "I go to the market.",
+              "feedback": "That is now. Yesterday: ਗਿਆ (went).",
+              "recast": "ਤੁਸੀਂ ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ ਗਏ? ਵਧੀਆ!",
+              "recast_en": "You went to the market yesterday? Nice!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "main baazaar jaandaa haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤਿੰਨ ਵਜੇ ਚੱਲੀਏ?",
+              "en": "Shall we go at three?",
+              "feedback": "She asked about yesterday.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "tinn vaje challiye?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "kallh tusin ki keetaa?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👩",
+          "line": "ਕਿੰਨੇ ਸਮੋਸੇ ਖਾਧੇ?",
+          "en": "How many samosas did you eat?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧੇ।",
+              "en": "I ate two samosas.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "main do samose khaade."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਦੋ ਸਮੋਸੇ ਖਾਧਾ।",
+              "en": "I ate two samosas.",
+              "feedback": "ਸਮੋਸੇ is plural: ਖਾਧੇ.",
+              "recast": "ਦੋ ਸਮੋਸੇ ਖਾਧੇ? ਬਹੁਤ ਵਧੀਆ!",
+              "recast_en": "You ate two samosas? Great!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "main do samose khaadaa."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਦਸ ਰੁਪਏ।",
+              "en": "Ten rupees.",
+              "feedback": "She asked how many.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "das rupae."
+              }
+            }
+          ],
+          "visual": "🥟🥟",
+          "alt": {
+            "Phonetic": "kinne samose khaade?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👩",
+          "line": "ਤੇ ਚਾਹ ਵੀ ਪੀਤੀ?",
+          "en": "And did you drink tea too?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਮੈਂ ਗਰਮ ਚਾਹ ਪੀਤੀ।",
+              "en": "Yes, I drank hot tea.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "haan ji, main garam chaah peeti."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਮੈਂ ਚਾਹ ਪੀਤਾ।",
+              "en": "Yes, I drank tea.",
+              "feedback": "ਚਾਹ is feminine: ਪੀਤੀ.",
+              "recast": "ਚਾਹ ਪੀਤੀ! ਵਧੀਆ।",
+              "recast_en": "You drank tea! Nice.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "haan, main chaah peetaa."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਖੱਬੇ ਮੁੜੋ।",
+              "en": "Turn left.",
+              "feedback": "She asked about tea.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "khabbe muro."
+              }
+            }
+          ],
+          "visual": "🍵",
+          "alt": {
+            "Phonetic": "te chaah vi peeti?"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👩",
+          "line": "ਫਿਰ ਤੁਸੀਂ ਗੁਰਪ੍ਰੀਤ ਨੂੰ ਮਿਲੇ?",
+          "en": "Then did you meet Gurpreet?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ, ਮੈਂ ਅਰਜੁਨ ਨੂੰ ਮਿਲਿਆ।",
+              "en": "No, I met Arjun.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "nahin, main Arjun nu miliaa."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ, ਮੈਂ ਗੁਰਪ੍ਰੀਤ ਨੂੰ ਮਿਲਿਆ।",
+              "en": "Yes, I met Gurpreet.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan, main Gurpreet nu miliaa."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗਾ।",
+              "en": "I'll take it.",
+              "feedback": "She asked who you met.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "main eh lai lavaangaa."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "phir tusin Gurpreet nu mile?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👩",
+          "line": "ਤੁਸੀਂ ਥੱਕ ਗਏ ਸੀ?",
+          "en": "Were you tired?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ, ਪਰ ਮੈਂ ਦਸ ਵਜੇ ਸੁੱਤਾ।",
+              "en": "Yes, but I slept at ten.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "haan, par main das vaje suttaa."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "en": "Yes, I'm tired.",
+              "feedback": "She asked about yesterday: ਸੀ (was), not ਹਾਂ.",
+              "recast": "ਥੱਕ ਗਏ ਸੀ? ਫਿਰ ਸੁੱਤੇ?",
+              "recast_en": "You were tired? Then you slept?",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "haan, main thakk giaa haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਰੋਟੀ ਫੜਾਓ ਜੀ।",
+              "en": "Pass the roti, please.",
+              "feedback": "She asked if you were tired.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "roti pharaao ji."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "tusin thakk gae si?"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👩",
+          "line": "ਮੈਂ ਵੀ ਥੱਕ ਗਈ ਸੀ। ਫਿਰ ਮਿਲਾਂਗੇ!",
+          "en": "I was tired too. See you!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਫਿਰ ਮਿਲਾਂਗੇ, ਸਿਮਰਨ!",
+              "en": "Yes, see you again, Simran!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, phir milaange, Simran!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਚੱਲ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+              "en": "OK, see you!",
+              "next": null,
+              "alt": {
+                "Phonetic": "chall, phir milde haan!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
+              "en": "What did you do yesterday?",
+              "feedback": "She is saying goodbye.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "kallh tusin ki keetaa?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "main vi thakk gai si. phir milaange!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Bittu remembers you from yesterday.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "🧑‍🍳",
+            "line": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਸਮੋਸਾ ਖਾਧਾ?",
+            "en": "Did you eat a samosa yesterday?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੁਆਦ ਸੀ!",
+                "en": "Yes, it was delicious!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, bahut suaad si!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ, ਤੇ ਚਾਹ ਵੀ ਪੀਤੀ।",
+                "en": "Yes, and I drank tea too.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan, te chaah vi peeti."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਿੱਧਾ ਜਾਓ।",
+                "en": "Go straight on.",
+                "feedback": "He asked about yesterday.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "siddaa jaao."
+                }
+              }
+            ],
+            "visual": "🥟",
+            "alt": {
+              "Phonetic": "kallh tusin samosaa khaadaa?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "🧑‍🍳",
+            "line": "ਅੱਜ ਵੀ?",
+            "en": "Today too?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਅੱਜ ਬੱਸ ਚਾਹ।",
+                "en": "No, today just tea.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "nahin ji, ajj bass chaah."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਇੱਕ ਸਮੋਸਾ ਦੇ ਦਿਓ!",
+                "en": "Yes, a samosa please!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, ikk samosaa de dio!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੁਆਦ ਸੀ!",
+                "en": "Yes, it was delicious!",
+                "feedback": "That answers \"Did you eat a samosa yesterday?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, bahut suaad si!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "ajj vi?"
+            }
+          }
+        ],
+        "id": "pa12_kall_m1",
+        "requires": [
+          "pa_khaana",
+          "pa_peena",
+          "pa_sauna"
+        ]
+      },
+      {
+        "scene": "Arjun tells you about his day.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👦",
+            "line": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕਿੱਥੇ ਗਏ?",
+            "en": "Where did you go yesterday?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਗਿਆ।",
+                "en": "I went to Amritsar.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main Amritsar giaa."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਘਰ ਸੀ। ਮੈਂ ਬਹੁਤ ਸੁੱਤਾ!",
+                "en": "I was home. I slept a lot!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main kàr si. main bahut suttaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤਿੰਨ ਵਜੇ ਚੱਲੀਏ?",
+                "en": "Shall we go at three?",
+                "feedback": "He asked about yesterday.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tinn vaje challiye?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "kallh tusin kitthe gae?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👦",
+            "line": "ਮੈਂ ਗੁਰਪ੍ਰੀਤ ਨੂੰ ਮਿਲਿਆ। ਫਿਰ ਅਸੀਂ ਚਾਹ ਪੀਤੀ।",
+            "en": "I met Gurpreet. Then we drank tea.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਮੈਂ ਵੀ ਚਾਹ ਪੀਤੀ।",
+                "en": "Great! I drank tea too.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! main vi chaah peeti."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਵਧੀਆ! ਫਿਰ ਮਿਲਾਂਗੇ, ਅਰਜੁਨ!",
+                "en": "Nice! See you again, Arjun!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "vadhiaa! phir milaange, Arjun!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਗਿਆ।",
+                "en": "I went to Amritsar.",
+                "feedback": "That answers \"Where did you go yesterday?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main Amritsar giaa."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "main Gurpreet nu miliaa. phir asin chaah peeti."
+            }
+          }
+        ],
+        "id": "pa12_kall_m2",
+        "requires": [
+          "pa_khaana",
+          "pa_peena",
+          "pa_sauna",
+          "pa12_karna",
+          "pa12_jaana",
+          "pa12_milna",
+          "pa12_phir",
+          "pa12_par"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa_khaana",
+      "visual": "🍽️",
+      "pos": "verb",
+      "gloss": "eat",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਖਾਂਦਾ ਹੈ",
+          "en": "he eats (now)",
+          "alt": {
+            "Phonetic": "oh khaandaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਸ ਨੇ ਖਾਧਾ",
+          "en": "he ate (before)",
+          "alt": {
+            "Phonetic": "us ne khaadaa"
+          }
+        }
+      ],
+      "also": [
+        "ਖਾਂਦੀ",
+        "ਖਾਂਦੇ",
+        "ਖਾਂਦਾ",
+        "ਖਾਧੀ",
+        "ਖਾਧੇ",
+        "ਖਾਧੀਆਂ",
+        "ਖਾ",
+        "ਖਾਈਏ"
+      ]
+    },
+    {
+      "id": "pa_peena",
+      "visual": "🥤",
+      "pos": "verb",
+      "gloss": "drink",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਪੀਂਦਾ ਹੈ",
+          "en": "he drinks (now)",
+          "alt": {
+            "Phonetic": "oh peendaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਸ ਨੇ ਪੀਤਾ",
+          "en": "he drank (before)",
+          "alt": {
+            "Phonetic": "us ne peetaa"
+          }
+        }
+      ],
+      "also": [
+        "ਪੀਂਦੀ",
+        "ਪੀਂਦੇ",
+        "ਪੀਂਦਾ",
+        "ਪੀਤੀ",
+        "ਪੀਤੇ",
+        "ਪੀ",
+        "ਪੀਓ",
+        "ਪੀਏ"
+      ]
+    },
+    {
+      "id": "pa_sauna",
+      "visual": "😴",
+      "pos": "verb",
+      "gloss": "sleep",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਸੌਂਦਾ ਹੈ",
+          "en": "he sleeps (now)",
+          "alt": {
+            "Phonetic": "oh saundaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਹ ਸੁੱਤਾ",
+          "en": "he slept (before)",
+          "alt": {
+            "Phonetic": "oh suttaa"
+          }
+        }
+      ],
+      "also": [
+        "ਸੌਂਦੀ",
+        "ਸੁੱਤੀ",
+        "ਸੁੱਤੇ",
+        "ਸੌਂ",
+        "ਸੌਂਵਾਂਗਾ",
+        "ਸੌਂਵਾਂਗੇ"
+      ],
+      "note": "ਸੌਂ ਗਿਆ = fell asleep, went to sleep."
+    },
+    {
+      "id": "pa12_karna",
+      "visual": "🛠️",
+      "pos": "verb",
+      "gloss": "do",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਕਰਦਾ ਹੈ",
+          "en": "he does (now)",
+          "alt": {
+            "Phonetic": "oh kardaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਸ ਨੇ ਕੀਤਾ",
+          "en": "he did (before)",
+          "alt": {
+            "Phonetic": "us ne keetaa"
+          }
+        }
+      ],
+      "also": [
+        "ਕਰਦਾ",
+        "ਕਰਦੀ",
+        "ਕਰਦੇ",
+        "ਕੀਤਾ",
+        "ਕੀਤੀ",
+        "ਕੀਤੇ",
+        "ਕਰੀਏ",
+        "ਕਰ",
+        "ਕਰੋ"
+      ]
+    },
+    {
+      "id": "pa12_jaana",
+      "visual": "🚶",
+      "pos": "verb",
+      "gloss": "go",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਜਾਂਦਾ ਹੈ",
+          "en": "he goes (now)",
+          "alt": {
+            "Phonetic": "oh jaandaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਹ ਗਿਆ",
+          "en": "he went (before)",
+          "alt": {
+            "Phonetic": "oh giaa"
+          }
+        }
+      ],
+      "also": [
+        "ਜਾਂਦਾ",
+        "ਜਾਂਦੀ",
+        "ਜਾਂਦੇ",
+        "ਜਾ",
+        "ਗਿਆ",
+        "ਗਈ",
+        "ਗਏ"
+      ]
+    },
+    {
+      "id": "pa12_milna",
+      "visual": "🤝",
+      "pos": "verb",
+      "gloss": "meet",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਉਹ ਮਿਲਦਾ ਹੈ",
+          "en": "he meets (now)",
+          "alt": {
+            "Phonetic": "oh mildaa hai"
+          }
+        },
+        {
+          "tag": "past",
+          "text": "ਉਹ ਮਿਲਿਆ",
+          "en": "he met (before)",
+          "alt": {
+            "Phonetic": "oh miliaa"
+          }
+        }
+      ],
+      "also": [
+        "ਮਿਲੀ",
+        "ਮਿਲੇ",
+        "ਨੂੰ"
+      ],
+      "note": "Meet someone: ਸਿਮਰਨ ਨੂੰ ਮਿਲਿਆ (ਨੂੰ after the person)."
+    },
+    {
+      "id": "pa12_phir",
+      "visual": "➡️",
+      "pos": "adverb",
+      "gloss": "then, again",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਫਿਰ",
+          "en": "then, again",
+          "alt": {
+            "Phonetic": "phir"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa12_par",
+      "visual": "↩️",
+      "pos": "particle",
+      "gloss": "but",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਪਰ",
+          "en": "but",
+          "alt": {
+            "Phonetic": "par"
+          }
+        }
+      ]
+    }
+  ]
+}

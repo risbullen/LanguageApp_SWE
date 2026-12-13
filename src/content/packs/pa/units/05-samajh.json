@@ -1,0 +1,597 @@
+{
+  "unit": {
+    "id": "pa05_samajh",
+    "title": "Samajh nahin aayi",
+    "visual": "🤔",
+    "phase": 1,
+    "about": "Keep going when you are lost",
+    "can_do": "I can say I don't understand, ask for it again and slowly, and ask what a word means.",
+    "lexicon_ids": [
+      "pa05_samajh",
+      "pa05_hauli",
+      "pa05_ikvaar",
+      "pa05_matlab",
+      "pa05_kehnde",
+      "pa05_maaf",
+      "pa05_hun",
+      "pa05_madad"
+    ],
+    "tip": "Polite requests end in -ੋ (-o) with ਜੀ: ਬੋਲੋ ਜੀ (please say), ਦੱਸੋ ਜੀ (please tell). \"I don't understand\" is literally \"understanding hasn't come to me\": ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ.",
+    "tip_examples": [
+      [
+        "ਹੌਲੀ ਬੋਲੋ ਜੀ।",
+        "Please speak slowly.",
+        "hauli bolo ji."
+      ],
+      [
+        "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ।",
+        "I didn't understand.",
+        "mainu samajh nahin aai."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ, ਸਮਝ ਨਹੀਂ ਆਈ।",
+        "en": "Sorry, I didn't understand.",
+        "alt": {
+          "Phonetic": "maaf karnaa ji, samajh nahin aai."
+        }
+      },
+      {
+        "text": "ਹੌਲੀ ਹੌਲੀ ਬੋਲੋ ਜੀ।",
+        "en": "Please speak slowly.",
+        "alt": {
+          "Phonetic": "hauli hauli bolo ji."
+        }
+      },
+      {
+        "text": "ਇੱਕ ਵਾਰ ਫਿਰ ਬੋਲੋ?",
+        "en": "Say it once more?",
+        "alt": {
+          "Phonetic": "ikk vaar phir bolo?"
+        }
+      },
+      {
+        "text": "ਚਾਹ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+        "en": "What does \"chaah\" mean?",
+        "alt": {
+          "Phonetic": "chaah daa ki matlab hai?"
+        }
+      },
+      {
+        "text": "ਪਾਣੀ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਵੇਂ ਕਹਿੰਦੇ ਹਨ?",
+        "en": "How do you say \"water\" in Punjabi?",
+        "alt": {
+          "Phonetic": "paani Punjabi vich kiven kehnde han?"
+        }
+      },
+      {
+        "text": "ਮਾਫ਼ ਕਰਨਾ, ਮੇਰੀ ਮਦਦ ਕਰੋਗੇ?",
+        "en": "Excuse me, will you help me?",
+        "alt": {
+          "Phonetic": "maaf karnaa, meri madad karoge?"
+        }
+      },
+      {
+        "text": "ਮਾਫ਼ ਕਰਨਾ, ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।",
+        "en": "Sorry, I speak a little Punjabi.",
+        "alt": {
+          "Phonetic": "maaf karnaa, main thorhi Punjabi boldaa haan."
+        }
+      },
+      {
+        "text": "ਹਾਂ ਜੀ, ਹੁਣ ਸਮਝ ਆਈ!",
+        "en": "Yes, now I understand!",
+        "alt": {
+          "Phonetic": "haan ji, hun samajh aai!"
+        }
+      },
+      {
+        "text": "ਇਸ ਦਾ ਮਤਲਬ ਚਾਹ ਹੈ।",
+        "en": "It means tea.",
+        "alt": {
+          "Phonetic": "is daa matlab chaah hai."
+        }
+      },
+      {
+        "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ। ਹੌਲੀ ਬੋਲੋ!",
+        "en": "I don't understand. Speak slowly!",
+        "alt": {
+          "Phonetic": "mainu samajh nahin aai. hauli bolo!"
+        }
+      },
+      {
+        "text": "ਧੰਨਵਾਦ ਜੀ, ਹੁਣ ਸਮਝ ਆਈ।",
+        "en": "Thank you, now I understand.",
+        "alt": {
+          "Phonetic": "tànnvaad ji, hun samajh aai."
+        }
+      },
+      {
+        "text": "ਮਾਫ਼ ਕਰਨਾ, ਇੱਕ ਵਾਰ ਫਿਰ।",
+        "en": "Sorry, once more.",
+        "alt": {
+          "Phonetic": "maaf karnaa, ikk vaar phir."
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Dadaji says something too fast for you.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👴",
+          "line": "ਚਾਹ ਬਹੁਤ ਗਰਮ ਹੈ ਜੀ!",
+          "en": "The tea is very hot!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮਾਫ਼ ਕਰਨਾ, ਸਮਝ ਨਹੀਂ ਆਈ।",
+              "en": "Sorry, I don't understand.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "maaf karnaa, samajh nahin aai."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਕੀ?",
+              "en": "What?",
+              "feedback": "That is a bit rude to an elder. Ask politely.",
+              "recast": "ਇੱਕ ਵਾਰ ਫਿਰ ਬੋਲੋ ਜੀ।",
+              "recast_en": "Say it once more, please.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "ki?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "See you again!",
+              "feedback": "He told you something.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "phir milaange!"
+              }
+            }
+          ],
+          "visual": "🍵",
+          "alt": {
+            "Phonetic": "chaah bahut garam hai ji!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👴",
+          "line": "ਚਾਹ… ਗਰਮ… ਹੈ।",
+          "en": "The tea… is… hot.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਗਰਮ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "en": "What does \"garam\" mean?",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "garam daa ki matlab hai?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹੌਲੀ ਬੋਲੋ!",
+              "en": "Speak slowly!",
+              "feedback": "He already did! Ask what the word means.",
+              "recast": "ਇਸ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "recast_en": "What does this mean?",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "hauli bolo!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "en": "I'm from Sweden.",
+              "feedback": "He told you about the tea.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "main Sweden ton haan."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "chaah… garam… hai."
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👴",
+          "line": "ਗਰਮ! ਹੌਲੀ ਹੌਲੀ ਜੀ!",
+          "en": "Hot! Slowly!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹੁਣ ਸਮਝ ਆਈ! ਧੰਨਵਾਦ!",
+              "en": "Now I get it! Thanks!",
+              "next": null,
+              "alt": {
+                "Phonetic": "hun samajh aai! tànnvaad!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ ਦਾਦਾ ਜੀ!",
+              "en": "Yes, thank you Dadaji!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, tànnvaad daadaa ji!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੇਰੀ ਮਦਦ ਕਰੋਗੇ?",
+              "en": "Will you help me?",
+              "feedback": "You understand now: answer him.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "meri madad karoge?"
+              }
+            }
+          ],
+          "visual": "🔥",
+          "alt": {
+            "Phonetic": "garam! hauli hauli ji!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Bittu talks too fast.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "🧑‍🍳",
+            "line": "ਚਾਹ ਗਰਮ ਹੈ, ਸਮੋਸਾ ਵੀ ਗਰਮ!",
+            "en": "The tea is hot, the samosa hot too!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ। ਹੌਲੀ ਬੋਲੋ ਜੀ।",
+                "en": "I don't understand. Speak slowly, please.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "mainu samajh nahin aai. hauli bolo ji."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬੱਸ, ਧੰਨਵਾਦ।",
+                "en": "That's all, thanks.",
+                "feedback": "You did not understand: ask him to speak slowly.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "bass, tànnvaad."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ!",
+                "en": "Yes, thank you!",
+                "feedback": "That answers \"The tea… is… hot.\", not this.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "haan ji, tànnvaad!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "chaah garam hai, samosaa vi garam!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "🧑‍🍳",
+            "line": "ਚਾਹ… ਗਰਮ… ਹੈ।",
+            "en": "The tea… is… hot.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ!",
+                "en": "Yes, thank you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, tànnvaad!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਇੱਕ ਵਾਰ ਫਿਰ ਬੋਲੋ ਜੀ।",
+                "en": "Say it once more, please.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "ikk vaar phir bolo ji."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ। ਹੌਲੀ ਬੋਲੋ ਜੀ।",
+                "en": "I don't understand. Speak slowly, please.",
+                "feedback": "That answers \"The tea is hot, the samosa hot too!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "mainu samajh nahin aai. hauli bolo ji."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "chaah… garam… hai."
+            }
+          }
+        ],
+        "id": "pa05_samajh_m1",
+        "requires": [
+          "pa05_samajh",
+          "pa05_hauli",
+          "pa05_ikvaar"
+        ]
+      },
+      {
+        "scene": "Jasleen teaches you a word.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👧",
+            "line": "ਪਾਣੀ!",
+            "en": "Water!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+                "en": "What does \"paani\" mean?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "paani daa ki matlab hai?"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਪਾਣੀ ਕੀ?",
+                "en": "Water what?",
+                "feedback": "Ask the whole question: … ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+                "recast": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+                "recast_en": "What does \"paani\" mean?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "paani ki?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "en": "What's your name?",
+                "feedback": "Ask what the word means.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tuhaadaa naam ki hai?"
+                }
+              }
+            ],
+            "visual": "💧",
+            "alt": {
+              "Phonetic": "paani!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👧",
+            "line": "ਪਾਣੀ… ਆਹ ਲਓ!",
+            "en": "Water… here you go!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹੁਣ ਸਮਝ ਆਈ! ਧੰਨਵਾਦ!",
+                "en": "Now I get it! Thanks!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "hun samajh aai! tànnvaad!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਸ਼ੁਕਰੀਆ ਜਸਲੀਨ, ਹੁਣ ਸਮਝ ਆਈ।",
+                "en": "Thanks Jasleen, now I understand.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "shukriaa Jasleen, hun samajh aai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+                "en": "What does \"paani\" mean?",
+                "feedback": "That answers \"Water!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "paani daa ki matlab hai?"
+                }
+              }
+            ],
+            "visual": "💧",
+            "alt": {
+              "Phonetic": "paani… aah lao!"
+            }
+          }
+        ],
+        "id": "pa05_samajh_m2",
+        "requires": [
+          "pa05_samajh",
+          "pa05_hauli",
+          "pa05_ikvaar",
+          "pa05_matlab",
+          "pa05_kehnde",
+          "pa05_maaf",
+          "pa05_hun",
+          "pa05_madad"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa05_samajh",
+      "visual": "🤷",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ।",
+          "en": "I don't understand. (lit. understanding didn't come to me)",
+          "alt": {
+            "Phonetic": "mainu samajh nahin aai."
+          }
+        }
+      ],
+      "also": [
+        "ਸਮਝ",
+        "ਮੈਨੂੰ",
+        "ਆਈ"
+      ]
+    },
+    {
+      "id": "pa05_hauli",
+      "visual": "🐢",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਹੌਲੀ ਬੋਲੋ ਜੀ।",
+          "en": "Please speak slowly.",
+          "alt": {
+            "Phonetic": "hauli bolo ji."
+          }
+        }
+      ],
+      "also": [
+        "ਹੌਲੀ",
+        "ਬੋਲੋ"
+      ]
+    },
+    {
+      "id": "pa05_ikvaar",
+      "visual": "🔁",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਇੱਕ ਵਾਰ ਫਿਰ ਬੋਲੋ ਜੀ।",
+          "en": "Say it once more, please.",
+          "alt": {
+            "Phonetic": "ikk vaar phir bolo ji."
+          }
+        }
+      ],
+      "also": [
+        "ਵਾਰ"
+      ]
+    },
+    {
+      "id": "pa05_matlab",
+      "visual": "❓📖",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਇਸ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+          "en": "What does this mean?",
+          "alt": {
+            "Phonetic": "is daa ki matlab hai?"
+          }
+        }
+      ],
+      "also": [
+        "ਇਸ",
+        "ਦਾ",
+        "ਦੀ",
+        "ਦੇ",
+        "ਮਤਲਬ"
+      ]
+    },
+    {
+      "id": "pa05_kehnde",
+      "visual": "💬❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਵੇਂ ਕਹਿੰਦੇ ਹਨ?",
+          "en": "How do you say it in Punjabi?",
+          "alt": {
+            "Phonetic": "Punjabi vich kiven kehnde han?"
+          }
+        }
+      ],
+      "also": [
+        "ਕਹਿੰਦੇ",
+        "ਹਨ",
+        "ਕਹੋ"
+      ]
+    },
+    {
+      "id": "pa05_maaf",
+      "visual": "🙇‍♂️",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ।",
+          "en": "Excuse me. / Sorry.",
+          "alt": {
+            "Phonetic": "maaf karnaa ji."
+          }
+        }
+      ],
+      "also": [
+        "ਮਾਫ਼"
+      ]
+    },
+    {
+      "id": "pa05_hun",
+      "visual": "⏱️",
+      "pos": "adverb",
+      "gloss": "now",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਹੁਣ",
+          "en": "now",
+          "alt": {
+            "Phonetic": "hun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa05_madad",
+      "visual": "🆘",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੇਰੀ ਮਦਦ ਕਰੋਗੇ?",
+          "en": "Will you help me?",
+          "alt": {
+            "Phonetic": "meri madad karoge?"
+          }
+        }
+      ],
+      "also": [
+        "ਮਦਦ",
+        "ਕਰੋ"
+      ]
+    }
+  ]
+}

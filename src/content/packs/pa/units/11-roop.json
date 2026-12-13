@@ -1,0 +1,778 @@
+{
+  "unit": {
+    "id": "pa11_roop",
+    "title": "Roop badlo",
+    "visual": "🔀",
+    "phase": 2,
+    "about": "Grammar workshop: say the forms out loud (boys, girls, a big dog, a small cat)",
+    "can_do": "I can say plurals and make describing words agree (masculine, feminine, plural).",
+    "lexicon_ids": [
+      "pa_kutta",
+      "pa_billi",
+      "pa11_munda",
+      "pa11_kurri",
+      "pa11_vadda",
+      "pa_chhota",
+      "pa_navaan",
+      "pa11_sohna"
+    ],
+    "tip_examples": [
+      [
+        "ਮੁੰਡਾ → ਮੁੰਡੇ",
+        "boy → boys",
+        "mundaa → munde"
+      ],
+      [
+        "ਕੁੜੀ → ਕੁੜੀਆਂ",
+        "girl → girls",
+        "kuri → kuriaan"
+      ],
+      [
+        "ਵੱਡਾ ਕੁੱਤਾ, ਵੱਡੀ ਬਿੱਲੀ",
+        "a big dog, a big cat",
+        "vaddaa kuttaa, vaddi billi"
+      ]
+    ],
+    "grammar_focus": {
+      "contrast": [
+        "direct_sg",
+        "direct_pl"
+      ],
+      "rule": "Masculine words in -ਾ (-aa) end in -ੇ (-e) for more than one: ਮੁੰਡਾ → ਮੁੰਡੇ, ਕੁੱਤਾ → ਕੁੱਤੇ. Feminine words in -ੀ (-i) add -ਆਂ (-aan): ਕੁੜੀ → ਕੁੜੀਆਂ, ਬਿੱਲੀ → ਬਿੱਲੀਆਂ. Describing words follow: ਵੱਡਾ ਮੁੰਡਾ, ਵੱਡੀ ਕੁੜੀ, ਵੱਡੇ ਮੁੰਡੇ."
+    },
+    "combos": [
+      {
+        "text": "ਇੱਕ ਵੱਡਾ ਕੁੱਤਾ ਤੇ ਦੋ ਛੋਟੇ ਕੁੱਤੇ।",
+        "en": "A big dog and two small dogs.",
+        "alt": {
+          "Phonetic": "ikk vaddaa kuttaa te do chhote kutte."
+        }
+      },
+      {
+        "text": "ਬਿੱਲੀ ਬਹੁਤ ਸੋਹਣੀ ਹੈ!",
+        "en": "The cat is very pretty!",
+        "alt": {
+          "Phonetic": "billi bahut sohni hai!"
+        }
+      },
+      {
+        "text": "ਮੁੰਡਾ ਵੱਡਾ ਹੈ, ਕੁੜੀ ਛੋਟੀ ਹੈ।",
+        "en": "The boy is big, the girl is small.",
+        "alt": {
+          "Phonetic": "mundaa vaddaa hai, kuri chhoti hai."
+        }
+      },
+      {
+        "text": "ਦੋ ਮੁੰਡੇ ਤੇ ਤਿੰਨ ਕੁੜੀਆਂ।",
+        "en": "Two boys and three girls.",
+        "alt": {
+          "Phonetic": "do munde te tinn kuriaan."
+        }
+      },
+      {
+        "text": "ਇਹ ਨਵਾਂ ਘਰ ਬਹੁਤ ਸੋਹਣਾ ਹੈ!",
+        "en": "This new house is very beautiful!",
+        "alt": {
+          "Phonetic": "eh navaan kàr bahut sohnaa hai!"
+        }
+      },
+      {
+        "text": "ਮੇਰੀ ਨਵੀਂ ਚਾਬੀ ਕਿੱਥੇ ਹੈ?",
+        "en": "Where is my new key?",
+        "alt": {
+          "Phonetic": "meri naveen chaabi kitthe hai?"
+        }
+      },
+      {
+        "text": "ਕੁੱਤੇ ਵੱਡੇ ਹਨ, ਬਿੱਲੀਆਂ ਛੋਟੀਆਂ।",
+        "en": "The dogs are big, the cats small.",
+        "alt": {
+          "Phonetic": "kutte vadde han, billiaan chhotiaan."
+        }
+      },
+      {
+        "text": "ਛੋਟਾ ਮੁੰਡਾ ਬਹੁਤ ਥੱਕ ਗਿਆ।",
+        "en": "The little boy is very tired.",
+        "alt": {
+          "Phonetic": "chhotaa mundaa bahut thakk giaa."
+        }
+      },
+      {
+        "text": "ਨਵੀਆਂ ਰੋਟੀਆਂ, ਗਰਮ ਗਰਮ!",
+        "en": "Fresh rotis, nice and hot!",
+        "alt": {
+          "Phonetic": "naviaan rotiaan, garam garam!"
+        }
+      },
+      {
+        "text": "ਸੋਹਣੀ ਕੁੜੀ, ਸੋਹਣਾ ਮੁੰਡਾ।",
+        "en": "A pretty girl, a handsome boy.",
+        "alt": {
+          "Phonetic": "sohni kuri, sohnaa mundaa."
+        }
+      },
+      {
+        "text": "ਤੁਹਾਡਾ ਕੁੱਤਾ ਬਹੁਤ ਵੱਡਾ ਹੈ!",
+        "en": "Your dog is very big!",
+        "alt": {
+          "Phonetic": "tuhaadaa kuttaa bahut vaddaa hai!"
+        }
+      },
+      {
+        "text": "ਦੋ ਛੋਟੀਆਂ ਬਿੱਲੀਆਂ ਉੱਥੇ ਹਨ।",
+        "en": "Two little cats are there.",
+        "alt": {
+          "Phonetic": "do chhotiaan billiaan utthe han."
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Jasleen shows you her pets.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👧",
+          "line": "ਇਹ ਮੇਰਾ ਨਵਾਂ ਕੁੱਤਾ ਹੈ!",
+          "en": "This is my new dog!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਸੋਹਣਾ ਕੁੱਤਾ ਹੈ!",
+              "en": "It is a very handsome dog!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "bahut sohnaa kuttaa hai!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਬਹੁਤ ਸੋਹਣੀ ਕੁੱਤਾ!",
+              "en": "Very pretty dog!",
+              "feedback": "ਕੁੱਤਾ is masculine: ਸੋਹਣਾ.",
+              "recast": "ਹਾਂ, ਬਹੁਤ ਸੋਹਣਾ ਕੁੱਤਾ!",
+              "recast_en": "Yes, a very handsome dog!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "bahut sohni kuttaa!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਰੋਟੀ ਫੜਾਓ ਜੀ।",
+              "en": "Pass the roti, please.",
+              "feedback": "She is showing you her dog.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "roti pharaao ji."
+              }
+            }
+          ],
+          "visual": "🐕",
+          "alt": {
+            "Phonetic": "eh meraa navaan kuttaa hai!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👧",
+          "line": "ਤੇ ਇਹ ਮੇਰੀਆਂ ਦੋ ਬਿੱਲੀਆਂ ਹਨ!",
+          "en": "And these are my two cats!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਦੋ ਬਿੱਲੀਆਂ! ਬਹੁਤ ਸੋਹਣੀਆਂ ਹਨ!",
+              "en": "Two cats! They are very pretty!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "do billiaan! bahut sohniaan han!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਦੋ ਬਿੱਲੀ!",
+              "en": "Two cat!",
+              "feedback": "More than one: ਬਿੱਲੀ → ਬਿੱਲੀਆਂ.",
+              "recast": "ਹਾਂ, ਦੋ ਬਿੱਲੀਆਂ!",
+              "recast_en": "Yes, two cats!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "do billi!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਟੇਸ਼ਨ ਸੱਜੇ ਹੈ।",
+              "en": "The station is on the right.",
+              "feedback": "She is showing you her cats.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "station sajje hai."
+              }
+            }
+          ],
+          "visual": "🐈🐈",
+          "alt": {
+            "Phonetic": "te eh meriaan do billiaan han!"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👧",
+          "line": "ਇੱਕ ਬਿੱਲੀ ਵੱਡੀ ਹੈ, ਇੱਕ ਛੋਟੀ।",
+          "en": "One cat is big, one small.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਛੋਟੀ ਬਿੱਲੀ ਬਹੁਤ ਸੋਹਣੀ ਹੈ!",
+              "en": "The little cat is very pretty!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "chhoti billi bahut sohni hai!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਵੱਡਾ ਬਿੱਲੀ ਕਿੱਥੇ ਹੈ?",
+              "en": "Where is the big cat?",
+              "feedback": "ਬਿੱਲੀ is feminine: ਵੱਡੀ.",
+              "recast": "ਵੱਡੀ ਬਿੱਲੀ? ਉੱਥੇ ਹੈ!",
+              "recast_en": "The big cat? It is there!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "vaddaa billi kitthe hai?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਇਹ ਲੈ ਲਵਾਂਗਾ।",
+              "en": "I'll take it.",
+              "feedback": "They are not for sale!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "main eh lai lavaangaa."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "ikk billi vaddi hai, ikk chhoti."
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👧",
+          "line": "ਤੁਹਾਡੇ ਘਰ ਵਿੱਚ ਕੁੱਤਾ ਹੈ?",
+          "en": "Is there a dog in your house?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਇੱਕ ਵੱਡਾ ਕੁੱਤਾ।",
+              "en": "Yes, a big dog.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan ji, ikk vaddaa kuttaa."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ, ਇੱਕ ਛੋਟੀ ਬਿੱਲੀ ਹੈ।",
+              "en": "No, there is a little cat.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "nahin, ikk chhoti billi hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "en": "How much is this?",
+              "feedback": "She asked about your pets.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "eh kinne daa hai?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "tuhaade kàr vich kuttaa hai?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👧",
+          "line": "ਬਹੁਤ ਵਧੀਆ! ਫਿਰ ਮਿਲਾਂਗੇ!",
+          "en": "Great! See you again!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਫਿਰ ਮਿਲਾਂਗੇ, ਜਸਲੀਨ!",
+              "en": "Yes, see you again, Jasleen!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, phir milaange, Jasleen!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ! ਤੁਹਾਡਾ ਕੁੱਤਾ ਬਹੁਤ ਸੋਹਣਾ ਹੈ!",
+              "en": "Thanks! Your dog is very handsome!",
+              "next": null,
+              "alt": {
+                "Phonetic": "tànnvaad! tuhaadaa kuttaa bahut sohnaa hai!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਇੱਕ ਰੋਟੀ ਹੋਰ!",
+              "en": "One more roti!",
+              "feedback": "She is saying goodbye.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "ikk roti hor!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "bahut vadhiaa! phir milaange!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Arjun shows you his dog.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👦",
+            "line": "ਇਹ ਮੇਰਾ ਕੁੱਤਾ ਹੈ।",
+            "en": "This is my dog.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਤੇ ਬਿੱਲੀ?",
+                "en": "Great! And a cat?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! te billi?"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਕੁੱਤੇ ਜੀ!",
+                "en": "Hello, Mr Dog!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sat sri akaal, kutte ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਰੋਟੀ ਫੜਾਓ ਜੀ।",
+                "en": "Pass the roti, please.",
+                "feedback": "He is showing you his dog.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "roti pharaao ji."
+                }
+              }
+            ],
+            "visual": "🐕",
+            "alt": {
+              "Phonetic": "eh meraa kuttaa hai."
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👦",
+            "line": "ਬਿੱਲੀ ਨਹੀਂ। ਦੋ ਕੁੱਤੇ ਹਨ!",
+            "en": "No cat. There are two dogs!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਦੋ ਕੁੱਤੇ! ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Two dogs! Great!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "do kutte! bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਦੋ ਕੁੱਤੇ ਤੇ ਇੱਕ ਮੁੰਡਾ!",
+                "en": "Two dogs and one boy!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "do kutte te ikk mundaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਤੇ ਬਿੱਲੀ?",
+                "en": "Great! And a cat?",
+                "feedback": "That answers \"This is my dog.\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! te billi?"
+                }
+              }
+            ],
+            "visual": "🐕🐕",
+            "alt": {
+              "Phonetic": "billi nahin. do kutte han!"
+            }
+          }
+        ],
+        "id": "pa11_roop_m1",
+        "requires": [
+          "pa_kutta",
+          "pa_billi",
+          "pa11_munda"
+        ]
+      },
+      {
+        "scene": "Biji asks about the children in the photo.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👵",
+            "line": "ਮੁੰਡਾ ਵੱਡਾ ਹੈ ਜਾਂ ਛੋਟਾ?",
+            "en": "Is the boy big or small?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੁੰਡਾ ਛੋਟਾ ਹੈ, ਕੁੜੀ ਵੱਡੀ।",
+                "en": "The boy is small, the girl big.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "mundaa chhotaa hai, kuri vaddi."
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਮੁੰਡਾ ਛੋਟੀ ਹੈ।",
+                "en": "The boy is small.",
+                "feedback": "ਮੁੰਡਾ is masculine: ਛੋਟਾ.",
+                "recast": "ਛੋਟਾ ਮੁੰਡਾ! ਹਾਂ ਜੀ।",
+                "recast_en": "A little boy! Yes.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "mundaa chhoti hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਦਸ ਰੁਪਏ।",
+                "en": "Ten rupees.",
+                "feedback": "She asked about the boy.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "das rupae."
+                }
+              }
+            ],
+            "visual": "👦👧",
+            "alt": {
+              "Phonetic": "mundaa vaddaa hai jaan chhotaa?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👵",
+            "line": "ਤੇ ਕੁੜੀਆਂ ਸੋਹਣੀਆਂ ਹਨ?",
+            "en": "And are the girls pretty?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੋਹਣੀਆਂ ਹਨ!",
+                "en": "Yes, very pretty!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, bahut sohniaan han!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਬੀਜੀ, ਕੁੜੀਆਂ ਬਹੁਤ ਸੋਹਣੀਆਂ!",
+                "en": "Yes Biji, the girls are very pretty!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan Biji, kuriaan bahut sohniaan!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੁੰਡਾ ਛੋਟਾ ਹੈ, ਕੁੜੀ ਵੱਡੀ।",
+                "en": "The boy is small, the girl big.",
+                "feedback": "That answers \"Is the boy big or small?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "mundaa chhotaa hai, kuri vaddi."
+                }
+              }
+            ],
+            "visual": "👧👧",
+            "alt": {
+              "Phonetic": "te kuriaan sohniaan han?"
+            }
+          }
+        ],
+        "id": "pa11_roop_m2",
+        "requires": [
+          "pa_kutta",
+          "pa_billi",
+          "pa11_munda",
+          "pa11_kurri",
+          "pa11_vadda",
+          "pa_chhota",
+          "pa_navaan",
+          "pa11_sohna"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa_kutta",
+      "visual": "🐕",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "dog",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਕੁੱਤਾ",
+          "en": "a dog",
+          "alt": {
+            "Phonetic": "kuttaa"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਕੁੱਤੇ",
+          "en": "dogs",
+          "alt": {
+            "Phonetic": "kutte"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa_billi",
+      "visual": "🐈",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "cat",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਬਿੱਲੀ",
+          "en": "a cat",
+          "alt": {
+            "Phonetic": "billi"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਬਿੱਲੀਆਂ",
+          "en": "cats",
+          "alt": {
+            "Phonetic": "billiaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa11_munda",
+      "visual": "👦",
+      "pos": "noun",
+      "gender": "masculine",
+      "gloss": "boy",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਮੁੰਡਾ",
+          "en": "a boy",
+          "alt": {
+            "Phonetic": "mundaa"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਮੁੰਡੇ",
+          "en": "boys",
+          "alt": {
+            "Phonetic": "munde"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa11_kurri",
+      "visual": "👧",
+      "pos": "noun",
+      "gender": "feminine",
+      "gloss": "girl",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਕੁੜੀ",
+          "en": "a girl",
+          "alt": {
+            "Phonetic": "kuri"
+          }
+        },
+        {
+          "tag": "direct_pl",
+          "text": "ਕੁੜੀਆਂ",
+          "en": "girls",
+          "alt": {
+            "Phonetic": "kuriaan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa11_vadda",
+      "visual": "🐘",
+      "pos": "adjective",
+      "gloss": "big",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਵੱਡਾ",
+          "en": "big (with a masculine word)",
+          "alt": {
+            "Phonetic": "vaddaa"
+          }
+        },
+        {
+          "tag": "adj_f",
+          "text": "ਵੱਡੀ",
+          "en": "big (with a feminine word)",
+          "alt": {
+            "Phonetic": "vaddi"
+          }
+        },
+        {
+          "tag": "adj_pl",
+          "text": "ਵੱਡੇ",
+          "en": "big (masculine plural, or polite)",
+          "alt": {
+            "Phonetic": "vadde"
+          }
+        }
+      ],
+      "also": [
+        "ਵੱਡੀਆਂ"
+      ]
+    },
+    {
+      "id": "pa_chhota",
+      "visual": "🐭",
+      "pos": "adjective",
+      "gloss": "small",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਛੋਟਾ",
+          "en": "small (with a masculine word)",
+          "alt": {
+            "Phonetic": "chhotaa"
+          }
+        },
+        {
+          "tag": "adj_f",
+          "text": "ਛੋਟੀ",
+          "en": "small (with a feminine word)",
+          "alt": {
+            "Phonetic": "chhoti"
+          }
+        },
+        {
+          "tag": "adj_pl",
+          "text": "ਛੋਟੇ",
+          "en": "small (masculine plural, or polite)",
+          "alt": {
+            "Phonetic": "chhote"
+          }
+        }
+      ],
+      "also": [
+        "ਛੋਟੀਆਂ"
+      ]
+    },
+    {
+      "id": "pa_navaan",
+      "visual": "✨",
+      "pos": "adjective",
+      "gloss": "new",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਨਵਾਂ",
+          "en": "new (with a masculine word)",
+          "alt": {
+            "Phonetic": "navaan"
+          }
+        },
+        {
+          "tag": "adj_f",
+          "text": "ਨਵੀਂ",
+          "en": "new (with a feminine word)",
+          "alt": {
+            "Phonetic": "naveen"
+          }
+        },
+        {
+          "tag": "adj_pl",
+          "text": "ਨਵੇਂ",
+          "en": "new (masculine plural, or polite)",
+          "alt": {
+            "Phonetic": "naven"
+          }
+        }
+      ],
+      "also": [
+        "ਨਵੀਆਂ"
+      ]
+    },
+    {
+      "id": "pa11_sohna",
+      "visual": "😍",
+      "pos": "adjective",
+      "gloss": "beautiful, handsome",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਸੋਹਣਾ",
+          "en": "beautiful, handsome (with a masculine word)",
+          "alt": {
+            "Phonetic": "sohnaa"
+          }
+        },
+        {
+          "tag": "adj_f",
+          "text": "ਸੋਹਣੀ",
+          "en": "beautiful, handsome (with a feminine word)",
+          "alt": {
+            "Phonetic": "sohni"
+          }
+        },
+        {
+          "tag": "adj_pl",
+          "text": "ਸੋਹਣੇ",
+          "en": "beautiful, handsome (masculine plural, or polite)",
+          "alt": {
+            "Phonetic": "sohne"
+          }
+        }
+      ],
+      "also": [
+        "ਸੋਹਣੀਆਂ"
+      ]
+    }
+  ]
+}

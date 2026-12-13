@@ -1,0 +1,615 @@
+{
+  "unit": {
+    "id": "pa03_naam",
+    "title": "Meraa naam",
+    "visual": "🪪",
+    "phase": 1,
+    "about": "Say who you are and where you are from",
+    "can_do": "I can say my name, where I am from and where I live, and ask the same.",
+    "lexicon_ids": [
+      "pa03_naamki",
+      "pa_s_naam",
+      "pa03_milke",
+      "pa03_kitthon",
+      "pa03_ton",
+      "pa03_rehnda",
+      "pa03_vi",
+      "pa03_bolda"
+    ],
+    "tip": "Questions start with a question word: ਕੀ (what), ਕਿੱਥੋਂ (from where), ਕਿਵੇਂ (how). \"Not\" is ਨਹੀਂ and goes before the verb: ਮੈਂ ਪੰਜਾਬੀ ਨਹੀਂ ਬੋਲਦਾ.",
+    "tip_examples": [
+      [
+        "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+        "What's your name?",
+        "tuhaadaa naam ki hai?"
+      ],
+      [
+        "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+        "I'm from Sweden.",
+        "main Sweden ton haan."
+      ],
+      [
+        "ਮੈਂ ਪੰਜਾਬੀ ਨਹੀਂ ਬੋਲਦਾ।",
+        "I don't speak Punjabi.",
+        "main Punjabi nahin boldaa."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+        "en": "Hello! What's your name?",
+        "alt": {
+          "Phonetic": "sat sri akaal! tuhaadaa naam ki hai?"
+        }
+      },
+      {
+        "text": "ਮੇਰਾ ਨਾਮ ਗੁਰਪ੍ਰੀਤ ਹੈ।",
+        "en": "My name is Gurpreet.",
+        "alt": {
+          "Phonetic": "meraa naam Gurpreet hai."
+        }
+      },
+      {
+        "text": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ ਜੀ!",
+        "en": "Nice to meet you!",
+        "alt": {
+          "Phonetic": "tuhaanu mil ke khushi hoi ji!"
+        }
+      },
+      {
+        "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ, ਜੀ?",
+        "en": "Where are you from?",
+        "alt": {
+          "Phonetic": "tusin kitthon ho, ji?"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਪੰਜਾਬ ਤੋਂ ਹਾਂ।",
+        "en": "I'm from Punjab.",
+        "alt": {
+          "Phonetic": "main Punjab ton haan."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।",
+        "en": "I live in Amritsar.",
+        "alt": {
+          "Phonetic": "main Amritsar vich rehndaa haan."
+        }
+      },
+      {
+        "text": "ਤੁਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹੋ?",
+        "en": "Do you speak Punjabi?",
+        "alt": {
+          "Phonetic": "tusin Punjabi bolde ho?"
+        }
+      },
+      {
+        "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ।",
+        "en": "Yes, a little Punjabi.",
+        "alt": {
+          "Phonetic": "haan ji, thorhi Punjabi."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਪੰਜਾਬੀ ਨਹੀਂ ਬੋਲਦਾ।",
+        "en": "I don't speak Punjabi.",
+        "alt": {
+          "Phonetic": "main Punjabi nahin boldaa."
+        }
+      },
+      {
+        "text": "ਤੁਸੀਂ ਸਵੀਡਨ ਵਿੱਚ ਰਹਿੰਦੇ ਹੋ?",
+        "en": "Do you live in Sweden?",
+        "alt": {
+          "Phonetic": "tusin Sweden vich rehnde ho?"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ, ਤੇ ਤੁਸੀਂ?",
+        "en": "I'm from Sweden, and you?",
+        "alt": {
+          "Phonetic": "main Sweden ton haan, te tusin?"
+        }
+      },
+      {
+        "text": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ। ਸ਼ੁਕਰੀਆ!",
+        "en": "My name is Simran. Thanks!",
+        "alt": {
+          "Phonetic": "meraa naam Simran hai. shukriaa!"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਵੀ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+        "en": "I'm from Sweden too.",
+        "alt": {
+          "Phonetic": "main vi Sweden ton haan."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ, ਜੀ।",
+        "en": "I'm fine too.",
+        "alt": {
+          "Phonetic": "main vi theek haan, ji."
+        }
+      },
+      {
+        "text": "ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ! ਤੁਹਾਨੂੰ ਵੀ!",
+        "en": "Nice to meet you! You too!",
+        "alt": {
+          "Phonetic": "mil ke khushi hoi! tuhaanu vi!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "At a family party, Biji wants to meet you.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👵",
+          "line": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+          "en": "What's your name?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+              "en": "My name is Arjun.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "meraa naam Arjun hai."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਅਰਜੁਨ।",
+              "en": "Arjun.",
+              "feedback": "Use the whole sentence: ਮੇਰਾ ਨਾਮ … ਹੈ.",
+              "recast": "ਤੁਹਾਡਾ ਨਾਮ ਅਰਜੁਨ ਹੈ?",
+              "recast_en": "Your name is Arjun?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "Arjun."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+              "en": "Where are you from?",
+              "feedback": "She asked your name.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "tusin kitthon ho?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "tuhaadaa naam ki hai?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👵",
+          "line": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+          "en": "Where are you from?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "en": "I'm from Sweden.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "main Sweden ton haan."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਵਿੱਚ ਹਾਂ।",
+              "en": "I am in Sweden.",
+              "feedback": "From = ਤੋਂ (ton).",
+              "recast": "ਸਵੀਡਨ ਤੋਂ? ਵਧੀਆ!",
+              "recast_en": "From Sweden? Nice!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "main Sweden vich haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "See you again!",
+              "feedback": "You just met.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "phir milaange!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "tusin kitthon ho?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👵",
+          "line": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ!",
+          "en": "Nice to meet you!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਬੀਜੀ, ਤੁਹਾਨੂੰ ਵੀ!",
+              "en": "Thank you Biji, you too!",
+              "next": null,
+              "alt": {
+                "Phonetic": "tànnvaad Biji, tuhaanu vi!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ, ਬੀਜੀ!",
+              "en": "My name is Arjun, Biji!",
+              "next": null,
+              "alt": {
+                "Phonetic": "meraa naam Arjun hai, Biji!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+              "en": "What's your name?",
+              "feedback": "You already know her name.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "tuhaadaa naam ki hai?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "tuhaanu mil ke khushi hoi!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Simran says hello at a party.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+            "en": "What's your name?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+                "en": "My name is Arjun.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "meraa naam Arjun hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "en": "What's your name?",
+                "feedback": "Say your name first.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tuhaadaa naam ki hai?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ!",
+                "en": "Nice to meet you!",
+                "feedback": "That answers \"My name is Simran.\", not this.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tuhaanu mil ke khushi hoi!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tuhaadaa naam ki hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ।",
+            "en": "My name is Simran.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ!",
+                "en": "Nice to meet you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tuhaanu mil ke khushi hoi!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਸਿਮਰਨ ਜੀ!",
+                "en": "Hello, Simran!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "sat sri akaal, Simran ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+                "en": "My name is Arjun.",
+                "feedback": "That answers \"What's your name?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "meraa naam Arjun hai."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "meraa naam Simran hai."
+            }
+          }
+        ],
+        "id": "pa03_naam_m1",
+        "requires": [
+          "pa03_naamki",
+          "pa_s_naam",
+          "pa03_milke"
+        ]
+      },
+      {
+        "scene": "Dadaji wants to know where you are from.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👴",
+            "line": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+            "en": "Where are you from?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+                "en": "I'm from Sweden.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main Sweden ton haan."
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਮੈਂ ਸਵੀਡਨ ਹਾਂ।",
+                "en": "I am Sweden.",
+                "feedback": "From = ਤੋਂ (ton), after the place.",
+                "recast": "ਸਵੀਡਨ ਤੋਂ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "From Sweden? Great!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main Sweden haan."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਠੀਕ ਹਾਂ।",
+                "en": "I'm fine.",
+                "feedback": "He asked where you are from.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "main theek haan."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tusin kitthon ho?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👴",
+            "line": "ਤੁਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹੋ?",
+            "en": "Do you speak Punjabi?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ।",
+                "en": "Yes, a little Punjabi.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, thorhi Punjabi."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।",
+                "en": "I speak a little Punjabi.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "main thorhi Punjabi boldaa haan."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+                "en": "I'm from Sweden.",
+                "feedback": "That answers \"Where are you from?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main Sweden ton haan."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tusin Punjabi bolde ho?"
+            }
+          }
+        ],
+        "id": "pa03_naam_m2",
+        "requires": [
+          "pa03_naamki",
+          "pa_s_naam",
+          "pa03_milke",
+          "pa03_kitthon",
+          "pa03_ton",
+          "pa03_rehnda",
+          "pa03_bolda"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa03_naamki",
+      "visual": "🪪❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+          "en": "What's your name?",
+          "alt": {
+            "Phonetic": "tuhaadaa naam ki hai?"
+          }
+        }
+      ],
+      "also": [
+        "ਤੁਹਾਡੀ",
+        "ਤੁਹਾਡੇ"
+      ]
+    },
+    {
+      "id": "pa_s_naam",
+      "visual": "🪪",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ।",
+          "en": "My name is Simran.",
+          "alt": {
+            "Phonetic": "meraa naam Simran hai."
+          }
+        }
+      ],
+      "also": [
+        "ਮੇਰੀ",
+        "ਮੇਰੇ",
+        "ਮੇਰੀਆਂ"
+      ],
+      "note": "Say your own name in place of Simran."
+    },
+    {
+      "id": "pa03_milke",
+      "visual": "🤝",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ।",
+          "en": "Nice to meet you.",
+          "alt": {
+            "Phonetic": "tuhaanu mil ke khushi hoi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa03_kitthon",
+      "visual": "🌍❓",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+          "en": "Where are you from?",
+          "alt": {
+            "Phonetic": "tusin kitthon ho?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa03_ton",
+      "visual": "🇸🇪",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+          "en": "I'm from Sweden.",
+          "alt": {
+            "Phonetic": "main Sweden ton haan."
+          }
+        }
+      ],
+      "note": "ਤੋਂ (ton) = from. ਮੈਂ ਪੰਜਾਬ ਤੋਂ ਹਾਂ = I'm from Punjab."
+    },
+    {
+      "id": "pa03_rehnda",
+      "visual": "🏠📍",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਂ ਸਵੀਡਨ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।",
+          "en": "I live in Sweden. (a man)",
+          "alt": {
+            "Phonetic": "main Sweden vich rehndaa haan."
+          }
+        }
+      ],
+      "also": [
+        "ਰਹਿੰਦੀ",
+        "ਰਹਿੰਦੇ",
+        "ਵਿੱਚ",
+        "ਰਹੋ",
+        "ਰਹਾਂਗੇ",
+        "ਰਹਾਂਗਾ",
+        "ਰਹਾਂਗੀ"
+      ],
+      "note": "A woman says ਰਹਿੰਦੀ ਹਾਂ (rehndi haan). ਵਿੱਚ = in."
+    },
+    {
+      "id": "pa03_vi",
+      "visual": "➕",
+      "pos": "particle",
+      "gloss": "too, also",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਵੀ",
+          "en": "too, also",
+          "alt": {
+            "Phonetic": "vi"
+          }
+        }
+      ],
+      "note": "Comes after the word: ਮੈਨੂੰ ਵੀ (me too), ਤੁਹਾਨੂੰ ਵੀ (you too)."
+    },
+    {
+      "id": "pa03_bolda",
+      "visual": "🗣️",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।",
+          "en": "I speak a little Punjabi. (a man)",
+          "alt": {
+            "Phonetic": "main thorhi Punjabi boldaa haan."
+          }
+        }
+      ],
+      "also": [
+        "ਬੋਲਦੀ",
+        "ਬੋਲਦੇ",
+        "ਪੰਜਾਬੀ"
+      ],
+      "note": "A woman says ਬੋਲਦੀ ਹਾਂ (boldi haan)."
+    }
+  ]
+}

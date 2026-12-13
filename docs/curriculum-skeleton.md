@@ -58,11 +58,11 @@ that apply to every slot (0 untaught words, 5–8 chunks, dialogue ramp, 40/30/2
 | 19 | follow the unwritten rules at someone's home | the local "just right"/modesty idea, think/believe, quiet, the queue, take off shoes, on time, important | "I think that …" | Oskrivna regler |
 | 20 | give an opinion and talk freely | what do you think, I agree, because, maybe, actually, likes, difficult, easy | linking words; **open talk** (3 prompts with model answers) | Vad tycker du? |
 
-## Punjabi notes (for when it is rebuilt on this skeleton)
+## Punjabi notes (built in v0.15: `src/content/packs/pa/`)
 
-- Same 20 slots; Gurmukhi script course (A0) stays in front. Every line keeps its easy phonetic spelling.
+- Same 20 slots, phonetics first (easy spelling shown, Gurmukhi small); the Gurmukhi script course is a bonus after the path.
 - Slot 4 is ਚਾਹ (tea) instead of coffee; slot 10 can be a meal with ਸੱਸ; slot 19 covers ਜੀ / ਤੁਸੀਂ politeness and
   taking off shoes; slot 18 uses Punjabi–English look-alikes.
 - Slot 11 drills gender/number agreement (ਮੁੰਡਾ/ਮੁੰਡੇ, ਕੁੜੀ/ਕੁੜੀਆਂ, ਵੱਡਾ/ਵੱਡੀ) and slot 12 the ਨੇ past with
   agreement to the object.
-- To switch it on, give `pa` a `dialogue_ramp` (the curriculum check then enforces the closed loop for Punjabi too).
+- `pa` has the same `dialogue_ramp`, so the curriculum check enforces the closed loop for Punjabi too (0 untaught).

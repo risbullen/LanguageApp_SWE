@@ -1,0 +1,632 @@
+{
+  "unit": {
+    "id": "pa07_plan",
+    "title": "Plan",
+    "visual": "📅",
+    "phase": 2,
+    "about": "Make plans: today, tomorrow, at three o'clock",
+    "can_do": "I can make a plan for today or tomorrow and agree on a time.",
+    "lexicon_ids": [
+      "pa07_ajj",
+      "pa_k_kal",
+      "pa07_chaliye",
+      "pa07_kikarde",
+      "pa07_do",
+      "pa07_vaje",
+      "pa07_zaroor",
+      "pa_c_chal"
+    ],
+    "tip": "The future ends in -ਗਾ/-ਗੇ/-ਗੀ: ਅਸੀਂ ਜਾਵਾਂਗੇ (we will go). ਕੱਲ੍ਹ means both yesterday and tomorrow: the verb tells you which.",
+    "tip_examples": [
+      [
+        "ਕੱਲ੍ਹ ਅਸੀਂ ਬਾਜ਼ਾਰ ਜਾਵਾਂਗੇ।",
+        "Tomorrow we'll go to the market.",
+        "kallh asin baazaar jaavaange."
+      ],
+      [
+        "ਤਿੰਨ ਵਜੇ",
+        "at three o'clock",
+        "tinn vaje"
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+        "en": "What are you doing today?",
+        "alt": {
+          "Phonetic": "ajj tusin ki kar rahe ho?"
+        }
+      },
+      {
+        "text": "ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ ਚੱਲੀਏ?",
+        "en": "Shall we go to the market tomorrow?",
+        "alt": {
+          "Phonetic": "kallh baazaar challiye?"
+        }
+      },
+      {
+        "text": "ਜ਼ਰੂਰ! ਤਿੰਨ ਵਜੇ?",
+        "en": "Sure! At three?",
+        "alt": {
+          "Phonetic": "zaroor! tinn vaje?"
+        }
+      },
+      {
+        "text": "ਦੋ ਵਜੇ ਚਾਹ, ਤਿੰਨ ਵਜੇ ਬਾਜ਼ਾਰ!",
+        "en": "Tea at two, the market at three!",
+        "alt": {
+          "Phonetic": "do vaje chaah, tinn vaje baazaar!"
+        }
+      },
+      {
+        "text": "ਅੱਜ ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।",
+        "en": "Today I'm at home.",
+        "alt": {
+          "Phonetic": "ajj main kàr vich haan."
+        }
+      },
+      {
+        "text": "ਕੱਲ੍ਹ ਅਸੀਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾਵਾਂਗੇ।",
+        "en": "Tomorrow we'll go to Amritsar.",
+        "alt": {
+          "Phonetic": "kallh asin Amritsar jaavaange."
+        }
+      },
+      {
+        "text": "ਚੱਲ, ਫਿਰ ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਹਾਂ!",
+        "en": "OK, see you at three then!",
+        "alt": {
+          "Phonetic": "chall, phir tinn vaje milde haan!"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ ਜਾਵਾਂਗਾ।",
+        "en": "I'll go to the market tomorrow.",
+        "alt": {
+          "Phonetic": "main kallh baazaar jaavaangaa."
+        }
+      },
+      {
+        "text": "ਅੱਜ ਨਹੀਂ, ਕੱਲ੍ਹ ਜ਼ਰੂਰ!",
+        "en": "Not today, tomorrow for sure!",
+        "alt": {
+          "Phonetic": "ajj nahin, kallh zaroor!"
+        }
+      },
+      {
+        "text": "ਦੋ ਸਮੋਸੇ ਤੇ ਦੋ ਚਾਹ!",
+        "en": "Two samosas and two teas!",
+        "alt": {
+          "Phonetic": "do samose te do chaah!"
+        }
+      },
+      {
+        "text": "ਮੈਂ ਕੁਝ ਨਹੀਂ ਕਰ ਰਿਹਾ।",
+        "en": "I'm not doing anything.",
+        "alt": {
+          "Phonetic": "main kujh nahin kar rehaa."
+        }
+      },
+      {
+        "text": "ਚੱਲੀਏ? ਹਾਂ ਜੀ, ਚੱਲੋ!",
+        "en": "Shall we go? Yes, let's go!",
+        "alt": {
+          "Phonetic": "challiye? haan ji, challo!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Gurpreet wants to make a plan with you.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👨",
+          "line": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+          "en": "What are you doing today?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਅੱਜ ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।",
+              "en": "Today I'm at home.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "ajj main kàr vich haan."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਮੈਂ ਠੀਕ ਹਾਂ।",
+              "en": "I'm fine.",
+              "feedback": "He asked what you are doing, not how you are.",
+              "recast": "ਅੱਜ? ਤੁਸੀਂ ਘਰ ਵਿੱਚ ਹੋ?",
+              "recast_en": "Today? You are at home?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "main theek haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਆਹ ਲਓ!",
+              "en": "Here you go!",
+              "feedback": "He asked what you are doing today.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "aah lao!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "ajj tusin ki kar rahe ho?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👨",
+          "line": "ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ ਚੱਲੀਏ?",
+          "en": "Shall we go to the market tomorrow?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਜ਼ਰੂਰ! ਕੱਲ੍ਹ ਚੱਲੀਏ!",
+              "en": "Yes, sure! Let's go tomorrow!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan ji, zaroor! kallh challiye!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ, ਅੱਜ!",
+              "en": "Yes, today!",
+              "feedback": "He said tomorrow (ਕੱਲ੍ਹ), not today.",
+              "recast": "ਕੱਲ੍ਹ, ਅੱਜ ਨਹੀਂ! ਠੀਕ ਹੈ?",
+              "recast_en": "Tomorrow, not today! OK?",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan, ajj!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+              "en": "My name is Arjun.",
+              "feedback": "He asked about tomorrow.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "meraa naam Arjun hai."
+              }
+            }
+          ],
+          "visual": "🛍️",
+          "alt": {
+            "Phonetic": "kallh baazaar challiye?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👨",
+          "line": "ਦੋ ਵਜੇ ਜਾਂ ਤਿੰਨ ਵਜੇ?",
+          "en": "At two or at three?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਤਿੰਨ ਵਜੇ ਠੀਕ ਹੈ।",
+              "en": "Three is fine.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "tinn vaje theek hai."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਦੋ ਤੇ ਤਿੰਨ।",
+              "en": "Two and three.",
+              "feedback": "Pick one: two OR three.",
+              "recast": "ਤਿੰਨ ਵਜੇ? ਠੀਕ ਹੈ!",
+              "recast_en": "At three? OK!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "do te tinn."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "en": "How are you?",
+              "feedback": "He asked about the time.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "tusin kiven ho?"
+              }
+            }
+          ],
+          "visual": "🕑🕒",
+          "alt": {
+            "Phonetic": "do vaje jaan tinn vaje?"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👨",
+          "line": "ਚੱਲ, ਫਿਰ ਕੱਲ੍ਹ ਮਿਲਦੇ ਹਾਂ!",
+          "en": "OK, see you tomorrow then!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਕੱਲ੍ਹ ਤਿੰਨ ਵਜੇ!",
+              "en": "Yes, tomorrow at three!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, kallh tinn vaje!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਜ਼ਰੂਰ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+              "en": "Sure, see you then!",
+              "next": null,
+              "alt": {
+                "Phonetic": "zaroor, phir milde haan!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+              "en": "What are you doing today?",
+              "feedback": "He is saying goodbye.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "ajj tusin ki kar rahe ho?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "chall, phir kallh milde haan!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Simran has an idea for tomorrow.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਅੱਜ ਬਾਜ਼ਾਰ ਚੱਲੀਏ?",
+            "en": "Shall we go to the market today?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਅੱਜ ਨਹੀਂ। ਕੱਲ੍ਹ ਚੱਲੀਏ?",
+                "en": "Not today. Shall we go tomorrow?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "ajj nahin. kallh challiye?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "en": "What's your name?",
+                "feedback": "She asked about going to the market.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tuhaadaa naam ki hai?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹਾਂ ਜੀ, ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ!",
+                "en": "Yes, the market tomorrow!",
+                "feedback": "That answers \"OK, tomorrow!\", not this.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "haan ji, kallh baazaar!"
+                }
+              }
+            ],
+            "visual": "🛍️",
+            "alt": {
+              "Phonetic": "ajj baazaar challiye?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਠੀਕ ਹੈ, ਕੱਲ੍ਹ!",
+            "en": "OK, tomorrow!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ!",
+                "en": "Yes, the market tomorrow!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, kallh baazaar!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "Thanks, see you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad, phir milaange!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਅੱਜ ਨਹੀਂ। ਕੱਲ੍ਹ ਚੱਲੀਏ?",
+                "en": "Not today. Shall we go tomorrow?",
+                "feedback": "That answers \"Shall we go to the market today?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "ajj nahin. kallh challiye?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "theek hai, kallh!"
+            }
+          }
+        ],
+        "id": "pa07_plan_m1",
+        "requires": [
+          "pa07_ajj",
+          "pa_k_kal",
+          "pa07_chaliye"
+        ]
+      },
+      {
+        "scene": "Arjun is bored.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👦",
+            "line": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+            "en": "What are you doing?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਕੁਝ ਨਹੀਂ ਕਰ ਰਿਹਾ।",
+                "en": "I'm not doing anything.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main kujh nahin kar rehaa."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਕੁਝ ਨਹੀਂ। ਬਾਜ਼ਾਰ ਚੱਲੀਏ?",
+                "en": "Nothing. Shall we go to the market?",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "kujh nahin. baazaar challiye?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤਿੰਨ ਵਜੇ।",
+                "en": "At three o'clock.",
+                "feedback": "He asked what you are doing.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tinn vaje."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tusin ki kar rahe ho?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👦",
+            "line": "ਤਿੰਨ ਵਜੇ ਬਾਜ਼ਾਰ ਚੱਲੀਏ?",
+            "en": "Shall we go to the market at three?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਜ਼ਰੂਰ! ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਹਾਂ।",
+                "en": "Sure! See you at three.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "zaroor! tinn vaje milde haan."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਚੱਲ, ਫਿਰ ਤਿੰਨ ਵਜੇ!",
+                "en": "OK, at three then!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "chall, phir tinn vaje!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਕੁਝ ਨਹੀਂ ਕਰ ਰਿਹਾ।",
+                "en": "I'm not doing anything.",
+                "feedback": "That answers \"What are you doing?\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "main kujh nahin kar rehaa."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tinn vaje baazaar challiye?"
+            }
+          }
+        ],
+        "id": "pa07_plan_m2",
+        "requires": [
+          "pa07_ajj",
+          "pa_k_kal",
+          "pa07_chaliye",
+          "pa07_kikarde",
+          "pa07_do",
+          "pa07_vaje",
+          "pa07_zaroor",
+          "pa_c_chal"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa07_ajj",
+      "visual": "📅",
+      "pos": "adverb",
+      "gloss": "today",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਅੱਜ",
+          "en": "today",
+          "alt": {
+            "Phonetic": "ajj"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa_k_kal",
+      "visual": "🛍️📅",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਕੱਲ੍ਹ ਅਸੀਂ ਬਾਜ਼ਾਰ ਜਾਵਾਂਗੇ।",
+          "en": "Tomorrow we'll go to the market.",
+          "alt": {
+            "Phonetic": "kallh asin baazaar jaavaange."
+          }
+        }
+      ],
+      "also": [
+        "ਕੱਲ੍ਹ",
+        "ਅਸੀਂ",
+        "ਬਾਜ਼ਾਰ",
+        "ਜਾਵਾਂਗੇ",
+        "ਜਾਵਾਂਗਾ",
+        "ਜਾਵਾਂਗੀ"
+      ],
+      "note": "ਜਾਵਾਂਗਾ = I will go (a man), ਜਾਵਾਂਗੀ (a woman)."
+    },
+    {
+      "id": "pa07_chaliye",
+      "visual": "🚶‍♀️🚶",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਚੱਲੀਏ?",
+          "en": "Shall we go?",
+          "alt": {
+            "Phonetic": "challiye?"
+          }
+        }
+      ],
+      "also": [
+        "ਚੱਲੋ"
+      ]
+    },
+    {
+      "id": "pa07_kikarde",
+      "visual": "❓🧑",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+          "en": "What are you doing?",
+          "alt": {
+            "Phonetic": "tusin ki kar rahe ho?"
+          }
+        }
+      ],
+      "also": [
+        "ਕਰ",
+        "ਰਹੇ",
+        "ਰਿਹਾ",
+        "ਰਹੀ"
+      ],
+      "note": "I am doing: ਮੈਂ … ਕਰ ਰਿਹਾ ਹਾਂ (a man), ਕਰ ਰਹੀ ਹਾਂ (a woman)."
+    },
+    {
+      "id": "pa07_do",
+      "visual": "2️⃣",
+      "pos": "particle",
+      "gloss": "two",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਦੋ",
+          "en": "two",
+          "alt": {
+            "Phonetic": "do"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa07_vaje",
+      "visual": "🕒",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤਿੰਨ ਵਜੇ",
+          "en": "at three o'clock",
+          "alt": {
+            "Phonetic": "tinn vaje"
+          }
+        }
+      ],
+      "also": [
+        "ਤਿੰਨ",
+        "ਵਜੇ"
+      ]
+    },
+    {
+      "id": "pa07_zaroor",
+      "visual": "👌",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਜ਼ਰੂਰ!",
+          "en": "Sure! / Gladly!",
+          "alt": {
+            "Phonetic": "zaroor!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa_c_chal",
+      "visual": "👋🙂",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਚੱਲ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ।",
+          "en": "OK, see you then.",
+          "alt": {
+            "Phonetic": "chall, phir milde haan."
+          }
+        }
+      ],
+      "also": [
+        "ਚੱਲ",
+        "ਮਿਲਦੇ"
+      ]
+    }
+  ]
+}

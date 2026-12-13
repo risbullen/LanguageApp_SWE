@@ -1,0 +1,571 @@
+{
+  "unit": {
+    "id": "pa01_salaam",
+    "title": "Sat sri akaal!",
+    "visual": "👋",
+    "phase": 1,
+    "about": "Say hello, thank you and goodbye",
+    "can_do": "I can greet people politely, thank them and say goodbye.",
+    "lexicon_ids": [
+      "pa_s_hello",
+      "pa01_ji",
+      "pa_s_dhanvaad",
+      "pa01_aahlao",
+      "pa01_shukriya",
+      "pa01_haanji",
+      "pa01_nahinji",
+      "pa_s_milaange"
+    ],
+    "tip": "Add ਜੀ (ji) to be polite: to elders, in shops, to everyone you don't know well. \"Sat sri akaal\" is the Punjabi hello, and works all day.",
+    "tip_examples": [
+      [
+        "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+        "Hello! (polite)",
+        "sat sri akaal ji!"
+      ],
+      [
+        "ਹਾਂ ਜੀ।",
+        "Yes. (polite)",
+        "haan ji."
+      ],
+      [
+        "ਧੰਨਵਾਦ ਜੀ!",
+        "Thank you!",
+        "tànnvaad ji!"
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+        "en": "Hello!",
+        "alt": {
+          "Phonetic": "sat sri akaal!"
+        }
+      },
+      {
+        "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ!",
+        "en": "Yes, thank you!",
+        "alt": {
+          "Phonetic": "haan ji, tànnvaad!"
+        }
+      },
+      {
+        "text": "ਨਹੀਂ ਜੀ, ਧੰਨਵਾਦ।",
+        "en": "No, thank you.",
+        "alt": {
+          "Phonetic": "nahin ji, tànnvaad."
+        }
+      },
+      {
+        "text": "ਆਹ ਲਓ ਜੀ!",
+        "en": "Here you go!",
+        "alt": {
+          "Phonetic": "aah lao ji!"
+        }
+      },
+      {
+        "text": "ਧੰਨਵਾਦ ਜੀ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+        "en": "Thank you, see you again!",
+        "alt": {
+          "Phonetic": "tànnvaad ji, phir milaange!"
+        }
+      },
+      {
+        "text": "ਸ਼ੁਕਰੀਆ ਜੀ!",
+        "en": "Thank you!",
+        "alt": {
+          "Phonetic": "shukriaa ji!"
+        }
+      },
+      {
+        "text": "ਹਾਂ ਜੀ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+        "en": "Yes, see you again!",
+        "alt": {
+          "Phonetic": "haan ji, phir milaange!"
+        }
+      },
+      {
+        "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ! ਆਹ ਲਓ!",
+        "en": "Hello! Here you go!",
+        "alt": {
+          "Phonetic": "sat sri akaal ji! aah lao!"
+        }
+      },
+      {
+        "text": "ਸ਼ੁਕਰੀਆ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+        "en": "Thanks, see you!",
+        "alt": {
+          "Phonetic": "shukriaa, phir milaange!"
+        }
+      },
+      {
+        "text": "ਨਹੀਂ, ਨਹੀਂ! ਸ਼ੁਕਰੀਆ!",
+        "en": "No, no! Thanks!",
+        "alt": {
+          "Phonetic": "nahin, nahin! shukriaa!"
+        }
+      },
+      {
+        "text": "ਆਹ ਲਓ! ਧੰਨਵਾਦ!",
+        "en": "Here you go! Thanks!",
+        "alt": {
+          "Phonetic": "aah lao! tànnvaad!"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Your first Punjabi morning: tea from Bittu at his stall.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "🧑‍🍳",
+          "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+          "en": "Hello!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+              "en": "Hello!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "sat sri akaal ji!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "See you again!",
+              "feedback": "That is goodbye. Start with hello.",
+              "recast": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+              "recast_en": "Hello!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "phir milaange!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਨਹੀਂ ਜੀ।",
+              "en": "No.",
+              "feedback": "He just said hello.",
+              "next": "n1",
+              "alt": {
+                "Phonetic": "nahin ji."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "sat sri akaal ji!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "🧑‍🍳",
+          "line": "ਆਹ ਲਓ ਜੀ!",
+          "en": "Here you go!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਜੀ!",
+              "en": "Thank you!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "tànnvaad ji!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਆਹ ਲਓ!",
+              "en": "Here you go!",
+              "feedback": "He gives, you thank.",
+              "recast": "ਸ਼ੁਕਰੀਆ ਜੀ!",
+              "recast_en": "Thank you!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "aah lao!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+              "en": "Hello!",
+              "feedback": "You already said hello. Now say thanks.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "sat sri akaal!"
+              }
+            }
+          ],
+          "visual": "☕",
+          "alt": {
+            "Phonetic": "aah lao ji!"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "🧑‍🍳",
+          "line": "ਫਿਰ ਮਿਲਾਂਗੇ ਜੀ!",
+          "en": "See you again!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "Thanks, see you again!",
+              "next": null,
+              "alt": {
+                "Phonetic": "tànnvaad, phir milaange!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "Yes, see you again!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, phir milaange!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਆਹ ਲਓ!",
+              "en": "Here you go!",
+              "feedback": "He is saying goodbye.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "aah lao!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "phir milaange ji!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Bittu says hello at his tea stall.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "🧑‍🍳",
+            "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+            "en": "Hello!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+                "en": "Hello!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sat sri akaal ji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+                "en": "Hello!",
+                "feedback": "Add ਜੀ (ji) to be polite.",
+                "recast": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+                "recast_en": "Hello!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sat sri akaal!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਧੰਨਵਾਦ ਜੀ!",
+                "en": "Thank you!",
+                "feedback": "He said hello. Say hello back.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "tànnvaad ji!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "sat sri akaal!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "🧑‍🍳",
+            "line": "ਧੰਨਵਾਦ ਜੀ!",
+            "en": "Thank you!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ!",
+                "en": "Thank you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+                "en": "Hello!",
+                "feedback": "You already said hello. He is thanking you.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sat sri akaal!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+                "en": "Hello!",
+                "feedback": "That answers \"Hello!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "sat sri akaal ji!"
+                }
+              }
+            ],
+            "visual": "💵",
+            "alt": {
+              "Phonetic": "tànnvaad ji!"
+            }
+          }
+        ],
+        "id": "pa01_salaam_m1",
+        "requires": [
+          "pa_s_hello",
+          "pa01_ji",
+          "pa_s_dhanvaad"
+        ]
+      },
+      {
+        "scene": "Simran hands you a plate.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩",
+            "line": "ਆਹ ਲਓ ਜੀ!",
+            "en": "Here you go!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਸ਼ੁਕਰੀਆ ਜੀ!",
+                "en": "Thank you!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "shukriaa ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ!",
+                "en": "Yes, thank you!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, tànnvaad!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "feedback": "She is giving you something: say thanks.",
+                "next": "n1",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              }
+            ],
+            "visual": "🍽️",
+            "alt": {
+              "Phonetic": "aah lao ji!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩",
+            "line": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+            "en": "See you again!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਸ਼ੁਕਰੀਆ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "Thanks, see you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "shukriaa, phir milaange!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "Yes, see you again!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, phir milaange!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸ਼ੁਕਰੀਆ ਜੀ!",
+                "en": "Thank you!",
+                "feedback": "That answers \"Here you go!\", not this.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "shukriaa ji!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "phir milaange!"
+            }
+          }
+        ],
+        "id": "pa01_salaam_m2",
+        "requires": [
+          "pa_s_hello",
+          "pa01_ji",
+          "pa_s_dhanvaad",
+          "pa01_aahlao",
+          "pa01_shukriya",
+          "pa01_haanji",
+          "pa01_nahinji",
+          "pa_s_milaange"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa_s_hello",
+      "visual": "👋",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+          "en": "Hello! (respectful)",
+          "alt": {
+            "Phonetic": "sat sri akaal ji!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa01_ji",
+      "visual": "🙇",
+      "pos": "particle",
+      "gloss": "ji (the polite word)",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਜੀ",
+          "en": "ji (the polite word)",
+          "alt": {
+            "Phonetic": "ji"
+          }
+        }
+      ],
+      "note": "Put it after hello, yes, no, thanks, names and titles: Bittu ji, Mummy ji."
+    },
+    {
+      "id": "pa_s_dhanvaad",
+      "visual": "🙏",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਧੰਨਵਾਦ ਜੀ!",
+          "en": "Thank you!",
+          "alt": {
+            "Phonetic": "tànnvaad ji!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa01_aahlao",
+      "visual": "🤲",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਆਹ ਲਓ!",
+          "en": "Here you go!",
+          "alt": {
+            "Phonetic": "aah lao!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa01_shukriya",
+      "visual": "😊🙏",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸ਼ੁਕਰੀਆ!",
+          "en": "Thanks!",
+          "alt": {
+            "Phonetic": "shukriaa!"
+          }
+        }
+      ],
+      "note": "Also very common, from Urdu. Use either."
+    },
+    {
+      "id": "pa01_haanji",
+      "visual": "👍",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਹਾਂ ਜੀ।",
+          "en": "Yes. (polite)",
+          "alt": {
+            "Phonetic": "haan ji."
+          }
+        }
+      ],
+      "also": [
+        "ਹਾਂ"
+      ]
+    },
+    {
+      "id": "pa01_nahinji",
+      "visual": "👎",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਨਹੀਂ ਜੀ।",
+          "en": "No. (polite)",
+          "alt": {
+            "Phonetic": "nahin ji."
+          }
+        }
+      ],
+      "also": [
+        "ਨਹੀਂ"
+      ]
+    },
+    {
+      "id": "pa_s_milaange",
+      "visual": "🚪👋",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+          "en": "See you again! (goodbye)",
+          "alt": {
+            "Phonetic": "phir milaange!"
+          }
+        }
+      ]
+    }
+  ]
+}

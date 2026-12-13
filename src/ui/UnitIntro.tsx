@@ -1,13 +1,26 @@
-import { audioId, lexMap, sayOf, singlePicture } from '../content/index';
+import { audioId, isScriptUnit, lexMap, sayOf, singlePicture } from '../content/index';
 import { lessonInfo } from '../engine/progress';
-import { useApp } from '../ctx';
+import { Ctx, useApp } from '../ctx';
 import { Phonetic, ScriptText, SpeakerButton, useText } from './common';
 
 /**
  * The first page of a unit: what you'll be able to do, and every word and phrase it teaches
  * (picture, text, English, sound). Conversations only use these and earlier words.
  */
-export function UnitIntro({ unitId, onStart, onBack }: { unitId: string; onStart: () => void; onBack: () => void }) {
+type Props = { unitId: string; onStart: () => void; onBack: () => void };
+export function UnitIntro(props: Props) {
+  const app = useApp();
+  // the bonus script course shows the script itself
+  if (isScriptUnit(app.pack, props.unitId))
+    return (
+      <Ctx.Provider value={{ ...app, script: app.pack.script_metadata.primary_script }}>
+        <IntroPage {...props} />
+      </Ctx.Provider>
+    );
+  return <IntroPage {...props} />;
+}
+
+function IntroPage({ unitId, onStart, onBack }: Props) {
   const { pack, progress, script } = useApp();
   const t = useText();
   const unit = pack.units.find((u) => u.id === unitId)!;

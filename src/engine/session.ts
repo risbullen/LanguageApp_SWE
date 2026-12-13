@@ -199,12 +199,26 @@ export function reviewLevel(stability: number, recent: boolean[]): number {
   return Math.max(0, Math.min(LADDER.length - 1, lvl));
 }
 
-function reviewExercise(pack: Pack, lexId: string, level: number, rng: Rng): Exercise {
+/**
+ * Phonetics-first packs (Punjabi: easy Latin spelling shown, Gurmukhi small) don't build words from
+ * script letters or read the script, except in their script course.
+ */
+export function spellsInScript(pack: Pack, unitId: string): boolean {
+  const sm = pack.script_metadata;
+  if (sm.primary_script === 'Latin' || !sm.default_script || sm.default_script === sm.primary_script) return true;
+  const lex = lexMap(pack);
+  const course = pack.courses.find((c) => c.unit_ids.includes(unitId));
+  return !!course?.unit_ids.some((id) => pack.units.find((u) => u.id === id)?.lexicon_ids.some((l) => lex.get(l)?.pos === 'letter'));
+}
+
+function reviewExercise(pack: Pack, lexId: string, level: number, rng: Rng, spell = true): Exercise {
   const lex = lexMap(pack).get(lexId)!;
   // letters: "which letter makes this sound?" or "how does this letter sound?" — never build a
   // letter from itself, and never say a lone letter (no word to recognise)
   if (lex.pos === 'letter') return (level > 0 ? readIt(pack, lexId, rng) : null) ?? listenPick(pack, lexId, rng);
   const kind = LADDER[level];
+  if (!spell && kind === 'tiles') return listenPick(pack, lexId, rng);
+  if (!spell && kind === 'cloze') return { kind: 'speak', lexId, tag: firstForm(lex).tag };
   if (kind === 'cloze') return cloze(pack, lexId, rng) ?? { kind: 'tiles', lexId, tag: firstForm(lex).tag };
   if (kind === 'tiles') return { kind: 'tiles', lexId, tag: firstForm(lex).tag };
   if (kind === 'speak') return { kind: 'speak', lexId, tag: firstForm(lex).tag };
@@ -251,6 +265,7 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
     return steps.map((e, i) => ({ ...e, key: `s${i}`, unitId }));
   }
 
+  const spell = spellsInScript(pack, unit.id);
   const fresh = unit.lexicon_ids.filter((id) => !introduced.has(id)).slice(0, maxNew);
   let due = pack.lexicon
     .map((l) => l.id)
@@ -298,7 +313,7 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   // reviews, format chosen by memory stability + recent success
   for (const id of due) {
     const card = progress.cards[id];
-    ex.push(reviewExercise(pack, id, reviewLevel(card?.stability ?? 0, progress.recent), rng));
+    ex.push(reviewExercise(pack, id, reviewLevel(card?.stability ?? 0, progress.recent), rng, spell));
   }
 
   // 3 · scaffolded retrieval: one word built from tiles, one ending/article cloze.
@@ -314,16 +329,16 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   const heard = toHear.length ? comboListen(pack, unit.id, toHear[0], rng) : null;
   if (heard) ex.push(heard);
   if (toBuild.length) ex.push({ kind: 'combo_build', combo: toBuild[0] });
-  else if (tileable.length) ex.push({ kind: 'tiles', lexId: tileable[0], tag: firstForm(lex.get(tileable[0])!).tag });
+  else if (tileable.length && spell) ex.push({ kind: 'tiles', lexId: tileable[0], tag: firstForm(lex.get(tileable[0])!).tag });
   // reading the script: for packs whose script isn't Latin, read each new word into its phonetic spelling
-  if (pack.script_metadata.primary_script !== 'Latin')
+  if (pack.script_metadata.primary_script !== 'Latin' && spell)
     for (const id of shuffled) {
       const r = readIt(pack, id, rng);
       if (r) ex.push(r);
     }
   // (not in the lesson that shows the grammar tip: keeps explicit grammar ≤ 25% of the time)
   const tipShown = ex.some((e) => e.kind === 'rule');
-  for (const id of tipShown ? [] : shuffled) {
+  for (const id of tipShown || !spell ? [] : shuffled) {
     const c = (unit.article_cloze ? article(pack, id, rng) : null) ?? cloze(pack, id, rng);
     if (c) {
       ex.push(c);
@@ -426,7 +441,7 @@ export function balanceMix(
       // a whole sentence first: building meaning beats spelling single words
       if (c !== undefined) return { kind: 'combo_build', combo: c };
       // single-word spelling is explicit language focus: not in the lesson that shows a grammar tip
-      if (ex.some((e) => e.kind === 'rule')) return null;
+      if (ex.some((e) => e.kind === 'rule') || !spellsInScript(pack, unit.id)) return null;
       const id = shuffle(words, ctx.rng).find((w) => !used('tiles', w));
       return id ? { kind: 'tiles', lexId: id, tag: firstForm(lex.get(id)!).tag } : null;
     },
@@ -478,9 +493,16 @@ export function lexOf(e: Exercise): string | null {
  * After a failure, the item comes back in a DIFFERENT format (constrained / receptive),
  * so the retry is real retrieval and not pattern-matching on the same screen.
  */
-export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random): Exercise {
+export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random, unitId?: string): Exercise {
   if ('lexId' in e && lexMap(pack).get(e.lexId)?.pos === 'letter')
     return e.kind === 'listen_pick' ? (readIt(pack, e.lexId, rng) ?? e) : listenPick(pack, e.lexId, rng);
+  // phonetics-first path: nothing is spelled from script letters, so retries use sound instead
+  if (unitId && !spellsInScript(pack, unitId) && 'lexId' in e) {
+    const l = lexMap(pack).get(e.lexId)!;
+    if (e.kind === 'listen_pick') return { kind: 'speak', lexId: e.lexId, tag: firstForm(l).tag };
+    if (e.kind === 'speak' || e.kind === 'tiles' || e.kind === 'cloze' || e.kind === 'article' || e.kind === 'read') return listenPick(pack, e.lexId, rng);
+    if (e.kind === 'transform') return { kind: 'speak', lexId: e.lexId, tag: e.to };
+  }
   switch (e.kind) {
     case 'cloze':
     case 'article':
