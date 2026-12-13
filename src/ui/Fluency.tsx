@@ -6,7 +6,7 @@ import { recognitionSupported, type ListenResult } from '../audio/listen';
 import { stopSpeaking } from '../audio/tts';
 import { sfx } from '../audio/sfx';
 import { useApp } from '../ctx';
-import { Continue, English, FaintText, PushToTalk, Visual } from './common';
+import { Continue, English, FaintText, PushToTalk, ScriptText, useHeardText, Visual } from './common';
 import type { Done } from './exercises';
 
 /** Length of a sprint, in seconds. */
@@ -28,7 +28,8 @@ function shuffle<T>(a: T[]): T[] {
  * 60 seconds. Each recognised sentence is a point. The mic opens by itself for every sentence.
  */
 export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency' }>; onDone: Done }) {
-  const { pack, progress, settings } = useApp();
+  const { pack, progress, settings, script } = useApp();
+  const shown = useHeardText();
   const pool = useMemo(() => shuffle(sprintSentences(pack, step.unitId)), [pack, step.unitId]);
   const best = progress.sprintBest?.[step.unitId] ?? 0;
   const canListen = recognitionSupported();
@@ -81,6 +82,22 @@ export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency
     setAttempt((a) => a + 1);
   };
 
+  const hit = (s: SprintSentence) => {
+    sfx.correct();
+    setPoints((p) => p + 1);
+    setSaid((x) => [...x, s]);
+    setFlash('hit');
+    setTimeout(() => setFlash(null), 400);
+    next();
+  };
+  const endNow = () => {
+    if (timer.current) clearInterval(timer.current);
+    timer.current = null;
+    stopSpeaking();
+    setPhase('done');
+    sfx.done();
+  };
+
   const onResult = (r: ListenResult) => {
     if (phaseRef.current !== 'play') return;
     if (!r.transcripts.length) {
@@ -91,14 +108,8 @@ export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency
     }
     const m = matchSpeech(sentence.text, r.transcripts);
     setHeard(m.heard);
-    if (m.score >= SPRINT_PASS) {
-      sfx.correct();
-      setPoints((p) => p + 1);
-      setSaid((s) => [...s, sentence]);
-      setFlash('hit');
-      setTimeout(() => setFlash(null), 400);
-      next();
-    } else {
+    if (m.score >= SPRINT_PASS) hit(sentence);
+    else {
       setFlash('miss');
       setTimeout(() => setFlash(null), 400);
       misses.current++;
@@ -160,10 +171,21 @@ export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency
           <FaintText text={sentence.text} form={{ alt: { Phonetic: sentence.phonetic } }} />
         </div>
         <PushToTalk key={`${idx}-${attempt}`} onResult={onResult} label="Say the sentence" autoStart="always" />
-        {heard && flash !== 'hit' && <p className="muted center-text">Heard: “{heard}”</p>}
-        <button type="button" className="link center-text" onClick={next}>
-          Skip →
-        </button>
+        {heard && flash !== 'hit' && <p className="muted center-text">Heard: “{shown(heard)}”</p>}
+        {/* the phone doesn't always catch a learner's accent: after two tries, trust them */}
+        {misses.current >= 2 && (
+          <button type="button" className="secondary" onClick={() => hit(sentence)}>
+            ✓ I said it
+          </button>
+        )}
+        <div className="skip-row">
+          <button type="button" className="link" onClick={next}>
+            Skip →
+          </button>
+          <button type="button" className="link" onClick={endNow}>
+            Finish now
+          </button>
+        </div>
       </div>
     );
 
@@ -180,7 +202,7 @@ export function Fluency({ step, onDone }: { step: Extract<Step, { kind: 'fluency
         <ul className="sprint-said">
           {said.map((s, i) => (
             <li key={i}>
-              {s.pic && <span aria-hidden="true">{s.pic}</span>} {s.text}
+              {s.pic && <span aria-hidden="true">{s.pic}</span>} <ScriptText script={script}>{s.text}</ScriptText>
               <English text={s.en} />
             </li>
           ))}

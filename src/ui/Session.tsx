@@ -15,6 +15,7 @@ import { SongFull, SongLine } from './Song';
 import { Fluency } from './Fluency';
 import { FreeTalk, Story, StoryQuestion } from './Story';
 import { isScriptUnit, lexMap } from '../content/index';
+import { useBack } from './back';
 
 const buzz = (ms: number) => {
   try {
@@ -216,6 +217,8 @@ export function Session({
     savePartial();
     onExit();
   };
+  // the phone's back button: leave the lesson (saved), or close the summary
+  useBack(true, () => (summary ? onExit() : leave()));
 
   const finish = (q: Step[]) => {
     const now = new Date();
@@ -271,7 +274,7 @@ export function Session({
         // sticky buffer: comes back a few items later, in a different format, at most once
         // per session (a second miss is left to the long-term scheduler, no endless loops)
         if (!step.retry) {
-          q = insertRetry(queue, i, mutateForRetry(pack, step, Math.random, unitId));
+          q = insertRetry(queue, i, mutateForRetry(pack, step, Math.random, unitId, new Set([...base.current.introduced, ...queue.flatMap((x) => (x.kind === 'prime' ? x.lexIds : []))])));
           setQueue(q);
         }
       }

@@ -8,9 +8,9 @@
     "can_do": "I can greet people politely, thank them and say goodbye.",
     "lexicon_ids": [
       "pa_s_hello",
-      "pa01_ji",
-      "pa_s_dhanvaad",
       "pa01_aahlao",
+      "pa_s_dhanvaad",
+      "pa01_ji",
       "pa01_shukriya",
       "pa01_haanji",
       "pa01_nahinji",
@@ -245,13 +245,13 @@
     },
     "mini_dialogues": [
       {
-        "scene": "Bittu says hello at his tea stall.",
+        "scene": "Bittu says hello and hands you a cup of tea.",
         "start": "n1",
         "nodes": [
           {
             "id": "n1",
             "speaker": "🧑‍🍳",
-            "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+            "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
             "en": "Hello!",
             "choices": [
               {
@@ -287,14 +287,15 @@
               }
             ],
             "alt": {
-              "Phonetic": "sat sri akaal!"
+              "Phonetic": "sat sri akaal ji!"
             }
           },
           {
             "id": "n2",
             "speaker": "🧑‍🍳",
-            "line": "ਧੰਨਵਾਦ ਜੀ!",
-            "en": "Thank you!",
+            "line": "ਆਹ ਲਓ ਜੀ!",
+            "en": "Here you go!",
+            "visual": "☕",
             "choices": [
               {
                 "fit": "ok",
@@ -306,36 +307,37 @@
                 }
               },
               {
-                "fit": "no",
-                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
-                "en": "Hello!",
-                "feedback": "You already said hello. He is thanking you.",
-                "next": "n2",
+                "fit": "meh",
+                "text": "ਧੰਨਵਾਦ!",
+                "en": "Thanks!",
+                "feedback": "Add ਜੀ (ji) to be polite.",
+                "recast": "ਧੰਨਵਾਦ ਜੀ!",
+                "recast_en": "Thank you!",
+                "next": null,
                 "alt": {
-                  "Phonetic": "sat sri akaal!"
+                  "Phonetic": "tànnvaad!"
                 }
               },
               {
                 "fit": "no",
                 "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
                 "en": "Hello!",
-                "feedback": "That answers \"Hello!\", not this.",
+                "feedback": "You already said hello. He is handing you tea: say thanks.",
                 "next": "n2",
                 "alt": {
                   "Phonetic": "sat sri akaal ji!"
                 }
               }
             ],
-            "visual": "💵",
             "alt": {
-              "Phonetic": "tànnvaad ji!"
+              "Phonetic": "aah lao ji!"
             }
           }
         ],
         "id": "pa01_salaam_m1",
         "requires": [
           "pa_s_hello",
-          "pa01_ji",
+          "pa01_aahlao",
           "pa_s_dhanvaad"
         ]
       },

@@ -5,18 +5,19 @@ import { matchSpeech, passes, type MatchResult } from '../engine/match';
 import { sfx } from '../audio/sfx';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, Cue, Details, DontKnow, English, FaintText, Phonetic, PushToTalk, ScriptText, SpeakerButton, tenseChip, usePlayer, useText, Visual } from './common';
+import { Continue, Cue, Details, DontKnow, English, FaintText, Phonetic, PushToTalk, ScriptText, SpeakerButton, tenseChip, useHeardText, usePlayer, useText, Visual } from './common';
 import type { Done } from './exercises';
 
 /** What was heard, word by word: green = understood, amber = not caught. */
 export function HeardLine({ m }: { m: MatchResult }) {
+  const shown = useHeardText();
   return (
     <div className="heard">
-      <span className="heard-label">Heard:</span> “{m.heard || '…'}”
+      <span className="heard-label">Heard:</span> “{shown(m.heard) || '…'}”
       <div className="word-chips">
         {m.words.map((w, i) => (
           <span key={i} className={`chip ${w.ok ? 'ok' : 'miss'}`}>
-            {w.word}
+            {shown(w.word)}
           </span>
         ))}
       </div>

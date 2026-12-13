@@ -2,6 +2,7 @@ import { Children, cloneElement, isValidElement, useEffect, useRef, useState, ty
 import type { Form, Lexeme, ScriptId } from '../content/schema';
 import { formVisual, inScript, mixedPhonetic, phoneticFirst, phoneticOf, singlePicture } from '../content/index';
 import { isGurmukhi } from '../content/translit';
+import { devanagariToGurmukhi } from '../engine/match';
 import { speak, stopSpeaking, whenQuiet } from '../audio/tts';
 import { myFlags, toggleFlag } from '../engine/store';
 import { listen, markRecorderConflict, recognitionSupported, type ListenResult } from '../audio/listen';
@@ -64,6 +65,13 @@ function spell(node: ReactNode, f: (t: string) => string): ReactNode {
 export function Mixed({ text }: { text: string }) {
   const { pack, script } = useApp();
   return <>{phoneticFirst(pack, script) ? mixedPhonetic(pack, text) : text}</>;
+}
+
+/** What speech recognition heard, shown like the course text: in the easy spelling when that comes first
+ *  (Chrome's Punjabi recogniser answers in Gurmukhi, sometimes in Hindi script). */
+export function useHeardText() {
+  const { pack, script } = useApp();
+  return (t: string) => (phoneticFirst(pack, script) ? mixedPhonetic(pack, devanagariToGurmukhi(t)) : t);
 }
 
 /** Returns a function that plays an item and a flag for "currently playing". */
@@ -274,6 +282,7 @@ export function PushToTalk({
     setStateRaw(v);
   };
   const [partial, setPartial] = useState('');
+  const shown = useHeardText();
   const [retrying, setRetrying] = useState(false);
   const session = useRef<ReturnType<typeof listen> | null>(null);
   const pressedAt = useRef(0);
@@ -378,7 +387,7 @@ export function PushToTalk({
         {state === 'starting'
           ? 'Starting the mic…'
           : state === 'listening'
-            ? partial || (retrying ? 'Once more, speak now…' : 'Speak now…')
+            ? shown(partial) || (retrying ? 'Once more, speak now…' : 'Speak now…')
             : state === 'thinking'
               ? 'One moment…'
               : label}

@@ -100,46 +100,55 @@ async function startRecorder(): Promise<{ stop: () => Promise<Blob | null> } | n
   }
 }
 
+/** How long the mic waits for the learner to start talking, and how long a pause ends the answer. */
+export const LISTEN_WAIT_MS = 8000;
+export const LISTEN_PAUSE_MS = 1600;
+export const LISTEN_MAX_MS = 15000;
+
+/**
+ * Listen for one answer. Phones end recognition by themselves after a very short silence (often before a
+ * learner has started), so recognition runs continuously and restarts if it ends early; the answer ends
+ * after a pause of LISTEN_PAUSE_MS once something was heard, after LISTEN_WAIT_MS of nothing, or on stop().
+ */
 export function listen(lang: string, onPartial?: (t: string) => void, onStart?: () => void): Listening {
   const C = Ctor();
   let stopFn = () => {};
   const result = new Promise<ListenResult>((resolve) => {
     if (!C) return resolve({ transcripts: [], recording: null, error: 'other', rawError: 'unsupported', usedRecorder: false });
-    const rec = new C();
-    rec.lang = lang;
-    rec.interimResults = true;
-    rec.maxAlternatives = 5;
-    rec.continuous = false;
-    const finals: string[] = [];
+    const finals: string[] = []; // best alternatives of the last final result
+    const said: string[] = []; // best transcript of each finished stretch of speech, in order
     let partial = '';
     let error: ListenResult['error'];
     let rawError: string | undefined;
     const recorderP = startRecorder();
+    const t0 = Date.now();
+    let done = false; // no more restarts
     let ended = false;
-    rec.onstart = () => onStart?.();
+    let started = false;
+    let rec: InstanceType<RecCtor> | null = null;
+    let pauseTimer: ReturnType<typeof setTimeout> | null = null;
+    const heardSomething = () => said.length > 0 || partial.trim() !== '';
 
-    rec.onresult = (e) => {
-      partial = '';
-      for (let i = 0; i < e.results.length; i++) {
-        const r = e.results[i];
-        if (r.isFinal) for (let k = 0; k < r.length; k++) finals.push(r[k].transcript);
-        else partial += r[0].transcript;
-      }
-      onPartial?.(partial || finals[0] || '');
-    };
-    rec.onerror = (e) => {
-      rawError = e.error;
-      error = e.error === 'no-speech' ? 'no-speech' : e.error === 'not-allowed' ? 'not-allowed' : e.error === 'network' ? 'network' : 'other';
-      // Some phones can't share the mic between recognition and a recorder.
-      if (e.error === 'audio-capture') markRecorderConflict();
-    };
-    rec.onend = async () => {
+    const finish = async () => {
       if (ended) return;
       ended = true;
+      done = true;
+      if (pauseTimer) clearTimeout(pauseTimer);
+      clearTimeout(waitTimer);
+      clearTimeout(maxTimer);
+      try {
+        rec?.abort();
+      } catch {
+        /* already stopped */
+      }
       const recorder = await recorderP;
       const recording = recorder ? await recorder.stop() : null;
+      // whole answer = every stretch joined; its alternatives vary only the last stretch
+      const head = said.slice(0, -1).join(' ');
+      const lastAlts = finals.length ? finals : partial ? [partial] : said.length ? [said[said.length - 1]] : [];
+      const extra = partial && finals.length ? [partial] : [];
       // an empty "final" result means nothing was heard: treat it as no speech, not as a wrong answer
-      const transcripts = (finals.length ? finals : partial ? [partial] : []).map((x) => x.trim()).filter(Boolean);
+      const transcripts = [...new Set([...lastAlts, ...extra].map((x) => `${head} ${x}`.trim()).filter(Boolean))];
       resolve({
         transcripts,
         recording,
@@ -148,19 +157,86 @@ export function listen(lang: string, onPartial?: (t: string) => void, onStart?: 
         usedRecorder: !!recorder,
       });
     };
-    stopFn = () => {
+    const stopSoon = () => {
+      if (pauseTimer) clearTimeout(pauseTimer);
+      pauseTimer = setTimeout(finish, LISTEN_PAUSE_MS);
+    };
+    const waitTimer = setTimeout(() => !heardSomething() && finish(), LISTEN_WAIT_MS);
+    const maxTimer = setTimeout(finish, LISTEN_MAX_MS);
+
+    const startOne = () => {
+      if (done) return;
+      const r = new C();
+      rec = r;
+      r.lang = lang;
+      r.interimResults = true;
+      r.maxAlternatives = 5;
+      r.continuous = true;
+      r.onstart = () => {
+        if (!started) {
+          started = true;
+          onStart?.();
+        }
+      };
+      r.onresult = (e) => {
+        partial = '';
+        for (let i = 0; i < e.results.length; i++) {
+          const res = e.results[i];
+          if (res.isFinal) {
+            const alts: string[] = [];
+            for (let k = 0; k < res.length; k++) alts.push(res[k].transcript.trim());
+            const best = alts[0];
+            // continuous mode re-reports earlier finals on some browsers: keep each once
+            if (best && said[said.length - 1] !== best && !said.includes(best)) {
+              said.push(best);
+              finals.splice(0, finals.length, ...alts.filter(Boolean));
+            }
+          } else partial += res[0].transcript;
+        }
+        onPartial?.([...said, partial].filter(Boolean).join(' '));
+        stopSoon(); // a pause after this ends the answer
+      };
+      r.onerror = (e) => {
+        rawError = e.error;
+        error = e.error === 'no-speech' ? 'no-speech' : e.error === 'not-allowed' ? 'not-allowed' : e.error === 'network' ? 'network' : 'other';
+        // Some phones can't share the mic between recognition and a recorder.
+        if (e.error === 'audio-capture') markRecorderConflict();
+        if (e.error === 'not-allowed' || e.error === 'network' || e.error === 'audio-capture') done = true;
+      };
+      r.onend = () => {
+        if (rec !== r) return;
+        // ended early (phones stop after a short silence): carry on listening until the learner is done
+        if (partial.trim() && !said.includes(partial.trim())) {
+          said.push(partial.trim());
+          finals.splice(0, finals.length);
+          partial = '';
+        }
+        if (done || ended) return void finish();
+        if (heardSomething()) return; // the pause timer finishes the answer
+        if (Date.now() - t0 < LISTEN_WAIT_MS - 300) setTimeout(startOne, 100);
+        else finish();
+      };
       try {
-        rec.stop();
+        r.start();
+      } catch {
+        done = true;
+        if (!said.length) {
+          rawError = rawError ?? 'start-failed';
+          error = error ?? 'other';
+        }
+        finish();
+      }
+    };
+    stopFn = () => {
+      done = true;
+      try {
+        rec?.stop(); // gives the last words as a final result, then onend finishes
       } catch {
         /* already stopped */
       }
+      setTimeout(finish, 1200); // safety net
     };
-    try {
-      rec.start();
-    } catch {
-      ended = true;
-      resolve({ transcripts: [], recording: null, error: 'other', rawError: 'start-failed', usedRecorder: false });
-    }
+    startOne();
   });
   return { stop: () => stopFn(), result };
 }

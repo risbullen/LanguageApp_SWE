@@ -13,6 +13,7 @@ import { SettingsScreen } from './ui/Settings';
 import { Shop } from './ui/Shop';
 import { onVoiceSource, setVoicesOff, unlockAudio, type VoiceSource } from './audio/tts';
 import { sfx } from './audio/sfx';
+import { useBack } from './ui/back';
 
 type Tab = 'home' | 'shop' | 'settings';
 
@@ -39,6 +40,10 @@ export default function App() {
   };
 
   const [voice, setVoice] = useState<VoiceSource | null>(null);
+  // the phone's back button steps back inside the app (a lesson handles its own back: save and leave)
+  useBack(!!unit && !inLesson, () => openUnit(null));
+  useBack(!unit && tab !== 'home', () => setTab('home'));
+  useBack(picking && !!learner, () => setPicking(false));
 
   useEffect(() => setProgress(loadProgress(pack.pack_id)), [pack.pack_id, learner]);
   const pickLearner = (name: string) => {

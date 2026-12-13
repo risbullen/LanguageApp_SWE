@@ -41,7 +41,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3'),
             handler: 'CacheFirst',
-            options: { cacheName: 'audio', expiration: { maxEntries: 6000 } },
+            options: { cacheName: 'audio-v2', expiration: { maxEntries: 6000 } },
           },
           {
             urlPattern: ({ url }) => url.origin.includes('fonts.g'),

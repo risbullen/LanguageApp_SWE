@@ -2,7 +2,8 @@ import type { Pack, Lexeme, Unit } from '../content/schema';
 import { lexMap } from '../content/index';
 import type { Progress } from './store';
 import { isDue } from './scheduler';
-import { usableCombos } from './vocab';
+import { knownTokens, unknownWords, usableCombos } from './vocab';
+import { sprintSentences } from './sprint';
 import { dialogueUnknown } from './curriculum';
 
 /**
@@ -125,19 +126,33 @@ function suffixOf(l: Lexeme, tag: string): string {
  * Hear a word, pick its picture among 4. The grid shows pictures only, so every option needs a
  * different picture: same-unit words first, then words from earlier units, then any.
  */
-function listenPick(pack: Pack, lexId: string, rng: Rng): Exercise {
+/**
+ * Hear a word, pick its picture. The other pictures are words the learner has already met
+ * (`known`), so a choice never shows a word that hasn't been taught. Only if fewer than two
+ * met words have a different picture does it borrow the unit's (or earlier units') other words.
+ */
+function listenPick(pack: Pack, lexId: string, rng: Rng, known?: Set<string>): Exercise {
   const lexs = lexMap(pack);
   const lex = lexs.get(lexId)!;
   const unit = pack.units.find((u) => u.lexicon_ids.includes(lexId));
   const order = pack.units.map((u) => u.id);
   const ui = unit ? order.indexOf(unit.id) : -1;
   const earlier = pack.units.slice(0, Math.max(0, ui)).flatMap((u) => u.lexicon_ids);
-  const tiers = [unit?.lexicon_ids ?? [], earlier, pack.lexicon.map((l) => l.id)];
+  const all = pack.lexicon.map((l) => l.id);
+  const known_ = (id: string) => !known || known.has(id);
+  // met words first (up to 3 others); words not met yet only if fewer than 2 could be found
+  const tiers: [string[], number][] = [
+    [(unit?.lexicon_ids ?? []).filter(known_), 3],
+    [earlier.filter(known_), 3],
+    [all.filter(known_), 3],
+    [unit?.lexicon_ids ?? [], 2],
+    [earlier, 2],
+  ];
   const pics = new Set([lex.visual]);
   const picked: string[] = [];
-  for (const tier of tiers)
+  for (const [tier, upTo] of tiers)
     for (const id of shuffle(tier, rng)) {
-      if (picked.length === 3) break;
+      if (picked.length >= upTo) break;
       const o = lexs.get(id);
       if (!o || id === lexId || picked.includes(id) || pics.has(o.visual) || (o.pos === 'letter') !== (lex.pos === 'letter')) continue;
       pics.add(o.visual);
@@ -145,6 +160,8 @@ function listenPick(pack: Pack, lexId: string, rng: Rng): Exercise {
     }
   return { kind: 'listen_pick', lexId, tag: firstForm(lex).tag, options: shuffle([lexId, ...picked], rng) };
 }
+
+const listenPickKnown = (pack: Pack, lexId: string, rng: Rng, known?: Set<string>) => listenPick(pack, lexId, rng, known);
 
 /** Say the other form: "en hund" + 🐕🐕 → "hundar". Needs both forms and a picture cue for the target. */
 function transform(pack: Pack, lexId: string, tags: [string, string] | undefined, rng: Rng): Exercise | null {
@@ -211,7 +228,8 @@ export function spellsInScript(pack: Pack, unitId: string): boolean {
   return !!course?.unit_ids.some((id) => pack.units.find((u) => u.id === id)?.lexicon_ids.some((l) => lex.get(l)?.pos === 'letter'));
 }
 
-function reviewExercise(pack: Pack, lexId: string, level: number, rng: Rng, spell = true): Exercise {
+function reviewExercise(pack: Pack, lexId: string, level: number, rng: Rng, spell = true, known?: Set<string>): Exercise {
+  const listenPick = (p: Pack, id: string, r: Rng) => listenPickKnown(p, id, r, known);
   const lex = lexMap(pack).get(lexId)!;
   // letters: "which letter makes this sound?" or "how does this letter sound?" — never build a
   // letter from itself, and never say a lone letter (no word to recognise)
@@ -267,6 +285,11 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
 
   const spell = spellsInScript(pack, unit.id);
   const fresh = unit.lexicon_ids.filter((id) => !introduced.has(id)).slice(0, maxNew);
+  // everything the learner will have met once this lesson's new words are primed
+  const metNow = new Set([...introduced, ...fresh]);
+  const metTokens = knownTokens(pack, metNow);
+  // the grammar tip shows example sentences: only once every word in them has been met
+  const tipReady = (unit.tip_examples ?? []).every((e) => unknownWords(e[0], metTokens).length === 0);
   let due = pack.lexicon
     .map((l) => l.id)
     .filter((id) => !fresh.includes(id) && isDue(progress.cards[id], now))
@@ -281,7 +304,7 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   if (fresh.length) ex.push({ kind: 'prime', lexIds: fresh });
 
   // 2 · referential input: hear → pick the picture (new words)
-  for (const id of shuffle(fresh, rng)) ex.push(listenPick(pack, id, rng));
+  for (const id of shuffle(fresh, rng)) ex.push(listenPick(pack, id, rng, metNow));
 
   // 2b · structured input on the unit's grammar contrast, then the micro-rule (once)
   const gf = unit.grammar_focus;
@@ -294,8 +317,8 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
     const hasPair = (unit.minimal_pairs ?? []).some((p) => p[0].text !== p[1].text);
     for (const id of sample(cands, hasPair ? 1 : 2, rng))
       ex.push({ kind: 'structured', lexId: id, tags: gf.contrast, answer: rng() < 0.5 ? 0 : 1 });
-    if (cands.length && !progress.rulesSeen.includes(unit.id)) ex.push({ kind: 'rule', unitId: unit.id });
-  } else if (unit.tip && !progress.rulesSeen.includes(unit.id)) {
+    if (cands.length && tipReady && !progress.rulesSeen.includes(unit.id)) ex.push({ kind: 'rule', unitId: unit.id });
+  } else if (unit.tip && tipReady && !progress.rulesSeen.includes(unit.id)) {
     ex.push({ kind: 'rule', unitId: unit.id });
   }
 
@@ -313,7 +336,7 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   // reviews, format chosen by memory stability + recent success
   for (const id of due) {
     const card = progress.cards[id];
-    ex.push(reviewExercise(pack, id, reviewLevel(card?.stability ?? 0, progress.recent), rng, spell));
+    ex.push(reviewExercise(pack, id, reviewLevel(card?.stability ?? 0, progress.recent), rng, spell, metNow));
   }
 
   // 3 · scaffolded retrieval: one word built from tiles, one ending/article cloze.
@@ -377,17 +400,22 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   const midMini = capstoneSafe ? minis[0] : minis[1];
   if (midMini) ex.push({ kind: 'dialogue', unitId: unit.id, dialogueId: midMini.id });
 
+  // (sprint, open talk and story also need every word in them met: a learner who skipped ahead
+  //  to this unit gets them once the earlier words are known)
+  const allMet = (texts: string[]) => texts.every((t) => unknownWords(t, metTokens).length === 0);
+
   // fluency: once every word of the unit is known, a timed speaking sprint (no corrections)
-  if (capstoneReady && unit.lexicon_ids.length >= 4 && !unit.story) ex.push({ kind: 'fluency' });
+  if (capstoneReady && unit.lexicon_ids.length >= 4 && !unit.story && allMet(sprintSentences(pack, unit.id).map((x) => x.text))) ex.push({ kind: 'fluency' });
 
   // open talk: a question to answer freely (only once the whole unit is known)
-  if (capstoneReady && unit.prompts?.length) ex.push({ kind: 'free_talk', unitId: unit.id, prompt: Math.floor(rng() * unit.prompts.length) });
+  const talkable = (unit.prompts ?? []).map((pr, i) => [pr, i] as const).filter(([pr]) => allMet([pr.text, ...pr.models]));
+  if (capstoneReady && talkable.length) ex.push({ kind: 'free_talk', unitId: unit.id, prompt: talkable[Math.floor(rng() * talkable.length)][1] });
 
   // 6 · end with a conversation
   if (endDialogue) ex.push(endDialogue);
 
   // story units: once every word is known, the story comes first, then questions answered out loud
-  if (capstoneReady && unit.story) {
+  if (capstoneReady && unit.story && allMet([...unit.story.sentences.map((x) => x.text), ...unit.story.questions.flatMap((q) => [q.text, ...q.answers.flat()])])) {
     const qs = shuffle(unit.story.questions.map((_, i) => i), rng).slice(0, 4);
     const at = ex[0]?.kind === 'prime' ? 1 : 0;
     ex.splice(at, 0, { kind: 'story', unitId: unit.id }, ...qs.map((q) => storyQ(unit, q, rng)));
@@ -423,7 +451,7 @@ export function balanceMix(
   const make: Record<Family, () => Exercise | null> = {
     listen: () => {
       const id = shuffle(words, ctx.rng).find((w) => !used('listen_pick', w));
-      if (id) return listenPick(pack, id, ctx.rng);
+      if (id) return listenPick(pack, id, ctx.rng, ctx.known);
       const c = usableCombos(pack, unit, ctx.known, 'listen').find((i) => !ex.some((e) => e.kind === 'combo_listen' && e.combo === i));
       return c === undefined ? null : comboListen(pack, unit.id, c, ctx.rng);
     },
@@ -493,7 +521,9 @@ export function lexOf(e: Exercise): string | null {
  * After a failure, the item comes back in a DIFFERENT format (constrained / receptive),
  * so the retry is real retrieval and not pattern-matching on the same screen.
  */
-export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random, unitId?: string): Exercise {
+/** A failed step comes back in another format; `known` = the words met so far (for picture choices). */
+export function mutateForRetry(pack: Pack, e: Exercise, rng: Rng = Math.random, unitId?: string, known?: Set<string>): Exercise {
+  const listenPick = (p: Pack, id: string, r: Rng) => listenPickKnown(p, id, r, known);
   if ('lexId' in e && lexMap(pack).get(e.lexId)?.pos === 'letter')
     return e.kind === 'listen_pick' ? (readIt(pack, e.lexId, rng) ?? e) : listenPick(pack, e.lexId, rng);
   // phonetics-first path: nothing is spelled from script letters, so retries use sound instead

@@ -67,14 +67,41 @@ export function unitOrder(pack: Pack): string[] {
  * Combination sentences of a unit the learner can take on now. To build: every unit word in it is known.
  * To listen: at least one known unit word and at most one new one (heard in context, like real life).
  */
+/** Every word (token) a learner who knows these lexemes has met: their forms, `also` and article, plus names. */
+export function knownTokens(pack: Pack, known: Iterable<string>): Set<string> {
+  const lex = new Map(pack.lexicon.map((l) => [l.id, l]));
+  const out = new Set<string>();
+  const add = (s: string) => tokens(s.replace(/…/g, ' ')).forEach((t) => out.add(t));
+  for (const n of [...pack.proper_nouns, ...Object.values(pack.characters)]) add(n);
+  for (const id of known) {
+    const l = lex.get(id);
+    if (!l) continue;
+    l.forms.forEach((f) => add(f.text));
+    (l.also ?? []).forEach(add);
+    if (l.article) out.add(l.article.toLowerCase());
+  }
+  return out;
+}
+
+/** Words of a text the learner hasn't met yet (empty = safe to show or test). */
+export function unknownWords(text: string, known: Set<string>): string[] {
+  return tokens(text.replace(/…/g, ' ')).filter((t) => /[\p{L}\p{N}]/u.test(t) && !known.has(t));
+}
+
+/**
+ * Combination sentences a lesson can use: at least one of the unit's own words, and every word
+ * already met (v0.16: not even one new word in a sentence to hear; a sentence never teaches).
+ * (`mode` is kept for callers; both modes now need every word known.)
+ */
 export function usableCombos(pack: Pack, unit: Unit, known: Set<string>, mode: 'build' | 'listen' = 'build'): number[] {
+  void mode;
   const own = new Set(unit.lexicon_ids);
+  const tok = knownTokens(pack, known);
   return unit.combos
     .map((c, i) => [c, i] as const)
     .filter(([c]) => {
       const used = [...wordsIn(pack, c.text)].filter((id) => own.has(id));
-      const unknown = used.filter((id) => !known.has(id)).length;
-      return used.length > unknown && unknown <= (mode === 'build' ? 0 : 1);
+      return used.length > 0 && used.every((id) => known.has(id)) && unknownWords(c.text, tok).length === 0;
     })
     .map(([, i]) => i);
 }

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { graphemes } from '../content/index';
-import { Continue, English, FlagButton, Mixed, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, useText } from './common';
+import { Continue, English, FlagButton, Mixed, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, useHeardText, usePlayer, useText } from './common';
 import type { Done } from './exercises';
 import { speak } from '../audio/tts';
 import { recognitionSupported, type ListenResult } from '../audio/listen';
@@ -28,6 +28,7 @@ interface Line {
 
 /* ───────────── 6 · Communicative capstone: a short branching conversation ───────────── */
 export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialogue' }>; onDone: Done }) {
+  const shown = useHeardText();
   const { pack, script, settings } = useApp();
   const t = useText();
   const { play } = usePlayer();
@@ -110,7 +111,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
       node!.choices.map((c) => (c.spoken ? [c.text, c.spoken] : c.text)),
       r.transcripts,
     );
-    if (!picked) return setMiss(r.transcripts[0] ? `Heard “${r.transcripts[0]}”. That's not one of the answers. Try again, or tap one.` : 'Didn’t catch that. Try again, or tap an answer.');
+    if (!picked) return setMiss(r.transcripts[0] ? `Heard “${shown(r.transcripts[0])}”. That's not one of the answers. Try again, or tap one.` : 'Didn’t catch that. Try again, or tap an answer.');
     choose(picked.index, picked.match.heard);
   };
 
@@ -152,7 +153,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
                 {line.spoken && !hide && <p className="spoken-form">🗣️ {line.spoken}</p>}
                 {/* English once that turn is over, to confirm what was said (right away for a hard new language) */}
                 {(!isCurrent || (pack.dialogue_support === 'english' && !hide)) && <English text={line.en} />}
-                {line.heard && <p className="bubble-note">🎤 “{line.heard}”</p>}
+                {line.heard && <p className="bubble-note">🎤 “{shown(line.heard)}”</p>}
                 {line.register && <span className="register-tag">{line.register}</span>}
                 {line.note && (
                   <p className="bubble-note">

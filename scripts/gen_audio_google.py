@@ -17,6 +17,8 @@ so the voices can be auditioned in the app (Settings → Voices).
 import base64
 import json
 import os
+import shutil
+import subprocess
 import sys
 import threading
 import time
@@ -28,6 +30,42 @@ from pathlib import Path
 API = os.environ.get("TTS_API_BASE", "https://texttospeech.googleapis.com/v1")  # override only for tests
 LANG_CODES = {"sv": "sv-SE", "pa": "pa-IN"}
 VOICES_PER_LANG = int(os.environ.get("TTS_VOICES", "8"))  # half women, half men: different speakers train the ear
+# new lines get only the first N speakers (tts-voices.json lists a woman and a man first); clips of the
+# other speakers are kept where they already exist, but never paid for again
+REQUIRED_VOICES = int(os.environ.get("TTS_REQUIRED_VOICES", "2"))
+# silence added before (and after) every clip: phones often swallow the first few hundred ms of a sound,
+# which made short words like "Ja" or "ji" come out as a click
+PAD_BEFORE_MS, PAD_AFTER_S = 350, 0.15
+PAD_LOG = "padded.txt"
+
+
+def pad_clip(f: Path) -> bool:
+    tmp = f.with_name(f.name + ".pad.mp3")
+    r = subprocess.run(
+        ["ffmpeg", "-v", "error", "-y", "-i", str(f), "-af", f"adelay={PAD_BEFORE_MS}:all=1,apad=pad_dur={PAD_AFTER_S}",
+         "-ac", "1", "-b:a", "40k", str(tmp)],
+        capture_output=True,
+    )
+    if r.returncode or not tmp.exists() or tmp.stat().st_size < 200:
+        tmp.unlink(missing_ok=True)
+        return False
+    tmp.replace(f)
+    return True
+
+
+def pad_all(lang_dir: Path) -> None:
+    """Pad every clip not padded yet (a list of done files is kept, so it runs once per clip; no API cost)."""
+    if not shutil.which("ffmpeg"):
+        print(f"{lang_dir.name}: ffmpeg not found; clips not padded")
+        return
+    log = lang_dir / PAD_LOG
+    done = set(log.read_text().split()) if log.exists() else set()
+    todo = [f for f in lang_dir.glob("*.mp3") if f.name not in done]
+    with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as pool:
+        ok = [f.name for f, good in zip(todo, pool.map(pad_clip, todo)) if good]
+    current = {f.name for f in lang_dir.glob("*.mp3")}
+    log.write_text("\n".join(sorted((done | set(ok)) & current)))
+    print(f"{lang_dir.name}: padded {len(ok)} clips with {PAD_BEFORE_MS} ms of silence ({len(todo) - len(ok)} failed)", flush=True)
 # Preferred Chirp 3 HD voices if available (clear, natural); otherwise picked automatically.
 PREFERRED = ["Aoede", "Kore", "Charon", "Puck", "Leda", "Fenrir", "Zephyr", "Orus"]
 CONFIG = Path(__file__).with_name("tts-voices.json")
@@ -275,12 +313,13 @@ def main() -> None:
                     f.unlink()
             for t in tmp:
                 t.rename(t.with_name(t.name[: -len(".tmp")]))
+            (lang_dir / PAD_LOG).unlink(missing_ok=True)  # file names moved: check the padding afresh
             print(f"{lang}: voices changed, kept {len(moves)} of {len(before)} speakers' clips")
         marker.write_text(json.dumps(voices))
 
         # text by text (all voices of one line before the next), so a stopped run leaves whole lines ready
         # (first every line with 4 speakers, then the extra speakers: no line waits for voice 8)
-        jobs = [(i, v, t) for t in items for i, v in enumerate(voices) if not (lang_dir / f"{t['key']}.{i}.mp3").exists()]
+        jobs = [(i, v, t) for t in items for i, v in enumerate(voices[:REQUIRED_VOICES]) if not (lang_dir / f"{t['key']}.{i}.mp3").exists()]
         jobs.sort(key=lambda j: 0 if j[0] < 4 else 1)
         errors = []
         capped = [0]
@@ -307,6 +346,7 @@ def main() -> None:
         if capped[0]:
             print(f"{lang}: monthly cap of {MONTH_CAP} characters reached; {capped[0]} clips wait for next month (the app uses the Google voice meanwhile)")
         save_usage()
+        pad_all(lang_dir)
         # a line is playable as soon as voice 0 exists; "partial" says how many voices a line has so far
         # a line is playable once any voice has it; "partial" lists which voices a line has so far
         have = {}
@@ -325,7 +365,7 @@ def main() -> None:
         text_of = {t["key"]: t["text"] for t in items}
         sizes = sorted((f.stat().st_size, f.name) for f in lang_dir.glob("*.mp3"))
         print(f"{lang}: {len(stale)} old clips removed; shortest: " + ", ".join(f"{text_of[name.split('.')[0]]} ({n} B)" for n, name in sizes[:6]))
-        print(f"{lang}: {chars} characters billed, {len(keys) - len(manifest[lang]['partial'])} of {len(items)} texts ready with all {len(voices)} voices ({len(keys)} playable)", flush=True)
+        print(f"{lang}: {chars} characters billed, {len(keys) - len(manifest[lang]['partial'])} of {len(items)} texts ready with all {len(voices)} voices, {sum(1 for v in have.values() if len(v) >= min(REQUIRED_VOICES, len(voices)))} with the required {REQUIRED_VOICES} ({len(keys)} playable)", flush=True)
 
     manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
 

@@ -6,7 +6,7 @@ import { tokens } from '../engine/vocab';
 import { sfx } from '../audio/sfx';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, DontKnow, English, FlagButton, PushToTalk, ScriptText, SpeakerButton, TapWords, usePlayer, Visual } from './common';
+import { Continue, DontKnow, English, FlagButton, PushToTalk, ScriptText, SpeakerButton, TapWords, useHeardText, usePlayer, Visual } from './common';
 import { HeardLine } from './Speak';
 import type { Done } from './exercises';
 
@@ -162,6 +162,7 @@ export function StoryQuestion({ step, onDone }: P<'story_q'>) {
 
 /* ───────────── Open talk: answer freely with what you know; model answers afterwards ───────────── */
 export function FreeTalk({ step, onDone }: P<'free_talk'>) {
+  const shown = useHeardText();
   const { pack, script } = useApp();
   const unit = pack.units.find((u) => u.id === step.unitId)!;
   const p = unit.prompts![step.prompt];
@@ -201,7 +202,7 @@ export function FreeTalk({ step, onDone }: P<'free_talk'>) {
       {heard !== null && heard !== '' && (
         <div className={`reveal ${good ? 'good' : 'fix'}`} role="status">
           <div className="reveal-head">{good ? 'Well said!' : 'Good try! Use a few more words you know.'}</div>
-          <p>“{heard}”</p>
+          <p>“{shown(heard)}”</p>
           {used.length > 0 && (
             <div className="word-chips">
               {used.map((w) => (

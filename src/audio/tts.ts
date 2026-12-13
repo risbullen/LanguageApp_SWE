@@ -72,6 +72,7 @@ export function playClip(url: string, rate = 1): Promise<boolean> {
 }
 if (typeof window !== 'undefined') loadManifest();
 let fileFailures = 0;
+let fileSkips = 0; // after 3 failures in a row, files are still tried every 4th time (the network may be back)
 
 let lastSource: VoiceSource | null = null;
 let googleFailures = 0;
@@ -229,8 +230,10 @@ async function speakFile(text: string, lang: string, rate: number): Promise<bool
   lastIndex[base] = index;
   const url = `./audio/${base}/${key}.${index}.mp3`;
   lastSpeakerInfo = { index, total: entry.voices, name: shortVoiceName(entry.names[index] ?? '') };
-  const ok = await playUrl(url, rate, 3000);
-  if (!ok) fileFailures++;
+  // slow phone networks: give a clip time to load (a slow load is not a broken file)
+  const ok = await playUrl(url, rate, 7000);
+  if (ok) fileFailures = 0;
+  else fileFailures++;
   return ok;
 }
 
@@ -295,7 +298,7 @@ function speakGoogle(text: string, lang: string, rate: number): Promise<boolean>
 export function speak(text: string, lang: string, opts: { rate?: number } = {}): Promise<VoiceSource> {
   const rate = opts.rate ?? 0.9;
   const run = async (): Promise<VoiceSource> => {
-    if (fileFailures < 3) {
+    if (fileFailures < 3 || ++fileSkips % 4 === 0) {
       if (await speakFile(text, lang, rate + 0.1)) {
         report('file');
         return 'file';

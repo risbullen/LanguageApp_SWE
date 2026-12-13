@@ -84,7 +84,9 @@ describe('v0.14 lessons', () => {
         for (const s of lesson)
           if (s.kind === 'listen_pick') {
             const pics = s.options.map((id) => lex.get(id)!.visual);
-            expect(new Set(pics).size, `${s.unitId}: ${pics.join(' ')}`).toBe(4);
+            // 3–4 cards: other pictures are words already met (v0.16), all different
+            expect(new Set(pics).size, `${s.unitId}: ${pics.join(' ')}`).toBe(pics.length);
+            expect(pics.length).toBeGreaterThanOrEqual(3);
           }
     });
   });

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useApp } from '../ctx';
 import { ScriptText, usePlayer } from './common';
+import { useBack } from './back';
 
 /** Open the sound guide from anywhere (the ⓘ next to a phonetic spelling, Settings, a tip). */
 export const openSoundGuide = () => window.dispatchEvent(new Event('open-sound-guide'));
@@ -54,6 +55,7 @@ export function SoundGuide() {
   const { pack } = useApp();
   const [open, setOpen] = useState(false);
   const { play } = usePlayer();
+  useBack(open, () => setOpen(false));
   useEffect(() => {
     const on = () => setOpen(true);
     window.addEventListener('open-sound-guide', on);
