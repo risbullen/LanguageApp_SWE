@@ -96,6 +96,7 @@ export const sayOf = (f: { text: string; say?: string }) => f.say ?? f.text;
 /** One picture for a word: its emoji if it's a single picture and not just the word in its own script. */
 export function singlePicture(lex: Lexeme): string | null {
   const v = lex.visual.trim();
+  if (/^pic:[a-z0-9-]+$/.test(v)) return v; // a drawing (src/ui/pics.tsx)
   if (!v || lex.pos === 'letter' || lex.forms.some((f) => f.text === v)) return null;
   if (/\p{L}/u.test(v)) return null; // script, not a picture
   return graphemes(v).length === 1 ? v : null;

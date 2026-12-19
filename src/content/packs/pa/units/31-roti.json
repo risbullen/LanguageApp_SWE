@@ -1,0 +1,951 @@
+{
+  "unit": {
+    "id": "pa31_roti",
+    "title": "Roti vele",
+    "visual": "🫓",
+    "phase": 1,
+    "about": "Eat with the family: praise the food, take more, say you're full",
+    "can_do": "I can praise the food, take a little more and politely say I'm full.",
+    "lexicon_ids": [
+      "pa31_khao",
+      "pa31_swaad",
+      "pa31_hor",
+      "pa31_rajj",
+      "pa31_roti",
+      "pa31_daal",
+      "pa31_banaavaan",
+      "pa31_mittha"
+    ],
+    "tip": "Elders will offer more again and again: ਹੋਰ ਲਓ! A polite no: ਬੱਸ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ (a woman says ਰੱਜ ਗਈ). Praise the food: ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+    "tip_examples": [
+      [
+        "ਹੋਰ ਰੋਟੀ ਲਓ ਜੀ!",
+        "Have another roti!",
+        "hor roti lao ji!"
+      ],
+      [
+        "ਬੱਸ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ।",
+        "That's enough, I'm full.",
+        "bass ji, main rajj giaa."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਹੋਰ ਰੋਟੀ ਲਓ ਜੀ!",
+        "en": "Have another roti!",
+        "gloss": {
+          "pairs": [
+            [
+              "ਹੋਰ",
+              "more"
+            ],
+            [
+              "ਰੋਟੀ",
+              "roti"
+            ],
+            [
+              "ਲਓ ਜੀ",
+              "have"
+            ]
+          ],
+          "en_order": [
+            2,
+            0,
+            1
+          ]
+        },
+        "alt": {
+          "Phonetic": "hor roti lao ji!"
+        }
+      },
+      {
+        "text": "ਬੱਸ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ।",
+        "en": "That's enough, I'm full.",
+        "alt": {
+          "Phonetic": "bass ji, main rajj giaa."
+        }
+      },
+      {
+        "text": "ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+        "en": "The daal is delicious!",
+        "gloss": {
+          "pairs": [
+            [
+              "ਦਾਲ",
+              "the daal"
+            ],
+            [
+              "ਬਹੁਤ ਸੁਆਦ",
+              "delicious"
+            ],
+            [
+              "ਹੈ",
+              "is"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            1
+          ]
+        },
+        "alt": {
+          "Phonetic": "daal bahut suaad hai!"
+        }
+      },
+      {
+        "text": "ਰੋਟੀ ਗਰਮ ਹੈ, ਖਾਓ ਜੀ!",
+        "en": "The roti is hot, eat!",
+        "alt": {
+          "Phonetic": "roti garam hai, khaao ji!"
+        }
+      },
+      {
+        "text": "ਚਾਹ ਬਣਾਵਾਂ, ਮੰਮੀ ਜੀ?",
+        "en": "Shall I make tea, Mummy ji?",
+        "gloss": {
+          "pairs": [
+            [
+              "ਚਾਹ",
+              "tea"
+            ],
+            [
+              "ਬਣਾਵਾਂ",
+              "shall I make"
+            ],
+            [
+              "ਮੰਮੀ ਜੀ",
+              "Mummy ji"
+            ]
+          ],
+          "en_order": [
+            1,
+            0,
+            2
+          ]
+        },
+        "alt": {
+          "Phonetic": "chaah banaavaan, Mummy ji?"
+        }
+      },
+      {
+        "text": "ਥੋੜ੍ਹੀ ਦਾਲ ਹੋਰ ਦੇ ਦਿਓ ਜੀ।",
+        "en": "A little more daal, please.",
+        "alt": {
+          "Phonetic": "thorhi daal hor de dio ji."
+        }
+      },
+      {
+        "text": "ਚਾਹ ਬਹੁਤ ਮਿੱਠੀ ਹੈ!",
+        "en": "The tea is very sweet!",
+        "alt": {
+          "Phonetic": "chaah bahut mitthi hai!"
+        }
+      },
+      {
+        "text": "ਮਿੱਠਾ ਨਹੀਂ, ਧੰਨਵਾਦ।",
+        "en": "Nothing sweet, thanks.",
+        "alt": {
+          "Phonetic": "mitthaa nahin, tànnvaad."
+        }
+      },
+      {
+        "text": "ਰੋਟੀ ਜਾਂ ਦਾਲ? ਹੋਰ ਕੁਝ?",
+        "en": "Roti or daal? Anything else?",
+        "alt": {
+          "Phonetic": "roti jaan daal? hor kujh?"
+        }
+      },
+      {
+        "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ। ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+        "en": "No thanks, I'm full. It's delicious!",
+        "alt": {
+          "Phonetic": "nahin ji, main rajj giaa. bahut suaad hai!"
+        }
+      },
+      {
+        "text": "ਖਾਓ ਪੁੱਤ, ਹੋਰ ਲਓ!",
+        "en": "Eat, dear, have some more!",
+        "alt": {
+          "Phonetic": "khaao putt, hor lao!"
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "text": "ਖਾਣਾ ਕਿਵੇਂ ਹੈ?",
+        "en": "How is the food?",
+        "models": [
+          "ਬਹੁਤ ਸੁਆਦ ਹੈ, ਮੰਮੀ ਜੀ!",
+          "ਦਾਲ ਬਹੁਤ ਵਧੀਆ ਹੈ। ਬੱਸ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ।"
+        ],
+        "alt": {
+          "Phonetic": "khaanaa kiven hai?"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Dinner at your in-laws': Mummy ji keeps offering more.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👩‍🦳",
+          "line": "ਖਾਓ ਜੀ! ਰੋਟੀ ਗਰਮ ਹੈ।",
+          "en": "Eat! The roti is hot.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "en": "Thank you, Mummy ji! The daal is delicious!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "tànnvaad Mummy ji! daal bahut suaad hai!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਦਾਲ ਸੁਆਦ।",
+              "en": "Daal tasty.",
+              "next": "n2",
+              "feedback": "Make it a sentence: ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "recast": "ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਹੈ? ਧੰਨਵਾਦ ਪੁੱਤ!",
+              "recast_en": "The daal is delicious? Thank you, dear!",
+              "alt": {
+                "Phonetic": "daal suaad."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮਾਫ਼ ਕਰਨਾ, ਮੇਰੀ ਮਦਦ ਕਰੋਗੇ?",
+              "en": "Excuse me, will you help me?",
+              "next": "n1",
+              "feedback": "Nothing to help with: just eat and enjoy.",
+              "alt": {
+                "Phonetic": "maaf karnaa, meri madad karoge?"
+              }
+            }
+          ],
+          "visual": "🍛",
+          "alt": {
+            "Phonetic": "khaao ji! roti garam hai."
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👩‍🦳",
+          "line": "ਹੋਰ ਰੋਟੀ ਲਓ, ਪੁੱਤ!",
+          "en": "Have another roti, dear!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹੀ ਹੋਰ। ਧੰਨਵਾਦ!",
+              "en": "Yes, a little more. Thank you!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan ji, thorhi hor. tànnvaad!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਰੋਟੀ ਦੇ ਦਿਓ।",
+              "en": "Give me roti.",
+              "next": "n3",
+              "feedback": "At home too, add ਜੀ: ਰੋਟੀ ਦੇ ਦਿਓ ਜੀ.",
+              "recast": "ਆਹ ਲਓ ਜੀ, ਗਰਮ ਰੋਟੀ!",
+              "recast_en": "Here you go, a hot roti!",
+              "alt": {
+                "Phonetic": "roti de dio."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਚਾਹ ਬਣਾਵਾਂ?",
+              "en": "Shall I make tea?",
+              "next": "n2",
+              "feedback": "She's offering roti. Answer her first.",
+              "alt": {
+                "Phonetic": "chaah banaavaan?"
+              }
+            }
+          ],
+          "visual": "🫓",
+          "alt": {
+            "Phonetic": "hor roti lao, putt!"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👨‍🦳",
+          "line": "ਥੋੜ੍ਹੀ ਹੋਰ ਦਾਲ ਲਓ ਜੀ!",
+          "en": "Have a little more daal!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ ਜੀ, ਬੱਸ! ਮੈਂ ਰੱਜ ਗਿਆ।",
+              "en": "No thanks, that's enough! I'm full.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "nahin ji, bass! main rajj giaa."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਨਹੀਂ।",
+              "en": "No.",
+              "next": "n4",
+              "feedback": "A bare no sounds rude. Add ਜੀ and a reason: ਬੱਸ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ.",
+              "recast": "ਬੱਸ? ਤੁਸੀਂ ਰੱਜ ਗਏ?",
+              "recast_en": "That's all? You're full?",
+              "alt": {
+                "Phonetic": "nahin."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਆਹ ਲਓ!",
+              "en": "Here you go!",
+              "next": "n3",
+              "feedback": "That's for handing something over.",
+              "alt": {
+                "Phonetic": "aah lao!"
+              }
+            }
+          ],
+          "visual": "🍲",
+          "alt": {
+            "Phonetic": "thorhi hor daal lao ji!"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👩‍🦳",
+          "line": "ਰੱਜ ਗਏ? ਥੋੜ੍ਹਾ ਮਿੱਠਾ?",
+          "en": "Full? Something sweet?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹਾ ਮਿੱਠਾ।",
+              "en": "Yes, a little something sweet.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan ji, thorhaa mitthaa."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ ਜੀ, ਬੱਸ। ਧੰਨਵਾਦ!",
+              "en": "No thanks, that's all. Thank you!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "nahin ji, bass. tànnvaad!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "en": "I'm from Sweden.",
+              "next": "n4",
+              "feedback": "She asked if you want something sweet.",
+              "alt": {
+                "Phonetic": "main Sweden ton haan."
+              }
+            }
+          ],
+          "visual": "🍯",
+          "alt": {
+            "Phonetic": "rajj gae? thorhaa mitthaa?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👨‍🦳",
+          "line": "ਖਾਣਾ ਕਿਵੇਂ ਹੈ, ਪੁੱਤ?",
+          "en": "How's the food, dear?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਸੁਆਦ ਹੈ, ਪਾਪਾ ਜੀ!",
+              "en": "It's delicious, Papa ji!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "bahut suaad hai, Papa ji!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਠੀਕ ਹੈ।",
+              "en": "It's OK.",
+              "next": "n6",
+              "feedback": "Praise the cook! ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "recast": "ਠੀਕ? ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "recast_en": "Just OK? It's delicious!",
+              "alt": {
+                "Phonetic": "theek hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਹੋਰ ਕੁਝ?",
+              "en": "Anything else?",
+              "next": "n5",
+              "feedback": "He asked how the food is.",
+              "alt": {
+                "Phonetic": "hor kujh?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "khaanaa kiven hai, putt?"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👩‍🦳",
+          "line": "ਚਾਹ ਬਣਾਵਾਂ? ਮਿੱਠੀ ਚਾਹ?",
+          "en": "Shall I make tea? Sweet tea?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+              "en": "Yes please, thank you Mummy ji!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, tànnvaad Mummy ji!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਥੋੜ੍ਹੀ ਮਿੱਠੀ, ਜੀ।",
+              "en": "A little sweet, please.",
+              "next": null,
+              "alt": {
+                "Phonetic": "thorhi mitthi, ji."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "en": "I'm tired.",
+              "next": "n6",
+              "feedback": "She asked about tea.",
+              "alt": {
+                "Phonetic": "main thakk giaa haan."
+              }
+            }
+          ],
+          "visual": "🫖",
+          "alt": {
+            "Phonetic": "chaah banaavaan? mitthi chaah?"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Biji hands you a full plate.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👵",
+            "line": "ਖਾਓ ਪੁੱਤ, ਖਾਓ!",
+            "en": "Eat, dear, eat!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਬੀਜੀ!",
+                "en": "Thank you, Biji!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "tànnvaad ji, Biji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਹਾਂ।",
+                "en": "Yeah.",
+                "next": "n2",
+                "feedback": "Add ਜੀ: ਹਾਂ ਜੀ, ਧੰਨਵਾਦ!",
+                "recast": "ਹਾਂ ਜੀ? ਖਾਓ ਜੀ, ਖਾਓ!",
+                "recast_en": "Yes? Eat, eat!",
+                "alt": {
+                  "Phonetic": "haan."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "next": "n1",
+                "feedback": "You've just sat down to eat.",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              }
+            ],
+            "visual": "🍛",
+            "alt": {
+              "Phonetic": "khaao putt, khaao!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👵",
+            "line": "ਸੁਆਦ ਹੈ?",
+            "en": "Is it tasty?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+                "en": "Yes, it's delicious!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "haan ji, bahut suaad hai!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਸੁਆਦ।",
+                "en": "Tasty.",
+                "next": "n3",
+                "feedback": "Make it a sentence: ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+                "recast": "ਬਹੁਤ ਸੁਆਦ ਹੈ? ਖਾਓ ਜੀ!",
+                "recast_en": "Delicious? Eat up!",
+                "alt": {
+                  "Phonetic": "suaad."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "en": "Where are you from?",
+                "next": "n2",
+                "feedback": "She asked if the food is tasty.",
+                "alt": {
+                  "Phonetic": "tusin kitthon ho?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "suaad hai?"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👵",
+            "line": "ਸਮੋਸਾ ਵੀ ਖਾਓ ਜੀ!",
+            "en": "Have a samosa too!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ! ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Thank you! Lovely!",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "tànnvaad ji! bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਨਹੀਂ।",
+                "en": "No.",
+                "next": "n4",
+                "feedback": "A bare no is rude: ਨਹੀਂ ਜੀ, ਧੰਨਵਾਦ.",
+                "recast": "ਨਹੀਂ ਜੀ? ਥੋੜ੍ਹਾ ਖਾਓ!",
+                "recast_en": "No? Eat a little!",
+                "alt": {
+                  "Phonetic": "nahin."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "en": "What's your name?",
+                "next": "n3",
+                "feedback": "It's Biji!",
+                "alt": {
+                  "Phonetic": "tuhaadaa naam ki hai?"
+                }
+              }
+            ],
+            "visual": "🥟",
+            "alt": {
+              "Phonetic": "samosaa vi khaao ji!"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👵",
+            "line": "ਗਰਮ ਹੈ? ਸੁਆਦ ਹੈ?",
+            "en": "Is it hot? Tasty?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਗਰਮ ਤੇ ਬਹੁਤ ਸੁਆਦ!",
+                "en": "Yes, hot and delicious!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, garam te bahut suaad!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਸੁਆਦ ਹੈ, ਬੀਜੀ!",
+                "en": "It's delicious, Biji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut suaad hai, Biji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਇੱਕ ਚਾਹ ਦੇ ਦਿਓ।",
+                "en": "One tea, please.",
+                "next": "n4",
+                "feedback": "Answer her question first.",
+                "alt": {
+                  "Phonetic": "ikk chaah de dio."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "garam hai? suaad hai?"
+            }
+          }
+        ],
+        "id": "pa31_roti_m1",
+        "requires": [
+          "pa31_khao",
+          "pa31_swaad"
+        ]
+      },
+      {
+        "scene": "Mummy ji comes round with more food.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩‍🦳",
+            "line": "ਹੋਰ ਲਓ ਜੀ!",
+            "en": "Have some more!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹਾ ਹੋਰ।",
+                "en": "Yes, a little more.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, thorhaa hor."
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਹੋਰ।",
+                "en": "More.",
+                "next": "n2",
+                "feedback": "Ask politely: ਥੋੜ੍ਹਾ ਹੋਰ ਦੇ ਦਿਓ ਜੀ.",
+                "recast": "ਥੋੜ੍ਹਾ ਹੋਰ? ਆਹ ਲਓ!",
+                "recast_en": "A little more? Here you go!",
+                "alt": {
+                  "Phonetic": "hor."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੋਰ ਕੁਝ?",
+                "en": "Anything else?",
+                "next": "n1",
+                "feedback": "That's what a waiter asks you.",
+                "alt": {
+                  "Phonetic": "hor kujh?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "hor lao ji!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩‍🦳",
+            "line": "ਆਹ ਲਓ! ਖਾਓ ਜੀ।",
+            "en": "Here you go! Eat.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+                "en": "Thank you, Mummy ji!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "tànnvaad Mummy ji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਠੀਕ।",
+                "en": "OK.",
+                "next": "n3",
+                "feedback": "Thank her: ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+                "recast": "ਠੀਕ ਹੈ? ਖਾਓ ਜੀ!",
+                "recast_en": "OK? Then eat!",
+                "alt": {
+                  "Phonetic": "theek."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+                "en": "Hello!",
+                "next": "n2",
+                "feedback": "You already greeted her.",
+                "alt": {
+                  "Phonetic": "sat sri akaal!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "aah lao! khaao ji."
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👩‍🦳",
+            "line": "ਹੋਰ ਸਮੋਸਾ? ਹੋਰ ਚਾਹ?",
+            "en": "Another samosa? More tea?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਬੱਸ। ਧੰਨਵਾਦ!",
+                "en": "No thanks, that's all. Thank you!",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "nahin ji, bass. tànnvaad!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਥੋੜ੍ਹੀ ਚਾਹ, ਜੀ।",
+                "en": "A little tea, please.",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "thorhi chaah, ji."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।",
+                "en": "I speak a little Punjabi.",
+                "next": "n3",
+                "feedback": "She's offering more food.",
+                "alt": {
+                  "Phonetic": "main thorhi Punjabi boldaa haan."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "hor samosaa? hor chaah?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👩‍🦳",
+            "line": "ਖਾਓ ਜੀ, ਖਾਓ!",
+            "en": "Eat, eat!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਮੰਮੀ ਜੀ!",
+                "en": "Thank you, Mummy ji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji, Mummy ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਮੰਮੀ ਜੀ।",
+                "en": "Yes, Mummy ji.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, Mummy ji."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "next": "n4",
+                "feedback": "You're still at the table.",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "khaao ji, khaao!"
+            }
+          }
+        ],
+        "id": "pa31_roti_m2",
+        "requires": [
+          "pa31_hor",
+          "pa31_khao"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa31_khao",
+      "visual": "🍛",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਖਾਓ ਜੀ!",
+          "en": "Eat! (please)",
+          "alt": {
+            "Phonetic": "khaao ji!"
+          }
+        }
+      ],
+      "also": [
+        "ਖਾਓ",
+        "ਖਾਣਾ"
+      ]
+    },
+    {
+      "id": "pa31_swaad",
+      "visual": "😋",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+          "en": "It's delicious!",
+          "alt": {
+            "Phonetic": "bahut suaad hai!"
+          }
+        }
+      ],
+      "also": [
+        "ਸੁਆਦ",
+        "ਸੁਆਦੀ"
+      ]
+    },
+    {
+      "id": "pa31_hor",
+      "visual": "pic:more-food",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਹੋਰ ਲਓ ਜੀ!",
+          "en": "Have some more!",
+          "alt": {
+            "Phonetic": "hor lao ji!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa31_rajj",
+      "visual": "pic:full",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਬੱਸ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ।",
+          "en": "That's enough, I'm full. (a man)",
+          "alt": {
+            "Phonetic": "bass ji, main rajj giaa."
+          }
+        }
+      ],
+      "also": [
+        "ਰੱਜ"
+      ],
+      "note": "A woman says ਮੈਂ ਰੱਜ ਗਈ.",
+      "hooks": {
+        "en": "rajj: eat like a raja until you're full.",
+        "sv": "rajj: ät som en raja tills du är mätt."
+      }
+    },
+    {
+      "id": "pa31_roti",
+      "visual": "🫓",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਰੋਟੀ",
+          "en": "roti (flatbread); also: a meal",
+          "alt": {
+            "Phonetic": "roti"
+          }
+        }
+      ],
+      "also": [
+        "ਰੋਟੀਆਂ"
+      ]
+    },
+    {
+      "id": "pa31_daal",
+      "visual": "🍲",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਦਾਲ",
+          "en": "daal (lentils)",
+          "alt": {
+            "Phonetic": "daal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa31_banaavaan",
+      "visual": "🫖",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਚਾਹ ਬਣਾਵਾਂ?",
+          "en": "Shall I make tea?",
+          "alt": {
+            "Phonetic": "chaah banaavaan?"
+          }
+        }
+      ],
+      "also": [
+        "ਬਣਾਵਾਂ",
+        "ਬਣਾਓ"
+      ]
+    },
+    {
+      "id": "pa31_mittha",
+      "visual": "🍯",
+      "pos": "adjective",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਮਿੱਠਾ",
+          "en": "sweet",
+          "alt": {
+            "Phonetic": "mitthaa"
+          }
+        }
+      ],
+      "also": [
+        "ਮਿੱਠੀ",
+        "ਮਿੱਠੇ"
+      ],
+      "hooks": {
+        "en": "mitthaa: sweet mitts, sticky fingers.",
+        "sv": "mitthaa: mitt favoritgodis, sött."
+      }
+    }
+  ]
+}

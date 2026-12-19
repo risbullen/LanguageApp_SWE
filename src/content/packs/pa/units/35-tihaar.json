@@ -1,0 +1,930 @@
+{
+  "unit": {
+    "id": "pa35_tihaar",
+    "title": "Tihaar te gurduaaraa",
+    "visual": "🪔",
+    "phase": 1,
+    "about": "Wish everyone well at Diwali and Lohri, and go to the gurdwara",
+    "can_do": "I can give festival wishes, accept sweets and join the family at the gurdwara and langar.",
+    "lexicon_ids": [
+      "pa35_vadhaaiaan",
+      "pa35_diwali",
+      "pa35_mithai",
+      "pa35_lohri",
+      "pa35_chaliye",
+      "pa35_gurdwara",
+      "pa35_langar",
+      "pa35_sir"
+    ],
+    "tip": "Every festival gets ਵਧਾਈਆਂ (congratulations): ਦੀਵਾਲੀ ਦੀਆਂ ਵਧਾਈਆਂ! In the gurdwara everyone covers their head and takes off their shoes, and afterwards eats langar together.",
+    "tip_examples": [
+      [
+        "ਦੀਵਾਲੀ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
+        "Happy Diwali!",
+        "divaali diaan lakkh lakkh vadaaiaan!"
+      ],
+      [
+        "ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਸਿਰ ਢੱਕ ਲਓ ਜੀ।",
+        "Cover your head in the gurdwara.",
+        "gurduaare vich sir tàkk lao ji."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਦੀਵਾਲੀ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
+        "en": "Happy Diwali!",
+        "alt": {
+          "Phonetic": "divaali diaan lakkh lakkh vadaaiaan!"
+        }
+      },
+      {
+        "text": "ਲੋਹੜੀ ਦੀਆਂ ਵਧਾਈਆਂ, ਪਾਪਾ ਜੀ!",
+        "en": "Happy Lohri, Papa ji!",
+        "alt": {
+          "Phonetic": "lohri diaan vadaaiaan, Papa ji!"
+        }
+      },
+      {
+        "text": "ਗੁਰਦੁਆਰੇ ਚੱਲੀਏ?",
+        "en": "Shall we go to the gurdwara?",
+        "gloss": {
+          "pairs": [
+            [
+              "ਗੁਰਦੁਆਰੇ",
+              "to the gurdwara"
+            ],
+            [
+              "ਚੱਲੀਏ",
+              "shall we go"
+            ]
+          ],
+          "en_order": [
+            1,
+            0
+          ]
+        },
+        "alt": {
+          "Phonetic": "gurduaare challiye?"
+        }
+      },
+      {
+        "text": "ਹਾਂ ਜੀ, ਚੱਲੋ!",
+        "en": "Yes, let's go!",
+        "alt": {
+          "Phonetic": "haan ji, challo!"
+        }
+      },
+      {
+        "text": "ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਸਿਰ ਢੱਕ ਲਓ ਜੀ।",
+        "en": "Cover your head in the gurdwara.",
+        "gloss": {
+          "pairs": [
+            [
+              "ਗੁਰਦੁਆਰੇ",
+              "the gurdwara"
+            ],
+            [
+              "ਵਿੱਚ",
+              "in"
+            ],
+            [
+              "ਸਿਰ",
+              "your head"
+            ],
+            [
+              "ਢੱਕ ਲਓ ਜੀ",
+              "cover"
+            ]
+          ],
+          "en_order": [
+            3,
+            2,
+            1,
+            0
+          ]
+        },
+        "alt": {
+          "Phonetic": "gurduaare vich sir tàkk lao ji."
+        }
+      },
+      {
+        "text": "ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+        "en": "The langar is delicious!",
+        "alt": {
+          "Phonetic": "langar bahut suaad hai!"
+        }
+      },
+      {
+        "text": "ਮਠਿਆਈ ਲਓ ਜੀ, ਦੀਵਾਲੀ ਹੈ!",
+        "en": "Have some sweets, it's Diwali!",
+        "alt": {
+          "Phonetic": "mathiaai lao ji, divaali hai!"
+        }
+      },
+      {
+        "text": "ਮਠਿਆਈ ਬਹੁਤ ਮਿੱਠੀ ਹੈ!",
+        "en": "The sweets are very sweet!",
+        "alt": {
+          "Phonetic": "mathiaai bahut mitthi hai!"
+        }
+      },
+      {
+        "text": "ਅੱਜ ਲੋਹੜੀ ਹੈ!",
+        "en": "Today is Lohri!",
+        "alt": {
+          "Phonetic": "ajj lohri hai!"
+        }
+      },
+      {
+        "text": "ਲੰਗਰ ਵਿੱਚ ਰੋਟੀ ਤੇ ਦਾਲ ਹੈ।",
+        "en": "There's roti and daal at the langar.",
+        "alt": {
+          "Phonetic": "langar vich roti te daal hai."
+        }
+      },
+      {
+        "text": "ਤੁਹਾਨੂੰ ਵੀ ਵਧਾਈਆਂ!",
+        "en": "Happy festival to you too!",
+        "alt": {
+          "Phonetic": "tuhaanu vi vadaaiaan!"
+        }
+      },
+      {
+        "text": "ਲੋਹੜੀ ਤੇ ਬਹੁਤ ਠੰਢ ਹੈ!",
+        "en": "It's very cold at Lohri!",
+        "alt": {
+          "Phonetic": "lohri te bahut thandh hai!"
+        }
+      },
+      {
+        "text": "ਲੋਹੜੀ ਜਾਂ ਦੀਵਾਲੀ?",
+        "en": "Lohri or Diwali?",
+        "alt": {
+          "Phonetic": "lohri jaan divaali?"
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "text": "ਗੁਰਦੁਆਰੇ ਚੱਲੀਏ?",
+        "en": "Shall we go to the gurdwara?",
+        "models": [
+          "ਹਾਂ ਜੀ, ਚੱਲੋ! ਸਿਰ ਢੱਕ ਲਓ।",
+          "ਹਾਂ ਜੀ, ਚੱਲੋ! ਤੇ ਫਿਰ ਲੰਗਰ!"
+        ],
+        "alt": {
+          "Phonetic": "gurduaare challiye?"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Diwali at your in-laws', then the gurdwara.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👨‍🦳",
+          "line": "ਦੀਵਾਲੀ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ, ਪੁੱਤ!",
+          "en": "Happy Diwali, dear!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਤੁਹਾਨੂੰ ਵੀ ਵਧਾਈਆਂ, ਪਾਪਾ ਜੀ!",
+              "en": "Happy Diwali to you too, Papa ji!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "tuhaanu vi vadaaiaan, Papa ji!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਧੰਨਵਾਦ।",
+              "en": "Thanks.",
+              "next": "n2",
+              "feedback": "Wish him back: ਤੁਹਾਨੂੰ ਵੀ ਵਧਾਈਆਂ!",
+              "recast": "ਤੁਹਾਨੂੰ ਵੀ ਵਧਾਈਆਂ, ਪੁੱਤ!",
+              "recast_en": "And to you too, dear!",
+              "alt": {
+                "Phonetic": "tànnvaad."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ।",
+              "en": "Sorry.",
+              "next": "n1",
+              "feedback": "Nothing to be sorry for: it's a celebration!",
+              "alt": {
+                "Phonetic": "maaf karnaa ji."
+              }
+            }
+          ],
+          "visual": "🪔",
+          "alt": {
+            "Phonetic": "divaali diaan lakkh lakkh vadaaiaan, putt!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👩‍🦳",
+          "line": "ਮਠਿਆਈ ਲਓ ਜੀ!",
+          "en": "Have some sweets!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "en": "Thank you, Mummy ji! Delicious!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "tànnvaad Mummy ji! bahut suaad hai!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਥੋੜ੍ਹੀ ਜੀ, ਧੰਨਵਾਦ।",
+              "en": "Just a little, thank you.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "thorhi ji, tànnvaad."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ।",
+              "en": "I can't hear you.",
+              "next": "n2",
+              "feedback": "You're not on the phone!",
+              "alt": {
+                "Phonetic": "aavaaz nahin aa rahi."
+              }
+            }
+          ],
+          "visual": "🍬",
+          "alt": {
+            "Phonetic": "mathiaai lao ji!"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👨‍🦳",
+          "line": "ਹੁਣ ਗੁਰਦੁਆਰੇ ਚੱਲੀਏ?",
+          "en": "Shall we go to the gurdwara now?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਚੱਲੋ!",
+              "en": "Yes, let's go!",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "haan ji, challo!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ।",
+              "en": "Yeah.",
+              "next": "n4",
+              "feedback": "Add ਜੀ for Papa ji: ਹਾਂ ਜੀ, ਚੱਲੋ!",
+              "recast": "ਹਾਂ ਜੀ? ਚੱਲੋ, ਚੱਲੋ!",
+              "recast_en": "Yes? Let's go, then!",
+              "alt": {
+                "Phonetic": "haan."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ।",
+              "en": "I'll call again.",
+              "next": "n3",
+              "feedback": "He's right here, asking if you'll come along.",
+              "alt": {
+                "Phonetic": "main phir phone karaangaa."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "hun gurduaare challiye?"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👩‍🦳",
+          "line": "ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਸਿਰ ਢੱਕ ਲਓ, ਪੁੱਤ।",
+          "en": "Cover your head in the gurdwara, dear.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ।",
+              "en": "Yes, thank you Mummy ji.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan ji, tànnvaad Mummy ji."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਸਿਰ?",
+              "en": "Head?",
+              "next": "n5",
+              "feedback": "She means: cover your head. Answer ਹਾਂ ਜੀ.",
+              "recast": "ਹਾਂ, ਸਿਰ ਢੱਕ ਲਓ ਜੀ।",
+              "recast_en": "Yes, please cover your head.",
+              "alt": {
+                "Phonetic": "sir?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੂੰ ਠੀਕ ਹੈਂ?",
+              "en": "You OK?",
+              "next": "n4",
+              "feedback": "ਤੂੰ is for children. She gave you advice: say yes, thank you.",
+              "register": "intimate",
+              "alt": {
+                "Phonetic": "toon theek hain?"
+              }
+            }
+          ],
+          "visual": "🧕",
+          "alt": {
+            "Phonetic": "gurduaare vich sir tàkk lao, putt."
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👩",
+          "line": "ਲੰਗਰ ਕਿਵੇਂ ਹੈ?",
+          "en": "How's the langar?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਸੁਆਦ ਹੈ! ਦਾਲ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+              "en": "Delicious! The daal is very good.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "bahut suaad hai! daal bahut vadhiaa hai."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਲੰਗਰ ਸੁਆਦ।",
+              "en": "Langar tasty.",
+              "next": "n6",
+              "feedback": "Make it a sentence: ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਹੈ.",
+              "recast": "ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਹੈ? ਹਾਂ!",
+              "recast_en": "The langar is delicious? Yes!",
+              "alt": {
+                "Phonetic": "langar suaad."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਹੋਰ ਕੁਝ?",
+              "en": "Anything else?",
+              "next": "n5",
+              "feedback": "She asked how the langar is.",
+              "alt": {
+                "Phonetic": "hor kujh?"
+              }
+            }
+          ],
+          "visual": "🍛",
+          "alt": {
+            "Phonetic": "langar kiven hai?"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👨‍🦳",
+          "line": "ਦੀਵਾਲੀ ਬਹੁਤ ਵਧੀਆ ਹੈ, ਪੁੱਤ!",
+          "en": "Diwali is wonderful, dear!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ! ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ।",
+              "en": "Yes! I'm very happy.",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji! main bahut khush haan."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
+              "en": "Yes, a very happy Diwali!",
+              "next": null,
+              "alt": {
+                "Phonetic": "haan ji, lakkh lakkh vadaaiaan!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਨੂੰ ਨੀਂਦ ਨਹੀਂ ਆਈ।",
+              "en": "I couldn't sleep.",
+              "next": "n6",
+              "feedback": "Enjoy the festival!",
+              "alt": {
+                "Phonetic": "mainu neend nahin aai."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "divaali bahut vadhiaa hai, putt!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Biji on Diwali morning.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👵",
+            "line": "ਅੱਜ ਦੀਵਾਲੀ ਹੈ, ਪੁੱਤ!",
+            "en": "Today is Diwali, dear!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਦੀਵਾਲੀ ਦੀਆਂ ਵਧਾਈਆਂ, ਬੀਜੀ!",
+                "en": "Happy Diwali, Biji!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "divaali diaan vadaaiaan, Biji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਦੀਵਾਲੀ!",
+                "en": "Diwali!",
+                "next": "n2",
+                "feedback": "Wish her: ਦੀਵਾਲੀ ਦੀਆਂ ਵਧਾਈਆਂ!",
+                "recast": "ਹਾਂ, ਦੀਵਾਲੀ ਦੀਆਂ ਵਧਾਈਆਂ!",
+                "recast_en": "Yes, happy Diwali!",
+                "alt": {
+                  "Phonetic": "divaali!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਨੂੰ ਨੀਂਦ ਨਹੀਂ ਆਈ।",
+                "en": "I couldn't sleep.",
+                "next": "n1",
+                "feedback": "Wish her a happy Diwali!",
+                "alt": {
+                  "Phonetic": "mainu neend nahin aai."
+                }
+              }
+            ],
+            "visual": "🪔",
+            "alt": {
+              "Phonetic": "ajj divaali hai, putt!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👵",
+            "line": "ਤੁਹਾਨੂੰ ਵੀ ਵਧਾਈਆਂ! ਜਿਊਂਦੇ ਰਹੋ।",
+            "en": "Happy Diwali to you too! Live long.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਬੀਜੀ!",
+                "en": "Thank you, Biji!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "tànnvaad ji, Biji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਵਧਾਈਆਂ।",
+                "en": "Congratulations.",
+                "next": "n3",
+                "feedback": "Thank her for the blessing: ਧੰਨਵਾਦ ਬੀਜੀ!",
+                "recast": "ਹਾਂ, ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
+                "recast_en": "Yes, many happy wishes!",
+                "alt": {
+                  "Phonetic": "vadaaiaan."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਜਿਊਂਦੇ ਰਹੋ!",
+                "en": "Live long!",
+                "next": "n2",
+                "feedback": "That blessing is for elders to give.",
+                "alt": {
+                  "Phonetic": "jeonde raho!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tuhaanu vi vadaaiaan! jeonde raho."
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👵",
+            "line": "ਬੱਚੇ ਖ਼ੁਸ਼ ਹਨ?",
+            "en": "Are the children happy?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ!",
+                "en": "Yes, very happy!",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "haan ji, bahut khush han!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਖ਼ੁਸ਼।",
+                "en": "Happy.",
+                "next": "n4",
+                "feedback": "Make it a sentence: ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ.",
+                "recast": "ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "Very happy? Wonderful!",
+                "alt": {
+                  "Phonetic": "khush."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੋਰ ਕੁਝ?",
+                "en": "Anything else?",
+                "next": "n3",
+                "feedback": "She asked about the children.",
+                "alt": {
+                  "Phonetic": "hor kujh?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "bachche khush han?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👵",
+            "line": "ਬਹੁਤ ਵਧੀਆ! ਦੀਵਾਲੀ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+            "en": "Wonderful! Diwali is lovely.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬੀਜੀ!",
+                "en": "Yes, Biji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, Biji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ, ਬੀਜੀ!",
+                "en": "Many happy wishes, Biji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "lakkh lakkh vadaaiaan, Biji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ।",
+                "en": "Sorry.",
+                "next": "n4",
+                "feedback": "Nothing to be sorry for: it's Diwali!",
+                "alt": {
+                  "Phonetic": "maaf karnaa ji."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "bahut vadhiaa! divaali bahut vadhiaa hai."
+            }
+          }
+        ],
+        "id": "pa35_tihaar_m1",
+        "requires": [
+          "pa35_vadhaaiaan",
+          "pa35_diwali"
+        ]
+      },
+      {
+        "scene": "Mummy ji with a box of sweets.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩‍🦳",
+            "line": "ਮਠਿਆਈ ਲਓ ਜੀ!",
+            "en": "Have some sweets!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+                "en": "Thank you, Mummy ji!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "tànnvaad Mummy ji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਮਠਿਆਈ।",
+                "en": "Sweets.",
+                "next": "n2",
+                "feedback": "Say thank you: ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+                "recast": "ਹਾਂ, ਮਠਿਆਈ! ਲਓ ਜੀ।",
+                "recast_en": "Yes, sweets! Have some.",
+                "alt": {
+                  "Phonetic": "mathiaai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "next": "n1",
+                "feedback": "She's offering you sweets.",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              }
+            ],
+            "visual": "🍬",
+            "alt": {
+              "Phonetic": "mathiaai lao ji!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩‍🦳",
+            "line": "ਹੋਰ ਲਓ ਜੀ! ਦੀਵਾਲੀ ਹੈ!",
+            "en": "Have more! It's Diwali!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬੱਸ ਜੀ, ਮੈਂ ਰੱਜ ਗਿਆ।",
+                "en": "That's enough, I'm full.",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "bass ji, main rajj giaa."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਥੋੜ੍ਹੀ ਹੋਰ, ਧੰਨਵਾਦ!",
+                "en": "A little more, thank you!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "thorhi hor, tànnvaad!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ।",
+                "en": "I can't hear you.",
+                "next": "n2",
+                "feedback": "You're not on the phone!",
+                "alt": {
+                  "Phonetic": "aavaaz nahin aa rahi."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "hor lao ji! divaali hai!"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👩‍🦳",
+            "line": "ਮਠਿਆਈ ਮਿੱਠੀ ਹੈ?",
+            "en": "Are the sweets sweet?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਮਿੱਠੀ ਹੈ!",
+                "en": "Yes, very sweet!",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "haan ji, bahut mitthi hai!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਮਿੱਠੀ।",
+                "en": "Sweet.",
+                "next": "n4",
+                "feedback": "Make it a sentence: ਬਹੁਤ ਮਿੱਠੀ ਹੈ.",
+                "recast": "ਬਹੁਤ ਮਿੱਠੀ ਹੈ? ਹਾਂ!",
+                "recast_en": "Very sweet? Yes!",
+                "alt": {
+                  "Phonetic": "mitthi."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+                "en": "I'm tired.",
+                "next": "n3",
+                "feedback": "She asked about the sweets.",
+                "alt": {
+                  "Phonetic": "main thakk giaa haan."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "mathiaai mitthi hai?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👩‍🦳",
+            "line": "ਦੀਵਾਲੀ ਦੀਆਂ ਵਧਾਈਆਂ, ਪੁੱਤ!",
+            "en": "Happy Diwali, dear!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਤੁਹਾਨੂੰ ਵੀ, ਮੰਮੀ ਜੀ!",
+                "en": "You too, Mummy ji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tuhaanu vi, Mummy ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ! ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
+                "en": "Thank you! Happy Diwali!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji! lakkh lakkh vadaaiaan!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੋਰ ਕੁਝ?",
+                "en": "Anything else?",
+                "next": "n4",
+                "feedback": "Wish her back!",
+                "alt": {
+                  "Phonetic": "hor kujh?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "divaali diaan vadaaiaan, putt!"
+            }
+          }
+        ],
+        "id": "pa35_tihaar_m2",
+        "requires": [
+          "pa35_mithai",
+          "pa35_diwali",
+          "pa35_vadhaaiaan"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa35_vadhaaiaan",
+      "visual": "🎉",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
+          "en": "Many congratulations! / Happy festival!",
+          "alt": {
+            "Phonetic": "lakkh lakkh vadaaiaan!"
+          }
+        }
+      ],
+      "also": [
+        "ਵਧਾਈਆਂ",
+        "ਵਧਾਈ",
+        "ਲੱਖ",
+        "ਦੀਆਂ"
+      ]
+    },
+    {
+      "id": "pa35_diwali",
+      "visual": "🪔",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਦੀਵਾਲੀ",
+          "en": "Diwali, the festival of lights",
+          "alt": {
+            "Phonetic": "divaali"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa35_mithai",
+      "visual": "🍬",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਮਠਿਆਈ",
+          "en": "sweets (Indian sweets)",
+          "alt": {
+            "Phonetic": "mathiaai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa35_lohri",
+      "visual": "🔥",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਲੋਹੜੀ",
+          "en": "Lohri, the January bonfire festival",
+          "alt": {
+            "Phonetic": "lohri"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa35_chaliye",
+      "visual": "🚶",
+      "pos": "verb",
+      "forms": [
+        {
+          "tag": "present",
+          "text": "ਚੱਲੀਏ?",
+          "en": "Shall we go?",
+          "alt": {
+            "Phonetic": "challiye?"
+          }
+        }
+      ],
+      "also": [
+        "ਚੱਲੀਏ",
+        "ਚੱਲੋ"
+      ]
+    },
+    {
+      "id": "pa35_gurdwara",
+      "visual": "pic:gurdwara",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਗੁਰਦੁਆਰਾ",
+          "en": "a gurdwara (Sikh place of worship)",
+          "alt": {
+            "Phonetic": "gurduaaraa"
+          }
+        }
+      ],
+      "also": [
+        "ਗੁਰਦੁਆਰੇ"
+      ]
+    },
+    {
+      "id": "pa35_langar",
+      "visual": "pic:langar",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਲੰਗਰ",
+          "en": "langar, the free shared meal at the gurdwara",
+          "alt": {
+            "Phonetic": "langar"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa35_sir",
+      "visual": "pic:cover-head",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸਿਰ ਢੱਕ ਲਓ ਜੀ।",
+          "en": "Please cover your head.",
+          "alt": {
+            "Phonetic": "sir tàkk lao ji."
+          }
+        }
+      ],
+      "also": [
+        "ਢੱਕ"
+      ]
+    }
+  ]
+}

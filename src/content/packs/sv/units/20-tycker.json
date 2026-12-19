@@ -467,7 +467,7 @@
   },
   {
    "id": "sv20_hallermed",
-   "visual": "🤝👍",
+   "visual": "pic:agree",
    "pos": "phrase",
    "forms": [
     {
@@ -483,7 +483,7 @@
   },
   {
    "id": "sv20_foratt",
-   "visual": "➡️❓",
+   "visual": "pic:because",
    "pos": "phrase",
    "forms": [
     {
@@ -495,7 +495,7 @@
   },
   {
    "id": "sv20_kanske",
-   "visual": "🤷",
+   "visual": "pic:maybe",
    "pos": "adverb",
    "forms": [
     {

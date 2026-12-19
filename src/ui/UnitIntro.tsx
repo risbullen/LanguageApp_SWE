@@ -1,7 +1,10 @@
 import { audioId, isScriptUnit, lexMap, sayOf, singlePicture } from '../content/index';
+import { VisualContent } from './pics';
 import { lessonInfo } from '../engine/progress';
 import { Ctx, useApp } from '../ctx';
-import { Phonetic, ScriptText, SpeakerButton, useText } from './common';
+import { hookFor, Phonetic, ScriptText, SpeakerButton, useText } from './common';
+import { OrderPicture } from './Games';
+import { wordOrderCombos } from '../engine/session';
 
 /**
  * The first page of a unit: what you'll be able to do, and every word and phrase it teaches
@@ -21,7 +24,7 @@ export function UnitIntro(props: Props) {
 }
 
 function IntroPage({ unitId, onStart, onBack }: Props) {
-  const { pack, progress, script } = useApp();
+  const { pack, progress, script, settings } = useApp();
   const t = useText();
   const unit = pack.units.find((u) => u.id === unitId)!;
   const course = pack.courses.find((c) => c.unit_ids.includes(unitId));
@@ -29,6 +32,8 @@ function IntroPage({ unitId, onStart, onBack }: Props) {
   const known = new Set(progress.introduced);
   const li = lessonInfo(unit, progress);
   const items = unit.lexicon_ids.map((id) => lex.get(id)!).filter(Boolean);
+  // word-order pictures already seen in a lesson (every word met), to look at again
+  const orderable = wordOrderCombos(pack, unit, known);
   const canDo = unit.can_do ?? unit.about ?? course?.tagline;
   return (
     <div className="screen unit-intro">
@@ -61,12 +66,13 @@ function IntroPage({ unitId, onStart, onBack }: Props) {
               return (
                 <li key={l.id} className={known.has(l.id) ? 'met' : ''}>
                   <span className="intro-pic" aria-hidden="true">
-                    {pic ?? '💬'}
+                    {pic ? <VisualContent v={pic} /> : '💬'}
                   </span>
                   <span className="intro-text">
                     <ScriptText script={script}>{t(f)}</ScriptText>
                     <Phonetic form={f} />
                     <span className="intro-en">{f.en}</span>
+                    {hookFor(l, settings.hooks) && <span className="intro-hook">💡 {hookFor(l, settings.hooks)}</span>}
                   </span>
                   {known.has(l.id) && (
                     <span className="intro-met" aria-label="already met">
@@ -80,6 +86,14 @@ function IntroPage({ unitId, onStart, onBack }: Props) {
           </ul>
           <p className="muted small">The conversations in this unit only use these words and ones you’ve learnt before.</p>
         </>
+      )}
+      {orderable.length > 0 && (
+        <details className="intro-order">
+          <summary>How the words move ({orderable.length})</summary>
+          {orderable.map((i) => (
+            <OrderPicture key={i} pack={pack} unitId={unit.id} combo={i} />
+          ))}
+        </details>
       )}
       <div className="intro-start">
         <span className="muted">

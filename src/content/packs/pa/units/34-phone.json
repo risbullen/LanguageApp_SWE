@@ -1,0 +1,914 @@
+{
+  "unit": {
+    "id": "pa34_phone",
+    "title": "Phone te",
+    "visual": "📱",
+    "phase": 1,
+    "about": "Survive a shaky video call with the family",
+    "can_do": "I can start a call, say I can't hear or see them, promise to call again and say goodbye.",
+    "lexicon_ids": [
+      "pa34_hello",
+      "pa34_awaaz",
+      "pa34_uchi",
+      "pa34_pher",
+      "pa34_chalo",
+      "pa34_sun",
+      "pa34_dikh",
+      "pa34_net"
+    ],
+    "tip": "On a bad line Punjabi says what isn't arriving: ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ ('the voice isn't coming'), ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ ('you aren't showing'). Goodbye in the family: ਰੱਬ ਰਾਖਾ, 'God keep you'.",
+    "tip_examples": [
+      [
+        "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ।",
+        "I can't hear you.",
+        "aavaaz nahin aa rahi."
+      ],
+      [
+        "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ।",
+        "I'll call again.",
+        "main phir phone karaangaa."
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਹੈਲੋ ਮੰਮੀ ਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+        "en": "Hello Mummy ji! It's me.",
+        "alt": {
+          "Phonetic": "hello Mummy ji! main bol rehaa haan."
+        }
+      },
+      {
+        "text": "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ, ਉੱਚੀ ਬੋਲੋ ਜੀ!",
+        "en": "I can't hear you, please speak louder!",
+        "alt": {
+          "Phonetic": "aavaaz nahin aa rahi, uchchi bolo ji!"
+        }
+      },
+      {
+        "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+        "en": "Can you hear me now?",
+        "alt": {
+          "Phonetic": "hun aavaaz aa rahi hai?"
+        }
+      },
+      {
+        "text": "ਪਾਪਾ ਜੀ, ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
+        "en": "Papa ji, I can't see you.",
+        "alt": {
+          "Phonetic": "Papa ji, tusin disde nahin."
+        }
+      },
+      {
+        "text": "ਨੈੱਟ ਠੀਕ ਨਹੀਂ ਹੈ।",
+        "en": "The connection isn't good.",
+        "alt": {
+          "Phonetic": "net theek nahin hai."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ, ਮੰਮੀ ਜੀ।",
+        "en": "I'll call again, Mummy ji.",
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਫਿਰ",
+              "again"
+            ],
+            [
+              "ਫ਼ੋਨ ਕਰਾਂਗਾ",
+              "will call"
+            ],
+            [
+              "ਮੰਮੀ ਜੀ",
+              "Mummy ji"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            1,
+            3
+          ]
+        },
+        "alt": {
+          "Phonetic": "main phir phone karaangaa, Mummy ji."
+        }
+      },
+      {
+        "text": "ਸੁਣੋ ਜੀ, ਹੌਲੀ ਬੋਲੋ!",
+        "en": "Listen, speak slowly!",
+        "alt": {
+          "Phonetic": "suno ji, hauli bolo!"
+        }
+      },
+      {
+        "text": "ਚੰਗਾ ਜੀ, ਰੱਬ ਰਾਖਾ! ਫਿਰ ਮਿਲਾਂਗੇ।",
+        "en": "OK then, God keep you! See you.",
+        "alt": {
+          "Phonetic": "changaa ji, rabb raakhaa! phir milaange."
+        }
+      },
+      {
+        "text": "ਅਗਲੇ ਮਹੀਨੇ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ।",
+        "en": "I'll call again next month.",
+        "alt": {
+          "Phonetic": "agle maheene phir phone karaangaa."
+        }
+      },
+      {
+        "text": "ਨੈੱਟ ਹੌਲੀ ਹੈ।",
+        "en": "The connection is slow.",
+        "alt": {
+          "Phonetic": "net hauli hai."
+        }
+      },
+      {
+        "text": "ਹੈਲੋ? ਸੁਣੋ ਜੀ, ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+        "en": "Hello? Listen, can you hear me?",
+        "alt": {
+          "Phonetic": "hello? suno ji, aavaaz aa rahi hai?"
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "text": "ਤੁਸੀਂ ਕਦੋਂ ਫ਼ੋਨ ਕਰੋਗੇ?",
+        "en": "When will you call?",
+        "models": [
+          "ਅਗਲੇ ਮਹੀਨੇ ਫ਼ੋਨ ਕਰਾਂਗਾ।",
+          "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ, ਮੰਮੀ ਜੀ!"
+        ],
+        "alt": {
+          "Phonetic": "tusin kadon phone karoge?"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Sunday video call with Mummy ji and Papa ji. The line is bad.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👩‍🦳",
+          "line": "ਹੈਲੋ? ਹੈਲੋ ਪੁੱਤ?",
+          "en": "Hello? Hello, dear?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹੈਲੋ ਮੰਮੀ ਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+              "en": "Hello Mummy ji! It's me.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "hello Mummy ji! main bol rehaa haan."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹੈਲੋ।",
+              "en": "Hello.",
+              "next": "n2",
+              "feedback": "Say who's calling: ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ.",
+              "recast": "ਹੈਲੋ ਪੁੱਤ! ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+              "recast_en": "Hello, dear! Hello!",
+              "alt": {
+                "Phonetic": "hello."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "See you again!",
+              "next": "n1",
+              "feedback": "You've only just called.",
+              "alt": {
+                "Phonetic": "phir milaange!"
+              }
+            }
+          ],
+          "visual": "📱",
+          "alt": {
+            "Phonetic": "hello? hello putt?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👩‍🦳",
+          "line": "ਪੁੱਤ? ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ!",
+          "en": "Dear? I can't hear you!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ? ਮੰਮੀ ਜੀ?",
+              "en": "Can you hear me now? Mummy ji?",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "hun aavaaz aa rahi hai? Mummy ji?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹੈਲੋ!",
+              "en": "Hello!",
+              "next": "n3",
+              "feedback": "Check whether she can hear you now: ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+              "recast": "ਹਾਂ, ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ!",
+              "recast_en": "Yes, now I can hear you!",
+              "alt": {
+                "Phonetic": "hello!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "en": "It's delicious!",
+              "next": "n2",
+              "feedback": "You're on a call, not at the table.",
+              "alt": {
+                "Phonetic": "bahut suaad hai!"
+              }
+            }
+          ],
+          "visual": "🔇",
+          "alt": {
+            "Phonetic": "putt? aavaaz nahin aa rahi!"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👩‍🦳",
+          "line": "ਹਾਂ, ਹੁਣ ਠੀਕ ਹੈ! ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
+          "en": "Yes, now it's fine! But I can't see you.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਨੈੱਟ ਠੀਕ ਨਹੀਂ ਹੈ, ਮੰਮੀ ਜੀ।",
+              "en": "The connection isn't good, Mummy ji.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "net theek nahin hai, Mummy ji."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਉੱਚੀ ਬੋਲੋ ਜੀ।",
+              "en": "Speak louder, please.",
+              "next": "n4",
+              "feedback": "She can hear you now; it's the picture that's gone.",
+              "recast": "ਮੈਂ ਉੱਚੀ ਬੋਲ ਰਹੀ ਹਾਂ! ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
+              "recast_en": "I am speaking loudly! I just can't see you.",
+              "alt": {
+                "Phonetic": "uchchi bolo ji."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+              "en": "What's your name?",
+              "next": "n3",
+              "feedback": "It's Mummy ji!",
+              "alt": {
+                "Phonetic": "tuhaadaa naam ki hai?"
+              }
+            }
+          ],
+          "visual": "📶",
+          "alt": {
+            "Phonetic": "haan, hun theek hai! tusin disde nahin."
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👨‍🦳",
+          "line": "ਸੁਣੋ ਜੀ! ਪੁੱਤ, ਸਭ ਠੀਕ ਠਾਕ?",
+          "en": "Listen! Dear, is everything well?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ ਪਾਪਾ ਜੀ, ਸਭ ਠੀਕ!",
+              "en": "Yes, Papa ji, all well!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan ji Papa ji, sabh theek!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਠੀਕ।",
+              "en": "Fine.",
+              "next": "n5",
+              "feedback": "Use his name and ਜੀ: ਹਾਂ ਜੀ ਪਾਪਾ ਜੀ, ਸਭ ਠੀਕ.",
+              "recast": "ਸਭ ਠੀਕ? ਬਹੁਤ ਵਧੀਆ!",
+              "recast_en": "All well? Very good!",
+              "alt": {
+                "Phonetic": "theek."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ।",
+              "en": "I'll call again.",
+              "next": "n4",
+              "feedback": "Answer him first.",
+              "alt": {
+                "Phonetic": "main phir phone karaangaa."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "suno ji! putt, sabh theek thaak?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👨‍🦳",
+          "line": "ਆਵਾਜ਼ ਥੋੜ੍ਹੀ ਆ ਰਹੀ ਹੈ। ਨੈੱਟ ਹੌਲੀ ਹੈ।",
+          "en": "I can only just hear you. The connection is slow.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ, ਪਾਪਾ ਜੀ।",
+              "en": "I'll call again, Papa ji.",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "main phir phone karaangaa, Papa ji."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਉੱਚੀ ਬੋਲੋ ਜੀ!",
+              "en": "Please speak louder!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "uchchi bolo ji!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਆਓ ਜੀ, ਬੈਠੋ!",
+              "en": "Come in, sit down!",
+              "next": "n5",
+              "feedback": "You're on the phone, not at the door.",
+              "alt": {
+                "Phonetic": "aao ji, baitho!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "aavaaz thorhi aa rahi hai. net hauli hai."
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👩‍🦳",
+          "line": "ਚੰਗਾ ਪੁੱਤ। ਆਪਣਾ ਧਿਆਨ ਰੱਖੋ!",
+          "en": "OK, dear. Take care of yourself!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਚੰਗਾ ਜੀ, ਰੱਬ ਰਾਖਾ! ਫਿਰ ਮਿਲਾਂਗੇ।",
+              "en": "OK then, God keep you! See you.",
+              "next": null,
+              "alt": {
+                "Phonetic": "changaa ji, rabb raakhaa! phir milaange."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਤੁਸੀਂ ਵੀ, ਮੰਮੀ ਜੀ! ਰੱਬ ਰਾਖਾ!",
+              "en": "You too, Mummy ji! God keep you!",
+              "next": null,
+              "alt": {
+                "Phonetic": "tusin vi, Mummy ji! rabb raakhaa!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਹੋਰ ਲਓ ਜੀ!",
+              "en": "Have some more!",
+              "next": "n6",
+              "feedback": "There's no food on a phone call!",
+              "alt": {
+                "Phonetic": "hor lao ji!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "changaa putt. aapnaa tìaan rakkho!"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Papa ji picks up the phone.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👨‍🦳",
+            "line": "ਪੁੱਤ? ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+            "en": "Dear? Can you hear me?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਥੋੜ੍ਹੀ ਆ ਰਹੀ ਹੈ। ਉੱਚੀ ਬੋਲੋ ਜੀ!",
+                "en": "A little. Please speak louder!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "thorhi aa rahi hai. uchchi bolo ji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਉੱਚੀ!",
+                "en": "Louder!",
+                "next": "n2",
+                "feedback": "Ask politely: ਉੱਚੀ ਬੋਲੋ ਜੀ.",
+                "recast": "ਉੱਚੀ? ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+                "recast_en": "Louder? Can you hear me now?",
+                "alt": {
+                  "Phonetic": "uchchi!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬੱਸ, ਧੰਨਵਾਦ।",
+                "en": "That's all, thanks.",
+                "next": "n1",
+                "feedback": "He's asking if you can hear him.",
+                "alt": {
+                  "Phonetic": "bass, tànnvaad."
+                }
+              }
+            ],
+            "visual": "📱",
+            "alt": {
+              "Phonetic": "putt? aavaaz aa rahi hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👨‍🦳",
+            "line": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+            "en": "Can you hear me now?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਹੁਣ ਠੀਕ ਹੈ!",
+                "en": "Yes, now it's fine!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "haan ji, hun theek hai!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ। ਹੋਰ ਉੱਚੀ ਬੋਲੋ!",
+                "en": "No. Speak louder still!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "nahin ji. hor uchchi bolo!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "en": "Where are you from?",
+                "next": "n2",
+                "feedback": "He asked if you can hear him now.",
+                "alt": {
+                  "Phonetic": "tusin kitthon ho?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "hun aavaaz aa rahi hai?"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👨‍🦳",
+            "line": "ਬਹੁਤ ਵਧੀਆ! ਸਭ ਠੀਕ ਠਾਕ?",
+            "en": "Very good! All well?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਸਭ ਠੀਕ। ਤੇ ਤੁਸੀਂ?",
+                "en": "Yes, all well. And you?",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "haan ji, sabh theek. te tusin?"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਠੀਕ।",
+                "en": "Fine.",
+                "next": "n4",
+                "feedback": "Add ਜੀ for Papa ji: ਹਾਂ ਜੀ, ਸਭ ਠੀਕ.",
+                "recast": "ਸਭ ਠੀਕ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "All well? Very good!",
+                "alt": {
+                  "Phonetic": "theek."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ।",
+                "en": "I can't hear you.",
+                "next": "n3",
+                "feedback": "You just said you can hear him.",
+                "alt": {
+                  "Phonetic": "aavaaz nahin aa rahi."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "bahut vadhiaa! sabh theek thaak?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👨‍🦳",
+            "line": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ, ਪੁੱਤ।",
+            "en": "I'm fine too, dear.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ, ਪਾਪਾ ਜੀ!",
+                "en": "Very good, Papa ji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "bahut vadhiaa, Papa ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ! ਫਿਰ ਮਿਲਾਂਗੇ।",
+                "en": "Thank you! See you again.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji! phir milaange."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਉੱਚੀ ਬੋਲੋ ਜੀ।",
+                "en": "Speak louder, please.",
+                "next": "n4",
+                "feedback": "You can hear him fine now.",
+                "alt": {
+                  "Phonetic": "uchchi bolo ji."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "main vi theek haan, putt."
+            }
+          }
+        ],
+        "id": "pa34_phone_m1",
+        "requires": [
+          "pa34_awaaz",
+          "pa34_uchi"
+        ]
+      },
+      {
+        "scene": "You call Biji.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👵",
+            "line": "ਹੈਲੋ ਜੀ?",
+            "en": "Hello?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹੈਲੋ ਬੀਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+                "en": "Hello Biji! It's me.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "hello Biji! main bol rehaa haan."
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਹੈਲੋ।",
+                "en": "Hello.",
+                "next": "n2",
+                "feedback": "Say who it is: ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ.",
+                "recast": "ਹੈਲੋ? ਪੁੱਤ, ਤੁਸੀਂ?",
+                "recast_en": "Hello? Dear, is that you?",
+                "alt": {
+                  "Phonetic": "hello."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "next": "n1",
+                "feedback": "You've only just called.",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              }
+            ],
+            "visual": "📞",
+            "alt": {
+              "Phonetic": "hello ji?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👵",
+            "line": "ਪੁੱਤ! ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ!",
+            "en": "Dear! I can't hear you!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ, ਬੀਜੀ?",
+                "en": "Can you hear me now, Biji?",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "hun aavaaz aa rahi hai, Biji?"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਹੈਲੋ!",
+                "en": "Hello!",
+                "next": "n3",
+                "feedback": "Check: ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+                "recast": "ਹਾਂ, ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ!",
+                "recast_en": "Yes, now I can hear you!",
+                "alt": {
+                  "Phonetic": "hello!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Great!",
+                "next": "n2",
+                "feedback": "She can't hear you: that's not great.",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "putt! aavaaz nahin aa rahi!"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👵",
+            "line": "ਹਾਂ, ਹੁਣ ਆ ਰਹੀ ਹੈ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+            "en": "Yes, now I can! How are you?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਬੀਜੀ। ਤੇ ਤੁਸੀਂ?",
+                "en": "I'm fine, Biji. And you?",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "main theek haan, Biji. te tusin?"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਠੀਕ।",
+                "en": "Fine.",
+                "next": "n4",
+                "feedback": "A whole sentence is warmer: ਮੈਂ ਠੀਕ ਹਾਂ ਜੀ.",
+                "recast": "ਠੀਕ ਹੋ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "You're fine? Very good!",
+                "alt": {
+                  "Phonetic": "theek."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੈਲੋ ਜੀ!",
+                "en": "Hello!",
+                "next": "n3",
+                "feedback": "You're already talking.",
+                "alt": {
+                  "Phonetic": "hello ji!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "haan, hun aa rahi hai! tusin kiven ho?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👵",
+            "line": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ। ਜਿਊਂਦੇ ਰਹੋ!",
+            "en": "I'm fine too. Live long!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਬੀਜੀ! ਫਿਰ ਮਿਲਾਂਗੇ।",
+                "en": "Thank you, Biji! See you again.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad Biji! phir milaange."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Thank you, lovely!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji, bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ।",
+                "en": "I can't hear you.",
+                "next": "n4",
+                "feedback": "The line is fine now.",
+                "alt": {
+                  "Phonetic": "aavaaz nahin aa rahi."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "main vi theek haan. jeonde raho!"
+            }
+          }
+        ],
+        "id": "pa34_phone_m2",
+        "requires": [
+          "pa34_hello",
+          "pa34_awaaz"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa34_hello",
+      "visual": "📞",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਹੈਲੋ ਜੀ, ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+          "en": "Hello, it's me speaking. (a man)",
+          "alt": {
+            "Phonetic": "hello ji, main bol rehaa haan."
+          }
+        }
+      ],
+      "also": [
+        "ਹੈਲੋ",
+        "ਬੋਲ"
+      ],
+      "note": "A woman says ਬੋਲ ਰਹੀ ਹਾਂ."
+    },
+    {
+      "id": "pa34_awaaz",
+      "visual": "pic:cant-hear",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ।",
+          "en": "I can't hear you. (lit. the voice isn't coming)",
+          "alt": {
+            "Phonetic": "aavaaz nahin aa rahi."
+          }
+        }
+      ],
+      "also": [
+        "ਆਵਾਜ਼",
+        "ਆ",
+        "ਰਹੀ"
+      ]
+    },
+    {
+      "id": "pa34_uchi",
+      "visual": "📢",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਉੱਚੀ ਬੋਲੋ ਜੀ।",
+          "en": "Please speak louder.",
+          "alt": {
+            "Phonetic": "uchchi bolo ji."
+          }
+        }
+      ],
+      "also": [
+        "ਉੱਚੀ"
+      ]
+    },
+    {
+      "id": "pa34_pher",
+      "visual": "pic:call-again",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ।",
+          "en": "I'll call again. (a man)",
+          "alt": {
+            "Phonetic": "main phir phone karaangaa."
+          }
+        }
+      ],
+      "also": [
+        "ਫ਼ੋਨ",
+        "ਕਰਾਂਗਾ",
+        "ਕਰਾਂਗੇ",
+        "ਕਰਾਂਗੀ"
+      ],
+      "note": "A woman says ਫ਼ੋਨ ਕਰਾਂਗੀ."
+    },
+    {
+      "id": "pa34_chalo",
+      "visual": "pic:bye-blessing",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਚੰਗਾ ਜੀ, ਰੱਬ ਰਾਖਾ!",
+          "en": "OK then, God keep you! (goodbye)",
+          "alt": {
+            "Phonetic": "changaa ji, rabb raakhaa!"
+          }
+        }
+      ],
+      "also": [
+        "ਚੰਗਾ",
+        "ਰੱਬ",
+        "ਰਾਖਾ"
+      ]
+    },
+    {
+      "id": "pa34_sun",
+      "visual": "👂",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸੁਣੋ ਜੀ!",
+          "en": "Listen! (to get someone's attention)",
+          "alt": {
+            "Phonetic": "suno ji!"
+          }
+        }
+      ],
+      "also": [
+        "ਸੁਣੋ"
+      ]
+    },
+    {
+      "id": "pa34_dikh",
+      "visual": "pic:cant-see",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
+          "en": "I can't see you. (lit. you aren't showing)",
+          "alt": {
+            "Phonetic": "tusin disde nahin."
+          }
+        }
+      ],
+      "also": [
+        "ਦਿਸਦੇ",
+        "ਦਿਸਦਾ",
+        "ਦਿਸਦੀ"
+      ]
+    },
+    {
+      "id": "pa34_net",
+      "visual": "pic:weak-signal",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਨੈੱਟ",
+          "en": "the internet, the connection",
+          "alt": {
+            "Phonetic": "net"
+          }
+        }
+      ]
+    }
+  ]
+}

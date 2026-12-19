@@ -744,7 +744,11 @@
             "Phonetic": "khabraan"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "khabar: news from the cab driver.",
+        "sv": "khabar: nyheter från kabel-tv."
+      }
     },
     {
       "id": "pa16_mausam",
@@ -783,7 +787,11 @@
         "ਹੋਵੇਗੀ",
         "ਹੋਵੇਗਾ"
       ],
-      "note": "Winter fog is big news in Punjab: buses and trains run late."
+      "note": "Winter fog is big news in Punjab: buses and trains run late.",
+      "hooks": {
+        "en": "tùnd: fog as wide as the tundra.",
+        "sv": "tùnd: dimma tjock som en tunna."
+      }
     },
     {
       "id": "pa_thanda",

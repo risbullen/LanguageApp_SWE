@@ -424,7 +424,10 @@
      "en": "the dogs"
     }
    ],
-   "prosodic_class": "accent_1"
+   "prosodic_class": "accent_1",
+   "hooks": {
+    "en": "hund = hound."
+   }
   },
   {
    "id": "sv_katt",
@@ -529,7 +532,10 @@
      "en": "the children"
     }
    ],
-   "prosodic_class": "accent_1"
+   "prosodic_class": "accent_1",
+   "hooks": {
+    "en": "barn: a child, like Scottish bairn."
+   }
   },
   {
    "id": "sv_stor",
@@ -621,7 +627,10 @@
      "text": "gamla",
      "en": "old (plural, or 'the')"
     }
-   ]
+   ],
+   "hooks": {
+    "en": "gammal: old, like grandma."
+   }
   }
  ]
 }

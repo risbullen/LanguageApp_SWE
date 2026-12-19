@@ -404,7 +404,10 @@
      "en": "yesterday"
     }
    ],
-   "gloss": "yesterday"
+   "gloss": "yesterday",
+   "hooks": {
+    "en": "igår: the day that has gone (går = goes). Yesterday."
+   }
   },
   {
    "id": "sv12_gjorde",
@@ -512,7 +515,10 @@
    ],
    "also": [
     "träffa"
-   ]
+   ],
+   "hooks": {
+    "en": "träffar: you meet in traffic."
+   }
   },
   {
    "id": "sv12_sen",

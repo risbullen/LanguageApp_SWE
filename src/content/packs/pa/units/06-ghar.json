@@ -56,6 +56,32 @@
         "en": "I love you, my darling!",
         "alt": {
           "Phonetic": "main tainu pyaar kardaa haan, meri jaan!"
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਤੈਨੂੰ",
+              "you"
+            ],
+            [
+              "ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+              "love"
+            ],
+            [
+              "ਮੇਰੀ ਜਾਨ",
+              "my darling"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            1,
+            3
+          ]
         }
       },
       {
@@ -63,6 +89,27 @@
         "en": "Do you want water?",
         "alt": {
           "Phonetic": "tainu paani chaaheedaa hai?"
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਤੈਨੂੰ",
+              "(to) you"
+            ],
+            [
+              "ਪਾਣੀ",
+              "water"
+            ],
+            [
+              "ਚਾਹੀਦਾ ਹੈ",
+              "want"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            1
+          ]
         }
       },
       {
@@ -542,7 +589,11 @@
           }
         }
       ],
-      "note": "ਘਰ (kàr): written gh, said k with a low tone. ਘਰ ਵਿੱਚ = at home."
+      "note": "ਘਰ (kàr): written gh, said k with a low tone. ਘਰ ਵਿੱਚ = at home.",
+      "hooks": {
+        "en": "kàr: your car sleeps at home.",
+        "sv": "kàr låter som gård: ett hem."
+      }
     },
     {
       "id": "pa06_chaabi",
@@ -567,7 +618,11 @@
             "Phonetic": "chaabiaan"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "chaabi: an old, shabby key.",
+        "sv": "chaabi: en schabbig gammal nyckel."
+      }
     },
     {
       "id": "pa06_ithe",

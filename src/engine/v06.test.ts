@@ -15,10 +15,10 @@ const seeded = (seed = 1) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 
 const SECONDS: Record<string, number> = {
   prime: 15, listen_pick: 10, structured: 10, rule: 20, minimal_pair: 12, tiles: 25, cloze: 15, article: 10,
   speak: 20, dialogue: 60, fluency: 180, song_line: 20, song_full: 40, read: 10, combo_listen: 12, combo_build: 25,
-  transform: 20, story_q: 20, free_talk: 60,
+  transform: 20, story_q: 20, free_talk: 60, match_pairs: 30, word_order: 20,
 };
 const NOT_AUDIO = new Set(['tiles', 'cloze', 'article', 'combo_build']); // reading/spelling tasks
-const LANGUAGE_FOCUS = new Set(['rule', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'transform']);
+const LANGUAGE_FOCUS = new Set(['rule', 'word_order', 'structured', 'minimal_pair', 'tiles', 'cloze', 'article', 'transform']);
 /** ~20 s per conversation turn (listen, think, answer, hear the reply) */
 function dialogueSeconds(s: Extract<Step, { kind: 'dialogue' }>) {
   const u = sv.units.find((x) => x.id === s.unitId)!;

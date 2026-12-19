@@ -699,7 +699,11 @@
             "Phonetic": "chhuttiaan"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "chhutti: the office is shut, a day off!",
+        "sv": "chhutti låter som engelska shut: kontoret är stängt, ledig dag!"
+      }
     },
     {
       "id": "pa17_shukar",

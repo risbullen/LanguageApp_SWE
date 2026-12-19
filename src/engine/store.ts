@@ -14,6 +14,8 @@ export interface Progress {
   owned: string[]; // bought mini-course ids
   daily: { day: string; xp: number }; // today's XP for the daily goal (no streak to lose)
   sprintBest: Record<string, number>; // unit id → best speaking-sprint score
+  lapsedAt?: Record<string, string>; // lexeme id → when it was last missed (ISO); cleared once answered right
+  rushBest?: number; // best word-rush score
 }
 
 export interface Settings {
@@ -22,6 +24,7 @@ export interface Settings {
   script: string; // ScriptId for current pack
   rate: number; // TTS speaking rate
   english?: boolean; // show the English meaning after answering (default on)
+  hooks?: 'en' | 'sv'; // memory hooks ("sounds like…") in this language; off when unset
   autoMic?: boolean; // open the microphone by itself after the voice has spoken (default off)
   phonetic?: boolean; // easy English spelling under non-Latin scripts (default on)
   gurmukhi?: boolean; // phonetic-first packs: the original script shown small under the spelling (default on)

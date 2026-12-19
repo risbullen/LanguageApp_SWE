@@ -626,7 +626,7 @@
     },
     {
       "id": "pa10_horkhao",
-      "visual": "🍽️➕",
+      "visual": "pic:more-food",
       "pos": "phrase",
       "forms": [
         {
@@ -644,7 +644,7 @@
     },
     {
       "id": "pa10_bharr",
-      "visual": "🤰✋",
+      "visual": "pic:full",
       "pos": "phrase",
       "forms": [
         {

@@ -34,7 +34,33 @@
    },
    {
     "text": "Vad gör du imorgon?",
-    "en": "What are you doing tomorrow?"
+    "en": "What are you doing tomorrow?",
+    "gloss": {
+     "pairs": [
+      [
+       "Vad",
+       "What"
+      ],
+      [
+       "gör",
+       "doing"
+      ],
+      [
+       "du",
+       "are you"
+      ],
+      [
+       "imorgon",
+       "tomorrow"
+      ]
+     ],
+     "en_order": [
+      0,
+      2,
+      1,
+      3
+     ]
+    }
    },
    {
     "text": "Klockan två? Ja, gärna!",
@@ -75,6 +101,36 @@
    {
     "text": "Kan vi fika imorgon?",
     "en": "Can we have a fika tomorrow?"
+   },
+   {
+    "text": "Idag är jag hemma.",
+    "en": "Today I'm at home.",
+    "gloss": {
+     "pairs": [
+      [
+       "Idag",
+       "Today"
+      ],
+      [
+       "är",
+       "am"
+      ],
+      [
+       "jag",
+       "I"
+      ],
+      [
+       "hemma",
+       "at home"
+      ]
+     ],
+     "en_order": [
+      0,
+      2,
+      1,
+      3
+     ]
+    }
    }
   ],
   "dialogue": {
@@ -365,11 +421,14 @@
      "en": "tomorrow"
     }
    ],
-   "gloss": "tomorrow"
+   "gloss": "tomorrow",
+   "hooks": {
+    "en": "imorgon: in the morning. Tomorrow."
+   }
   },
   {
    "id": "sv07_skavifika",
-   "visual": "☕🤝",
+   "visual": "pic:fika",
    "pos": "phrase",
    "forms": [
     {
@@ -437,11 +496,14 @@
      "en": "gladly, I’d love to"
     }
    ],
-   "gloss": "gladly"
+   "gloss": "gladly",
+   "hooks": {
+    "en": "gärna: I yearn to. Gladly!"
+   }
   },
   {
    "id": "sv07_vises",
-   "visual": "👋🔜",
+   "visual": "pic:see-you",
    "pos": "phrase",
    "forms": [
     {

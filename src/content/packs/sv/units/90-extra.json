@@ -7569,7 +7569,7 @@
  "lexicon": [
   {
    "id": "sv_kopp",
-   "visual": "☕",
+   "visual": "pic:cup",
    "pos": "noun",
    "gender": "utrum",
    "article": "en",
@@ -9006,7 +9006,7 @@
   },
   {
    "id": "sv_k_saknar",
-   "visual": "🙋🥺🫵",
+   "visual": "pic:miss-you",
    "pos": "phrase",
    "forms": [
     {

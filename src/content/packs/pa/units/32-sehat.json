@@ -1,0 +1,956 @@
+{
+  "unit": {
+    "id": "pa32_sehat",
+    "title": "Sehat kiven hai?",
+    "visual": "🩺",
+    "phase": 1,
+    "about": "Ask about health, sleep and the weather, and wish them well",
+    "can_do": "I can ask how an elder's health is, say they should rest and talk about the weather.",
+    "lexicon_ids": [
+      "pa32_sehat",
+      "pa32_aaraam",
+      "pa32_thand",
+      "pa32_garmi",
+      "pa32_dawai",
+      "pa32_dard",
+      "pa32_neend",
+      "pa32_dhiaan"
+    ],
+    "tip": "ਮੈਨੂੰ ਨੀਂਦ ਨਹੀਂ ਆਈ is 'to me, sleep didn't come', just like ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ. The weather words ਠੰਢ (cold) and ਗਰਮੀ (heat) are nouns: ਬਹੁਤ ਠੰਢ ਹੈ is 'there's a lot of cold'.",
+    "tip_examples": [
+      [
+        "ਮੈਨੂੰ ਨੀਂਦ ਨਹੀਂ ਆਈ।",
+        "I couldn't sleep.",
+        "mainu neend nahin aai."
+      ],
+      [
+        "ਅੱਜ ਬਹੁਤ ਠੰਢ ਹੈ!",
+        "It's very cold today!",
+        "ajj bahut thandh hai!"
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਮੰਮੀ ਜੀ, ਤੁਹਾਡੀ ਸਿਹਤ ਕਿਵੇਂ ਹੈ?",
+        "en": "Mummy ji, how is your health?",
+        "alt": {
+          "Phonetic": "Mummy ji, tuhaadi sehat kiven hai?"
+        }
+      },
+      {
+        "text": "ਠੀਕ ਹਾਂ ਪੁੱਤ, ਥੋੜ੍ਹਾ ਦਰਦ ਹੈ।",
+        "en": "I'm fine, dear, just a little pain.",
+        "alt": {
+          "Phonetic": "theek haan putt, thorhaa dard hai."
+        }
+      },
+      {
+        "text": "ਦਵਾਈ ਲਓ ਜੀ, ਤੇ ਆਰਾਮ ਕਰੋ।",
+        "en": "Take your medicine, and rest.",
+        "alt": {
+          "Phonetic": "davaai lao ji, te aaraam karo."
+        }
+      },
+      {
+        "text": "ਅੱਜ ਬਹੁਤ ਠੰਢ ਹੈ!",
+        "en": "It's very cold today!",
+        "gloss": {
+          "pairs": [
+            [
+              "ਅੱਜ",
+              "today"
+            ],
+            [
+              "ਬਹੁਤ",
+              "very"
+            ],
+            [
+              "ਠੰਢ",
+              "cold"
+            ],
+            [
+              "ਹੈ",
+              "it's"
+            ]
+          ],
+          "en_order": [
+            3,
+            1,
+            2,
+            0
+          ]
+        },
+        "alt": {
+          "Phonetic": "ajj bahut thandh hai!"
+        }
+      },
+      {
+        "text": "ਸਵੀਡਨ ਵਿੱਚ ਬਹੁਤ ਠੰਢ ਹੈ।",
+        "en": "It's very cold in Sweden.",
+        "alt": {
+          "Phonetic": "Sweden vich bahut thandh hai."
+        }
+      },
+      {
+        "text": "ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਗਰਮੀ ਹੈ!",
+        "en": "It's very hot in Punjab!",
+        "gloss": {
+          "pairs": [
+            [
+              "ਪੰਜਾਬ",
+              "Punjab"
+            ],
+            [
+              "ਵਿੱਚ",
+              "in"
+            ],
+            [
+              "ਬਹੁਤ",
+              "very"
+            ],
+            [
+              "ਗਰਮੀ",
+              "hot"
+            ],
+            [
+              "ਹੈ",
+              "it's"
+            ]
+          ],
+          "en_order": [
+            4,
+            2,
+            3,
+            1,
+            0
+          ]
+        },
+        "alt": {
+          "Phonetic": "Punjab vich bahut garmi hai!"
+        }
+      },
+      {
+        "text": "ਮੈਨੂੰ ਨੀਂਦ ਨਹੀਂ ਆਈ।",
+        "en": "I couldn't sleep.",
+        "alt": {
+          "Phonetic": "mainu neend nahin aai."
+        }
+      },
+      {
+        "text": "ਸਿਰ ਵਿੱਚ ਦਰਦ ਹੈ? ਦਵਾਈ ਲਓ!",
+        "en": "A headache? Take some medicine!",
+        "alt": {
+          "Phonetic": "sir vich dard hai? davaai lao!"
+        }
+      },
+      {
+        "text": "ਆਪਣਾ ਧਿਆਨ ਰੱਖੋ, ਪਾਪਾ ਜੀ!",
+        "en": "Take care of yourself, Papa ji!",
+        "alt": {
+          "Phonetic": "aapnaa tìaan rakkho, Papa ji!"
+        }
+      },
+      {
+        "text": "ਹੁਣ ਆਰਾਮ ਕਰੋ ਜੀ।",
+        "en": "Rest now.",
+        "alt": {
+          "Phonetic": "hun aaraam karo ji."
+        }
+      },
+      {
+        "text": "ਨੀਂਦ ਨਹੀਂ ਆਈ? ਥੱਕ ਗਏ ਹੋ?",
+        "en": "Couldn't sleep? Are you tired?",
+        "alt": {
+          "Phonetic": "neend nahin aai? thakk gae ho?"
+        }
+      },
+      {
+        "text": "ਅੱਜ ਗਰਮੀ ਨਹੀਂ, ਠੰਢ ਹੈ।",
+        "en": "It's not hot today, it's cold.",
+        "alt": {
+          "Phonetic": "ajj garmi nahin, thandh hai."
+        }
+      },
+      {
+        "text": "ਦਿੱਲੀ ਵਿੱਚ ਬਹੁਤ ਗਰਮੀ ਹੈ।",
+        "en": "It's very hot in Delhi.",
+        "alt": {
+          "Phonetic": "Delhi vich bahut garmi hai."
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "text": "ਅੱਜ ਤੁਹਾਡੀ ਸਿਹਤ ਕਿਵੇਂ ਹੈ?",
+        "en": "How is your health today?",
+        "models": [
+          "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ।",
+          "ਥੋੜ੍ਹਾ ਠੀਕ ਨਹੀਂ। ਨੀਂਦ ਨਹੀਂ ਆਈ।"
+        ],
+        "alt": {
+          "Phonetic": "ajj tuhaadi sehat kiven hai?"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "You visit Papa ji, who isn't feeling well.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👨‍🦳",
+          "line": "ਆਓ ਪੁੱਤ! ਅੱਜ ਬਹੁਤ ਠੰਢ ਹੈ।",
+          "en": "Come in, dear! It's very cold today.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ! ਤੁਹਾਡੀ ਸਿਹਤ ਕਿਵੇਂ ਹੈ?",
+              "en": "Yes! How is your health?",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "haan ji! tuhaadi sehat kiven hai?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਗਰਮੀ ਹੈ।",
+              "en": "It's hot.",
+              "next": "n2",
+              "feedback": "He said it's cold: ਠੰਢ.",
+              "recast": "ਗਰਮੀ? ਨਹੀਂ, ਬਹੁਤ ਠੰਢ ਹੈ!",
+              "recast_en": "Hot? No, it's very cold!",
+              "alt": {
+                "Phonetic": "garmi hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਆਹ ਲਓ!",
+              "en": "Here you go!",
+              "next": "n1",
+              "feedback": "You have nothing to hand him.",
+              "alt": {
+                "Phonetic": "aah lao!"
+              }
+            }
+          ],
+          "visual": "🥶",
+          "alt": {
+            "Phonetic": "aao putt! ajj bahut thandh hai."
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👨‍🦳",
+          "line": "ਥੋੜ੍ਹਾ ਠੀਕ ਨਹੀਂ। ਸਿਰ ਵਿੱਚ ਦਰਦ ਹੈ।",
+          "en": "Not so good. I have a headache.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਦਵਾਈ ਲਓ ਜੀ, ਤੇ ਆਰਾਮ ਕਰੋ।",
+              "en": "Take your medicine, and rest.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "davaai lao ji, te aaraam karo."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਦਵਾਈ!",
+              "en": "Medicine!",
+              "next": "n3",
+              "feedback": "Say it kindly: ਦਵਾਈ ਲਓ ਜੀ.",
+              "recast": "ਹਾਂ, ਦਵਾਈ ਲਓ। ਧੰਨਵਾਦ ਪੁੱਤ!",
+              "recast_en": "Yes, medicine. Thank you, dear!",
+              "alt": {
+                "Phonetic": "davaai!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਬਹੁਤ ਵਧੀਆ!",
+              "en": "Great!",
+              "next": "n2",
+              "feedback": "He just said he has a headache!",
+              "alt": {
+                "Phonetic": "bahut vadhiaa!"
+              }
+            }
+          ],
+          "visual": "🤕",
+          "alt": {
+            "Phonetic": "thorhaa theek nahin. sir vich dard hai."
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👨‍🦳",
+          "line": "ਹਾਂ, ਨੀਂਦ ਵੀ ਨਹੀਂ ਆਈ।",
+          "en": "Yes, and I couldn't sleep either.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹੁਣ ਆਰਾਮ ਕਰੋ, ਪਾਪਾ ਜੀ।",
+              "en": "Rest now, Papa ji.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "hun aaraam karo, Papa ji."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਆਰਾਮ ਕਰੋ!",
+              "en": "Rest!",
+              "next": "n4",
+              "feedback": "To Papa ji, add ਜੀ: ਆਰਾਮ ਕਰੋ ਜੀ.",
+              "recast": "ਆਰਾਮ? ਹਾਂ, ਹੁਣ ਆਰਾਮ!",
+              "recast_en": "Rest? Yes, rest now!",
+              "alt": {
+                "Phonetic": "aaraam karo!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਚਾਹ ਬਹੁਤ ਗਰਮ ਹੈ!",
+              "en": "The tea is very hot!",
+              "next": "n3",
+              "feedback": "He's telling you he couldn't sleep.",
+              "alt": {
+                "Phonetic": "chaah bahut garam hai!"
+              }
+            }
+          ],
+          "visual": "😴",
+          "alt": {
+            "Phonetic": "haan, neend vi nahin aai."
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👩‍🦳",
+          "line": "ਸਵੀਡਨ ਵਿੱਚ ਵੀ ਠੰਢ ਹੈ?",
+          "en": "Is it cold in Sweden too?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਠੰਢ ਹੈ!",
+              "en": "Yes, very cold!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "haan ji, bahut thandh hai!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਨਹੀਂ ਜੀ, ਹੁਣ ਗਰਮੀ ਹੈ।",
+              "en": "No, it's warm now.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "nahin ji, hun garmi hai."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਸਿਰ ਵਿੱਚ ਦਰਦ ਹੈ।",
+              "en": "I have a headache.",
+              "next": "n4",
+              "feedback": "She asked about the weather in Sweden.",
+              "alt": {
+                "Phonetic": "sir vich dard hai."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "Sweden vich vi thandh hai?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👩‍🦳",
+          "line": "ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਗਰਮੀ ਹੈ! ਪਾਣੀ ਲਓ ਜੀ।",
+          "en": "It's very hot in Punjab! Have some water.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+              "en": "Thank you, Mummy ji!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "tànnvaad Mummy ji!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਪਾਣੀ।",
+              "en": "Water.",
+              "next": "n6",
+              "feedback": "Say thank you: ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+              "recast": "ਪਾਣੀ? ਆਹ ਲਓ ਜੀ!",
+              "recast_en": "Water? Here you go!",
+              "alt": {
+                "Phonetic": "paani."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਦਵਾਈ ਲਓ!",
+              "en": "Take medicine!",
+              "next": "n5",
+              "feedback": "She's offering you water; she isn't ill.",
+              "alt": {
+                "Phonetic": "davaai lao!"
+              }
+            }
+          ],
+          "visual": "🥵",
+          "alt": {
+            "Phonetic": "Punjab vich bahut garmi hai! paani lao ji."
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👨‍🦳",
+          "line": "ਧੰਨਵਾਦ ਪੁੱਤ! ਜਿਊਂਦੇ ਰਹੋ।",
+          "en": "Thank you, dear! Live long.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਆਪਣਾ ਧਿਆਨ ਰੱਖੋ, ਪਾਪਾ ਜੀ!",
+              "en": "Take care of yourself, Papa ji!",
+              "next": null,
+              "alt": {
+                "Phonetic": "aapnaa tìaan rakkho, Papa ji!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਦਵਾਈ ਲਓ ਜੀ, ਤੇ ਆਰਾਮ ਕਰੋ!",
+              "en": "Take your medicine, and rest!",
+              "next": null,
+              "alt": {
+                "Phonetic": "davaai lao ji, te aaraam karo!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੂੰ ਠੀਕ ਹੈਂ?",
+              "en": "You OK?",
+              "next": "n6",
+              "feedback": "ਤੂੰ is for children. With Papa ji use ਤੁਸੀਂ.",
+              "register": "intimate",
+              "alt": {
+                "Phonetic": "toon theek hain?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "tànnvaad putt! jeonde raho."
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Biji asks about the weather at home.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👵",
+            "line": "ਸਵੀਡਨ ਵਿੱਚ ਠੰਢ ਹੈ?",
+            "en": "Is it cold in Sweden?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਠੰਢ ਹੈ!",
+                "en": "Yes, it's very cold!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "haan ji, bahut thandh hai!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਠੰਢ।",
+                "en": "Cold.",
+                "next": "n2",
+                "feedback": "Make it a sentence: ਬਹੁਤ ਠੰਢ ਹੈ.",
+                "recast": "ਬਹੁਤ ਠੰਢ ਹੈ? ਹਾਂ!",
+                "recast_en": "Very cold? Yes!",
+                "alt": {
+                  "Phonetic": "thandh."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬੱਸ, ਧੰਨਵਾਦ।",
+                "en": "That's all, thanks.",
+                "next": "n1",
+                "feedback": "She asked about the weather in Sweden.",
+                "alt": {
+                  "Phonetic": "bass, tànnvaad."
+                }
+              }
+            ],
+            "visual": "🥶",
+            "alt": {
+              "Phonetic": "Sweden vich thandh hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👵",
+            "line": "ਅੱਜ ਵੀ ਠੰਢ ਹੈ?",
+            "en": "Is it cold today too?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਅੱਜ ਬਹੁਤ ਠੰਢ ਹੈ।",
+                "en": "Yes, it's very cold today.",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "haan ji, ajj bahut thandh hai."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਅੱਜ ਠੀਕ ਹੈ।",
+                "en": "No, today it's fine.",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "nahin ji, ajj theek hai."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੋਰ ਕੁਝ?",
+                "en": "Anything else?",
+                "next": "n2",
+                "feedback": "She asked about today's weather.",
+                "alt": {
+                  "Phonetic": "hor kujh?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "ajj vi thandh hai?"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👵",
+            "line": "ਬੱਚੇ ਠੀਕ ਹਨ?",
+            "en": "Are the children well?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਹਨ।",
+                "en": "Yes, the children are very well.",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "haan ji, bachche bahut vadhiaa han."
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਬੱਚੇ ਠੀਕ।",
+                "en": "Children fine.",
+                "next": "n4",
+                "feedback": "Finish with ਹਨ: ਬੱਚੇ ਠੀਕ ਹਨ.",
+                "recast": "ਬੱਚੇ ਠੀਕ ਹਨ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "The children are well? Very good!",
+                "alt": {
+                  "Phonetic": "bachche theek."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਅੱਜ ਬਹੁਤ ਠੰਢ ਹੈ!",
+                "en": "It's very cold today!",
+                "next": "n3",
+                "feedback": "She asked about the children now.",
+                "alt": {
+                  "Phonetic": "ajj bahut thandh hai!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "bachche theek han?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👵",
+            "line": "ਬਹੁਤ ਵਧੀਆ! ਜਿਊਂਦੇ ਰਹੋ।",
+            "en": "Very good! Live long.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਬੀਜੀ!",
+                "en": "Thank you, Biji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji, Biji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ! ਫਿਰ ਮਿਲਾਂਗੇ।",
+                "en": "Thank you! See you again.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji! phir milaange."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
+                "en": "Respectful greetings!",
+                "next": "n4",
+                "feedback": "That's for when you arrive.",
+                "alt": {
+                  "Phonetic": "pairin painaa ji!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "bahut vadhiaa! jeonde raho."
+            }
+          }
+        ],
+        "id": "pa32_sehat_m1",
+        "requires": [
+          "pa32_thand"
+        ]
+      },
+      {
+        "scene": "Mummy ji sits down, tired.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩‍🦳",
+            "line": "ਮੈਂ ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਹਾਂ।",
+            "en": "I'm a little tired.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਆਰਾਮ ਕਰੋ ਜੀ, ਮੰਮੀ ਜੀ।",
+                "en": "Please rest, Mummy ji.",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "aaraam karo ji, Mummy ji."
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਆਰਾਮ ਕਰੋ।",
+                "en": "Rest.",
+                "next": "n2",
+                "feedback": "Add ਜੀ for Mummy ji: ਆਰਾਮ ਕਰੋ ਜੀ.",
+                "recast": "ਆਰਾਮ? ਹਾਂ, ਥੋੜ੍ਹਾ ਆਰਾਮ।",
+                "recast_en": "Rest? Yes, a little rest.",
+                "alt": {
+                  "Phonetic": "aaraam karo."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੋਰ ਲਓ ਜੀ!",
+                "en": "Have some more!",
+                "next": "n1",
+                "feedback": "She's tired, not hungry.",
+                "alt": {
+                  "Phonetic": "hor lao ji!"
+                }
+              }
+            ],
+            "visual": "🛌",
+            "alt": {
+              "Phonetic": "main thorhi thakk gai haan."
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩‍🦳",
+            "line": "ਧੰਨਵਾਦ! ਤੁਹਾਡੀ ਸਿਹਤ ਕਿਵੇਂ ਹੈ?",
+            "en": "Thank you! How is your health?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ।",
+                "en": "I'm fine, thank you.",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "main theek haan, tànnvaad."
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਠੀਕ।",
+                "en": "Fine.",
+                "next": "n3",
+                "feedback": "A whole sentence is warmer: ਮੈਂ ਠੀਕ ਹਾਂ ਜੀ.",
+                "recast": "ਠੀਕ ਹੋ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "You're fine? Very good!",
+                "alt": {
+                  "Phonetic": "theek."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਜਿਊਂਦੇ ਰਹੋ!",
+                "en": "Live long!",
+                "next": "n2",
+                "feedback": "That's an elder's blessing. Tell her how you are.",
+                "alt": {
+                  "Phonetic": "jeonde raho!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tànnvaad! tuhaadi sehat kiven hai?"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👩‍🦳",
+            "line": "ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ? ਆਰਾਮ ਕਰੋ ਜੀ!",
+            "en": "Are you tired? You rest too!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਠੀਕ ਹਾਂ।",
+                "en": "No, I'm fine.",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "nahin ji, main theek haan."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹਾ। ਧੰਨਵਾਦ!",
+                "en": "Yes, a little. Thank you!",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "haan ji, thorhaa. tànnvaad!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਹਾਡੀ ਸਿਹਤ ਕਿਵੇਂ ਹੈ?",
+                "en": "How is your health?",
+                "next": "n3",
+                "feedback": "You already asked. Answer her.",
+                "alt": {
+                  "Phonetic": "tuhaadi sehat kiven hai?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tusin thakk gae ho? aaraam karo ji!"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👩‍🦳",
+            "line": "ਚਾਹ ਜਾਂ ਪਾਣੀ?",
+            "en": "Tea or water?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਚਾਹ, ਜੀ। ਧੰਨਵਾਦ!",
+                "en": "Tea, please. Thank you!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "chaah, ji. tànnvaad!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਥੋੜ੍ਹਾ ਪਾਣੀ ਦੇ ਦਿਓ ਜੀ।",
+                "en": "A little water, please.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "thorhaa paani de dio ji."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਆਰਾਮ ਕਰੋ!",
+                "en": "Rest!",
+                "next": "n4",
+                "feedback": "She asked tea or water.",
+                "alt": {
+                  "Phonetic": "aaraam karo!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "chaah jaan paani?"
+            }
+          }
+        ],
+        "id": "pa32_sehat_m2",
+        "requires": [
+          "pa32_sehat",
+          "pa32_aaraam"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa32_sehat",
+      "visual": "pic:health",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਹਾਡੀ ਸਿਹਤ ਕਿਵੇਂ ਹੈ?",
+          "en": "How is your health?",
+          "alt": {
+            "Phonetic": "tuhaadi sehat kiven hai?"
+          }
+        }
+      ],
+      "also": [
+        "ਸਿਹਤ"
+      ]
+    },
+    {
+      "id": "pa32_aaraam",
+      "visual": "pic:rest",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਆਰਾਮ ਕਰੋ ਜੀ।",
+          "en": "Please rest.",
+          "alt": {
+            "Phonetic": "aaraam karo ji."
+          }
+        }
+      ],
+      "also": [
+        "ਆਰਾਮ"
+      ]
+    },
+    {
+      "id": "pa32_thand",
+      "visual": "🥶",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਅੱਜ ਬਹੁਤ ਠੰਢ ਹੈ!",
+          "en": "It's very cold today!",
+          "alt": {
+            "Phonetic": "ajj bahut thandh hai!"
+          }
+        }
+      ],
+      "also": [
+        "ਠੰਢ",
+        "ਅੱਜ"
+      ]
+    },
+    {
+      "id": "pa32_garmi",
+      "visual": "🥵",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਗਰਮੀ",
+          "en": "heat, hot weather",
+          "alt": {
+            "Phonetic": "garmi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa32_dawai",
+      "visual": "💊",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਦਵਾਈ",
+          "en": "medicine",
+          "alt": {
+            "Phonetic": "davaai"
+          }
+        }
+      ],
+      "also": [
+        "ਦਵਾਈਆਂ"
+      ],
+      "hooks": {
+        "en": "davaai: the way to get well."
+      }
+    },
+    {
+      "id": "pa32_dard",
+      "visual": "🤕",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸਿਰ ਵਿੱਚ ਦਰਦ ਹੈ।",
+          "en": "I have a headache. (lit. there's pain in the head)",
+          "alt": {
+            "Phonetic": "sir vich dard hai."
+          }
+        }
+      ],
+      "also": [
+        "ਦਰਦ",
+        "ਸਿਰ"
+      ]
+    },
+    {
+      "id": "pa32_neend",
+      "visual": "😴",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਨੀਂਦ ਨਹੀਂ ਆਈ।",
+          "en": "I couldn't sleep. (lit. sleep didn't come)",
+          "alt": {
+            "Phonetic": "neend nahin aai."
+          }
+        }
+      ],
+      "also": [
+        "ਨੀਂਦ"
+      ],
+      "hooks": {
+        "en": "neend: you need sleep.",
+        "sv": "neend låter som engelska need: man behöver sömn."
+      }
+    },
+    {
+      "id": "pa32_dhiaan",
+      "visual": "pic:take-care",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਆਪਣਾ ਧਿਆਨ ਰੱਖੋ!",
+          "en": "Take care of yourself!",
+          "alt": {
+            "Phonetic": "aapnaa tìaan rakkho!"
+          }
+        }
+      ],
+      "also": [
+        "ਧਿਆਨ",
+        "ਆਪਣਾ",
+        "ਰੱਖੋ"
+      ]
+    }
+  ]
+}

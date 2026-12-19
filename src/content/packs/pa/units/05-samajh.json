@@ -63,6 +63,37 @@
         "en": "How do you say \"water\" in Punjabi?",
         "alt": {
           "Phonetic": "paani Punjabi vich kiven kehnde han?"
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਪਾਣੀ",
+              "\"water\""
+            ],
+            [
+              "ਪੰਜਾਬੀ",
+              "Punjabi"
+            ],
+            [
+              "ਵਿੱਚ",
+              "in"
+            ],
+            [
+              "ਕਿਵੇਂ",
+              "how"
+            ],
+            [
+              "ਕਹਿੰਦੇ ਹਨ",
+              "do you say"
+            ]
+          ],
+          "en_order": [
+            3,
+            4,
+            0,
+            2,
+            1
+          ]
         }
       },
       {
@@ -91,6 +122,32 @@
         "en": "It means tea.",
         "alt": {
           "Phonetic": "is daa matlab chaah hai."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਇਸ ਦਾ",
+              "its"
+            ],
+            [
+              "ਮਤਲਬ",
+              "meaning"
+            ],
+            [
+              "ਚਾਹ",
+              "tea"
+            ],
+            [
+              "ਹੈ",
+              "is"
+            ]
+          ],
+          "en_order": [
+            0,
+            1,
+            3,
+            2
+          ]
         }
       },
       {
@@ -443,7 +500,7 @@
   "lexicon": [
     {
       "id": "pa05_samajh",
-      "visual": "🤷",
+      "visual": "pic:dont-understand",
       "pos": "phrase",
       "forms": [
         {
@@ -482,7 +539,7 @@
     },
     {
       "id": "pa05_ikvaar",
-      "visual": "🔁",
+      "visual": "pic:once-more",
       "pos": "phrase",
       "forms": [
         {
@@ -500,7 +557,7 @@
     },
     {
       "id": "pa05_matlab",
-      "visual": "❓📖",
+      "visual": "pic:what-means",
       "pos": "phrase",
       "forms": [
         {

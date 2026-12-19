@@ -375,7 +375,10 @@
      "en": "darling"
     }
    ],
-   "gloss": "darling"
+   "gloss": "darling",
+   "hooks": {
+    "en": "älskling: from älska (to love), like darling from dear."
+   }
   },
   {
    "id": "sv06_alskar",
@@ -414,7 +417,10 @@
      "en": "at home"
     }
    ],
-   "gloss": "at home"
+   "gloss": "at home",
+   "hooks": {
+    "en": "hemma: home-a, at home."
+   }
   },
   {
    "id": "sv06_nyckel",
@@ -448,7 +454,10 @@
      "en": "the keys",
      "stem": 6
     }
-   ]
+   ],
+   "hooks": {
+    "en": "nyckel: a nickel-coloured key."
+   }
   },
   {
    "id": "sv06_har",

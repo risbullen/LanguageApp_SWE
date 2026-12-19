@@ -403,7 +403,10 @@
      "en": "the food",
      "stem": 3
     }
-   ]
+   ],
+   "hooks": {
+    "en": "mat: like old English meat, which once meant any food."
+   }
   },
   {
    "id": "sv_god",
@@ -435,7 +438,7 @@
   },
   {
    "id": "sv_sv_tack",
-   "visual": "🙏🍽️",
+   "visual": "pic:thanks-meal",
    "pos": "phrase",
    "forms": [
     {
@@ -541,7 +544,10 @@
      "en": "the sauce",
      "stem": 3
     }
-   ]
+   ],
+   "hooks": {
+    "en": "sås = sauce, said like 'soss'."
+   }
   },
   {
    "id": "sv10_skal",

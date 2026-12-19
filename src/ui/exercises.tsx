@@ -5,7 +5,8 @@ import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { sfx } from '../audio/sfx';
 import { buildTiles, spells } from '../engine/tiles';
-import { Continue, Cue, Details, DontKnow, English, FaintText, FlagButton, Inflected, Mixed, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
+import { VisualContent } from './pics';
+import { Continue, Cue, Details, DontKnow, English, FaintText, FlagButton, Inflected, MemoryHook, Mixed, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
 
 const IDK = '__idk__';
 
@@ -35,7 +36,7 @@ function Reveal({ lex, tag, correct, onDone, extra }: { lex: Lexeme; tag: string
         <div className="reveal-body">
           {pic && (
             <span className="reveal-visual" aria-hidden="true">
-              {pic}
+              <VisualContent v={pic} />
             </span>
           )}
           <Inflected text={t(f)} stem={script === pack.script_metadata.primary_script && f !== lex.forms[0] ? f.stem : undefined} script={script} />
@@ -90,6 +91,7 @@ export function Prime({ step, onDone }: P<'prime'>) {
           <FaintText text={t(f)} onReveal={() => setShowText(true)} form={f} />
         )}
         {(showText || isLetter) && <Details lex={l} form={f} />}
+        <MemoryHook lex={l} />
       </div>
       <div className="dots" aria-label={`${i + 1} of ${step.lexIds.length}`}>
         {step.lexIds.map((id, k) => (

@@ -470,7 +470,11 @@
           }
         }
       ],
-      "note": "Put it after hello, yes, no, thanks, names and titles: Bittu ji, Mummy ji."
+      "note": "Put it after hello, yes, no, thanks, names and titles: Bittu ji, Mummy ji.",
+      "hooks": {
+        "en": "ji is like a small bow at the end of what you say.",
+        "sv": "ji är som en liten bugning i slutet av meningen."
+      }
     },
     {
       "id": "pa_s_dhanvaad",
@@ -489,7 +493,7 @@
     },
     {
       "id": "pa01_aahlao",
-      "visual": "🤲",
+      "visual": "pic:here-you-go",
       "pos": "phrase",
       "forms": [
         {
@@ -556,7 +560,7 @@
     },
     {
       "id": "pa_s_milaange",
-      "visual": "🚪👋",
+      "visual": "pic:see-you",
       "pos": "phrase",
       "forms": [
         {

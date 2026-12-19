@@ -313,7 +313,7 @@
  "lexicon": [
   {
    "id": "sv02_hurmardu",
-   "visual": "🙂❓",
+   "visual": "pic:how-are-you",
    "pos": "phrase",
    "forms": [
     {
@@ -325,7 +325,7 @@
   },
   {
    "id": "sv02_jagmarbra",
-   "visual": "🙂👍",
+   "visual": "pic:i-am-fine",
    "pos": "phrase",
    "forms": [
     {
@@ -338,7 +338,7 @@
   },
   {
    "id": "sv02_ochdu",
-   "visual": "👉🙂",
+   "visual": "pic:and-you",
    "pos": "phrase",
    "forms": [
     {
@@ -362,7 +362,7 @@
   },
   {
    "id": "sv_p_trott",
-   "visual": "🙋🥱",
+   "visual": "pic:tired",
    "pos": "phrase",
    "forms": [
     {
@@ -411,7 +411,10 @@
      "en": "a little"
     }
    ],
-   "gloss": "a little"
+   "gloss": "a little",
+   "hooks": {
+    "en": "lite = a little (lite, little)."
+   }
   },
   {
    "id": "sv02_barabra",

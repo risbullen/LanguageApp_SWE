@@ -557,7 +557,11 @@
             "Phonetic": "kutte"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "kuttaa: a dog with a cut on its paw.",
+        "sv": "kuttaa: hunden som kutar iväg."
+      }
     },
     {
       "id": "pa_billi",
@@ -582,7 +586,11 @@
             "Phonetic": "billiaan"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "billi: Billy the cat.",
+        "sv": "billi: katten Billy."
+      }
     },
     {
       "id": "pa11_munda",
@@ -607,7 +615,11 @@
             "Phonetic": "munde"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "mundaa: the boy who is always Monday-tired.",
+        "sv": "mundaa: pojken med stor mun."
+      }
     },
     {
       "id": "pa11_kurri",
@@ -632,7 +644,11 @@
             "Phonetic": "kuriaan"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "kuri: the girl with curly hair.",
+        "sv": "kuri: flickan med krulligt hår."
+      }
     },
     {
       "id": "pa11_vadda",
@@ -702,7 +718,11 @@
       ],
       "also": [
         "ਛੋਟੀਆਂ"
-      ]
+      ],
+      "hooks": {
+        "en": "chhotaa sounds like short: small.",
+        "sv": "chhotaa låter som engelska short: liten."
+      }
     },
     {
       "id": "pa_navaan",
@@ -737,7 +757,11 @@
       ],
       "also": [
         "ਨਵੀਆਂ"
-      ]
+      ],
+      "hooks": {
+        "en": "navaan: new, like nova and novel.",
+        "sv": "navaan: ny, som nova och novell."
+      }
     },
     {
       "id": "pa11_sohna",

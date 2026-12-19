@@ -42,6 +42,32 @@
         "en": "I'm fine, thanks.",
         "alt": {
           "Phonetic": "main theek haan, tànnvaad."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਠੀਕ",
+              "fine"
+            ],
+            [
+              "ਹਾਂ",
+              "am"
+            ],
+            [
+              "ਧੰਨਵਾਦ",
+              "thanks"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            1,
+            3
+          ]
         }
       },
       {
@@ -63,6 +89,32 @@
         "en": "I'm a little tired.",
         "alt": {
           "Phonetic": "main thorhaa thakk giaa haan."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਥੋੜ੍ਹਾ",
+              "a little"
+            ],
+            [
+              "ਥੱਕ ਗਿਆ",
+              "tired"
+            ],
+            [
+              "ਹਾਂ",
+              "am"
+            ]
+          ],
+          "en_order": [
+            0,
+            3,
+            1,
+            2
+          ]
         }
       },
       {
@@ -454,7 +506,7 @@
     },
     {
       "id": "pa_s_theek",
-      "visual": "🙂👍",
+      "visual": "pic:i-am-fine",
       "pos": "phrase",
       "forms": [
         {
@@ -472,7 +524,7 @@
     },
     {
       "id": "pa02_tetusin",
-      "visual": "👉🙂",
+      "visual": "pic:and-you",
       "pos": "phrase",
       "forms": [
         {
@@ -487,7 +539,7 @@
     },
     {
       "id": "pa_s_kiven",
-      "visual": "🙂❔",
+      "visual": "pic:how-are-you",
       "pos": "phrase",
       "forms": [
         {
@@ -536,7 +588,7 @@
     },
     {
       "id": "pa_r_thakk",
-      "visual": "🥱",
+      "visual": "pic:tired",
       "pos": "phrase",
       "forms": [
         {

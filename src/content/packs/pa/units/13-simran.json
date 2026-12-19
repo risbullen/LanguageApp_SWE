@@ -836,7 +836,11 @@
       "also": [
         "ਨਾਸ਼ਤੇ"
       ],
-      "note": "ਨਾਸ਼ਤੇ ਵਿੱਚ = for breakfast."
+      "note": "ਨਾਸ਼ਤੇ ਵਿੱਚ = for breakfast.",
+      "hooks": {
+        "en": "naashtaa: gnash your teeth into breakfast.",
+        "sv": "naashtaa: snaska till frukost."
+      }
     },
     {
       "id": "pa13_kamm",
@@ -854,7 +858,11 @@
           }
         }
       ],
-      "note": "ਕੰਮ ਤੇ = at work, to work."
+      "note": "ਕੰਮ ਤੇ = at work, to work.",
+      "hooks": {
+        "en": "kamm: comb your hair, then off to work.",
+        "sv": "kamm: kamma håret, sedan till jobbet."
+      }
     },
     {
       "id": "pa13_din",

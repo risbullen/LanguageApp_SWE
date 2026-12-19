@@ -35,6 +35,37 @@
         "en": "What are you doing today?",
         "alt": {
           "Phonetic": "ajj tusin ki kar rahe ho?"
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਅੱਜ",
+              "today"
+            ],
+            [
+              "ਤੁਸੀਂ",
+              "you"
+            ],
+            [
+              "ਕੀ",
+              "what"
+            ],
+            [
+              "ਕਰ ਰਹੇ",
+              "doing"
+            ],
+            [
+              "ਹੋ",
+              "are"
+            ]
+          ],
+          "en_order": [
+            2,
+            4,
+            1,
+            3,
+            0
+          ]
         }
       },
       {
@@ -70,6 +101,32 @@
         "en": "Tomorrow we'll go to Amritsar.",
         "alt": {
           "Phonetic": "kallh asin Amritsar jaavaange."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਕੱਲ੍ਹ",
+              "tomorrow"
+            ],
+            [
+              "ਅਸੀਂ",
+              "we"
+            ],
+            [
+              "ਅੰਮ੍ਰਿਤਸਰ",
+              "(to) Amritsar"
+            ],
+            [
+              "ਜਾਵਾਂਗੇ",
+              "will go"
+            ]
+          ],
+          "en_order": [
+            0,
+            1,
+            3,
+            2
+          ]
         }
       },
       {
@@ -517,7 +574,11 @@
         "ਜਾਵਾਂਗਾ",
         "ਜਾਵਾਂਗੀ"
       ],
-      "note": "ਜਾਵਾਂਗਾ = I will go (a man), ਜਾਵਾਂਗੀ (a woman)."
+      "note": "ਜਾਵਾਂਗਾ = I will go (a man), ਜਾਵਾਂਗੀ (a woman).",
+      "hooks": {
+        "en": "kallh: I'll call you tomorrow. (It also means yesterday: the tense tells which.)",
+        "sv": "kallh: jag kallar på dig imorgon. (Det betyder också igår: verbet avgör.)"
+      }
     },
     {
       "id": "pa07_chaliye",

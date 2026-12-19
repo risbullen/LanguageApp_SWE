@@ -68,6 +68,27 @@
         "en": "Tea is ten rupees.",
         "alt": {
           "Phonetic": "chaah das rupae di hai."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਚਾਹ",
+              "tea"
+            ],
+            [
+              "ਦਸ ਰੁਪਏ",
+              "ten rupees"
+            ],
+            [
+              "ਦੀ ਹੈ",
+              "is"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            1
+          ]
         }
       },
       {
@@ -75,6 +96,32 @@
         "en": "I'll take it, thanks.",
         "alt": {
           "Phonetic": "main eh lai lavaangaa, tànnvaad."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਇਹ",
+              "it"
+            ],
+            [
+              "ਲੈ ਲਵਾਂਗਾ",
+              "'ll take"
+            ],
+            [
+              "ਧੰਨਵਾਦ",
+              "thanks"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            1,
+            3
+          ]
         }
       },
       {
@@ -587,7 +634,11 @@
             "Phonetic": "das"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "das: ten, like deca- in decade.",
+        "sv": "das: tio, som deci- i decimal."
+      }
     },
     {
       "id": "pa09_panjah",
@@ -619,7 +670,11 @@
             "Phonetic": "sau"
           }
         }
-      ]
+      ],
+      "hooks": {
+        "en": "sau: so many! A hundred.",
+        "sv": "sau: så många! Hundra."
+      }
     },
     {
       "id": "pa09_laina",
@@ -675,7 +730,11 @@
       ],
       "also": [
         "ਮਹਿੰਗੀਆਂ"
-      ]
+      ],
+      "hooks": {
+        "en": "mehngaa: costs many, many rupees.",
+        "sv": "mehngaa: kostar många pengar, dyrt!"
+      }
     },
     {
       "id": "pa09_card",

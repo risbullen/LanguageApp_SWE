@@ -864,7 +864,11 @@
       "also": [
         "ਮੀਂਹ",
         "ਪੈ"
-      ]
+      ],
+      "hooks": {
+        "en": "meenh: the cat says mee-ow, it hates the rain.",
+        "sv": "meenh: katten jamar i regnet."
+      }
     },
     {
       "id": "pa_c_koina",

@@ -54,7 +54,38 @@
    },
    {
     "text": "Tar du bussen eller tåget?",
-    "en": "Are you taking the bus or the train?"
+    "en": "Are you taking the bus or the train?",
+    "gloss": {
+     "pairs": [
+      [
+       "Tar",
+       "taking"
+      ],
+      [
+       "du",
+       "are you"
+      ],
+      [
+       "bussen",
+       "the bus"
+      ],
+      [
+       "eller",
+       "or"
+      ],
+      [
+       "tåget",
+       "the train"
+      ]
+     ],
+     "en_order": [
+      1,
+      0,
+      2,
+      3,
+      4
+     ]
+    }
    },
    {
     "text": "Jag tar tåget idag.",
@@ -79,6 +110,36 @@
    {
     "text": "Jag tog bussen.",
     "en": "I took the bus."
+   },
+   {
+    "text": "Idag tar jag tåget.",
+    "en": "Today I'm taking the train.",
+    "gloss": {
+     "pairs": [
+      [
+       "Idag",
+       "Today"
+      ],
+      [
+       "tar",
+       "am taking"
+      ],
+      [
+       "jag",
+       "I"
+      ],
+      [
+       "tåget",
+       "the train"
+      ]
+     ],
+     "en_order": [
+      0,
+      2,
+      1,
+      3
+     ]
+    }
    }
   ],
   "dialogue": {
@@ -467,7 +528,10 @@
      "en": "the trains",
      "stem": 3
     }
-   ]
+   ],
+   "hooks": {
+    "en": "tåg: a train you tug along."
+   }
   },
   {
    "id": "sv08_ta",

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { PACKS, phoneticFirst } from '../content/index';
-import { emptyProgress, eraseLearner, saveProgress } from '../engine/store';
+import { emptyProgress, eraseLearner, saveProgress, type Settings } from '../engine/store';
 import { builtInVoices, deviceVoicesFor, getVoiceSource, lastSpeaker, playClip, shortVoiceName, speak, type VoiceSource } from '../audio/tts';
 import { canRecordAlongside, recognitionSupported, type ListenResult } from '../audio/listen';
 import { PushToTalk } from './common';
@@ -236,6 +236,19 @@ export function SettingsScreen() {
           <strong>Show English</strong>
           <small>Words and sentences are shown in English with one picture, and the English is confirmed after you answer. Off: pictures only.</small>
         </span>
+      </label>
+
+      <label className="field">
+        <span>Memory hooks (“sounds like…”)</span>
+        <select
+          value={settings.hooks ?? ''}
+          onChange={(e) => setSettings({ ...settings, hooks: (e.target.value || undefined) as Settings['hooks'] })}
+        >
+          <option value="">Off</option>
+          <option value="en">On, in English</option>
+          <option value="sv">På, på svenska</option>
+        </select>
+        <small className="muted">A playful link from a hard word to a word you already know. Helps some people, distracts others.</small>
       </label>
 
       {pack.script_metadata.supported_scripts.length > 1 && (

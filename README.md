@@ -32,6 +32,7 @@ English-style spelling (ਘਰ → *kàr*, the grave accent marks the low tone),
 | 2 · Daily life | 🏡 Rozaana zindagi | Ghar vich · Plan · Raah · Bazaar · Mummy ji de ghar · Roop badlo (say the forms: gender and number) |
 | 3 · Stories | 📖 Kahaaniaan | Kallh (the past with ਨੇ) · Simran da din · Gurpreet di bas · Jasleen di billi (100-word stories) |
 | 4 · News & talk | 📰 Khabraan te gall-baat | Khabraan (fog in Punjab) · Daftar vich · Mazedaar shabad · Tameez (good manners) · Tuhaadaa ki khiaal hai? (open talk) |
+| Family (after Phase 1) | 👨‍👩‍👧 Ghar di gall-baat | Pairin painaa · Roti vele · Sehat kiven hai? · Parivaar di khabar · Phone te · Tihaar te gurduaaraa |
 | Bonus | ✍️ Read Gurmukhi | the script course: 10 letters, the vowel signs, first words to read |
 | Shop | 🎵 Bachchiaan de geet | two children's songs |
 
@@ -57,6 +58,18 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | **Communicative tasks** | Short conversations using only words you know (mid-session and at the end), plus a capstone conversation once the whole unit is known. Answer by speaking or tapping; the other person recasts your mistakes |
 | **No hearts, no streaks** | Mistakes never lock you out. Light XP/levels; activity shown as active days in the last 30, not a streak |
 | **Script-aware typography** | Gurmukhi with its own line height from the research |
+
+## What's new in v0.17: playful, personal
+- **Practice tab** (Learn · Practice · Shop · Settings), only words you have met:
+  - *Today's review*: up to 8 due words in a 3-minute mixed session that updates the memory schedule.
+  - *Your mistakes*: words missed in the last 30 days; a word leaves the list once you get it right.
+  - *Games*: **Match pairs** (word ↔ meaning boards), **Word rush** (45 s: hear a word, tap its picture; best score kept), **Sound pairs**, **Word bank** (every word met, by unit, tap to hear, filter new / shaky / solid).
+  - *Talk again*: replay any conversation you have finished.
+- **New lesson steps**: *Match pairs* after the review words, and *Word order* right after a grammar tip: English on top, the target sentence below, lines showing how the words move (*main Punjabi boldaa haan*: the verb goes last). Unit pages can show those pictures again (*How the words move*).
+- **Ghar di gall-baat** (Punjabi, after Phase 1): 6 units for talking with the in-laws: greeting elders (*pairin painaa ji*, *jeonde raho*), at the table (*hor lao ji*, *bass ji, main rajj giaa*), health, family news, the video call (*aavaaz nahin aa rahi*), festivals and the gurdwara. Closed loop: only Phase 1 words plus the track's own (tested). **Not checked by a native speaker yet.**
+- **Drawn pictures**: 41 simple SVG drawings (`src/ui/pics.tsx`, `"visual": "pic:<name>"`) replace emojis that didn't carry the meaning (*touch an elder's feet*, *I can't hear you*, *maybe*, *fika*…). They use theme colours, so they work in dark mode. `npm run audit:visuals` lists the words whose emoji is still weak; a test keeps every unit free of two words with the same picture.
+- **Memory hooks** (Settings, off by default, English or Swedish): an optional "sounds like…" link on the new-word card and unit page, e.g. *chaah is chai*. About 30 Punjabi and 15 Swedish words have one.
+- **Subtle motion**: steps slide in, right answers pop, misses shake, word tiles land, XP counts up. Everything is still under *reduce motion*.
 
 ## Back button (v0.16)
 The phone's back button steps back inside the app (Settings → Home, unit page → Home, lesson → saved and Home); only on Home does it leave the app (`src/ui/back.ts`).
@@ -86,7 +99,7 @@ Since v0.14 the Swedish path is a **closed loop**: no word appears in a conversa
 Full-stack Duolingo clones (Next.js + Postgres + auth + Stripe): too heavy for a local-first prototype; we borrowed their course/unit and shop patterns instead. AI voice tutors and LLM prompt kits: no AI engine by design. SM-2 schedulers: FSRS is better and already in use.
 
 ## Adding or changing content
-Everything language-specific lives in `src/content/packs/`, validated by `src/content/schema.ts`. Swedish is split into `sv/pack.json` (settings, courses, ramp, mix) and one file per unit in `sv/units/` (`01-hej.json` … `20-tycker.json`, each with its own words; `90-extra.json` holds the earlier units), put together by `src/content/assemble.ts`. Punjabi is split the same way (`pa/pack.json`, `pa/units/01-salaam.json` … `20-khiaal.json`, `80-gurmukhi.json`, `85-geet.json`); after editing it, run `npx tsx scripts/fill-phonetic.ts` to add the easy spelling to new lines (fix words it spells wrong in `EXCEPTIONS` in `src/content/translit.ts`). `npm run build` refuses to build a pack that doesn't match the schema, and `npm run validate` prints each language's difficulty curve and fails on any untaught word (have a native speaker check Punjabi; it is **not verified**).
+Everything language-specific lives in `src/content/packs/`, validated by `src/content/schema.ts`. Swedish is split into `sv/pack.json` (settings, courses, ramp, mix) and one file per unit in `sv/units/` (`01-hej.json` … `20-tycker.json`, each with its own words; `90-extra.json` holds the earlier units), put together by `src/content/assemble.ts`. Punjabi is split the same way (`pa/pack.json`, `pa/units/01-salaam.json` … `20-khiaal.json`, `30-pairi.json` … `35-tihaar.json` for Ghar di gall-baat, `80-gurmukhi.json`, `85-geet.json`); after editing it, run `npx tsx scripts/fill-phonetic.ts` to add the easy spelling to new lines (fix words it spells wrong in `EXCEPTIONS` in `src/content/translit.ts`). `npm run build` refuses to build a pack that doesn't match the schema, and `npm run validate` prints each language's difficulty curve and fails on any untaught word (have a native speaker check Punjabi; it is **not verified**).
 
 ## Syllabus
 Home shows the whole program in order. Swedish: the 20-unit path, then Extra övning. Punjabi: the same 20-unit path, then the bonus script course. Every unit has a small grammar "💡 Aha!" with examples.

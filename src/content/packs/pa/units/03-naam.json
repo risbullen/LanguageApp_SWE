@@ -68,6 +68,32 @@
         "en": "I'm from Punjab.",
         "alt": {
           "Phonetic": "main Punjab ton haan."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਪੰਜਾਬ",
+              "Punjab"
+            ],
+            [
+              "ਤੋਂ",
+              "from"
+            ],
+            [
+              "ਹਾਂ",
+              "am"
+            ]
+          ],
+          "en_order": [
+            0,
+            3,
+            2,
+            1
+          ]
         }
       },
       {
@@ -75,6 +101,32 @@
         "en": "I live in Amritsar.",
         "alt": {
           "Phonetic": "main Amritsar vich rehndaa haan."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਅੰਮ੍ਰਿਤਸਰ",
+              "Amritsar"
+            ],
+            [
+              "ਵਿੱਚ",
+              "in"
+            ],
+            [
+              "ਰਹਿੰਦਾ ਹਾਂ",
+              "live"
+            ]
+          ],
+          "en_order": [
+            0,
+            3,
+            2,
+            1
+          ]
         }
       },
       {
@@ -96,6 +148,32 @@
         "en": "I don't speak Punjabi.",
         "alt": {
           "Phonetic": "main Punjabi nahin boldaa."
+        },
+        "gloss": {
+          "pairs": [
+            [
+              "ਮੈਂ",
+              "I"
+            ],
+            [
+              "ਪੰਜਾਬੀ",
+              "Punjabi"
+            ],
+            [
+              "ਨਹੀਂ",
+              "don't"
+            ],
+            [
+              "ਬੋਲਦਾ",
+              "speak"
+            ]
+          ],
+          "en_order": [
+            0,
+            2,
+            3,
+            1
+          ]
         }
       },
       {
@@ -464,7 +542,7 @@
   "lexicon": [
     {
       "id": "pa03_naamki",
-      "visual": "🪪❓",
+      "visual": "pic:whats-your-name",
       "pos": "phrase",
       "forms": [
         {
@@ -519,7 +597,7 @@
     },
     {
       "id": "pa03_kitthon",
-      "visual": "🌍❓",
+      "visual": "pic:where-from",
       "pos": "phrase",
       "forms": [
         {

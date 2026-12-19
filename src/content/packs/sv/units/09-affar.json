@@ -480,7 +480,10 @@
      "text": "dyra",
      "en": "expensive (plural, or 'the')"
     }
-   ]
+   ],
+   "hooks": {
+    "en": "dyr: dear, as in a dear (expensive) shop."
+   }
   },
   {
    "id": "sv09_kort",

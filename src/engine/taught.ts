@@ -1,4 +1,4 @@
-import type { Pack } from '../content/schema';
+import type { Pack, Unit } from '../content/schema';
 import { lexMap } from '../content/index';
 import { buildSession, mutateForRetry, type Rng, type Step } from './session';
 import { emptyProgress, type Progress } from './store';
@@ -41,7 +41,10 @@ export function stepContent(pack: Pack, s: Step): { lexIds: string[]; texts: str
     case 'combo_listen':
       return { lexIds: [], texts: [unit.combos[s.combo].text] };
     case 'combo_build':
+    case 'word_order':
       return { lexIds: [], texts: [unit.combos[s.combo].text] };
+    case 'match_pairs':
+      return { lexIds: s.lexIds, texts: [] };
     case 'dialogue': {
       const d = s.dialogueId ? unit.mini_dialogues!.find((m) => m.id === s.dialogueId)! : unit.dialogue!;
       return { lexIds: [], texts: dialogueTexts(d) };
@@ -71,14 +74,22 @@ export function stepContent(pack: Pack, s: Step): { lexIds: string[]; texts: str
 
 /** One learner through the whole path. `rng` varies the lessons; retries are checked too. */
 export function walkPath(pack: Pack, rng: Rng, maxLessons = 8, startAt = 0): TaughtBreach[] {
+  return walkUnits(pack, pathUnits(pack).slice(startAt), rng, maxLessons);
+}
+
+/**
+ * The same walk over any list of units (e.g. an Extra track), for a learner who starts out
+ * knowing `known` (e.g. everything from Phase 1).
+ */
+export function walkUnits(pack: Pack, units: Unit[], rng: Rng, maxLessons = 8, known0: string[] = []): TaughtBreach[] {
   const lex = lexMap(pack);
   const names = new Set<string>();
   for (const n of [...pack.proper_nouns, ...Object.values(pack.characters)]) for (const t of words(n)) names.add(t);
   const out: TaughtBreach[] = [];
-  let p: Progress = emptyProgress();
+  let p: Progress = { ...emptyProgress(), introduced: [...known0] };
   const now = new Date('2026-12-14T12:00:00Z');
-  // startAt > 0: a learner who skips straight to that unit (nothing known before it)
-  for (const unit of pathUnits(pack).slice(startAt)) {
+  // a learner who skips straight to the first unit (nothing known before it but known0)
+  for (const unit of units) {
     if (unit.song) continue;
     for (let lesson = 1; lesson <= maxLessons && !lessonInfo(unit, p).complete; lesson++) {
       const steps = buildSession(pack, unit.id, p, { rng, now });

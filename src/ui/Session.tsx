@@ -4,12 +4,14 @@ import { buildSession, insertRetry, lexOf, mutateForRetry, SCORED, stepTexts, ty
 import { commitSession, ratingFromLatency, type ItemOutcome } from '../engine/scheduler';
 import { COINS, DAILY_GOAL, dayKey, levelOf, saveProgress, todayXp, XP, type Progress } from '../engine/store';
 import { lessonInfo, type LessonInfo } from '../engine/progress';
+import { updateLapses } from '../engine/practice';
 import { getVoiceSource, prefetchTexts } from '../audio/tts';
 import { sfx } from '../audio/sfx';
 import { Badge } from './common';
 import { Ctx, useApp } from '../ctx';
 import { Article, Cloze, ComboBuild, ComboListen, ListenPick, MinimalPair, Prime, ReadIt, Rule, Structured, Tiles, type Done } from './exercises';
 import { Speak } from './Speak';
+import { MatchPairs, WordOrder } from './Games';
 import { Dialogue } from './Dialogue';
 import { SongFull, SongLine } from './Song';
 import { Fluency } from './Fluency';
@@ -36,11 +38,14 @@ export function Session({
   onExit,
   onNextLesson,
   onNextUnit,
+  practice,
 }: {
   unitId: string;
   onExit: () => void;
   onNextLesson: () => void;
   onNextUnit?: () => void;
+  /** A Practice-hub run: these steps instead of a lesson (no lesson counted, no unit progress). */
+  practice?: { title: string; steps: Step[] };
 }) {
   const app = useApp();
   const { pack, progress, setProgress, settings } = app;
@@ -55,7 +60,7 @@ export function Session({
     return c;
   }, [app, hard, settings, scriptUnit, pack]);
 
-  const initial = useMemo(() => buildSession(pack, unitId, progress, { accentAudio: getVoiceSource() !== 'device' }), [pack, unitId]); // eslint-disable-line react-hooks/exhaustive-deps
+  const initial = useMemo(() => practice?.steps ?? buildSession(pack, unitId, progress, { accentAudio: getVoiceSource() !== 'device' }), [pack, unitId]); // eslint-disable-line react-hooks/exhaustive-deps
   const [queue, setQueue] = useState<Step[]>(initial);
   const [i, setI] = useState(0);
   const [combo, setCombo] = useState(0);
@@ -159,7 +164,7 @@ export function Session({
     const rulesSeen = new Set(p0.rulesSeen);
     if (done.some((s) => s.kind === 'rule')) rulesSeen.add(unit.id);
     const gained = xp.current + (partial ? 0 : XP.session);
-    const earned = coins.current + (partial ? 0 : COINS.session);
+    const earned = coins.current + (partial || practice ? 0 : COINS.session);
     const dailyBefore = todayXp(p0, now);
     const next: Progress = {
       ...p0,
@@ -168,7 +173,8 @@ export function Session({
       rulesSeen: [...rulesSeen],
       activeDays: [...new Set([...p0.activeDays, dayKey(now)])].slice(-120),
       recent: [...p0.recent, ...recent.current].slice(-30),
-      sessions: partial ? p0.sessions : { ...p0.sessions, [unitId]: (p0.sessions[unitId] ?? 0) + 1 },
+      sessions: partial || practice ? p0.sessions : { ...p0.sessions, [unitId]: (p0.sessions[unitId] ?? 0) + 1 },
+      lapsedAt: updateLapses(p0.lapsedAt, outcomes.current, now),
       dialogues: { ...p0.dialogues },
       xp: p0.xp + gained,
       coins: p0.coins + earned,
@@ -225,7 +231,7 @@ export function Session({
     const dailyBefore = todayXp(base.current, now);
     const xpBefore = base.current.xp;
     const gained = xp.current + XP.session;
-    const earned = coins.current + COINS.session;
+    const earned = coins.current + (practice ? 0 : COINS.session);
     const next = commit(q.slice(savedUpTo.current), false);
     const after = lessonInfo(unit, next);
     setSummary({
@@ -305,7 +311,7 @@ export function Session({
             {isSong ? '🎵' : '🌱'}
           </div>
           <h2>{isSong ? 'You learnt a song!' : 'Session done'}</h2>
-          {!isSong && (
+          {!isSong && summary.words > 0 && (
             <p>
               You practised <strong>{summary.words}</strong> {summary.words === 1 ? 'word' : 'words'}.
               {pct !== null && <> {pct}% right on the first try.</>}
@@ -318,13 +324,17 @@ export function Session({
           )}
           {pct !== null && pct > 95 && <p className="muted">That was easy. Next time the exercises get a bit harder.</p>}
           <div className="rewards">
-            <span className="reward">⭐ +{summary.xp} XP</span>
-            <span className="reward">🪙 +{summary.coins}</span>
+            <span className="reward">⭐ +<CountUp to={summary.xp} /> XP</span>
+            <span className="reward">🪙 +<CountUp to={summary.coins} /></span>
             {summary.bestCombo >= 3 && <span className="reward">🔥 {summary.bestCombo} in a row</span>}
           </div>
           <XpGain before={summary.xpBefore} gained={summary.xp} />
           <DailyGoalLine before={summary.dailyBefore} gained={summary.xp} />
-          {summary.lesson.complete ? (
+          {practice ? (
+            <button type="button" className="primary" onClick={onExit}>
+              Back to practice
+            </button>
+          ) : summary.lesson.complete ? (
             <div className="unit-complete">
               <h3>🎉 Unit complete: {unit.title}</h3>
               {unit.can_do && <p>Now you can: {unit.can_do}</p>}
@@ -345,9 +355,11 @@ export function Session({
               </button>
             </div>
           )}
-          <button type="button" className={summary.lesson.complete && onNextUnit ? '' : 'secondary'} onClick={onExit}>
-            Back home
-          </button>
+          {!practice && (
+            <button type="button" className={summary.lesson.complete && onNextUnit ? '' : 'secondary'} onClick={onExit}>
+              Back home
+            </button>
+          )}
         </div>
       </div>
     );
@@ -369,7 +381,7 @@ export function Session({
           </button>
           <div className="session-bar">
             <span className="lesson-of">
-              Lesson {lesson.current} of {lesson.total} · {unit.title}
+              {practice ? practice.title : <>Lesson {lesson.current} of {lesson.total} · {unit.title}</>}
             </span>
             <div className="bar" role="progressbar" aria-valuenow={progressPct} aria-valuemin={0} aria-valuemax={100}>
               <div style={{ width: `${progressPct}%` }} />
@@ -402,10 +414,31 @@ export function Session({
           {step.kind === 'read' && <ReadIt {...props} />}
           {step.kind === 'combo_listen' && <ComboListen {...props} />}
           {step.kind === 'combo_build' && <ComboBuild {...props} />}
+          {step.kind === 'match_pairs' && <MatchPairs {...props} />}
+          {step.kind === 'word_order' && <WordOrder {...props} />}
         </main>
       </div>
     </Ctx.Provider>
   );
+}
+
+/** A number that counts up to its value (about ¾ s); shown at once with reduced motion. */
+function CountUp({ to }: { to: number }) {
+  const reduce = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const [n, setN] = useState(reduce ? to : 0);
+  useEffect(() => {
+    if (reduce) return setN(to);
+    const t0 = performance.now();
+    let raf = 0;
+    const tick = (t: number) => {
+      const k = Math.min(1, (t - t0) / 750);
+      setN(Math.round(to * (1 - (1 - k) ** 3)));
+      if (k < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [to, reduce]);
+  return <>{n}</>;
 }
 
 function XpGain({ before, gained }: { before: number; gained: number }) {

@@ -42,7 +42,33 @@
    },
    {
     "text": "Var kommer du ifrån?",
-    "en": "Where are you from?"
+    "en": "Where are you from?",
+    "gloss": {
+     "pairs": [
+      [
+       "Var",
+       "Where"
+      ],
+      [
+       "kommer",
+       "come"
+      ],
+      [
+       "du",
+       "do you"
+      ],
+      [
+       "ifrån",
+       "from"
+      ]
+     ],
+     "en_order": [
+      0,
+      2,
+      1,
+      3
+     ]
+    }
    },
    {
     "text": "Jag kommer inte från Sverige.",
@@ -54,7 +80,28 @@
    },
    {
     "text": "Pratar du svenska?",
-    "en": "Do you speak Swedish?"
+    "en": "Do you speak Swedish?",
+    "gloss": {
+     "pairs": [
+      [
+       "Pratar",
+       "speak"
+      ],
+      [
+       "du",
+       "do you"
+      ],
+      [
+       "svenska",
+       "Swedish"
+      ]
+     ],
+     "en_order": [
+      1,
+      0,
+      2
+     ]
+    }
    },
    {
     "text": "Ja, jag pratar lite svenska.",
@@ -322,7 +369,7 @@
  "lexicon": [
   {
    "id": "sv03_vadheter",
-   "visual": "🏷️❓",
+   "visual": "pic:whats-your-name",
    "pos": "phrase",
    "forms": [
     {
@@ -362,7 +409,7 @@
   },
   {
    "id": "sv03_varifran",
-   "visual": "🗺️❓",
+   "visual": "pic:where-from",
    "pos": "phrase",
    "forms": [
     {

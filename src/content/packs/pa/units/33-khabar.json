@@ -1,0 +1,931 @@
+{
+  "unit": {
+    "id": "pa33_parivaar",
+    "title": "Parivaar di khabar",
+    "visual": "👨‍👩‍👧",
+    "phase": 1,
+    "about": "Share family news: work, school, weddings, when you'll visit",
+    "can_do": "I can tell family news, say the children are happy and say when we'll visit.",
+    "lexicon_ids": [
+      "pa33_kamm",
+      "pa33_khush",
+      "pa33_viaah",
+      "pa33_agle",
+      "pa33_school",
+      "pa33_vadda",
+      "pa33_kadon",
+      "pa33_yaad"
+    ],
+    "tip": "Future: ਆਓ (come!) becomes ਆਓਗੇ (will you come?) and ਆਵਾਂਗੇ (we'll come), like ਮਿਲਾਂਗੇ (we'll meet) that you know. ਯਾਦ ਆਉਂਦੀ ਹੈ works like ਸਮਝ ਆਈ: the missing 'comes' to you.",
+    "tip_examples": [
+      [
+        "ਤੁਸੀਂ ਕਦੋਂ ਆਓਗੇ?",
+        "When will you come?",
+        "tusin kadon aaoge?"
+      ],
+      [
+        "ਅਗਲੇ ਮਹੀਨੇ ਆਵਾਂਗੇ!",
+        "We'll come next month!",
+        "agle maheene aavaange!"
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਕੰਮ ਕਿਵੇਂ ਚੱਲ ਰਿਹਾ ਹੈ, ਪੁੱਤ?",
+        "en": "How's work going, dear?",
+        "alt": {
+          "Phonetic": "kamm kiven chall rehaa hai, putt?"
+        }
+      },
+      {
+        "text": "ਕੰਮ ਬਹੁਤ ਵਧੀਆ ਹੈ, ਧੰਨਵਾਦ।",
+        "en": "Work is very good, thanks.",
+        "alt": {
+          "Phonetic": "kamm bahut vadhiaa hai, tànnvaad."
+        }
+      },
+      {
+        "text": "ਬੱਚੇ ਸਕੂਲ ਵਿੱਚ ਖ਼ੁਸ਼ ਹਨ।",
+        "en": "The children are happy at school.",
+        "gloss": {
+          "pairs": [
+            [
+              "ਬੱਚੇ",
+              "the children"
+            ],
+            [
+              "ਸਕੂਲ",
+              "school"
+            ],
+            [
+              "ਵਿੱਚ",
+              "at"
+            ],
+            [
+              "ਖ਼ੁਸ਼",
+              "happy"
+            ],
+            [
+              "ਹਨ",
+              "are"
+            ]
+          ],
+          "en_order": [
+            0,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        "alt": {
+          "Phonetic": "bachche school vich khush han."
+        }
+      },
+      {
+        "text": "ਬੱਚੇ ਬਹੁਤ ਵੱਡੇ ਹਨ!",
+        "en": "The children are so big!",
+        "alt": {
+          "Phonetic": "bachche bahut vadde han!"
+        }
+      },
+      {
+        "text": "ਤੁਸੀਂ ਕਦੋਂ ਆਓਗੇ?",
+        "en": "When will you come?",
+        "alt": {
+          "Phonetic": "tusin kadon aaoge?"
+        }
+      },
+      {
+        "text": "ਅਗਲੇ ਮਹੀਨੇ ਆਵਾਂਗੇ, ਮੰਮੀ ਜੀ!",
+        "en": "We'll come next month, Mummy ji!",
+        "gloss": {
+          "pairs": [
+            [
+              "ਅਗਲੇ ਮਹੀਨੇ",
+              "next month"
+            ],
+            [
+              "ਆਵਾਂਗੇ",
+              "we'll come"
+            ],
+            [
+              "ਮੰਮੀ ਜੀ",
+              "Mummy ji"
+            ]
+          ],
+          "en_order": [
+            1,
+            0,
+            2
+          ]
+        },
+        "alt": {
+          "Phonetic": "agle maheene aavaange, Mummy ji!"
+        }
+      },
+      {
+        "text": "ਅਗਲੇ ਸਾਲ ਵਿਆਹ ਹੈ!",
+        "en": "There's a wedding next year!",
+        "alt": {
+          "Phonetic": "agle saal viaah hai!"
+        }
+      },
+      {
+        "text": "ਵਿਆਹ ਕਦੋਂ ਹੈ?",
+        "en": "When is the wedding?",
+        "alt": {
+          "Phonetic": "viaah kadon hai?"
+        }
+      },
+      {
+        "text": "ਤੁਹਾਡੀ ਬਹੁਤ ਯਾਦ ਆਉਂਦੀ ਹੈ।",
+        "en": "We miss you a lot.",
+        "alt": {
+          "Phonetic": "tuhaadi bahut yaad aaundi hai."
+        }
+      },
+      {
+        "text": "ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ!",
+        "en": "I'm very happy!",
+        "alt": {
+          "Phonetic": "main bahut khush haan!"
+        }
+      },
+      {
+        "text": "ਜਸਲੀਨ ਸਕੂਲ ਵਿੱਚ ਹੈ।",
+        "en": "Jasleen is at school.",
+        "alt": {
+          "Phonetic": "Jasleen school vich hai."
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "text": "ਬੱਚੇ ਕਿਵੇਂ ਹਨ? ਸਕੂਲ ਕਿਵੇਂ ਹੈ?",
+        "en": "How are the children? How is school?",
+        "models": [
+          "ਬੱਚੇ ਖ਼ੁਸ਼ ਹਨ। ਸਕੂਲ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+          "ਬੱਚੇ ਬਹੁਤ ਵੱਡੇ ਹਨ! ਸਕੂਲ ਠੀਕ ਹੈ।"
+        ],
+        "alt": {
+          "Phonetic": "bachche kiven han? school kiven hai?"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "Biji wants all the family news.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👵",
+          "line": "ਪੁੱਤ, ਬੱਚੇ ਕਿਵੇਂ ਹਨ?",
+          "en": "Dear, how are the children?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬੱਚੇ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ, ਬੀਜੀ।",
+              "en": "The children are very happy, Biji.",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "bachche bahut khush han, Biji."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਬੱਚੇ ਖ਼ੁਸ਼।",
+              "en": "Children happy.",
+              "next": "n2",
+              "feedback": "Finish with ਹਨ: ਬੱਚੇ ਖ਼ੁਸ਼ ਹਨ.",
+              "recast": "ਬੱਚੇ ਖ਼ੁਸ਼ ਹਨ? ਬਹੁਤ ਵਧੀਆ!",
+              "recast_en": "The children are happy? Wonderful!",
+              "alt": {
+                "Phonetic": "bachche khush."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਅਗਲੇ ਮਹੀਨੇ।",
+              "en": "Next month.",
+              "next": "n1",
+              "feedback": "She asked how the children are.",
+              "alt": {
+                "Phonetic": "agle maheene."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "putt, bachche kiven han?"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👵",
+          "line": "ਬੱਚੇ ਬਹੁਤ ਵੱਡੇ ਹਨ?",
+          "en": "Are the children big now?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਵੱਡੇ ਹਨ!",
+              "en": "Yes, very big!",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan ji, bahut vadde han!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਵੱਡੇ।",
+              "en": "Big.",
+              "next": "n3",
+              "feedback": "Say it all: ਬਹੁਤ ਵੱਡੇ ਹਨ.",
+              "recast": "ਬਹੁਤ ਵੱਡੇ ਹਨ? ਬਹੁਤ ਵਧੀਆ!",
+              "recast_en": "Very big? Wonderful!",
+              "alt": {
+                "Phonetic": "vadde."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਵਿਆਹ ਕਦੋਂ ਹੈ?",
+              "en": "When is the wedding?",
+              "next": "n2",
+              "feedback": "She asked about the children.",
+              "alt": {
+                "Phonetic": "viaah kadon hai?"
+              }
+            }
+          ],
+          "visual": "📏",
+          "alt": {
+            "Phonetic": "bachche bahut vadde han?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👵",
+          "line": "ਸਕੂਲ ਕਿਵੇਂ ਹੈ? ਤੇ ਕੰਮ?",
+          "en": "How is school? And work?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਸਕੂਲ ਵਧੀਆ ਹੈ। ਕੰਮ ਵੀ ਠੀਕ ਹੈ।",
+              "en": "School is good. Work is fine too.",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "school vadhiaa hai. kamm vi theek hai."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਸਕੂਲ ਵਧੀਆ।",
+              "en": "School good.",
+              "next": "n4",
+              "feedback": "Add ਹੈ: ਸਕੂਲ ਵਧੀਆ ਹੈ.",
+              "recast": "ਸਕੂਲ ਵਧੀਆ ਹੈ? ਤੇ ਕੰਮ?",
+              "recast_en": "School is good? And work?",
+              "alt": {
+                "Phonetic": "school vadhiaa."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਨੂੰ ਨੀਂਦ ਨਹੀਂ ਆਈ।",
+              "en": "I couldn't sleep.",
+              "next": "n3",
+              "feedback": "Tell her about school and work.",
+              "alt": {
+                "Phonetic": "mainu neend nahin aai."
+              }
+            }
+          ],
+          "visual": "🏫",
+          "alt": {
+            "Phonetic": "school kiven hai? te kamm?"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👵",
+          "line": "ਤੁਸੀਂ ਕਦੋਂ ਆਓਗੇ? ਬਹੁਤ ਯਾਦ ਆਉਂਦੀ ਹੈ!",
+          "en": "When will you come? I miss you so much!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਅਗਲੇ ਮਹੀਨੇ ਆਵਾਂਗੇ, ਬੀਜੀ!",
+              "en": "We'll come next month, Biji!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "agle maheene aavaange, Biji!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਤੁਹਾਡੀ ਵੀ ਬਹੁਤ ਯਾਦ ਆਉਂਦੀ ਹੈ!",
+              "en": "We miss you a lot too!",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "tuhaadi vi bahut yaad aaundi hai!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਵਿਆਹ ਕਦੋਂ ਹੈ?",
+              "en": "When is the wedding?",
+              "next": "n4",
+              "feedback": "She asked when you're coming.",
+              "alt": {
+                "Phonetic": "viaah kadon hai?"
+              }
+            }
+          ],
+          "visual": "🗓️",
+          "alt": {
+            "Phonetic": "tusin kadon aaoge? bahut yaad aaundi hai!"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👵",
+          "line": "ਅਗਲੇ ਸਾਲ ਸਿਮਰਨ ਦਾ ਵਿਆਹ ਹੈ!",
+          "en": "Simran's wedding is next year!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬਹੁਤ ਵਧੀਆ! ਬਹੁਤ ਖ਼ੁਸ਼ੀ ਹੋਈ!",
+              "en": "Wonderful! I'm so glad!",
+              "next": "n6",
+              "alt": {
+                "Phonetic": "bahut vadhiaa! bahut khushi hoi!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਵਿਆਹ?",
+              "en": "Wedding?",
+              "next": "n6",
+              "feedback": "Show you're happy: ਬਹੁਤ ਵਧੀਆ!",
+              "recast": "ਹਾਂ, ਵਿਆਹ! ਅਗਲੇ ਸਾਲ!",
+              "recast_en": "Yes, a wedding! Next year!",
+              "alt": {
+                "Phonetic": "viaah?"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ।",
+              "en": "Sorry.",
+              "next": "n5",
+              "feedback": "It's happy news!",
+              "alt": {
+                "Phonetic": "maaf karnaa ji."
+              }
+            }
+          ],
+          "visual": "💍",
+          "alt": {
+            "Phonetic": "agle saal Simran daa viaah hai!"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👵",
+          "line": "ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ।",
+          "en": "I'm so happy.",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਮੈਂ ਵੀ, ਬੀਜੀ! ਫਿਰ ਮਿਲਾਂਗੇ।",
+              "en": "Me too, Biji! See you soon.",
+              "next": null,
+              "alt": {
+                "Phonetic": "main vi, Biji! phir milaange."
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਆਪਣਾ ਧਿਆਨ ਰੱਖੋ ਜੀ!",
+              "en": "Take care of yourself!",
+              "next": null,
+              "alt": {
+                "Phonetic": "aapnaa tìaan rakkho ji!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਹੋਰ ਕੁਝ?",
+              "en": "Anything else?",
+              "next": "n6",
+              "feedback": "That's a shop question.",
+              "alt": {
+                "Phonetic": "hor kujh?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "main bahut khush haan."
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Mummy ji has big news.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👩‍🦳",
+            "line": "ਸਿਮਰਨ ਦਾ ਵਿਆਹ ਹੈ!",
+            "en": "Simran is getting married!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਬਹੁਤ ਖ਼ੁਸ਼ੀ ਹੋਈ!",
+                "en": "Wonderful! I'm so glad!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa! bahut khushi hoi!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਵਿਆਹ?",
+                "en": "Wedding?",
+                "next": "n2",
+                "feedback": "Show you're happy: ਬਹੁਤ ਵਧੀਆ!",
+                "recast": "ਹਾਂ, ਵਿਆਹ! ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "Yes, a wedding! Wonderful!",
+                "alt": {
+                  "Phonetic": "viaah?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ।",
+                "en": "Sorry.",
+                "next": "n1",
+                "feedback": "It's happy news!",
+                "alt": {
+                  "Phonetic": "maaf karnaa ji."
+                }
+              }
+            ],
+            "visual": "💍",
+            "alt": {
+              "Phonetic": "Simran daa viaah hai!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👩‍🦳",
+            "line": "ਹਾਂ! ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ।",
+            "en": "Yes! I'm so happy.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਵੀ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ, ਮੰਮੀ ਜੀ!",
+                "en": "I'm very happy too, Mummy ji!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "main vi bahut khush haan, Mummy ji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਖ਼ੁਸ਼।",
+                "en": "Happy.",
+                "next": "n3",
+                "feedback": "Say it all: ਮੈਂ ਵੀ ਖ਼ੁਸ਼ ਹਾਂ.",
+                "recast": "ਤੁਸੀਂ ਵੀ ਖ਼ੁਸ਼ ਹੋ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "You're happy too? Wonderful!",
+                "alt": {
+                  "Phonetic": "khush."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+                "en": "I'm tired.",
+                "next": "n2",
+                "feedback": "Not now: it's happy news!",
+                "alt": {
+                  "Phonetic": "main thakk giaa haan."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "haan! main bahut khush haan."
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👩‍🦳",
+            "line": "ਸਿਮਰਨ ਵੀ ਬਹੁਤ ਖ਼ੁਸ਼ ਹੈ!",
+            "en": "Simran is very happy too!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ ਜੀ!",
+                "en": "Wonderful!",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਖ਼ੁਸ਼ੀ ਹੋਈ, ਮੰਮੀ ਜੀ!",
+                "en": "I'm so glad, Mummy ji!",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "bahut khushi hoi, Mummy ji!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੋਰ ਕੁਝ?",
+                "en": "Anything else?",
+                "next": "n3",
+                "feedback": "Share her joy!",
+                "alt": {
+                  "Phonetic": "hor kujh?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "Simran vi bahut khush hai!"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👩‍🦳",
+            "line": "ਤੁਸੀਂ ਵੀ ਵਿਆਹ ਵਿੱਚ ਆਓ ਜੀ!",
+            "en": "You must come to the wedding too!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ! ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ!",
+                "en": "Yes! Thank you, Mummy ji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji! tànnvaad Mummy ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਖ਼ੁਸ਼ੀ ਹੋਈ!",
+                "en": "Yes, I'd be so glad!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, bahut khushi hoi!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "next": "n4",
+                "feedback": "She invited you: say yes!",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tusin vi viaah vich aao ji!"
+            }
+          }
+        ],
+        "id": "pa33_parivaar_m1",
+        "requires": [
+          "pa33_viaah",
+          "pa33_khush"
+        ]
+      },
+      {
+        "scene": "Papa ji asks about your job.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👨‍🦳",
+            "line": "ਕੰਮ ਕਿਵੇਂ ਚੱਲ ਰਿਹਾ ਹੈ?",
+            "en": "How's work going?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਬਹੁਤ ਵਧੀਆ, ਪਾਪਾ ਜੀ!",
+                "en": "Very well, Papa ji!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "bahut vadhiaa, Papa ji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਕੰਮ ਠੀਕ।",
+                "en": "Work fine.",
+                "next": "n2",
+                "feedback": "Finish with ਹੈ: ਕੰਮ ਠੀਕ ਹੈ.",
+                "recast": "ਕੰਮ ਠੀਕ ਹੈ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "Work is fine? Very good!",
+                "alt": {
+                  "Phonetic": "kamm theek."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਜਿਊਂਦੇ ਰਹੋ!",
+                "en": "Live long!",
+                "next": "n1",
+                "feedback": "That's the elders' blessing, not news about work.",
+                "alt": {
+                  "Phonetic": "jeonde raho!"
+                }
+              }
+            ],
+            "visual": "💼",
+            "alt": {
+              "Phonetic": "kamm kiven chall rehaa hai?"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👨‍🦳",
+            "line": "ਤੁਸੀਂ ਖ਼ੁਸ਼ ਹੋ?",
+            "en": "Are you happy?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ।",
+                "en": "Yes, I'm very happy.",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "haan ji, main bahut khush haan."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ ਹਾਂ।",
+                "en": "Yes, a little tired.",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "haan ji, thorhaa thakk giaa haan."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "en": "Where are you from?",
+                "next": "n2",
+                "feedback": "He asked if you're happy at work.",
+                "alt": {
+                  "Phonetic": "tusin kitthon ho?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "tusin khush ho?"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👨‍🦳",
+            "line": "ਬਹੁਤ ਕੰਮ ਹੈ?",
+            "en": "Lots of work?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਕੰਮ ਹੈ।",
+                "en": "Yes, lots of work.",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "haan ji, bahut kamm hai."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਥੋੜ੍ਹਾ।",
+                "en": "No, just a little.",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "nahin ji, thorhaa."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਖਾਓ ਜੀ!",
+                "en": "Eat!",
+                "next": "n3",
+                "feedback": "He asked about your work.",
+                "alt": {
+                  "Phonetic": "khaao ji!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "bahut kamm hai?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👨‍🦳",
+            "line": "ਆਰਾਮ ਵੀ ਕਰੋ, ਪੁੱਤ!",
+            "en": "Rest too, dear!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ ਪਾਪਾ ਜੀ।",
+                "en": "Yes, thank you Papa ji.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji, tànnvaad Papa ji."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ! ਤੁਸੀਂ ਵੀ।",
+                "en": "Yes! You too.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "haan ji! tusin vi."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਸਭ ਠੀਕ ਠਾਕ?",
+                "en": "All well?",
+                "next": "n4",
+                "feedback": "He gave you advice: just thank him.",
+                "alt": {
+                  "Phonetic": "sabh theek thaak?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "aaraam vi karo, putt!"
+            }
+          }
+        ],
+        "id": "pa33_parivaar_m2",
+        "requires": [
+          "pa33_kamm",
+          "pa33_khush"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa33_kamm",
+      "visual": "💼",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਕੰਮ ਕਿਵੇਂ ਚੱਲ ਰਿਹਾ ਹੈ?",
+          "en": "How's work going?",
+          "alt": {
+            "Phonetic": "kamm kiven chall rehaa hai?"
+          }
+        }
+      ],
+      "also": [
+        "ਕੰਮ",
+        "ਚੱਲ",
+        "ਰਿਹਾ"
+      ]
+    },
+    {
+      "id": "pa33_khush",
+      "visual": "😊",
+      "pos": "adjective",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਖ਼ੁਸ਼",
+          "en": "happy",
+          "alt": {
+            "Phonetic": "khush"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa33_viaah",
+      "visual": "💍",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਵਿਆਹ",
+          "en": "a wedding",
+          "alt": {
+            "Phonetic": "viaah"
+          }
+        }
+      ],
+      "hooks": {
+        "en": "viaah: via the aisle to the wedding.",
+        "sv": "viaah: via altaret till bröllopet."
+      }
+    },
+    {
+      "id": "pa33_agle",
+      "visual": "pic:next-month",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਅਗਲੇ ਮਹੀਨੇ",
+          "en": "next month",
+          "alt": {
+            "Phonetic": "agle maheene"
+          }
+        }
+      ],
+      "also": [
+        "ਅਗਲੇ",
+        "ਮਹੀਨੇ",
+        "ਮਹੀਨਾ",
+        "ਸਾਲ"
+      ]
+    },
+    {
+      "id": "pa33_school",
+      "visual": "🏫",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਸਕੂਲ",
+          "en": "school",
+          "alt": {
+            "Phonetic": "school"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pa33_vadda",
+      "visual": "📏",
+      "pos": "adjective",
+      "forms": [
+        {
+          "tag": "adj_m",
+          "text": "ਵੱਡਾ",
+          "en": "big; grown-up",
+          "alt": {
+            "Phonetic": "vaddaa"
+          }
+        }
+      ],
+      "also": [
+        "ਵੱਡੀ",
+        "ਵੱਡੇ"
+      ]
+    },
+    {
+      "id": "pa33_kadon",
+      "visual": "🗓️",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਸੀਂ ਕਦੋਂ ਆਓਗੇ?",
+          "en": "When will you come?",
+          "alt": {
+            "Phonetic": "tusin kadon aaoge?"
+          }
+        }
+      ],
+      "also": [
+        "ਕਦੋਂ",
+        "ਆਓਗੇ",
+        "ਆਵਾਂਗੇ",
+        "ਆਵਾਂਗਾ"
+      ]
+    },
+    {
+      "id": "pa33_yaad",
+      "visual": "pic:miss-you",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੁਹਾਡੀ ਬਹੁਤ ਯਾਦ ਆਉਂਦੀ ਹੈ।",
+          "en": "We miss you a lot. (lit. your memory comes a lot)",
+          "alt": {
+            "Phonetic": "tuhaadi bahut yaad aaundi hai."
+          }
+        }
+      ],
+      "also": [
+        "ਯਾਦ",
+        "ਆਉਂਦੀ"
+      ]
+    }
+  ]
+}

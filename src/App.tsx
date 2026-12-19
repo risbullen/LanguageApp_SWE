@@ -14,8 +14,9 @@ import { Shop } from './ui/Shop';
 import { onVoiceSource, setVoicesOff, unlockAudio, type VoiceSource } from './audio/tts';
 import { sfx } from './audio/sfx';
 import { useBack } from './ui/back';
+import { Practice, type PracticeRun } from './ui/Practice';
 
-type Tab = 'home' | 'shop' | 'settings';
+type Tab = 'home' | 'practice' | 'shop' | 'settings';
 
 const DEFAULTS: Settings = { packId: PACKS[0].pack_id, mode: 'associative', script: 'Latin', rate: 0.9, english: true };
 
@@ -34,6 +35,8 @@ export default function App() {
   // a unit opens on its intro page (all its words), then runs lesson after lesson
   const [inLesson, setInLesson] = useState(false);
   const [run, setRun] = useState(0);
+  // a Practice-hub run (review, mistakes, sound pairs, a conversation again)
+  const [practiceRun, setPracticeRun] = useState<PracticeRun | null>(null);
   const openUnit = (id: string | null) => {
     setUnit(id);
     setInLesson(false);
@@ -45,7 +48,10 @@ export default function App() {
   useBack(!unit && tab !== 'home', () => setTab('home'));
   useBack(picking && !!learner, () => setPicking(false));
 
-  useEffect(() => setProgress(loadProgress(pack.pack_id)), [pack.pack_id, learner]);
+  useEffect(() => {
+    setProgress(loadProgress(pack.pack_id));
+    setPracticeRun(null);
+  }, [pack.pack_id, learner]);
   const pickLearner = (name: string) => {
     const n = selectLearner(name);
     const s = loadSettings(DEFAULTS);
@@ -105,6 +111,14 @@ export default function App() {
         )}
         {!learner || picking ? (
           <Learners onPick={pickLearner} current={learner} />
+        ) : practiceRun ? (
+          <Session
+            key={`p${run}`}
+            unitId={practiceRun.steps[0].unitId}
+            practice={practiceRun}
+            onExit={() => setPracticeRun(null)}
+            onNextLesson={() => setPracticeRun(null)}
+          />
         ) : unit && !inLesson ? (
           <UnitIntro
             unitId={unit}
@@ -128,11 +142,20 @@ export default function App() {
             {tab === 'shop' && (
               <Shop onOpen={() => setTab('home')} />
             )}
+            {tab === 'practice' && (
+              <Practice
+                onRun={(r) => {
+                  setRun((n) => n + 1);
+                  setPracticeRun(r);
+                }}
+              />
+            )}
             {tab === 'settings' && <SettingsScreen />}
             <nav className="tabs">
               {(
                 [
                   ['home', '🏠', 'Learn'],
+                  ['practice', '🎯', 'Practice'],
                   ['shop', '🛍️', 'Shop'],
                   ['settings', '⚙️', 'Settings'],
                 ] as const

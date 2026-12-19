@@ -412,7 +412,10 @@
      "en": "the buns"
     }
    ],
-   "prosodic_class": "accent_2"
+   "prosodic_class": "accent_2",
+   "hooks": {
+    "en": "bulle: a bun with a bull's-eye of cardamom."
+   }
   },
   {
    "id": "sv04_glasvatten",
@@ -454,7 +457,7 @@
   },
   {
    "id": "sv04_nagotmer",
-   "visual": "➕❓",
+   "visual": "pic:anything-else",
    "pos": "phrase",
    "forms": [
     {

@@ -401,7 +401,7 @@
  "lexicon": [
   {
    "id": "sv_c_lagom",
-   "visual": "⚖️🏆",
+   "visual": "pic:just-right",
    "pos": "phrase",
    "forms": [
     {
@@ -519,7 +519,7 @@
   },
   {
    "id": "sv_sv_skorna",
-   "visual": "🙋🫳👟",
+   "visual": "pic:shoes-off",
    "pos": "phrase",
    "forms": [
     {

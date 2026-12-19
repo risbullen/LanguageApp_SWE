@@ -32,7 +32,9 @@ export type Exercise =
   | { kind: 'transform'; lexId: string; from: string; to: string } // see one form + a picture cue, SAY the other form
   | { kind: 'story'; unitId: string } // graded story / easy news, sentence by sentence
   | { kind: 'story_q'; unitId: string; q: number; options: string[] } // hear a question, answer out loud (pick after a miss)
-  | { kind: 'free_talk'; unitId: string; prompt: number }; // open question, unscored, model answers after
+  | { kind: 'free_talk'; unitId: string; prompt: number } // open question, unscored, model answers after
+  | { kind: 'match_pairs'; lexIds: string[] } // game: tap a word, then its picture (met words only)
+  | { kind: 'word_order'; combo: number }; // see how the words move between English and the target order
 
 /** Speaking-sprint round lengths for A1/A2 learners (the 4:3:2 ratio, scaled down). */
 export const FLUENCY_ROUNDS = [60, 45, 30] as const;
@@ -50,6 +52,7 @@ const FAMILY: Partial<Record<Exercise['kind'], Family>> = {
   combo_listen: 'listen',
   read: 'listen',
   song_line: 'listen',
+  match_pairs: 'listen',
   speak: 'speak',
   transform: 'speak',
   fluency: 'speak',
@@ -88,6 +91,37 @@ function comboListen(pack: Pack, unitId: string, combo: number, rng: Rng): Exerc
   const others = unit.combos.map((_, i) => i).filter((i) => i !== combo && unit.combos[i].en !== unit.combos[combo].en);
   if (others.length < 2) return null;
   return { kind: 'combo_listen', combo, options: shuffle([combo, ...sample(others, 2, rng)], rng) };
+}
+
+/**
+ * Match pairs: 4–5 words the learner has met, each with its own picture and its own spelling.
+ * This unit's words first (today's new ones before older ones), then earlier units' words.
+ */
+export function matchPairs(pack: Pack, unit: Unit, known: Set<string>, rng: Rng, prefer: string[] = [], n = 5): Exercise | null {
+  const lexs = lexMap(pack);
+  const ok = (id: string) => known.has(id) && lexs.get(id)?.pos !== 'letter';
+  const own = unit.lexicon_ids.filter(ok);
+  const tiers = [prefer.filter(ok), shuffle(own, rng), shuffle([...known].filter((id) => ok(id) && !own.includes(id)), rng)];
+  const picked: string[] = [];
+  const pics = new Set<string>();
+  const texts = new Set<string>();
+  for (const tier of tiers)
+    for (const id of tier) {
+      if (picked.length >= n) break;
+      const l = lexs.get(id)!;
+      const t = l.forms[0].text;
+      if (picked.includes(id) || pics.has(l.visual) || texts.has(t) || !l.visual.trim()) continue;
+      pics.add(l.visual);
+      texts.add(t);
+      picked.push(id);
+    }
+  return picked.length >= 4 ? { kind: 'match_pairs', lexIds: shuffle(picked, rng) } : null;
+}
+
+/** Combos of a unit that carry a word-order picture and whose every word is known. */
+export function wordOrderCombos(pack: Pack, unit: Unit, known: Set<string>): number[] {
+  const ok = new Set(usableCombos(pack, unit, known, 'listen'));
+  return unit.combos.map((c, i) => (c.gloss && ok.has(i) ? i : -1)).filter((i) => i >= 0);
 }
 
 /** How far back a failed item is re-inserted: far enough that it leaves working memory. */
@@ -243,6 +277,12 @@ function reviewExercise(pack: Pack, lexId: string, level: number, rng: Rng, spel
   return listenPick(pack, lexId, rng);
 }
 
+/** One practice exercise for a met word, in a format chosen by how well it is known (Practice hub). */
+export function practiceExercise(pack: Pack, lexId: string, unitId: string, progress: Progress, rng: Rng): Exercise {
+  const level = reviewLevel(progress.cards[lexId]?.stability ?? 0, progress.recent);
+  return reviewExercise(pack, lexId, level, rng, spellsInScript(pack, unitId), new Set(progress.introduced));
+}
+
 export interface BuildOptions {
   maxNew?: number;
   maxReview?: number;
@@ -322,6 +362,11 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
     ex.push({ kind: 'rule', unitId: unit.id });
   }
 
+  // word order: right after the tip, show how a sentence's words move (target ↔ English)
+  const ruleAt = ex.findIndex((e) => e.kind === 'rule');
+  const orderable = wordOrderCombos(pack, unit, metNow);
+  if (ruleAt >= 0 && orderable.length) ex.splice(ruleAt + 1, 0, { kind: 'word_order', combo: orderable[Math.floor(rng() * orderable.length)] });
+
   // pitch accent / tone minimal pairs (perception before production)
   // (one pair per session, and only with a voice that can actually produce the accent)
   // Sound pairs. Pairs spelled differently (väg/vägg, ਘਰ/ਕਰ) can be voiced by text-to-speech;
@@ -337,6 +382,12 @@ export function buildSession(pack: Pack, unitId: string, progress: Progress, opt
   for (const id of due) {
     const card = progress.cards[id];
     ex.push(reviewExercise(pack, id, reviewLevel(card?.stability ?? 0, progress.recent), rng, spell, metNow));
+  }
+
+  // play: match today's words (and a few older ones) to their pictures
+  if (fresh.length || due.length) {
+    const m = matchPairs(pack, unit, metNow, rng, shuffle([...fresh, ...due], rng));
+    if (m) ex.push(m);
   }
 
   // 3 · scaffolded retrieval: one word built from tiles, one ending/article cloze.

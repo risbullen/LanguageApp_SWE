@@ -340,7 +340,7 @@
  "lexicon": [
   {
    "id": "sv05_forstar",
-   "visual": "🤷",
+   "visual": "pic:dont-understand",
    "pos": "phrase",
    "forms": [
     {
@@ -365,7 +365,7 @@
   },
   {
    "id": "sv05_igen",
-   "visual": "🔁🗣️",
+   "visual": "pic:once-more",
    "pos": "phrase",
    "forms": [
     {
@@ -378,7 +378,7 @@
   },
   {
    "id": "sv05_betyder",
-   "visual": "❓📖",
+   "visual": "pic:what-means",
    "pos": "phrase",
    "forms": [
     {
@@ -406,7 +406,7 @@
   },
   {
    "id": "sv05_ursakta",
-   "visual": "✋🙂",
+   "visual": "pic:excuse-me",
    "pos": "phrase",
    "forms": [
     {

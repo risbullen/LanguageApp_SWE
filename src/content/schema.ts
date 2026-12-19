@@ -49,6 +49,8 @@ const Lexeme = z.object({
   gloss: z.string().optional(), // English base form, e.g. "eat" (used to build English sentences)
   /** Other inflections, only to recognise the word inside sentences (e.g. dricka, drick; ਪੀਤੀ, ਪੀਤੇ). */
   also: z.array(z.string()).optional(),
+  /** Optional memory hook ("sounds like…"), per learner language. Shown only when the setting is on. */
+  hooks: z.object({ en: z.string().optional(), sv: z.string().optional() }).optional(),
 });
 export type Lexeme = z.infer<typeof Lexeme>;
 
@@ -116,7 +118,21 @@ const Unit = z.object({
    * and with earlier units' words (the "bent and twisted" vocabulary). Used for listening,
    * sentence building and the speaking sprint.
    */
-  combos: z.array(z.object({ text: z.string(), en: z.string(), alt: Form.shape.alt })).default([]),
+  combos: z
+    .array(
+      z.object({
+        text: z.string(),
+        en: z.string(),
+        alt: Form.shape.alt,
+        /**
+         * Word-order picture (optional): the sentence in chunks, in target order, each with its
+         * English meaning, plus the order those English chunks take in English (indexes into pairs).
+         * "ਮੈਂ ਪੰਜਾਬੀ ਨਹੀਂ ਬੋਲਦਾ" → pairs I / Punjabi / don't / speak, en_order [0, 2, 3, 1].
+         */
+        gloss: z.object({ pairs: z.array(z.tuple([z.string(), z.string()])).min(2), en_order: z.array(z.number().int()) }).optional(),
+      }),
+    )
+    .default([]),
   /** Song unit: learn a song line by line. */
   song: z
     .object({

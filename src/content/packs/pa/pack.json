@@ -40,7 +40,8 @@
     "👧": "Jasleen",
     "🧑‍🍳": "Bittu",
     "👩‍🦳": "Mummy ji",
-    "💑": "Jaan"
+    "💑": "Jaan",
+    "👨‍🦳": "Papa ji"
   },
   "sprint_frames": [],
   "dialogue_support": "english",
@@ -60,7 +61,8 @@
     "ਸਵੀਡਨ",
     "ਕੈਨੇਡਾ",
     "ਇੰਗਲੈਂਡ",
-    "ਮੋਤੀ"
+    "ਮੋਤੀ",
+    "ਪਾਪਾ"
   ],
   "dialogue_ramp": [
     {
@@ -108,6 +110,21 @@
         "pa03_naam",
         "pa04_chaah",
         "pa05_samajh"
+      ]
+    },
+    {
+      "id": "fam",
+      "title": "Ghar di gall-baat",
+      "emoji": "👨‍👩‍👧",
+      "level": "extra",
+      "tagline": "Family talk with the in-laws: greeting elders, at the table, health, family news, the phone call and festivals. Builds on Phase 1.",
+      "unit_ids": [
+        "pa30_pairi",
+        "pa31_roti",
+        "pa32_sehat",
+        "pa33_parivaar",
+        "pa34_phone",
+        "pa35_tihaar"
       ]
     },
     {

@@ -1,0 +1,958 @@
+{
+  "unit": {
+    "id": "pa30_pairi",
+    "title": "Pairin painaa",
+    "visual": "🙏",
+    "phase": 1,
+    "about": "Greet your in-laws and the elders with respect",
+    "can_do": "I can greet my in-laws respectfully, answer their blessing and ask about the children.",
+    "lexicon_ids": [
+      "pa30_pairi",
+      "pa30_jeonde",
+      "pa30_putt",
+      "pa30_aao",
+      "pa30_sabh",
+      "pa30_bachche",
+      "pa30_tu",
+      "pa30_mummypapa"
+    ],
+    "tip": "With elders, Punjabi is all respect: ਤੁਸੀਂ (tusin) and ਜੀ (ji), never ਤੂੰ (toon). ਤੂੰ is for children and very close friends. Elders greet you back with a blessing: ਜਿਊਂਦੇ ਰਹੋ!",
+    "tip_examples": [
+      [
+        "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ, ਮੰਮੀ ਜੀ?",
+        "How are you, Mummy ji? (respect: tusin)",
+        "tusin kiven ho, Mummy ji?"
+      ],
+      [
+        "ਤੂੰ ਠੀਕ ਹੈਂ?",
+        "Are you OK? (to a child: toon)",
+        "toon theek hain?"
+      ]
+    ],
+    "combos": [
+      {
+        "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ, ਮੰਮੀ ਜੀ!",
+        "en": "Respectful greetings, Mummy ji!",
+        "alt": {
+          "Phonetic": "pairin painaa ji, Mummy ji!"
+        }
+      },
+      {
+        "text": "ਪਾਪਾ ਜੀ, ਪੈਰੀਂ ਪੈਣਾ!",
+        "en": "Papa ji, respectful greetings!",
+        "alt": {
+          "Phonetic": "Papa ji, pairin painaa!"
+        }
+      },
+      {
+        "text": "ਜਿਊਂਦਾ ਰਹਿ, ਪੁੱਤ!",
+        "en": "Live long, dear!",
+        "alt": {
+          "Phonetic": "jeondaa reh, putt!"
+        }
+      },
+      {
+        "text": "ਆਓ ਜੀ, ਬੈਠੋ! ਚਾਹ ਜਾਂ ਪਾਣੀ?",
+        "en": "Come in, sit down! Tea or water?",
+        "alt": {
+          "Phonetic": "aao ji, baitho! chaah jaan paani?"
+        }
+      },
+      {
+        "text": "ਸਭ ਠੀਕ ਠਾਕ? ਹਾਂ ਜੀ, ਸਭ ਠੀਕ।",
+        "en": "All well? Yes, all well.",
+        "alt": {
+          "Phonetic": "sabh theek thaak? haan ji, sabh theek."
+        }
+      },
+      {
+        "text": "ਬੱਚੇ ਕਿਵੇਂ ਹਨ?",
+        "en": "How are the children?",
+        "alt": {
+          "Phonetic": "bachche kiven han?"
+        }
+      },
+      {
+        "text": "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਹਨ, ਧੰਨਵਾਦ।",
+        "en": "The children are very well, thanks.",
+        "gloss": {
+          "pairs": [
+            [
+              "ਬੱਚੇ",
+              "the children"
+            ],
+            [
+              "ਬਹੁਤ",
+              "very"
+            ],
+            [
+              "ਵਧੀਆ",
+              "well"
+            ],
+            [
+              "ਹਨ",
+              "are"
+            ],
+            [
+              "ਧੰਨਵਾਦ",
+              "thanks"
+            ]
+          ],
+          "en_order": [
+            0,
+            3,
+            1,
+            2,
+            4
+          ]
+        },
+        "alt": {
+          "Phonetic": "bachche bahut vadhiaa han, tànnvaad."
+        }
+      },
+      {
+        "text": "ਪੁੱਤ, ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+        "en": "Dear, are you tired?",
+        "gloss": {
+          "pairs": [
+            [
+              "ਪੁੱਤ",
+              "dear"
+            ],
+            [
+              "ਤੁਸੀਂ",
+              "you"
+            ],
+            [
+              "ਥੱਕ ਗਏ",
+              "tired"
+            ],
+            [
+              "ਹੋ",
+              "are"
+            ]
+          ],
+          "en_order": [
+            0,
+            3,
+            1,
+            2
+          ]
+        },
+        "alt": {
+          "Phonetic": "putt, tusin thakk gae ho?"
+        }
+      },
+      {
+        "text": "ਤੂੰ ਠੀਕ ਹੈਂ?",
+        "en": "Are you OK? (to a child)",
+        "alt": {
+          "Phonetic": "toon theek hain?"
+        }
+      },
+      {
+        "text": "ਬੱਚੇ ਵੀ ਥੱਕ ਗਏ ਹਨ।",
+        "en": "The children are tired too.",
+        "alt": {
+          "Phonetic": "bachche vi thakk gae han."
+        }
+      },
+      {
+        "text": "ਆਓ ਜੀ ਮੰਮੀ ਜੀ, ਬੈਠੋ ਜੀ!",
+        "en": "Come in, Mummy ji, have a seat!",
+        "alt": {
+          "Phonetic": "aao ji Mummy ji, baitho ji!"
+        }
+      },
+      {
+        "text": "ਜਸਲੀਨ, ਤੂੰ ਥੱਕ ਗਈ ਹੈਂ?",
+        "en": "Jasleen, are you tired? (to a child)",
+        "alt": {
+          "Phonetic": "Jasleen, toon thakk gai hain?"
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "text": "ਬੱਚੇ ਕਿਵੇਂ ਹਨ?",
+        "en": "How are the children?",
+        "models": [
+          "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਹਨ, ਧੰਨਵਾਦ।",
+          "ਬੱਚੇ ਠੀਕ ਹਨ, ਥੋੜ੍ਹਾ ਥੱਕ ਗਏ ਹਨ।"
+        ],
+        "alt": {
+          "Phonetic": "bachche kiven han?"
+        }
+      }
+    ],
+    "dialogue": {
+      "scene": "You arrive at Mummy ji and Papa ji's house.",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "speaker": "👨‍🦳",
+          "line": "ਆਓ ਜੀ, ਆਓ! ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+          "en": "Come in, come in! Hello!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ, ਪਾਪਾ ਜੀ!",
+              "en": "Respectful greetings, Papa ji!",
+              "next": "n2",
+              "alt": {
+                "Phonetic": "pairin painaa ji, Papa ji!"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਹਾਂ ਜੀ।",
+              "en": "Yes.",
+              "next": "n2",
+              "feedback": "Greet him first: ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
+              "recast": "ਪੈਰੀਂ ਪੈਣਾ? ਜਿਊਂਦੇ ਰਹੋ!",
+              "recast_en": "Greetings? Live long!",
+              "alt": {
+                "Phonetic": "haan ji."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+              "en": "See you again!",
+              "next": "n1",
+              "feedback": "You've only just arrived.",
+              "alt": {
+                "Phonetic": "phir milaange!"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "aao ji, aao! sat sri akaal!"
+          }
+        },
+        {
+          "id": "n2",
+          "speaker": "👨‍🦳",
+          "line": "ਜਿਊਂਦੇ ਰਹੋ, ਪੁੱਤ! ਸਭ ਠੀਕ ਠਾਕ?",
+          "en": "Live long, dear! All well?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਹਾਂ ਜੀ, ਸਭ ਠੀਕ, ਧੰਨਵਾਦ।",
+              "en": "Yes, all well, thank you.",
+              "next": "n3",
+              "alt": {
+                "Phonetic": "haan ji, sabh theek, tànnvaad."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਠੀਕ।",
+              "en": "Fine.",
+              "next": "n3",
+              "feedback": "A bit short for Papa ji. Add ਜੀ: ਹਾਂ ਜੀ, ਸਭ ਠੀਕ.",
+              "recast": "ਸਭ ਠੀਕ? ਬਹੁਤ ਵਧੀਆ!",
+              "recast_en": "All well? Great!",
+              "alt": {
+                "Phonetic": "theek."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਤੂੰ ਠੀਕ ਹੈਂ?",
+              "en": "You OK?",
+              "next": "n2",
+              "feedback": "ਤੂੰ is for children. With Papa ji always ਤੁਸੀਂ: ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "register": "intimate",
+              "alt": {
+                "Phonetic": "toon theek hain?"
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "jeonde raho, putt! sabh theek thaak?"
+          }
+        },
+        {
+          "id": "n3",
+          "speaker": "👩‍🦳",
+          "line": "ਜਿਊਂਦੇ ਰਹੋ, ਪੁੱਤ! ਆਓ ਜੀ, ਬੈਠੋ!",
+          "en": "Live long, dear! Come, sit down!",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "en": "Thank you, Mummy ji! How are you?",
+              "next": "n4",
+              "alt": {
+                "Phonetic": "tànnvaad Mummy ji! tusin kiven ho?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਧੰਨਵਾਦ।",
+              "en": "Thanks.",
+              "next": "n4",
+              "feedback": "Use her name and ask how she is: ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "recast": "ਬੈਠੋ ਜੀ, ਬੈਠੋ! ਮੈਂ ਠੀਕ ਹਾਂ।",
+              "recast_en": "Sit, sit! I'm fine.",
+              "alt": {
+                "Phonetic": "tànnvaad."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਆਹ ਲਓ!",
+              "en": "Here you go!",
+              "next": "n3",
+              "feedback": "You have nothing to hand over yet.",
+              "alt": {
+                "Phonetic": "aah lao!"
+              }
+            }
+          ],
+          "visual": "🪑",
+          "alt": {
+            "Phonetic": "jeonde raho, putt! aao ji, baitho!"
+          }
+        },
+        {
+          "id": "n4",
+          "speaker": "👩‍🦳",
+          "line": "ਮੈਂ ਠੀਕ ਹਾਂ। ਬੱਚੇ ਕਿਵੇਂ ਹਨ?",
+          "en": "I'm fine. How are the children?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਹਨ, ਮੰਮੀ ਜੀ।",
+              "en": "The children are very well, Mummy ji.",
+              "next": "n5",
+              "alt": {
+                "Phonetic": "bachche bahut vadhiaa han, Mummy ji."
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਬੱਚੇ ਥੱਕ ਗਏ।",
+              "en": "Children tired.",
+              "next": "n5",
+              "feedback": "Finish with ਹਨ: ਬੱਚੇ ਥੱਕ ਗਏ ਹਨ.",
+              "recast": "ਬੱਚੇ ਥੱਕ ਗਏ ਹਨ? ਆਓ, ਬੈਠੋ!",
+              "recast_en": "The children are tired? Come, sit!",
+              "alt": {
+                "Phonetic": "bachche thakk gae."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "en": "I'm from Sweden.",
+              "next": "n4",
+              "feedback": "She knows you! She asked about the children.",
+              "alt": {
+                "Phonetic": "main Sweden ton haan."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "main theek haan. bachche kiven han?"
+          }
+        },
+        {
+          "id": "n5",
+          "speaker": "👧",
+          "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
+          "en": "Hello! (your niece Jasleen runs in)",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਤੂੰ ਠੀਕ ਹੈਂ?",
+              "en": "Hello! Are you OK?",
+              "next": "n6",
+              "register": "intimate",
+              "alt": {
+                "Phonetic": "sat sri akaal! toon theek hain?"
+              }
+            },
+            {
+              "fit": "meh",
+              "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
+              "en": "Respectful greetings!",
+              "next": "n6",
+              "feedback": "That's for elders. To a child, ਤੂੰ ਠੀਕ ਹੈਂ? is warmer.",
+              "recast": "ਹਾਂ, ਮੈਂ ਠੀਕ ਹਾਂ!",
+              "recast_en": "Yes, I'm fine!",
+              "alt": {
+                "Phonetic": "pairin painaa ji!"
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਬੱਸ, ਧੰਨਵਾਦ।",
+              "en": "That's all, thanks.",
+              "next": "n5",
+              "feedback": "She's a child saying hello, not a waiter.",
+              "alt": {
+                "Phonetic": "bass, tànnvaad."
+              }
+            }
+          ],
+          "alt": {
+            "Phonetic": "sat sri akaal!"
+          }
+        },
+        {
+          "id": "n6",
+          "speaker": "👩‍🦳",
+          "line": "ਚਾਹ ਜਾਂ ਪਾਣੀ, ਪੁੱਤ?",
+          "en": "Tea or water, dear?",
+          "choices": [
+            {
+              "fit": "ok",
+              "text": "ਚਾਹ, ਮੰਮੀ ਜੀ। ਧੰਨਵਾਦ!",
+              "en": "Tea, Mummy ji. Thank you!",
+              "next": null,
+              "alt": {
+                "Phonetic": "chaah, Mummy ji. tànnvaad!"
+              }
+            },
+            {
+              "fit": "ok",
+              "text": "ਥੋੜ੍ਹਾ ਪਾਣੀ ਦੇ ਦਿਓ ਜੀ।",
+              "en": "A little water, please.",
+              "next": null,
+              "alt": {
+                "Phonetic": "thorhaa paani de dio ji."
+              }
+            },
+            {
+              "fit": "no",
+              "text": "ਜਿਊਂਦੇ ਰਹੋ!",
+              "en": "Live long!",
+              "next": "n6",
+              "feedback": "That's the elders' blessing to you, not an answer.",
+              "alt": {
+                "Phonetic": "jeonde raho!"
+              }
+            }
+          ],
+          "visual": "🍵",
+          "alt": {
+            "Phonetic": "chaah jaan paani, putt?"
+          }
+        }
+      ]
+    },
+    "mini_dialogues": [
+      {
+        "scene": "Biji comes into the room.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👵",
+            "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
+            "en": "Hello!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ, ਬੀਜੀ!",
+                "en": "Respectful greetings, Biji!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "pairin painaa ji, Biji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ।",
+                "en": "Hello.",
+                "next": "n2",
+                "feedback": "Fine, but ਪੈਰੀਂ ਪੈਣਾ ਜੀ shows Biji more respect.",
+                "recast": "ਪੈਰੀਂ ਪੈਣਾ? ਜਿਊਂਦੇ ਰਹੋ!",
+                "recast_en": "Greetings? Live long!",
+                "alt": {
+                  "Phonetic": "sat sri akaal."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਬੱਸ, ਧੰਨਵਾਦ।",
+                "en": "That's all, thanks.",
+                "next": "n1",
+                "feedback": "That's for ordering at a stall, not for greeting Biji.",
+                "alt": {
+                  "Phonetic": "bass, tànnvaad."
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "sat sri akaal ji!"
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👵",
+            "line": "ਜਿਊਂਦੇ ਰਹੋ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+            "en": "Live long! How are you?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਬੀਜੀ। ਤੇ ਤੁਸੀਂ?",
+                "en": "I'm fine, Biji. And you?",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "main theek haan, Biji. te tusin?"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਠੀਕ।",
+                "en": "Fine.",
+                "next": "n3",
+                "feedback": "Add ਜੀ for Biji: ਮੈਂ ਠੀਕ ਹਾਂ ਜੀ.",
+                "recast": "ਠੀਕ ਹੋ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "You're fine? Very good!",
+                "alt": {
+                  "Phonetic": "theek."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਜਿਊਂਦੇ ਰਹੋ!",
+                "en": "Live long!",
+                "next": "n2",
+                "feedback": "That's Biji's blessing to you. Tell her how you are.",
+                "alt": {
+                  "Phonetic": "jeonde raho!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "jeonde raho! tusin kiven ho?"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👵",
+            "line": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ। ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ।",
+            "en": "I'm fine too. A little tired.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਥੋੜ੍ਹਾ ਪਾਣੀ, ਬੀਜੀ?",
+                "en": "A little water, Biji?",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "thorhaa paani, Biji?"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਥੱਕ ਗਈ?",
+                "en": "Tired?",
+                "next": "n4",
+                "feedback": "Offer her something: ਥੋੜ੍ਹਾ ਪਾਣੀ, ਬੀਜੀ?",
+                "recast": "ਹਾਂ, ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਹਾਂ।",
+                "recast_en": "Yes, I'm a little tired.",
+                "alt": {
+                  "Phonetic": "thakk gai?"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "See you again!",
+                "next": "n3",
+                "feedback": "She has only just sat down.",
+                "alt": {
+                  "Phonetic": "phir milaange!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "main vi theek haan. thorhi thakk gai."
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👵",
+            "line": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ! ਜਿਊਂਦੇ ਰਹੋ!",
+            "en": "Yes, thank you! Live long!",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਆਹ ਲਓ ਜੀ, ਬੀਜੀ।",
+                "en": "Here you go, Biji.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "aah lao ji, Biji."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਬਹੁਤ ਵਧੀਆ!",
+                "en": "Thank you, lovely!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji, bahut vadhiaa!"
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
+                "en": "Respectful greetings!",
+                "next": "n4",
+                "feedback": "You already greeted her. Hand her the water.",
+                "alt": {
+                  "Phonetic": "pairin painaa ji!"
+                }
+              }
+            ],
+            "visual": "💧",
+            "alt": {
+              "Phonetic": "haan ji, tànnvaad! jeonde raho!"
+            }
+          }
+        ],
+        "id": "pa30_pairi_m1",
+        "requires": [
+          "pa30_pairi",
+          "pa30_jeonde"
+        ]
+      },
+      {
+        "scene": "Papa ji brings you a cup of tea.",
+        "start": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "speaker": "👨‍🦳",
+            "line": "ਪੁੱਤ! ਆਹ ਲਓ, ਚਾਹ।",
+            "en": "Dear! Here you go, tea.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਪਾਪਾ ਜੀ!",
+                "en": "Thank you, Papa ji!",
+                "next": "n2",
+                "alt": {
+                  "Phonetic": "tànnvaad Papa ji!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਸ਼ੁਕਰੀਆ।",
+                "en": "Thanks.",
+                "next": "n2",
+                "feedback": "Add his name and ਜੀ: ਧੰਨਵਾਦ ਪਾਪਾ ਜੀ!",
+                "recast": "ਸ਼ੁਕਰੀਆ? ਜਿਊਂਦੇ ਰਹੋ, ਪੁੱਤ!",
+                "recast_en": "Thanks? Live long, dear!",
+                "alt": {
+                  "Phonetic": "shukriaa."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਹੋਰ ਕੁਝ?",
+                "en": "Anything else?",
+                "next": "n1",
+                "feedback": "That's the tea-stall question.",
+                "alt": {
+                  "Phonetic": "hor kujh?"
+                }
+              }
+            ],
+            "visual": "🍵",
+            "alt": {
+              "Phonetic": "putt! aah lao, chaah."
+            }
+          },
+          {
+            "id": "n2",
+            "speaker": "👨‍🦳",
+            "line": "ਜਿਊਂਦੇ ਰਹੋ! ਚਾਹ ਗਰਮ ਹੈ?",
+            "en": "Live long! Is the tea hot?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਗਰਮ ਹੈ!",
+                "en": "Yes, very hot!",
+                "next": "n3",
+                "alt": {
+                  "Phonetic": "haan ji, bahut garam hai!"
+                }
+              },
+              {
+                "fit": "meh",
+                "text": "ਗਰਮ।",
+                "en": "Hot.",
+                "next": "n3",
+                "feedback": "Make it a sentence: ਹਾਂ ਜੀ, ਗਰਮ ਹੈ.",
+                "recast": "ਗਰਮ ਹੈ? ਬਹੁਤ ਵਧੀਆ!",
+                "recast_en": "It's hot? Very good!",
+                "alt": {
+                  "Phonetic": "garam."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "en": "What's your name?",
+                "next": "n2",
+                "feedback": "It's Papa ji!",
+                "alt": {
+                  "Phonetic": "tuhaadaa naam ki hai?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "jeonde raho! chaah garam hai?"
+            }
+          },
+          {
+            "id": "n3",
+            "speaker": "👨‍🦳",
+            "line": "ਪੁੱਤ, ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+            "en": "Dear, are you tired?",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਹਾਂ ਜੀ, ਥੋੜ੍ਹਾ।",
+                "en": "Yes, a little.",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "haan ji, thorhaa."
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਠੀਕ ਹਾਂ।",
+                "en": "No, I'm fine.",
+                "next": "n4",
+                "alt": {
+                  "Phonetic": "nahin ji, main theek haan."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "en": "Where are you from?",
+                "next": "n3",
+                "feedback": "He asked if you're tired.",
+                "alt": {
+                  "Phonetic": "tusin kitthon ho?"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "putt, tusin thakk gae ho?"
+            }
+          },
+          {
+            "id": "n4",
+            "speaker": "👨‍🦳",
+            "line": "ਬਹੁਤ ਵਧੀਆ! ਜਿਊਂਦੇ ਰਹੋ, ਪੁੱਤ।",
+            "en": "Very good! Live long, dear.",
+            "choices": [
+              {
+                "fit": "ok",
+                "text": "ਧੰਨਵਾਦ ਜੀ, ਪਾਪਾ ਜੀ!",
+                "en": "Thank you, Papa ji!",
+                "next": null,
+                "alt": {
+                  "Phonetic": "tànnvaad ji, Papa ji!"
+                }
+              },
+              {
+                "fit": "ok",
+                "text": "ਸ਼ੁਕਰੀਆ, ਪਾਪਾ ਜੀ।",
+                "en": "Thanks, Papa ji.",
+                "next": null,
+                "alt": {
+                  "Phonetic": "shukriaa, Papa ji."
+                }
+              },
+              {
+                "fit": "no",
+                "text": "ਜਿਊਂਦੇ ਰਹੋ!",
+                "en": "Live long!",
+                "next": "n4",
+                "feedback": "That blessing is for elders to give. Just thank him.",
+                "alt": {
+                  "Phonetic": "jeonde raho!"
+                }
+              }
+            ],
+            "alt": {
+              "Phonetic": "bahut vadhiaa! jeonde raho, putt."
+            }
+          }
+        ],
+        "id": "pa30_pairi_m2",
+        "requires": [
+          "pa30_jeonde",
+          "pa30_putt"
+        ]
+      }
+    ]
+  },
+  "lexicon": [
+    {
+      "id": "pa30_pairi",
+      "visual": "pic:greet-elder",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
+          "en": "Respectful greetings! (to an elder; lit. I touch your feet)",
+          "alt": {
+            "Phonetic": "pairin painaa ji!"
+          }
+        }
+      ],
+      "also": [
+        "ਪੈਰੀਂ",
+        "ਪੈਣਾ"
+      ],
+      "note": "Said while bending to touch an elder's knees or feet. The elder answers with a blessing."
+    },
+    {
+      "id": "pa30_jeonde",
+      "visual": "pic:blessing",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਜਿਊਂਦੇ ਰਹੋ!",
+          "en": "Live long! (an elder's blessing)",
+          "alt": {
+            "Phonetic": "jeonde raho!"
+          }
+        }
+      ],
+      "also": [
+        "ਜਿਊਂਦੇ",
+        "ਜਿਊਂਦਾ",
+        "ਜਿਊਂਦੀ",
+        "ਰਹਿ"
+      ],
+      "note": "To one young man: ਜਿਊਂਦਾ ਰਹਿ, to a young woman: ਜਿਊਂਦੀ ਰਹਿ."
+    },
+    {
+      "id": "pa30_putt",
+      "visual": "🧑",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਪੁੱਤ",
+          "en": "son; dear (what elders call you)",
+          "alt": {
+            "Phonetic": "putt"
+          }
+        }
+      ],
+      "also": [
+        "ਪੁੱਤਰ"
+      ],
+      "hooks": {
+        "en": "putt: elders put you under their wing: son, dear.",
+        "sv": "putt: puttenuttig, så säger de äldre: kära barn."
+      }
+    },
+    {
+      "id": "pa30_aao",
+      "visual": "pic:come-sit",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਆਓ ਜੀ, ਬੈਠੋ!",
+          "en": "Come in, have a seat!",
+          "alt": {
+            "Phonetic": "aao ji, baitho!"
+          }
+        }
+      ],
+      "also": [
+        "ਆਓ",
+        "ਬੈਠੋ"
+      ]
+    },
+    {
+      "id": "pa30_sabh",
+      "visual": "✅",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਸਭ ਠੀਕ ਠਾਕ?",
+          "en": "Is everything well?",
+          "alt": {
+            "Phonetic": "sabh theek thaak?"
+          }
+        }
+      ],
+      "also": [
+        "ਸਭ",
+        "ਠਾਕ"
+      ]
+    },
+    {
+      "id": "pa30_bachche",
+      "visual": "👧👦",
+      "pos": "noun",
+      "forms": [
+        {
+          "tag": "direct_sg",
+          "text": "ਬੱਚੇ",
+          "en": "the children",
+          "alt": {
+            "Phonetic": "bachche"
+          }
+        }
+      ],
+      "also": [
+        "ਬੱਚਾ",
+        "ਬੱਚਿਆਂ"
+      ]
+    },
+    {
+      "id": "pa30_tu",
+      "visual": "pic:child",
+      "pos": "pronoun",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਤੂੰ",
+          "en": "you (to a child or a close friend)",
+          "alt": {
+            "Phonetic": "toon"
+          }
+        }
+      ],
+      "also": [
+        "ਹੈਂ"
+      ],
+      "note": "With elders always ਤੁਸੀਂ (tusin). ਤੂੰ ਠੀਕ ਹੈਂ? = Are you OK?"
+    },
+    {
+      "id": "pa30_mummypapa",
+      "visual": "pic:in-laws",
+      "pos": "phrase",
+      "forms": [
+        {
+          "tag": "phrase",
+          "text": "ਮੰਮੀ ਜੀ, ਪਾਪਾ ਜੀ",
+          "en": "Mummy ji, Papa ji (what you call your in-laws)",
+          "alt": {
+            "Phonetic": "Mummy ji, Papa ji"
+          }
+        }
+      ]
+    }
+  ]
+}

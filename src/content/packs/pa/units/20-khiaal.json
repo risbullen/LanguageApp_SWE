@@ -711,7 +711,7 @@
     },
     {
       "id": "pa20_sahmat",
-      "visual": "🤝👍",
+      "visual": "pic:agree",
       "pos": "phrase",
       "forms": [
         {
@@ -749,7 +749,7 @@
     },
     {
       "id": "pa20_shayad",
-      "visual": "🤷",
+      "visual": "pic:maybe",
       "pos": "adverb",
       "gloss": "maybe",
       "forms": [

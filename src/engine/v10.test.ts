@@ -12,11 +12,11 @@ describe('English-first cues', () => {
     for (const pack of PACKS)
       for (const l of pack.lexicon) {
         const pic = singlePicture(l);
-        if (pic) expect(graphemes(pic).length, l.id).toBe(1);
+        if (pic && !pic.startsWith('pic:')) expect(graphemes(pic).length, l.id).toBe(1);
         if (l.pos === 'letter') expect(pic).toBeNull();
       }
     const kopp = sv.lexicon.find((l) => l.id === 'sv_kopp')!;
-    expect(singlePicture(kopp)).toBe('☕');
+    expect(singlePicture(kopp)).toBe('pic:cup'); // a drawing counts as one picture
     const combo = sv.lexicon.find((l) => l.id === 'sv_p_gillarinte')!;
     expect(singlePicture(combo)).toBeNull();
   });

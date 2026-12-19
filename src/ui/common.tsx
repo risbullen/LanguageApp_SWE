@@ -4,9 +4,10 @@ import { formVisual, inScript, mixedPhonetic, phoneticFirst, phoneticOf, singleP
 import { isGurmukhi } from '../content/translit';
 import { devanagariToGurmukhi } from '../engine/match';
 import { speak, stopSpeaking, whenQuiet } from '../audio/tts';
-import { myFlags, toggleFlag } from '../engine/store';
+import { myFlags, toggleFlag, type Settings } from '../engine/store';
 import { listen, markRecorderConflict, recognitionSupported, type ListenResult } from '../audio/listen';
 import { useApp } from '../ctx';
+import { VisualContent } from './pics';
 
 /** Text in a target-language script, with the right direction, font and line height. */
 export function ScriptText({
@@ -152,7 +153,7 @@ export function Visual({ children, size = 'xl' }: { children: ReactNode; size?: 
   const fit = typeof children === 'string' ? visualClass(children) : '';
   return (
     <div className={`visual visual-${size} ${fit}`} aria-hidden="true">
-      {children}
+      {typeof children === 'string' ? <VisualContent v={children} /> : children}
     </div>
   );
 }
@@ -190,7 +191,7 @@ export function Cue({ lex, tag, size = 'lg', pictureOnly }: { lex: Lexeme; tag?:
     <div className={`cue cue-${size}`}>
       {pic && (
         <span className="cue-pic" aria-hidden="true">
-          {pic}
+          <VisualContent v={pic} />
         </span>
       )}
       <span className="cue-en" lang="en">
@@ -245,6 +246,8 @@ const BADGES: Record<string, [string, string]> = {
   story: ['Story', 'yellow'],
   story_q: ['Answer out loud', 'green'],
   free_talk: ['Open talk', 'green'],
+  match_pairs: ['Match pairs', 'yellow'],
+  word_order: ['Word order', 'purple'],
 };
 export function Badge({ kind, retry, hard }: { kind: string; retry?: boolean; hard?: boolean }) {
   const [label, tone] = BADGES[kind] ?? [kind, 'blue'];
@@ -429,6 +432,7 @@ export function English({ text }: { text?: string }) {
 
 /** Emoji strings get smaller as they get longer, so picture-sentences fit. */
 export function visualClass(v: string): string {
+  if (v.includes('pic:')) return 'v-pic';
   const n = graphemesCount(v);
   return n <= 2 ? '' : n <= 3 ? 'v-3' : n <= 4 ? 'v-4' : 'v-5';
 }
@@ -528,5 +532,21 @@ export function DontKnow({ onClick }: { onClick: () => void }) {
     <button type="button" className="link dont-know" onClick={onClick}>
       I don’t know
     </button>
+  );
+}
+
+/** The word's memory hook ("sounds like…") in the learner's chosen language; nothing when hooks are off. */
+export function hookFor(lex: Lexeme, lang: Settings['hooks']): string | null {
+  if (!lang || !lex.hooks) return null;
+  return lex.hooks[lang] ?? lex.hooks.en ?? null;
+}
+export function MemoryHook({ lex }: { lex: Lexeme }) {
+  const { settings } = useApp();
+  const h = hookFor(lex, settings.hooks);
+  if (!h) return null;
+  return (
+    <p className="memory-hook">
+      <span aria-hidden="true">💡</span> {h}
+    </p>
   );
 }
