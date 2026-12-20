@@ -1,3 +1,4 @@
+import { createPortal } from 'react-dom';
 import { Children, cloneElement, isValidElement, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Form, Lexeme, ScriptId } from '../content/schema';
 import { formVisual, inScript, mixedPhonetic, phoneticFirst, phoneticOf, singlePicture } from '../content/index';
@@ -203,13 +204,15 @@ export function Cue({ lex, tag, size = 'lg', pictureOnly }: { lex: Lexeme; tag?:
 }
 
 export function Continue({ onClick, label = 'Continue', tone }: { onClick: () => void; label?: string; tone?: 'good' | 'fix' }) {
-  return (
+  // rendered on <body>: a fixed bar inside the sliding lesson step would stick to the step, not the screen
+  const bar = (
     <div className={`continue-bar ${tone ?? ''}`}>
       <button type="button" className="primary" onClick={onClick} autoFocus>
         {label}
       </button>
     </div>
   );
+  return typeof document === 'undefined' ? bar : createPortal(bar, document.body);
 }
 
 /** Highlight the inflection ("bent form") after the stem. */

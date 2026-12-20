@@ -2420,7 +2420,8 @@ body {
 }
 
 /* ───────────── v0.17 motion: subtle, 150–300 ms, all off with reduced motion ───────────── */
-.session > main { animation: step-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+/* backwards, not both: a transform left on <main> would trap fixed bars and sheets inside the step */
+.session > main { animation: step-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
 @keyframes step-in { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
 .option.right { animation: answer-pop 0.3s ease-out; box-shadow: 0 0 0 4px var(--good-soft); }
 .option.wrong { animation: shake 0.35s ease; }
