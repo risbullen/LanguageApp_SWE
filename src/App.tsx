@@ -11,14 +11,15 @@ import { UnitIntro } from './ui/UnitIntro';
 import { nextUnit } from './engine/progress';
 import { SettingsScreen } from './ui/Settings';
 import { Shop } from './ui/Shop';
-import { onVoiceSource, setVoicesOff, unlockAudio, type VoiceSource } from './audio/tts';
+import { onVoiceSource, setVoicesOff, unlockAudio, type VoiceSource } from './audio/audioService';
 import { sfx } from './audio/sfx';
 import { useBack } from './ui/back';
 import { Practice, type PracticeRun } from './ui/Practice';
+import { appConfig } from './config/app';
 
 type Tab = 'home' | 'practice' | 'shop' | 'settings';
 
-const DEFAULTS: Settings = { packId: PACKS[0].pack_id, mode: 'associative', script: 'Latin', rate: 0.9, english: true };
+const DEFAULTS: Settings = { packId: (PACKS.find((p) => p.target_language === appConfig.defaultPack) ?? PACKS[0]).pack_id, mode: 'associative', script: 'Latin', rate: 0.9, english: true };
 
 export default function App() {
   // the last learner on this device carries on; otherwise ask "who's learning?"

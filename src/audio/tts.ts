@@ -1,13 +1,18 @@
 /**
- * Speech output. Order of preference:
- *  1. Google Translate voice (always the right language; needs internet). Requires the
- *     page to send no referrer (see <meta name="referrer"> in index.html).
- *  2. A device voice that really is for this language.
- *  3. Nothing — never let an English voice read Swedish. The UI shows a warning instead.
+ * Speech output (use it through src/audio/audioService.ts). Order of preference:
+ *  1. A pre-generated file: ./audio/{lang}/{key}.{voice}.mp3 (scripts/gen_audio_google.py, in CI).
+ *     The service worker keeps played files in Cache Storage ("audio-v2"), so they work offline.
+ *  2. The TTS proxy, only when VITE_TTS_PROXY_URL is set (a future /api/tts backend): the mp3 is kept
+ *     in memory and in Cache Storage ("tts-proxy").
+ *  3. Google Translate voice (always the right language; needs internet). Requires the
+ *     page to send no referrer (see <meta name="referrer"> in index.html). Unofficial: replace it with
+ *     the proxy before charging money.
+ *  4. A device voice that really is for this language.
+ *  5. Nothing — never let an English voice read Swedish. The UI shows a warning instead.
  */
 import { audioKey } from './key';
 
-export type VoiceSource = 'file' | 'google' | 'device' | 'none';
+export type VoiceSource = 'file' | 'proxy' | 'google' | 'device' | 'none';
 
 /* ── pre-generated audio files (built by scripts/gen_audio.py with Piper) ── */
 type Manifest = Record<string, { voices: string[]; keys: string[]; partial?: Record<string, number[] | number> }>;
@@ -264,6 +269,44 @@ function playUrl(url: string, rate: number, loadTimeout: number): Promise<boolea
   });
 }
 
+/* ── TTS proxy (dormant until VITE_TTS_PROXY_URL is set) ── */
+const PROXY_URL: string = ((import.meta as unknown as { env?: Record<string, string> }).env?.VITE_TTS_PROXY_URL ?? '').trim();
+export const TTS_PROXY_CACHE = 'tts-proxy';
+const proxyClips = new Map<string, string>(); // audio key → object URL (this visit only)
+async function proxyClip(text: string, lang: string): Promise<string | null> {
+  if (!PROXY_URL) return null;
+  const key = audioKey(lang, text);
+  const hit = proxyClips.get(key);
+  if (hit) return hit;
+  // a stable GET-style address for the cache, even though the request itself is a POST
+  const cacheUrl = new URL(`${PROXY_URL.replace(/\/$/, '')}/${lang.split('-')[0]}/${key}.mp3`, location.href).href;
+  try {
+    const cache = typeof caches !== 'undefined' ? await caches.open(TTS_PROXY_CACHE) : null;
+    let res = (await cache?.match(cacheUrl)) ?? null;
+    if (!res) {
+      // only the course text and its language are sent: never anything about the learner
+      const r = await fetch(PROXY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, lang }) });
+      if (!r.ok) return null;
+      await cache?.put(cacheUrl, r.clone());
+      res = r;
+    }
+    const url = URL.createObjectURL(await res.blob());
+    if (proxyClips.size > 200) {
+      const [oldKey, oldUrl] = proxyClips.entries().next().value as [string, string];
+      URL.revokeObjectURL(oldUrl);
+      proxyClips.delete(oldKey);
+    }
+    proxyClips.set(key, url);
+    return url;
+  } catch {
+    return null;
+  }
+}
+async function speakProxy(text: string, lang: string, rate: number): Promise<boolean> {
+  const url = await proxyClip(text, lang);
+  return url ? playUrl(url, rate, 7000) : false;
+}
+
 /* ── Google Translate voice ── */
 function speakGoogle(text: string, lang: string, rate: number): Promise<boolean> {
   return new Promise((resolve) => {
@@ -303,6 +346,10 @@ export function speak(text: string, lang: string, opts: { rate?: number } = {}):
         report('file');
         return 'file';
       }
+    }
+    if (PROXY_URL && (await speakProxy(text, lang, rate))) {
+      report('proxy');
+      return 'proxy';
     }
     if (googleFailures < 3 && (await speakGoogle(text, lang, rate))) {
       googleFailures = 0;

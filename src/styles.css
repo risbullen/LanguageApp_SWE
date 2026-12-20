@@ -2692,3 +2692,20 @@ button.primary:active, .option:active, .tile:active { transform: scale(0.97); }
   max-width: 60vw;
 }
 @media (prefers-reduced-motion: reduce) { .match-ghost { transform: translate(-50%, -60%); } }
+
+/* v0.19: plans, account and legal shells */
+.draft-tag { display: inline-block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; color: var(--muted); border: 1px dashed var(--muted); border-radius: 6px; padding: 2px 8px; margin: 4px 0 12px; }
+.unit-row.locked { opacity: 0.75; }
+.unit-row.locked .unit-bar { display: none; }
+.lock-badge { align-self: flex-start; font-size: 0.72rem; font-weight: 800; border: 1px solid var(--muted); color: var(--muted); border-radius: 6px; padding: 2px 8px; margin-top: 4px; }
+.sheet-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.sheet-actions button { flex: 1 1 140px; }
+.sheet .field input { width: 100%; box-sizing: border-box; }
+.plan-list { padding-left: 18px; margin: 8px 0; }
+.legal-links { text-align: center; color: var(--muted); margin: 4px 0; }
+.back-link { margin-bottom: 8px; }
+.legal h3 { margin: 18px 0 6px; font-size: 1rem; }
+.legal p { line-height: 1.5; }
+.account .field button { margin-top: 8px; }
+.dev-box { border: 1px dashed var(--muted); border-radius: 12px; padding: 10px 12px; }
+.dev-box .seg { display: flex; gap: 16px; flex-wrap: wrap; }

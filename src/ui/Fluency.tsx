@@ -3,7 +3,7 @@ import type { Step } from '../engine/session';
 import { sprintSentences, type SprintSentence } from '../engine/sprint';
 import { matchSpeech } from '../engine/match';
 import { recognitionSupported, type ListenResult } from '../audio/listen';
-import { stopSpeaking } from '../audio/tts';
+import { stopSpeaking } from '../audio/audioService';
 import { sfx } from '../audio/sfx';
 import { useApp } from '../ctx';
 import { Continue, English, FaintText, PushToTalk, ScriptText, useHeardText, Visual } from './common';

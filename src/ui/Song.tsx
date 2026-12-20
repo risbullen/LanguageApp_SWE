@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { speak, stopSpeaking } from '../audio/tts';
+import { speak, stopSpeaking } from '../audio/audioService';
 import { Continue, English, Phonetic, ScriptText, SpeakerButton, Visual } from './common';
 import type { Done } from './exercises';
 import { sfx } from '../audio/sfx';

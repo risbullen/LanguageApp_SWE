@@ -5,6 +5,11 @@ import { useApp } from '../ctx';
 import { isScriptUnit, lexMap, phoneticFirst, phoneticOf } from '../content/index';
 import { useText } from './common';
 import { versionLabel } from '../version';
+import { useState } from 'react';
+import { useAuth } from '../services/auth';
+import { canAccessUnit } from '../engine/entitlements';
+import { appConfig } from '../config/app';
+import { UpgradeModal } from './Upgrade';
 
 const LEVEL_LABEL: Record<Course['level'], string> = {
   A0: 'A0 · Script',
@@ -33,6 +38,8 @@ function Ring({ value, size = 76, children }: { value: number; size?: number; ch
 
 export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; onShop: () => void }) {
   const { pack, progress, learner, switchLearner, script } = useApp();
+  const auth = useAuth();
+  const [locked, setLocked] = useState<string | null>(null); // title of the locked unit tapped
   const t = useText();
   const lex = lexMap(pack);
   const lvl = levelOf(progress.xp);
@@ -86,9 +93,15 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
           ? `✓ Done · ${p.due} to review`
           : '✓ Done · practise again';
     const isNext = uid === suggested;
+    const open = canAccessUnit(pack, u, auth);
     return (
       <li key={uid}>
-        <button type="button" className={`unit-row ${isNext ? 'next' : ''} ${p.seen >= 1 ? 'done' : ''}`} onClick={() => onStart(uid)}>
+        <button
+          type="button"
+          className={`unit-row ${isNext ? 'next' : ''} ${p.seen >= 1 ? 'done' : ''} ${open ? '' : 'locked'}`}
+          onClick={() => (open ? onStart(uid) : setLocked(u.title))}
+          aria-label={open ? undefined : `${u.title}: ${appConfig.subscription.proName}, locked`}
+        >
           <span className="unit-icon" aria-hidden="true">
             {u.visual}
           </span>
@@ -105,7 +118,11 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
               <span className="seen" style={{ width: `${p.seen * 100}%` }} />
               <span className="stable" style={{ width: `${p.stable * 100}%` }} />
             </span>
-            <span className={`unit-status ${isNext ? 'next' : ''}`}>{isNext ? `▶ ${status}` : status}</span>
+            {open ? (
+              <span className={`unit-status ${isNext ? 'next' : ''}`}>{isNext ? `▶ ${status}` : status}</span>
+            ) : (
+              <span className="lock-badge">🔒 {appConfig.subscription.proName}</span>
+            )}
           </span>
         </button>
       </li>
@@ -114,6 +131,7 @@ export function Home({ onStart, onShop }: { onStart: (unitId: string) => void; o
 
   return (
     <div className="screen home">
+      {locked !== null && <UpgradeModal unitTitle={locked} onClose={() => setLocked(null)} />}
       {!pack.verified_by_native && pack.target_language !== 'sv' && <p className="banner">Demo content, not yet checked by a native speaker.</p>}
 
       <section className="hero" aria-label="Your progress">

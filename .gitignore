@@ -6,3 +6,8 @@ public/audio/
 audio-texts.json
 voices/
 public/export/
+
+# local environment (see .env.example)
+.env
+.env.local
+.env.*.local

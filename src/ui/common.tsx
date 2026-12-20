@@ -4,7 +4,7 @@ import type { Form, Lexeme, ScriptId } from '../content/schema';
 import { formVisual, inScript, mixedPhonetic, phoneticFirst, phoneticOf, singlePicture } from '../content/index';
 import { isGurmukhi } from '../content/translit';
 import { devanagariToGurmukhi } from '../engine/match';
-import { speak, stopSpeaking, whenQuiet } from '../audio/tts';
+import { speak, stopSpeaking, whenQuiet } from '../audio/audioService';
 import { myFlags, toggleFlag, type Settings } from '../engine/store';
 import { listen, markRecorderConflict, recognitionSupported, type ListenResult } from '../audio/listen';
 import { useApp } from '../ctx';

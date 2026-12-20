@@ -59,6 +59,16 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | **No hearts, no streaks** | Mistakes never lock you out. Light XP/levels; activity shown as active days in the last 30, not a streak |
 | **Script-aware typography** | Gurmukhi with its own line height from the research |
 
+## What's new in v0.19: ready for accounts and payments (still off)
+Nothing changes for learners: everything is unlocked, with no login, and no keys or env vars are needed. The new pieces stay dormant until real sign-in and payments are added.
+- **Name:** the app is installed as **LanguageApp** (a neutral placeholder; set it in `src/config/brand.ts` or `VITE_APP_NAME`). Already-installed icons keep the old name until reinstalled. `src/config/app.ts` holds the support email, domain, enabled packs (`VITE_PACKS=pa` gives a Punjabi-only build) and the subscription copy.
+- **One record per learner:** each learner's data is now a single root, `lang:user:{uid}` (`schemaVersion`, `profile`, `settings`, `progress`, `fsrs`, `flags`), that maps 1:1 to a future `users/{uid}`. Device-wide settings live in `lang:device`. Old keys migrate on first open (checked before the old ones are removed). Only `src/services/storage.ts` touches browser storage; `mergeLocalToCloud` is a stub.
+- **Plans:** `src/services/auth.tsx` (`useAuth`: guest / free / pro, mock, default Pro) and `src/engine/entitlements.ts` (`canAccessUnit`). Free = the first 2 spoken units of each language, the Gurmukhi script course and the songs. Open the app with `?dev=1` to switch plans in Settings and see the 🔒 badges and the upgrade sheet (`?dev=0` hides it).
+- **Audio:** UI code goes through `src/audio/audioService.ts`. The order is pre-made file → TTS proxy (only if `VITE_TTS_PROXY_URL` is set; cached as `tts-proxy`) → Google Translate voice → device voice. `npx tsx scripts/pregenerate-audio.ts --dry-run` prints characters and cost per language. Replace the Google Translate fallback (an unofficial endpoint) with the proxy before charging money.
+- **Account & legal:** Settings → *Account & my data*, plus Privacy · Terms · Refund links in the footer. All are marked **[DRAFT PLACEHOLDER]**.
+- **Privacy (GDPR):** *Download my data (JSON)* exports the learner's whole record (Art. 20). *Delete my account & data* (type the name to confirm) removes that learner, and on the last learner also every `lang:*` key, the speech caches and any IndexedDB on the device (Art. 17); `api.deleteAccount()` is the stub for the server side. Voice recordings stay in memory only, and logs carry codes and ids, never names. Every key, cache and third party is listed in `docs/DATA_INVENTORY.md`; `src/engine/v19.test.ts` enforces the rules.
+- **Stubs for later:** `.env.example` (all optional), `firebase.json` (SPA rewrite, long caching for `/audio/**`). GitHub Pages deploys exactly as before.
+
 ## What's new in v0.18: spoken Doabi
 - **Punjabi now sounds like Doaba** (Jalandhar, Hoshiarpur and the diaspora) instead of textbook Punjabi, after a native speaker's review. What you read, hear and say is the same:
   - ਹੈ → ਆ, ਹਨ → ਨੇ, ਮੈਂ … ਹਾਂ → ਆਂ, ਤੁਸੀਂ … ਹੋ → ਓ, ਕਿਵੇਂ → ਕਿੱਦਾਂ, ਇਸ ਦਾ → ਇਹਦਾ, ਉਸ ਨੇ → ਉਹਨੇ, ਹੋਵੇਗਾ → ਹੋਊਗਾ (*tusi kiddaan?*, *ki haal aa?*).
@@ -90,7 +100,7 @@ The phone's back button steps back inside the app (Settings → Home, unit page 
 Since v0.14 the Swedish path is a **closed loop**: no word appears in a conversation before it is taught, conversations follow a length ramp, and lessons follow the 40/30/20/10 mix. New exercises: **Say the form** (see *en hund* + 🐕🐕, say *hundar*), **Story** (sentence by sentence with a picture), **Answer out loud** (questions about the story), **Open talk** (answer freely, then hear model answers). When the phone can't check speech (no recognition, or it missed twice) a **self-check** appears: record yourself, compare with the voice, and judge it. Each unit is one scene: its words plus a verb or describing word that make them combine, 10+ hand-written **combinations** (real sentences, max 8 words) that bend the words into their forms and reuse earlier units, and steps that use them (*Words together*: hear → meaning; *Build the sentence*: English → word tiles). Research basis, rules and audit: `docs/curriculum-design.md` (rules enforced by `src/engine/v13.test.ts`). **Since v0.16 a lesson walk checks it as the learner sees it** (`src/engine/taught.ts`, tested in `v16.test.ts`): 20 simulated learners per language go through every lesson of the path, retries included, and no step may show, play or ask for a word not met yet: picture choices only show words already met, a combination sentence needs every word known, the grammar tip waits until its examples are known, and a learner who skips ahead to a unit gets the story, sprint and open talk only once the earlier words are known.
 
 ## Learners, flags and review export
-- **Learner names instead of a login:** on first open, type your name. Progress, settings and flags are kept per name on this device until erased (Settings). No password, no sync between devices yet.
+- **Learner names instead of a login:** on first open, type your name. Progress, settings and flags are kept per learner on this device until deleted (Settings → Account & my data). No password, no sync between devices yet.
 - **🚩 Flag** any word or conversation line that looks wrong while playing (with an optional note).
 - **Settings → Review & export:** the whole course (every word form, sentence, conversation line, reply, tip and song line) as **CSV** (Excel / Google Sheets), **JSON** (AI agents) or a **printable table** (Print → Save as PDF), with empty *verdict / correction / comment* columns. Deliberately wrong replies are marked `intended_error`. Flags appear on their rows. The deploy also publishes `export/sv-review.csv` / `export/pa-review.csv` (+ `.json`). A ready prompt for deep-research review: `docs/review-prompt.md`.
 
@@ -105,7 +115,7 @@ Since v0.14 the Swedish path is a **closed loop**: no word appears in a conversa
 ## Not built yet
 - **Accent scoring:** Microsoft Azure Pronunciation Assessment (acoustic, phoneme-level; not an LLM) is the best ready-made candidate. Needs a paid key and a small backend.
 - **Punjabi audio:** Google Chirp 3 HD pa-IN (Preview). If it disappoints: Azure neural voices Vaani / Ojas as plan B. Aksharamukha for Gurmukhi↔Shahmukhi conversion.
-- Real recordings for tone/accent pairs. Real payments. Sync between devices (progress lives in the browser).
+- Real recordings for tone/accent pairs. Real sign-in, payments and sync between devices (the seams exist since v0.19; progress still lives in the browser).
 
 ## Tools considered and skipped
 Full-stack Duolingo clones (Next.js + Postgres + auth + Stripe): too heavy for a local-first prototype; we borrowed their course/unit and shop patterns instead. AI voice tutors and LLM prompt kits: no AI engine by design. SM-2 schedulers: FSRS is better and already in use.

@@ -4,6 +4,8 @@
  * Nothing is stored: the recording lives only until the next attempt.
  */
 
+import { storageService } from '../services/storage';
+
 // Minimal typing for the Web Speech API (not in TS's DOM lib everywhere).
 interface RecAlternative {
   transcript: string;
@@ -51,20 +53,10 @@ export interface Listening {
   onPartial?: (t: string) => void;
 }
 
-const CONFLICT_KEY = 'lang:recorderConflicts';
-const recorderConflicts = () => {
-  try {
-    return localStorage.getItem(CONFLICT_KEY) === '1';
-  } catch {
-    return false;
-  }
-};
+// a device preference (src/services/storage.ts), not learner data
+const recorderConflicts = () => storageService.pref('recorderConflicts') === true;
 export function markRecorderConflict() {
-  try {
-    localStorage.setItem(CONFLICT_KEY, '1');
-  } catch {
-    /* ignore */
-  }
+  storageService.setPref('recorderConflicts', true);
 }
 
 /**

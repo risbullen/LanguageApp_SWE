@@ -5,7 +5,7 @@ import { commitSession, ratingFromLatency, type ItemOutcome } from '../engine/sc
 import { COINS, DAILY_GOAL, dayKey, levelOf, saveProgress, todayXp, XP, type Progress } from '../engine/store';
 import { lessonInfo, type LessonInfo } from '../engine/progress';
 import { updateLapses } from '../engine/practice';
-import { getVoiceSource, prefetchTexts } from '../audio/tts';
+import { getVoiceSource, prefetchTexts } from '../audio/audioService';
 import { sfx } from '../audio/sfx';
 import { Badge } from './common';
 import { Ctx, useApp } from '../ctx';

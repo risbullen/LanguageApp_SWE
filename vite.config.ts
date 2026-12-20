@@ -2,8 +2,12 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 import { readFileSync } from 'node:fs';
+import { BRAND } from './src/config/brand';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string };
+
+// brand name: src/config/brand.ts, or VITE_APP_NAME at build time (optional)
+const appName = process.env.VITE_APP_NAME || BRAND.name;
 
 // base './' so the build works at any GitHub Pages path
 export default defineConfig({
@@ -15,16 +19,17 @@ export default defineConfig({
   },
   plugins: [
     react(),
+    { name: 'app-title', transformIndexHtml: (html: string) => html.replace(/<title>.*<\/title>/, `<title>${appName}</title>`) },
     // Installable app ("Add to home screen") that works offline after the first visit
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['apple-touch-icon.png'],
       manifest: {
-        name: 'SvenskaKul',
-        short_name: 'SvenskaKul',
-        description: 'Learn Swedish (and soon Punjabi) with pictures, sound and conversations.',
-        theme_color: '#020617',
-        background_color: '#020617',
+        name: appName,
+        short_name: appName,
+        description: BRAND.tagline,
+        theme_color: BRAND.themeColor,
+        background_color: BRAND.themeColor,
         display: 'standalone',
         start_url: './',
         scope: './',

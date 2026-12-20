@@ -108,6 +108,8 @@ const Unit = z.object({
   lexicon_ids: z.array(z.string()).default([]),
   /** Part of the syllabus but not built yet: shown as a gray frame on Home, not playable. */
   planned: z.boolean().optional(),
+  /** Subscription tier. Unset: the default rule in src/engine/entitlements.ts decides. */
+  tier: z.enum(['free', 'pro']).optional(),
   /** One line: what you'll be able to do after this unit (shown on Home). */
   about: z.string().optional(),
   /** One-off tip shown once, for units without a two-form grammar contrast (e.g. word order). */

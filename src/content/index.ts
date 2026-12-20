@@ -1,5 +1,6 @@
 import { Pack, type Lexeme, type Form, type ScriptId } from './schema';
 import { assemblePack } from './assemble';
+import { appConfig } from '../config/app';
 import { isGurmukhi, toPhonetic } from './translit';
 import svMeta from './packs/sv/pack.json';
 import paMeta from './packs/pa/pack.json';
@@ -9,7 +10,10 @@ const sv = assemblePack(svMeta, Object.entries(svUnits).map(([name, m]) => [name
 const paUnits = import.meta.glob<{ default: object }>('./packs/pa/units/*.json', { eager: true });
 const pa = assemblePack(paMeta, Object.entries(paUnits).map(([name, m]) => [name, m.default]));
 
-export const PACKS: Pack[] = [Pack.parse(sv), Pack.parse(pa)];
+/** The language packs this build includes (appConfig.enabledPacks; both by default). */
+export const PACKS: Pack[] = [Pack.parse(sv), Pack.parse(pa)].filter((p) =>
+  appConfig.enabledPacks.includes(p.target_language as (typeof appConfig.enabledPacks)[number]),
+);
 
 export function getPack(id: string): Pack {
   return PACKS.find((p) => p.pack_id === id) ?? PACKS[0];

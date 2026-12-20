@@ -4,7 +4,7 @@ import { useApp } from '../ctx';
 import { graphemes } from '../content/index';
 import { Continue, English, FlagButton, Mixed, Phonetic, PushToTalk, ScriptText, SpeakerButton, TapWords, useHeardText, usePlayer, useText } from './common';
 import type { Done } from './exercises';
-import { speak } from '../audio/tts';
+import { speak } from '../audio/audioService';
 import { recognitionSupported, type ListenResult } from '../audio/listen';
 import { pickChoice } from '../engine/match';
 

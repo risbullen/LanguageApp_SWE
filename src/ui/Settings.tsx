@@ -1,7 +1,11 @@
 import { useEffect, useState } from 'react';
+import { Account } from './Account';
+import { Legal, LEGAL_TITLES, type LegalPage } from './Legal';
+import { devMode, useAuth } from '../services/auth';
+import { appConfig } from '../config/app';
 import { PACKS, phoneticFirst } from '../content/index';
-import { emptyProgress, eraseLearner, saveProgress, type Settings } from '../engine/store';
-import { builtInVoices, deviceVoicesFor, getVoiceSource, lastSpeaker, playClip, shortVoiceName, speak, type VoiceSource } from '../audio/tts';
+import { emptyProgress, saveProgress, type Settings } from '../engine/store';
+import { builtInVoices, deviceVoicesFor, getVoiceSource, lastSpeaker, playClip, shortVoiceName, speak, type VoiceSource } from '../audio/audioService';
 import { canRecordAlongside, recognitionSupported, type ListenResult } from '../audio/listen';
 import { PushToTalk } from './common';
 import { Review } from './Review';
@@ -159,23 +163,28 @@ function VoicePicker({ lang }: { lang: string }) {
 }
 
 export function SettingsScreen() {
-  const { pack, settings, setSettings, setProgress, script, learner, switchLearner, onErased } = useApp();
+  const { pack, settings, setSettings, setProgress, script, learner, switchLearner } = useApp();
   const [deviceVoices, setDeviceVoices] = useState<string[]>([]);
   const [tested, setTested] = useState<VoiceSource | null>(getVoiceSource());
   const [mic, setMic] = useState<ListenResult | null>(null);
   const [review, setReview] = useState(false);
+  const [page, setPage] = useState<'account' | LegalPage | null>(null);
+  const auth = useAuth();
   useEffect(() => {
     deviceVoicesFor(pack.tts_lang).then((v) => setDeviceVoices(v.map((x) => x.name)));
   }, [pack.tts_lang]);
 
   const voiceText: Record<VoiceSource, string> = {
     file: 'Built-in voices (several speakers). Works offline.',
+    proxy: 'Online voice (our server). Works.',
     google: 'Online voice (Google). Works.',
     device: `This device's ${pack.tts_lang} voice. The online voice didn't load.`,
     none: `No ${pack.tts_lang} voice found. Check your internet connection.`,
   };
 
   if (review) return <Review onBack={() => setReview(false)} />;
+  if (page === 'account') return <Account onBack={() => setPage(null)} />;
+  if (page) return <Legal page={page} onBack={() => setPage(null)} />;
 
   return (
     <div className="screen settings">
@@ -190,6 +199,27 @@ export function SettingsScreen() {
             👤 Switch learner
           </button>
         </div>
+      )}
+      <div className="field">
+        <span>Account &amp; privacy</span>
+        <p className="hint left">Plan, download your data, or delete it.</p>
+        <button type="button" className="secondary" onClick={() => setPage('account')}>
+          🔐 Account &amp; my data
+        </button>
+      </div>
+      {devMode() && (
+        <fieldset className="field dev-box">
+          <legend>Developer (preview the plans)</legend>
+          <div className="seg">
+            {(['guest', 'free', 'pro'] as const).map((t) => (
+              <label key={t}>
+                <input type="radio" name="dev-tier" checked={auth.status === ({ guest: 'guest', free: 'signed_in_free', pro: 'signed_in_pro' } as const)[t]} onChange={() => auth.setDevTier(t)} />{' '}
+                {t === 'guest' ? 'Guest' : t === 'free' ? 'Free' : 'Pro'}
+              </label>
+            ))}
+          </div>
+          <p className="hint left">Mock sign-in only. Open the app with ?dev=0 to hide this box.</p>
+        </fieldset>
       )}
       <label className="field">
         <span>Language</span>
@@ -374,20 +404,23 @@ export function SettingsScreen() {
         Reset progress for {pack.name}
       </button>
       {learner && (
-        <button
-          type="button"
-          className="danger"
-          onClick={() => {
-            if (confirm(`Erase ${learner} and all of ${learner}'s progress on this device?`)) {
-              eraseLearner(learner);
-              onErased();
-            }
-          }}
-        >
-          Erase {learner}
+        <button type="button" className="danger" onClick={() => setPage('account')}>
+          Erase {learner}…
         </button>
       )}
-      <p className="muted small">Pack {pack.pack_id}. Progress is stored on this device only.</p>
+      <p className="muted small">
+        {appConfig.name} · pack {pack.pack_id}. Progress is stored on this device only.
+      </p>
+      <p className="legal-links small">
+        {(['privacy', 'terms', 'refund'] as const).map((l, i) => (
+          <span key={l}>
+            {i > 0 && ' · '}
+            <button type="button" className="link-btn" onClick={() => setPage(l)}>
+              {LEGAL_TITLES[l]}
+            </button>
+          </span>
+        ))}
+      </p>
       <p className="version">{versionLabel()}</p>
     </div>
   );

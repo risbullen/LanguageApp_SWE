@@ -3,17 +3,7 @@ import { useApp } from '../ctx';
 import { allFlags } from '../engine/store';
 import { reviewRows, toCsv, toJson, type ReviewRow } from '../engine/export';
 import { ScriptText } from './common';
-
-function download(name: string, text: string, type: string) {
-  const url = URL.createObjectURL(new Blob([text], { type }));
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = name;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 2000);
-}
+import { download } from '../services/download';
 
 const TYPE_LABEL: Partial<Record<ReviewRow['item_type'], string>> = {
   'conversation line': 'line',

@@ -1,6 +1,7 @@
 import type { Card } from 'ts-fsrs';
+import { emptyRoot, newUid, storageService, UNCLAIMED_UID, type UserRoot } from '../services/storage';
 
-/** Per-pack learner progress, per learner name. Kept in localStorage on this device (prototype). */
+/** Per-pack learner progress, per learner name. Persisted via services/storage (one root per learner). */
 export interface Progress {
   cards: Record<string, Card>;
   introduced: string[]; // lexeme ids that have been primed at least once
@@ -33,83 +34,52 @@ export interface Settings {
   voicesOff?: Record<string, string[]>; // lesson speakers switched off, per language (full voice names)
 }
 
-const safe = {
-  get(key: string): string | null {
-    try {
-      return localStorage.getItem(key);
-    } catch {
-      return null;
-    }
-  },
-  set(key: string, value: string) {
-    try {
-      localStorage.setItem(key, value);
-    } catch {
-      /* private mode etc. — app keeps working, just doesn't persist */
-    }
-  },
-  remove(key: string) {
-    try {
-      localStorage.removeItem(key);
-    } catch {
-      /* ignore */
-    }
-  },
-  keys(): string[] {
-    try {
-      return Object.keys(localStorage);
-    } catch {
-      return [];
-    }
-  },
-};
-
-/* ── Learners: "type your name" instead of a login. Everything is kept per name, on this device. ── */
-let learner: string | null = null;
-const idOf = (name: string) => encodeURIComponent(name.trim().toLowerCase());
-const prefix = () => (learner ? `lang:u:${idOf(learner)}:` : 'lang:');
+/* ── Learners: "type your name" instead of a login. Everything is kept per learner, on this device,
+   in one root object per learner (src/services/storage.ts). ── */
+const idOf = (name: string) => name.trim().toLowerCase();
+const device = () => storageService.device();
+const findByName = (name: string) => device().learners.find((l) => idOf(l.name) === idOf(name));
 
 export function listLearners(): string[] {
-  try {
-    const l = JSON.parse(safe.get('lang:learners') ?? '[]');
-    return Array.isArray(l) ? l.filter((x) => typeof x === 'string') : [];
-  } catch {
-    return [];
-  }
+  return device().learners.map((l) => l.name);
 }
 export const lastLearner = () => {
-  const n = safe.get('lang:learner');
-  return n && listLearners().some((x) => idOf(x) === idOf(n)) ? n : null;
+  const d = device();
+  return d.learners.find((l) => l.uid === d.active)?.name ?? null;
 };
-export const currentLearner = () => learner;
+/** the active learner's uid (opaque id; never their name) */
+export const currentUid = (): string | null => device().active;
+export const currentLearner = () => lastLearner();
 
 /** Switch to (or create) a learner. The very first one inherits progress made before names existed. */
 export function selectLearner(name: string): string {
   const clean = name.trim().replace(/\s+/g, ' ').slice(0, 40);
   if (!clean) throw new Error('empty name');
-  const list = listLearners();
-  const existing = list.find((x) => idOf(x) === idOf(clean));
-  if (!existing) {
-    if (!list.length)
-      for (const k of safe.keys())
-        if (k.startsWith('lang:progress:') || k === 'lang:settings' || k === 'lang:flags')
-          safe.set(`lang:u:${idOf(clean)}:${k.slice('lang:'.length)}`, safe.get(k) ?? '');
-    safe.set('lang:learners', JSON.stringify([...list, clean]));
-  }
-  learner = existing ?? clean;
-  safe.set('lang:learner', learner);
-  return learner;
+  const d = device();
+  let ref = findByName(clean);
+  if (!ref) {
+    ref = { uid: newUid(), name: clean };
+    const unclaimed = !d.learners.length ? storageService.getState(UNCLAIMED_UID) : null;
+    storageService.saveState(unclaimed ? { ...unclaimed, uid: ref.uid, profile: { name: clean, createdAt: new Date().toISOString() } } : emptyRoot(ref.uid, clean));
+    if (unclaimed) void storageService.deleteState(UNCLAIMED_UID);
+    storageService.saveDevice({ ...d, learners: [...d.learners, ref], active: ref.uid });
+  } else storageService.saveDevice({ ...d, active: ref.uid });
+  return ref.name;
 }
 
-/** Delete a learner and everything saved under their name. */
+/** Delete a learner and everything saved under them. */
 export function eraseLearner(name: string) {
-  const pre = `lang:u:${idOf(name)}:`;
-  for (const k of safe.keys()) if (k.startsWith(pre)) safe.remove(k);
-  safe.set('lang:learners', JSON.stringify(listLearners().filter((x) => idOf(x) !== idOf(name))));
-  if (learner && idOf(learner) === idOf(name)) {
-    learner = null;
-    safe.remove('lang:learner');
-  }
+  const ref = findByName(name);
+  if (!ref) return;
+  void storageService.deleteState(ref.uid);
+  const d = device();
+  storageService.saveDevice({ ...d, learners: d.learners.filter((l) => l.uid !== ref.uid), active: d.active === ref.uid ? null : d.active });
+}
+
+/** The active learner's root (or the unclaimed one before anyone typed a name). */
+function root(): UserRoot {
+  const uid = device().active ?? UNCLAIMED_UID;
+  return storageService.getState(uid) ?? emptyRoot(uid, lastLearner() ?? '');
 }
 
 export const emptyProgress = (): Progress => ({
@@ -147,33 +117,27 @@ function reviveCard(c: Card): Card {
 }
 
 export function loadProgress(packId: string): Progress {
-  const raw = safe.get(`${prefix()}progress:${packId}`);
-  if (!raw) return emptyProgress();
-  try {
-    const p = { ...emptyProgress(), ...(JSON.parse(raw) as Progress) };
-    for (const k of Object.keys(p.cards)) p.cards[k] = reviveCard(p.cards[k]);
-    return p;
-  } catch {
-    return emptyProgress();
-  }
+  const r = root();
+  const prog = r.progress[packId];
+  if (!prog) return emptyProgress();
+  const p: Progress = { ...emptyProgress(), ...prog, cards: { ...(r.fsrs[packId] ?? {}) } };
+  for (const k of Object.keys(p.cards)) p.cards[k] = reviveCard(p.cards[k]);
+  return p;
 }
 
 export function saveProgress(packId: string, p: Progress) {
-  safe.set(`${prefix()}progress:${packId}`, JSON.stringify(p));
+  const { cards, ...prog } = p;
+  const r = root();
+  storageService.saveState({ ...r, progress: { ...r.progress, [packId]: prog }, fsrs: { ...r.fsrs, [packId]: cards } });
 }
 
 export function loadSettings(defaults: Settings): Settings {
-  const raw = safe.get(`${prefix()}settings`);
-  if (!raw) return defaults;
-  try {
-    return { ...defaults, ...(JSON.parse(raw) as Partial<Settings>) };
-  } catch {
-    return defaults;
-  }
+  const s = root().settings;
+  return s ? { ...defaults, ...s } : defaults;
 }
 
 export function saveSettings(s: Settings) {
-  safe.set(`${prefix()}settings`, JSON.stringify(s));
+  storageService.saveState({ ...root(), settings: s });
 }
 
 export const dayKey = (d = new Date()) =>
@@ -200,24 +164,15 @@ export interface StoredFlag {
   by: string;
   at: string;
 }
-const readFlags = (key: string): StoredFlag[] => {
-  try {
-    const v = JSON.parse(safe.get(key) ?? '[]');
-    return Array.isArray(v) ? v : [];
-  } catch {
-    return [];
-  }
-};
-export const myFlags = () => readFlags(`${prefix()}flags`);
+export const myFlags = () => root().flags;
 export function toggleFlag(f: Omit<StoredFlag, 'by' | 'at'>, on: boolean) {
-  const rest = myFlags().filter((x) => !(x.id === f.id && x.pack === f.pack));
-  safe.set(`${prefix()}flags`, JSON.stringify(on ? [...rest, { ...f, by: learner ?? '', at: new Date().toISOString() }] : rest));
+  const r = root();
+  const rest = r.flags.filter((x) => !(x.id === f.id && x.pack === f.pack));
+  storageService.saveState({ ...r, flags: on ? [...rest, { ...f, by: lastLearner() ?? '', at: new Date().toISOString() }] : rest });
 }
 /** Every learner's flags on this device, for one pack. */
 export function allFlags(pack: string): StoredFlag[] {
-  return safe
-    .keys()
-    .filter((k) => /^lang:(u:[^:]+:)?flags$/.test(k))
-    .flatMap(readFlags)
+  return [...device().learners.map((l) => l.uid), UNCLAIMED_UID]
+    .flatMap((uid) => storageService.getState(uid)?.flags ?? [])
     .filter((f) => f.pack === pack);
 }
