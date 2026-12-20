@@ -142,6 +142,9 @@
               "next": "n2",
               "alt": {
                 "Phonetic": "phir milaange!"
+              },
+              "recast_alt": {
+                "Phonetic": "sat sri akaal!"
               }
             },
             {
@@ -184,6 +187,9 @@
               "next": "n3",
               "alt": {
                 "Phonetic": "aah lao!"
+              },
+              "recast_alt": {
+                "Phonetic": "shukriaa ji!"
               }
             },
             {
@@ -266,13 +272,16 @@
               {
                 "fit": "meh",
                 "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
-                "en": "Hello!",
+                "en": "Hello! (casual, no ji)",
                 "feedback": "Add ਜੀ (ji) to be polite.",
                 "recast": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!",
                 "recast_en": "Hello!",
                 "next": "n2",
                 "alt": {
                   "Phonetic": "sat sri akaal!"
+                },
+                "recast_alt": {
+                  "Phonetic": "sat sri akaal ji!"
                 }
               },
               {
@@ -309,13 +318,16 @@
               {
                 "fit": "meh",
                 "text": "ਧੰਨਵਾਦ!",
-                "en": "Thanks!",
+                "en": "Thanks! (casual, no ji)",
                 "feedback": "Add ਜੀ (ji) to be polite.",
                 "recast": "ਧੰਨਵਾਦ ਜੀ!",
                 "recast_en": "Thank you!",
                 "next": null,
                 "alt": {
                   "Phonetic": "tànnvaad!"
+                },
+                "recast_alt": {
+                  "Phonetic": "tànnvaad ji!"
                 }
               },
               {

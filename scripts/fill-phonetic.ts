@@ -28,9 +28,14 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
     for (const d of [u.dialogue, ...(u.mini_dialogues ?? [])].filter(Boolean))
       for (const n of d.nodes) {
         fill(n);
-        for (const c of n.choices) fill(c);
+        for (const c of n.choices) {
+          fill(c);
+          // the partner's corrective recast
+          if (c.recast && isGurmukhi(c.recast) && !c.recast_alt?.Phonetic) (c.recast_alt = { ...c.recast_alt, Phonetic: toPhonetic(c.recast) }), added++;
+        }
       }
     for (const s of u.story?.sentences ?? []) fill(s);
+    if (u.story && isGurmukhi(u.story.title) && !u.story.title_alt?.Phonetic) (u.story.title_alt = { ...u.story.title_alt, Phonetic: toPhonetic(u.story.title) }), added++;
     for (const q of u.story?.questions ?? []) fill(q);
     for (const p of u.prompts ?? []) fill(p);
   }

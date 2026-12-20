@@ -106,7 +106,9 @@ function matchOne(target: string, transcript: string): MatchResult {
  * forms (written + casual spoken, e.g. "Jag är trött" / "Ja e trött"): the best one counts.
  */
 export function matchSpeech(target: string | string[], transcripts: string[]): MatchResult {
-  const targets = (Array.isArray(target) ? target : [target]).filter(Boolean);
+  const given = (Array.isArray(target) ? target : [target]).filter(Boolean);
+  // Punjabi lines are written in spoken Doabi; the textbook way of saying them counts too
+  const targets = [...given, ...given.filter((t) => GURMUKHI.test(t)).map(textbookPunjabi).filter((t) => !given.includes(t))];
   let best: MatchResult = { score: 0, words: normalize(targets[0] ?? '').map((word) => ({ word, ok: false })), heard: transcripts[0] ?? '' };
   for (const t of targets)
     for (const tr of transcripts) {
@@ -140,4 +142,22 @@ export function pickChoice(choices: (string | string[])[], transcripts: string[]
     return best;
   }
   return first;
+}
+
+const G = '\u0A00-\u0A7F';
+const word = (x: string) => new RegExp(`(?<![${G}])${x}(?![${G}])`, 'gu');
+/** Doabi → textbook Punjabi (the reverse of scripts/doabi.ts), so either way of saying a line passes. */
+const TEXTBOOK: [RegExp, string][] = [
+  [/ਤੁਸੀਂ ਕਿੱਦਾਂ\?/gu, 'ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?'],
+  [word('ਕਿੱਦਾਂ'), 'ਕਿਵੇਂ'],
+  [word('ਇਹ(ਦਾ|ਦੀ|ਦੇ|ਨੂੰ)'), 'ਇਸ $1'],
+  [word('ਉਹ(ਦਾ|ਦੀ|ਦੇ|ਨੂੰ|ਨੇ)'), 'ਉਸ $1'],
+  [word('ਹੋਊ(ਗਾ|ਗੀ)'), 'ਹੋਵੇ$1'],
+  [word('ਆਂ'), 'ਹਾਂ'],
+  [word('ਆ'), 'ਹੈ'],
+  [word('ਨੇ'), 'ਹਨ'],
+  [word('ਓ'), 'ਹੋ'],
+];
+export function textbookPunjabi(s: string): string {
+  return TEXTBOOK.reduce((t, [re, to]) => t.replace(re, to), s);
 }

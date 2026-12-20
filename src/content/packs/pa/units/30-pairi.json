@@ -16,17 +16,17 @@
       "pa30_tu",
       "pa30_mummypapa"
     ],
-    "tip": "With elders, Punjabi is all respect: ਤੁਸੀਂ (tusin) and ਜੀ (ji), never ਤੂੰ (toon). ਤੂੰ is for children and very close friends. Elders greet you back with a blessing: ਜਿਊਂਦੇ ਰਹੋ!",
+    "tip": "With elders, Punjabi is all respect: ਤੁਸੀਂ (tusi) and ਜੀ (ji), never ਤੂੰ (toon). ਤੂੰ is for children and very close friends. Elders greet you back with a blessing: ਜਿਊਂਦੇ ਰਹੋ!",
     "tip_examples": [
       [
-        "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ, ਮੰਮੀ ਜੀ?",
-        "How are you, Mummy ji? (respect: tusin)",
-        "tusin kiven ho, Mummy ji?"
+        "ਤੁਸੀਂ ਕਿੱਦਾਂ ਓ, ਮੰਮੀ ਜੀ?",
+        "How are you, Mummy ji? (respect: tusi)",
+        "tusi kiddaan o, Mummy ji?"
       ],
       [
-        "ਤੂੰ ਠੀਕ ਹੈਂ?",
+        "ਤੂੰ ਠੀਕ ਆਂ?",
         "Are you OK? (to a child: toon)",
-        "toon theek hain?"
+        "toon theek aan?"
       ]
     ],
     "combos": [
@@ -66,14 +66,14 @@
         }
       },
       {
-        "text": "ਬੱਚੇ ਕਿਵੇਂ ਹਨ?",
+        "text": "ਬੱਚੇ ਕਿੱਦਾਂ ਨੇ?",
         "en": "How are the children?",
         "alt": {
-          "Phonetic": "bachche kiven han?"
+          "Phonetic": "bachche kiddaan ne?"
         }
       },
       {
-        "text": "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਹਨ, ਧੰਨਵਾਦ।",
+        "text": "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਨੇ, ਧੰਨਵਾਦ।",
         "en": "The children are very well, thanks.",
         "gloss": {
           "pairs": [
@@ -90,7 +90,7 @@
               "well"
             ],
             [
-              "ਹਨ",
+              "ਨੇ",
               "are"
             ],
             [
@@ -107,11 +107,11 @@
           ]
         },
         "alt": {
-          "Phonetic": "bachche bahut vadhiaa han, tànnvaad."
+          "Phonetic": "bachche bahut vadhiaa ne, tànnvaad."
         }
       },
       {
-        "text": "ਪੁੱਤ, ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+        "text": "ਪੁੱਤ, ਤੁਸੀਂ ਥੱਕ ਗਏ ਓ?",
         "en": "Dear, are you tired?",
         "gloss": {
           "pairs": [
@@ -128,7 +128,7 @@
               "tired"
             ],
             [
-              "ਹੋ",
+              "ਓ",
               "are"
             ]
           ],
@@ -140,21 +140,21 @@
           ]
         },
         "alt": {
-          "Phonetic": "putt, tusin thakk gae ho?"
+          "Phonetic": "putt, tusi thakk gae o?"
         }
       },
       {
-        "text": "ਤੂੰ ਠੀਕ ਹੈਂ?",
+        "text": "ਤੂੰ ਠੀਕ ਆਂ?",
         "en": "Are you OK? (to a child)",
         "alt": {
-          "Phonetic": "toon theek hain?"
+          "Phonetic": "toon theek aan?"
         }
       },
       {
-        "text": "ਬੱਚੇ ਵੀ ਥੱਕ ਗਏ ਹਨ।",
+        "text": "ਬੱਚੇ ਵੀ ਥੱਕ ਗਏ ਨੇ।",
         "en": "The children are tired too.",
         "alt": {
-          "Phonetic": "bachche vi thakk gae han."
+          "Phonetic": "bachche vi thakk gae ne."
         }
       },
       {
@@ -165,23 +165,23 @@
         }
       },
       {
-        "text": "ਜਸਲੀਨ, ਤੂੰ ਥੱਕ ਗਈ ਹੈਂ?",
+        "text": "ਜਸਲੀਨ, ਤੂੰ ਥੱਕ ਗਈ ਆਂ?",
         "en": "Jasleen, are you tired? (to a child)",
         "alt": {
-          "Phonetic": "Jasleen, toon thakk gai hain?"
+          "Phonetic": "Jasleen, toon thakk gayi aan?"
         }
       }
     ],
     "prompts": [
       {
-        "text": "ਬੱਚੇ ਕਿਵੇਂ ਹਨ?",
+        "text": "ਬੱਚੇ ਕਿੱਦਾਂ ਨੇ?",
         "en": "How are the children?",
         "models": [
-          "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਹਨ, ਧੰਨਵਾਦ।",
-          "ਬੱਚੇ ਠੀਕ ਹਨ, ਥੋੜ੍ਹਾ ਥੱਕ ਗਏ ਹਨ।"
+          "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਨੇ, ਧੰਨਵਾਦ।",
+          "ਬੱਚੇ ਠੀਕ ਨੇ, ਥੋੜ੍ਹਾ ਥੱਕ ਗਏ ਨੇ।"
         ],
         "alt": {
-          "Phonetic": "bachche kiven han?"
+          "Phonetic": "bachche kiddaan ne?"
         }
       }
     ],
@@ -214,6 +214,9 @@
               "recast_en": "Greetings? Live long!",
               "alt": {
                 "Phonetic": "haan ji."
+              },
+              "recast_alt": {
+                "Phonetic": "pairin painaa? jeonde raho!"
               }
             },
             {
@@ -239,11 +242,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਸਭ ਠੀਕ, ਧੰਨਵਾਦ।",
-              "en": "Yes, all well, thank you.",
+              "text": "ਹਾਂ ਜੀ, ਸਭ ਠੀਕ ਆ।",
+              "en": "Yes, all is well.",
               "next": "n3",
               "alt": {
-                "Phonetic": "haan ji, sabh theek, tànnvaad."
+                "Phonetic": "haan ji, sabh theek aa."
               }
             },
             {
@@ -256,17 +259,20 @@
               "recast_en": "All well? Great!",
               "alt": {
                 "Phonetic": "theek."
+              },
+              "recast_alt": {
+                "Phonetic": "sabh theek? bahut vadhiaa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਤੂੰ ਠੀਕ ਹੈਂ?",
+              "text": "ਤੂੰ ਠੀਕ ਆਂ?",
               "en": "You OK?",
               "next": "n2",
-              "feedback": "ਤੂੰ is for children. With Papa ji always ਤੁਸੀਂ: ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "feedback": "ਤੂੰ is for children. With Papa ji always ਤੁਸੀਂ: ਤੁਸੀਂ ਕਿੱਦਾਂ?",
               "register": "intimate",
               "alt": {
-                "Phonetic": "toon theek hain?"
+                "Phonetic": "toon theek aan?"
               }
             }
           ],
@@ -282,11 +288,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਤੁਸੀਂ ਕਿੱਦਾਂ?",
               "en": "Thank you, Mummy ji! How are you?",
               "next": "n4",
               "alt": {
-                "Phonetic": "tànnvaad Mummy ji! tusin kiven ho?"
+                "Phonetic": "tànnvaad Mummy ji! tusi kiddaan?"
               }
             },
             {
@@ -294,11 +300,14 @@
               "text": "ਧੰਨਵਾਦ।",
               "en": "Thanks.",
               "next": "n4",
-              "feedback": "Use her name and ask how she is: ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
-              "recast": "ਬੈਠੋ ਜੀ, ਬੈਠੋ! ਮੈਂ ਠੀਕ ਹਾਂ।",
+              "feedback": "Use her name and ask how she is: ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਤੁਸੀਂ ਕਿੱਦਾਂ?",
+              "recast": "ਬੈਠੋ ਜੀ, ਬੈਠੋ! ਮੈਂ ਠੀਕ ਆਂ।",
               "recast_en": "Sit, sit! I'm fine.",
               "alt": {
                 "Phonetic": "tànnvaad."
+              },
+              "recast_alt": {
+                "Phonetic": "baitho ji, baitho! main theek aan."
               }
             },
             {
@@ -320,16 +329,16 @@
         {
           "id": "n4",
           "speaker": "👩‍🦳",
-          "line": "ਮੈਂ ਠੀਕ ਹਾਂ। ਬੱਚੇ ਕਿਵੇਂ ਹਨ?",
+          "line": "ਮੈਂ ਠੀਕ ਆਂ। ਬੱਚੇ ਕਿੱਦਾਂ ਨੇ?",
           "en": "I'm fine. How are the children?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਹਨ, ਮੰਮੀ ਜੀ।",
+              "text": "ਬੱਚੇ ਬਹੁਤ ਵਧੀਆ ਨੇ, ਮੰਮੀ ਜੀ।",
               "en": "The children are very well, Mummy ji.",
               "next": "n5",
               "alt": {
-                "Phonetic": "bachche bahut vadhiaa han, Mummy ji."
+                "Phonetic": "bachche bahut vadhiaa ne, Mummy ji."
               }
             },
             {
@@ -337,26 +346,29 @@
               "text": "ਬੱਚੇ ਥੱਕ ਗਏ।",
               "en": "Children tired.",
               "next": "n5",
-              "feedback": "Finish with ਹਨ: ਬੱਚੇ ਥੱਕ ਗਏ ਹਨ.",
-              "recast": "ਬੱਚੇ ਥੱਕ ਗਏ ਹਨ? ਆਓ, ਬੈਠੋ!",
+              "feedback": "Finish with ਨੇ: ਬੱਚੇ ਥੱਕ ਗਏ ਨੇ.",
+              "recast": "ਬੱਚੇ ਥੱਕ ਗਏ ਨੇ? ਆਓ, ਬੈਠੋ!",
               "recast_en": "The children are tired? Come, sit!",
               "alt": {
                 "Phonetic": "bachche thakk gae."
+              },
+              "recast_alt": {
+                "Phonetic": "bachche thakk gae ne? aao, baitho!"
               }
             },
             {
               "fit": "no",
-              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
               "en": "I'm from Sweden.",
               "next": "n4",
               "feedback": "She knows you! She asked about the children.",
               "alt": {
-                "Phonetic": "main Sweden ton haan."
+                "Phonetic": "main Sweden ton aan."
               }
             }
           ],
           "alt": {
-            "Phonetic": "main theek haan. bachche kiven han?"
+            "Phonetic": "main theek aan. bachche kiddaan ne?"
           }
         },
         {
@@ -367,12 +379,12 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਤੂੰ ਠੀਕ ਹੈਂ?",
+              "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਤੂੰ ਠੀਕ ਆਂ?",
               "en": "Hello! Are you OK?",
               "next": "n6",
               "register": "intimate",
               "alt": {
-                "Phonetic": "sat sri akaal! toon theek hain?"
+                "Phonetic": "sat sri akaal! toon theek aan?"
               }
             },
             {
@@ -380,11 +392,14 @@
               "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
               "en": "Respectful greetings!",
               "next": "n6",
-              "feedback": "That's for elders. To a child, ਤੂੰ ਠੀਕ ਹੈਂ? is warmer.",
-              "recast": "ਹਾਂ, ਮੈਂ ਠੀਕ ਹਾਂ!",
+              "feedback": "That's for elders. To a child, ਤੂੰ ਠੀਕ ਆਂ? is warmer.",
+              "recast": "ਹਾਂ, ਮੈਂ ਠੀਕ ਆਂ!",
               "recast_en": "Yes, I'm fine!",
               "alt": {
                 "Phonetic": "pairin painaa ji!"
+              },
+              "recast_alt": {
+                "Phonetic": "haan, main theek aan!"
               }
             },
             {
@@ -410,11 +425,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਚਾਹ, ਮੰਮੀ ਜੀ। ਧੰਨਵਾਦ!",
-              "en": "Tea, Mummy ji. Thank you!",
+              "text": "ਚਾਹ, ਮੰਮੀ ਜੀ।",
+              "en": "Tea, Mummy ji.",
               "next": null,
               "alt": {
-                "Phonetic": "chaah, Mummy ji. tànnvaad!"
+                "Phonetic": "chaah, Mummy ji."
               }
             },
             {
@@ -474,6 +489,9 @@
                 "recast_en": "Greetings? Live long!",
                 "alt": {
                   "Phonetic": "sat sri akaal."
+                },
+                "recast_alt": {
+                  "Phonetic": "pairin painaa? jeonde raho!"
                 }
               },
               {
@@ -494,16 +512,16 @@
           {
             "id": "n2",
             "speaker": "👵",
-            "line": "ਜਿਊਂਦੇ ਰਹੋ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+            "line": "ਜਿਊਂਦੇ ਰਹੋ! ਤੁਸੀਂ ਕਿੱਦਾਂ?",
             "en": "Live long! How are you?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਬੀਜੀ। ਤੇ ਤੁਸੀਂ?",
+                "text": "ਮੈਂ ਠੀਕ ਆਂ, ਬੀਜੀ। ਤੇ ਤੁਸੀਂ?",
                 "en": "I'm fine, Biji. And you?",
                 "next": "n3",
                 "alt": {
-                  "Phonetic": "main theek haan, Biji. te tusin?"
+                  "Phonetic": "main theek aan, Biji. te tusi?"
                 }
               },
               {
@@ -511,11 +529,14 @@
                 "text": "ਠੀਕ।",
                 "en": "Fine.",
                 "next": "n3",
-                "feedback": "Add ਜੀ for Biji: ਮੈਂ ਠੀਕ ਹਾਂ ਜੀ.",
-                "recast": "ਠੀਕ ਹੋ? ਬਹੁਤ ਵਧੀਆ!",
+                "feedback": "Add ਜੀ for Biji: ਮੈਂ ਠੀਕ ਆਂ ਜੀ.",
+                "recast": "ਠੀਕ ਓ? ਬਹੁਤ ਵਧੀਆ!",
                 "recast_en": "You're fine? Very good!",
                 "alt": {
                   "Phonetic": "theek."
+                },
+                "recast_alt": {
+                  "Phonetic": "theek o? bahut vadhiaa!"
                 }
               },
               {
@@ -530,13 +551,13 @@
               }
             ],
             "alt": {
-              "Phonetic": "jeonde raho! tusin kiven ho?"
+              "Phonetic": "jeonde raho! tusi kiddaan?"
             }
           },
           {
             "id": "n3",
             "speaker": "👵",
-            "line": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ। ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ।",
+            "line": "ਮੈਂ ਵੀ ਠੀਕ ਆਂ। ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ।",
             "en": "I'm fine too. A little tired.",
             "choices": [
               {
@@ -554,10 +575,13 @@
                 "en": "Tired?",
                 "next": "n4",
                 "feedback": "Offer her something: ਥੋੜ੍ਹਾ ਪਾਣੀ, ਬੀਜੀ?",
-                "recast": "ਹਾਂ, ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਹਾਂ।",
+                "recast": "ਹਾਂ, ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਆਂ।",
                 "recast_en": "Yes, I'm a little tired.",
                 "alt": {
-                  "Phonetic": "thakk gai?"
+                  "Phonetic": "thakk gayi?"
+                },
+                "recast_alt": {
+                  "Phonetic": "haan, thorhi thakk gayi aan."
                 }
               },
               {
@@ -572,14 +596,14 @@
               }
             ],
             "alt": {
-              "Phonetic": "main vi theek haan. thorhi thakk gai."
+              "Phonetic": "main vi theek aan. thorhi thakk gayi."
             }
           },
           {
             "id": "n4",
             "speaker": "👵",
-            "line": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ! ਜਿਊਂਦੇ ਰਹੋ!",
-            "en": "Yes, thank you! Live long!",
+            "line": "ਹਾਂ ਜੀ! ਜਿਊਂਦੇ ਰਹੋ!",
+            "en": "Yes! Live long!",
             "choices": [
               {
                 "fit": "ok",
@@ -592,11 +616,11 @@
               },
               {
                 "fit": "ok",
-                "text": "ਧੰਨਵਾਦ ਜੀ, ਬਹੁਤ ਵਧੀਆ!",
-                "en": "Thank you, lovely!",
+                "text": "ਬਹੁਤ ਵਧੀਆ ਜੀ!",
+                "en": "Lovely!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tànnvaad ji, bahut vadhiaa!"
+                  "Phonetic": "bahut vadhiaa ji!"
                 }
               },
               {
@@ -612,7 +636,7 @@
             ],
             "visual": "💧",
             "alt": {
-              "Phonetic": "haan ji, tànnvaad! jeonde raho!"
+              "Phonetic": "haan ji! jeonde raho!"
             }
           }
         ],
@@ -651,6 +675,9 @@
                 "recast_en": "Thanks? Live long, dear!",
                 "alt": {
                   "Phonetic": "shukriaa."
+                },
+                "recast_alt": {
+                  "Phonetic": "shukriaa? jeonde raho, putt!"
                 }
               },
               {
@@ -672,16 +699,16 @@
           {
             "id": "n2",
             "speaker": "👨‍🦳",
-            "line": "ਜਿਊਂਦੇ ਰਹੋ! ਚਾਹ ਗਰਮ ਹੈ?",
+            "line": "ਜਿਊਂਦੇ ਰਹੋ! ਚਾਹ ਗਰਮ ਆ?",
             "en": "Live long! Is the tea hot?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਗਰਮ ਹੈ!",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਗਰਮ ਆ!",
                 "en": "Yes, very hot!",
                 "next": "n3",
                 "alt": {
-                  "Phonetic": "haan ji, bahut garam hai!"
+                  "Phonetic": "haan ji, bahut garam aa!"
                 }
               },
               {
@@ -689,32 +716,35 @@
                 "text": "ਗਰਮ।",
                 "en": "Hot.",
                 "next": "n3",
-                "feedback": "Make it a sentence: ਹਾਂ ਜੀ, ਗਰਮ ਹੈ.",
-                "recast": "ਗਰਮ ਹੈ? ਬਹੁਤ ਵਧੀਆ!",
+                "feedback": "Make it a sentence: ਹਾਂ ਜੀ, ਗਰਮ ਆ.",
+                "recast": "ਗਰਮ ਆ? ਬਹੁਤ ਵਧੀਆ!",
                 "recast_en": "It's hot? Very good!",
                 "alt": {
                   "Phonetic": "garam."
+                },
+                "recast_alt": {
+                  "Phonetic": "garam aa? bahut vadhiaa!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
                 "en": "What's your name?",
                 "next": "n2",
                 "feedback": "It's Papa ji!",
                 "alt": {
-                  "Phonetic": "tuhaadaa naam ki hai?"
+                  "Phonetic": "tuhaadaa naam ki aa?"
                 }
               }
             ],
             "alt": {
-              "Phonetic": "jeonde raho! chaah garam hai?"
+              "Phonetic": "jeonde raho! chaah garam aa?"
             }
           },
           {
             "id": "n3",
             "speaker": "👨‍🦳",
-            "line": "ਪੁੱਤ, ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+            "line": "ਪੁੱਤ, ਤੁਸੀਂ ਥੱਕ ਗਏ ਓ?",
             "en": "Dear, are you tired?",
             "choices": [
               {
@@ -728,26 +758,26 @@
               },
               {
                 "fit": "ok",
-                "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਠੀਕ ਹਾਂ।",
+                "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਠੀਕ ਆਂ।",
                 "en": "No, I'm fine.",
                 "next": "n4",
                 "alt": {
-                  "Phonetic": "nahin ji, main theek haan."
+                  "Phonetic": "nahin ji, main theek aan."
                 }
               },
               {
                 "fit": "no",
-                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ?",
                 "en": "Where are you from?",
                 "next": "n3",
                 "feedback": "He asked if you're tired.",
                 "alt": {
-                  "Phonetic": "tusin kitthon ho?"
+                  "Phonetic": "tusi kitthon o?"
                 }
               }
             ],
             "alt": {
-              "Phonetic": "putt, tusin thakk gae ho?"
+              "Phonetic": "putt, tusi thakk gae o?"
             }
           },
           {
@@ -758,11 +788,11 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਧੰਨਵਾਦ ਜੀ, ਪਾਪਾ ਜੀ!",
-                "en": "Thank you, Papa ji!",
+                "text": "ਸ਼ੁਕਰੀਆ ਪਾਪਾ ਜੀ!",
+                "en": "Thanks, Papa ji!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tànnvaad ji, Papa ji!"
+                  "Phonetic": "shukriaa Papa ji!"
                 }
               },
               {
@@ -917,8 +947,10 @@
       ],
       "also": [
         "ਬੱਚਾ",
-        "ਬੱਚਿਆਂ"
-      ]
+        "ਬੱਚਿਆਂ",
+        "ਨਿਆਣੇ"
+      ],
+      "note": "At home you will often hear ਨਿਆਣੇ (niaane) for the kids."
     },
     {
       "id": "pa30_tu",
@@ -935,9 +967,9 @@
         }
       ],
       "also": [
-        "ਹੈਂ"
+        "ਆਂ"
       ],
-      "note": "With elders always ਤੁਸੀਂ (tusin). ਤੂੰ ਠੀਕ ਹੈਂ? = Are you OK?"
+      "note": "With elders always ਤੁਸੀਂ (tusi). ਤੂੰ ਠੀਕ ਆਂ? = Are you OK?"
     },
     {
       "id": "pa30_mummypapa",

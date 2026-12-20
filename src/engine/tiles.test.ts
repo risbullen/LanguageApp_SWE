@@ -17,3 +17,14 @@ describe('letter tiles', () => {
     expect(tiles.filter((t) => t.g === 'en').length).toBe(2);
   });
 });
+
+import { tilesInOrder } from './tiles';
+it('a spoken answer fills the slots in order, repeated words from separate tiles', () => {
+  const target = ['Jag', 'ser', 'en', 'hund', 'och', 'en', 'katt'];
+  const tiles = buildTiles(target, ['bil'], true);
+  const order = tilesInOrder(tiles, target, true);
+  expect(new Set(order).size).toBe(order.length);
+  expect(spells(tiles, order, target, true)).toBe(true);
+  const letters = buildTiles([...'glass'], ['k'], false);
+  expect(spells(letters, tilesInOrder(letters, [...'glass'], false), [...'glass'], false)).toBe(true);
+});

@@ -4,8 +4,8 @@
     "title": "Tameez",
     "visual": "🙏",
     "phase": 4,
-    "about": "The unwritten rules: ji, tusin and toon, shoes off, elders, Punjabi time",
-    "can_do": "I can be polite in a Punjabi home: greet elders, choose tusin or toon, take off my shoes and say \"I think that…\".",
+    "about": "The unwritten rules: ji, tusi and toon, shoes off, elders, Punjabi time",
+    "can_do": "I can be polite in a Punjabi home: greet elders, choose tusi or toon, take off my shoes and say \"I think that…\".",
     "lexicon_ids": [
       "pa_ss_jutte",
       "pa19_lagda",
@@ -16,20 +16,20 @@
       "pa19_chupp",
       "pa19_sharmao"
     ],
-    "tip": "ਤੁਸੀਂ (tusin) is the polite you, for elders and people you don't know. ਤੂੰ (toon) is for close friends, children and your partner. Greet elders with ਪੈਰੀਂ ਪੈਨਾ (I touch your feet), and they bless you: ਖ਼ੁਸ਼ ਰਹੋ (stay happy)!",
+    "tip": "ਤੁਸੀਂ (tusi) is the polite you, for elders and people you don't know. ਤੂੰ (toon) is for close friends, children and your partner. Greet elders with ਪੈਰੀਂ ਪੈਣਾ (I touch your feet), and they bless you: ਖ਼ੁਸ਼ ਰਹੋ (stay happy)!",
     "tip_examples": [
       [
-        "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ਜੀ?",
+        "ਤੁਸੀਂ ਕਿੱਦਾਂ ਓ ਜੀ?",
         "How are you? (polite)",
-        "tusin kiven ho ji?"
+        "tusi kiddaan o ji?"
       ],
       [
-        "ਤੂੰ ਕਿਵੇਂ ਹੈਂ?",
+        "ਤੂੰ ਕਿੱਦਾਂ ਆਂ?",
         "How are you? (to a friend)",
-        "toon kiven hain?"
+        "toon kiddaan aan?"
       ],
       [
-        "ਪੈਰੀਂ ਪੈਨਾ ਜੀ!",
+        "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
         "My respects! (to an elder)",
         "pairin painaa ji!"
       ]
@@ -43,31 +43,31 @@
         }
       },
       {
-        "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਇਹ ਜ਼ਰੂਰੀ ਹੈ।",
+        "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ ਇਹ ਜ਼ਰੂਰੀ ਆ।",
         "en": "I think that this is important.",
         "alt": {
-          "Phonetic": "mainu laggdaa hai ki eh zaroori hai."
+          "Phonetic": "mainu laggdaa aa ki eh zaroori aa."
         }
       },
       {
-        "text": "ਬੀਜੀ, ਪੈਰੀਂ ਪੈਨਾ ਜੀ!",
+        "text": "ਬੀਜੀ, ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
         "en": "Biji, my respects!",
         "alt": {
           "Phonetic": "Biji, pairin painaa ji!"
         }
       },
       {
-        "text": "ਸਮੇਂ ਤੇ ਆਓ, ਮੀਟਿੰਗ ਜ਼ਰੂਰੀ ਹੈ!",
+        "text": "ਸਮੇਂ ਤੇ ਆਓ, ਮੀਟਿੰਗ ਜ਼ਰੂਰੀ ਆ!",
         "en": "Come on time, the meeting is important!",
         "alt": {
-          "Phonetic": "samen te aao, meeting zaroori hai!"
+          "Phonetic": "samen te aao, meeting zaroori aa!"
         }
       },
       {
-        "text": "ਦਾਦਾ ਜੀ ਸੌਂ ਰਹੇ ਹਨ, ਚੁੱਪ!",
+        "text": "ਦਾਦਾ ਜੀ ਸੌਂ ਰਹੇ ਨੇ, ਚੁੱਪ!",
         "en": "Dadaji is sleeping, quiet!",
         "alt": {
-          "Phonetic": "daadaa ji saun rahe han, chupp!"
+          "Phonetic": "daadaa ji saun rahe ne, chupp!"
         }
       },
       {
@@ -78,24 +78,24 @@
         }
       },
       {
-        "text": "ਤੂੰ ਕਿਵੇਂ ਹੈਂ?",
+        "text": "ਤੂੰ ਕਿੱਦਾਂ ਆਂ?",
         "en": "How are you? (to a friend)",
         "alt": {
-          "Phonetic": "toon kiven hain?"
+          "Phonetic": "toon kiddaan aan?"
         }
       },
       {
         "text": "ਬੀਜੀ ਨੂੰ ਤੂੰ ਨਹੀਂ, ਤੁਸੀਂ ਕਹੋ!",
-        "en": "Say tusin, not toon, to Biji!",
+        "en": "Say tusi, not toon, to Biji!",
         "alt": {
-          "Phonetic": "Biji nu toon nahin, tusin kaho!"
+          "Phonetic": "Biji nu toon nahin, tusi kaho!"
         }
       },
       {
-        "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਅਸੀਂ ਲੇਟ ਹਾਂ।",
+        "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ ਅਸੀਂ ਲੇਟ ਆਂ।",
         "en": "I think that we are late.",
         "alt": {
-          "Phonetic": "mainu laggdaa hai ki asin late haan."
+          "Phonetic": "mainu laggdaa aa ki asin late aan."
         }
       },
       {
@@ -106,17 +106,17 @@
         }
       },
       {
-        "text": "ਤੂੰ ਬਹੁਤ ਚੁੱਪ ਹੈਂ!",
+        "text": "ਤੂੰ ਬਹੁਤ ਚੁੱਪ ਆਂ!",
         "en": "You're very quiet!",
         "alt": {
-          "Phonetic": "toon bahut chupp hain!"
+          "Phonetic": "toon bahut chupp aan!"
         }
       },
       {
-        "text": "ਜੁੱਤੀਆਂ ਉਤਾਰੋ, ਇਹ ਜ਼ਰੂਰੀ ਹੈ।",
+        "text": "ਜੁੱਤੀਆਂ ਉਤਾਰੋ, ਇਹ ਜ਼ਰੂਰੀ ਆ।",
         "en": "Take off your shoes, it's important.",
         "alt": {
-          "Phonetic": "juttiaan utaaro, eh zaroori hai."
+          "Phonetic": "juttiaan utaaro, eh zaroori aa."
         }
       },
       {
@@ -156,6 +156,9 @@
               "next": "n2",
               "alt": {
                 "Phonetic": "sat sri akaal!"
+              },
+              "recast_alt": {
+                "Phonetic": "sat sri akaal ji! aao!"
               }
             },
             {
@@ -177,12 +180,12 @@
         {
           "id": "n2",
           "speaker": "👩‍🦳",
-          "line": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ। ਬੀਜੀ ਉੱਥੇ ਹਨ।",
+          "line": "ਹਾਂ ਜੀ, ਧੰਨਵਾਦ। ਬੀਜੀ ਉੱਥੇ ਨੇ।",
           "en": "Yes, thank you. Biji is over there.",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਬੀਜੀ, ਪੈਰੀਂ ਪੈਨਾ ਜੀ!",
+              "text": "ਬੀਜੀ, ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
               "en": "Biji, my respects!",
               "next": "n3",
               "alt": {
@@ -191,14 +194,17 @@
             },
             {
               "fit": "meh",
-              "text": "ਬੀਜੀ, ਤੂੰ ਕਿਵੇਂ ਹੈਂ?",
+              "text": "ਬੀਜੀ, ਤੂੰ ਕਿੱਦਾਂ ਆਂ?",
               "en": "Biji, how are you?",
-              "feedback": "Too casual for an elder: ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ ਜੀ?",
-              "recast": "ਤੂੰ ਨਹੀਂ ਜੀ, ਤੁਸੀਂ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
-              "recast_en": "Not toon, tusin! How are you?",
+              "feedback": "Too casual for an elder: ਤੁਸੀਂ ਕਿੱਦਾਂ ਓ ਜੀ?",
+              "recast": "ਤੂੰ ਨਹੀਂ ਜੀ, ਤੁਸੀਂ! ਤੁਸੀਂ ਕਿੱਦਾਂ?",
+              "recast_en": "Not toon, tusi! How are you?",
               "next": "n3",
               "alt": {
-                "Phonetic": "Biji, toon kiven hain?"
+                "Phonetic": "Biji, toon kiddaan aan?"
+              },
+              "recast_alt": {
+                "Phonetic": "toon nahin ji, tusi! tusi kiddaan?"
               }
             },
             {
@@ -214,13 +220,13 @@
           ],
           "visual": "👵",
           "alt": {
-            "Phonetic": "haan ji, tànnvaad. Biji utthe han."
+            "Phonetic": "haan ji, tànnvaad. Biji utthe ne."
           }
         },
         {
           "id": "n3",
           "speaker": "👵",
-          "line": "ਖ਼ੁਸ਼ ਰਹੋ! ਤੁਸੀਂ ਲੇਟ ਹੋ!",
+          "line": "ਖ਼ੁਸ਼ ਰਹੋ! ਤੁਸੀਂ ਲੇਟ ਓ!",
           "en": "Bless you! You are late!",
           "choices": [
             {
@@ -242,6 +248,9 @@
               "next": "n4",
               "alt": {
                 "Phonetic": "haan, Punjabi time!"
+              },
+              "recast_alt": {
+                "Phonetic": "koi gall nahin, Punjabi time!"
               }
             },
             {
@@ -257,7 +266,7 @@
           ],
           "visual": "⏰",
           "alt": {
-            "Phonetic": "khush raho! tusin late ho!"
+            "Phonetic": "khush raho! tusi late o!"
           }
         },
         {
@@ -268,11 +277,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਧੰਨਵਾਦ ਜੀ, ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "text": "ਧੰਨਵਾਦ ਜੀ, ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਆ!",
               "en": "Thank you, the food is delicious!",
               "next": "n5",
               "alt": {
-                "Phonetic": "tànnvaad ji, khaanaa bahut suaad hai!"
+                "Phonetic": "tànnvaad ji, khaanaa bahut suaad aa!"
               }
             },
             {
@@ -325,16 +334,19 @@
               "next": "n6",
               "alt": {
                 "Phonetic": "nahin!"
+              },
+              "recast_alt": {
+                "Phonetic": "nahin? bass ji kaho!"
               }
             },
             {
               "fit": "no",
-              "text": "ਤੂੰ ਬਹੁਤ ਚੁੱਪ ਹੈਂ!",
+              "text": "ਤੂੰ ਬਹੁਤ ਚੁੱਪ ਆਂ!",
               "en": "You're very quiet!",
               "feedback": "Not to Mummy ji!",
               "next": "n5",
               "alt": {
-                "Phonetic": "toon bahut chupp hain!"
+                "Phonetic": "toon bahut chupp aan!"
               }
             }
           ],
@@ -346,28 +358,31 @@
         {
           "id": "n6",
           "speaker": "👵",
-          "line": "ਤੁਹਾਨੂੰ ਪੰਜਾਬ ਕਿਵੇਂ ਲੱਗਦਾ ਹੈ?",
+          "line": "ਤੁਹਾਨੂੰ ਪੰਜਾਬ ਕਿੱਦਾਂ ਲੱਗਦਾ ਆ?",
           "en": "How do you like Punjab?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਪੰਜਾਬ ਬਹੁਤ ਸੋਹਣਾ ਹੈ!",
+              "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ ਪੰਜਾਬ ਬਹੁਤ ਸੋਹਣਾ ਆ!",
               "en": "I think Punjab is very beautiful!",
               "next": "n7",
               "alt": {
-                "Phonetic": "mainu laggdaa hai ki Punjab bahut sohnaa hai!"
+                "Phonetic": "mainu laggdaa aa ki Punjab bahut sohnaa aa!"
               }
             },
             {
               "fit": "meh",
-              "text": "ਪੰਜਾਬ ਬਹੁਤ ਮਹਿੰਗਾ ਹੈ।",
+              "text": "ਪੰਜਾਬ ਬਹੁਤ ਮਹਿੰਗਾ ਆ।",
               "en": "Punjab is very expensive.",
               "feedback": "Honest, but not the polite answer for Biji!",
-              "recast": "ਮਹਿੰਗਾ? ਪਰ ਸੋਹਣਾ ਵੀ ਹੈ!",
+              "recast": "ਮਹਿੰਗਾ? ਪਰ ਸੋਹਣਾ ਵੀ ਆ!",
               "recast_en": "Expensive? But beautiful too!",
               "next": "n7",
               "alt": {
-                "Phonetic": "Punjab bahut mehngaa hai."
+                "Phonetic": "Punjab bahut mehngaa aa."
+              },
+              "recast_alt": {
+                "Phonetic": "mehngaa? par sohnaa vi aa!"
               }
             },
             {
@@ -383,7 +398,7 @@
           ],
           "visual": "🌾",
           "alt": {
-            "Phonetic": "tuhaanu Punjab kiven laggdaa hai?"
+            "Phonetic": "tuhaanu Punjab kiddaan laggdaa aa?"
           }
         },
         {
@@ -394,7 +409,7 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਧੰਨਵਾਦ ਬੀਜੀ! ਪੈਰੀਂ ਪੈਨਾ ਜੀ!",
+              "text": "ਧੰਨਵਾਦ ਬੀਜੀ! ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
               "en": "Thank you Biji! My respects!",
               "next": null,
               "alt": {
@@ -407,17 +422,17 @@
               "en": "Thank you, you stay happy too!",
               "next": null,
               "alt": {
-                "Phonetic": "tànnvaad ji, tusin vi khush raho!"
+                "Phonetic": "tànnvaad ji, tusi vi khush raho!"
               }
             },
             {
               "fit": "no",
-              "text": "ਤੂੰ ਕਿਵੇਂ ਹੈਂ?",
+              "text": "ਤੂੰ ਕਿੱਦਾਂ ਆਂ?",
               "en": "How are you? (casual)",
               "feedback": "Too casual for Biji.",
               "next": "n7",
               "alt": {
-                "Phonetic": "toon kiven hain?"
+                "Phonetic": "toon kiddaan aan?"
               }
             }
           ],
@@ -436,25 +451,25 @@
           {
             "id": "n1",
             "speaker": "👩",
-            "line": "ਜੁੱਤੀਆਂ ਉਤਾਰੋ, ਇਹ ਜ਼ਰੂਰੀ ਹੈ।",
+            "line": "ਜੁੱਤੀਆਂ ਉਤਾਰੋ, ਇਹ ਜ਼ਰੂਰੀ ਆ।",
             "en": "Take off your shoes, it's important.",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਠੀਕ ਹੈ! ਕੀ ਮੈਂ ਇੱਥੇ ਉਤਾਰ ਦਿਆਂ?",
+                "text": "ਠੀਕ ਆ! ਕੀ ਮੈਂ ਇੱਥੇ ਉਤਾਰ ਦਿਆਂ?",
                 "en": "OK! Shall I take them off here?",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "theek hai! ki main itthe utaar diaan?"
+                  "Phonetic": "theek aa! ki main itthe utaar diaan?"
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਮੈਨੂੰ ਪਤਾ ਹੈ।",
+                "text": "ਹਾਂ ਜੀ, ਮੈਨੂੰ ਪਤਾ ਆ।",
                 "en": "Yes, I know.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "haan ji, mainu pataa hai."
+                  "Phonetic": "haan ji, mainu pataa aa."
                 }
               },
               {
@@ -470,7 +485,7 @@
             ],
             "visual": "👟",
             "alt": {
-              "Phonetic": "juttiaan utaaro, eh zaroori hai."
+              "Phonetic": "juttiaan utaaro, eh zaroori aa."
             }
           },
           {
@@ -481,11 +496,11 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਇਹ ਜ਼ਰੂਰੀ ਹੈ।",
+                "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ ਇਹ ਜ਼ਰੂਰੀ ਆ।",
                 "en": "I think that this is important.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "mainu laggdaa hai ki eh zaroori hai."
+                  "Phonetic": "mainu laggdaa aa ki eh zaroori aa."
                 }
               },
               {
@@ -499,12 +514,12 @@
               },
               {
                 "fit": "no",
-                "text": "ਠੀਕ ਹੈ! ਕੀ ਮੈਂ ਇੱਥੇ ਉਤਾਰ ਦਿਆਂ?",
+                "text": "ਠੀਕ ਆ! ਕੀ ਮੈਂ ਇੱਥੇ ਉਤਾਰ ਦਿਆਂ?",
                 "en": "OK! Shall I take them off here?",
                 "feedback": "That answers \"Take off your shoes, it's important.\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "theek hai! ki main itthe utaar diaan?"
+                  "Phonetic": "theek aa! ki main itthe utaar diaan?"
                 }
               }
             ],
@@ -527,30 +542,30 @@
           {
             "id": "n1",
             "speaker": "👨",
-            "line": "ਤੂੰ ਬਹੁਤ ਚੁੱਪ ਹੈਂ! ਕੀ ਹਾਲ ਹੈ?",
+            "line": "ਤੂੰ ਬਹੁਤ ਚੁੱਪ ਆਂ! ਕੀ ਹਾਲ ਆ?",
             "en": "You're very quiet! How's it going?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਬੱਸ ਥੱਕ ਗਿਆ।",
+                "text": "ਮੈਂ ਠੀਕ ਆਂ, ਬੱਸ ਥੱਕ ਗਿਆ।",
                 "en": "I'm fine, just tired.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main theek haan, bass thakk giaa."
+                  "Phonetic": "main theek aan, bass thakk giaa."
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਚੁੱਪ? ਨਹੀਂ, ਮੈਂ ਖ਼ੁਸ਼ ਹਾਂ!",
+                "text": "ਚੁੱਪ? ਨਹੀਂ, ਮੈਂ ਖ਼ੁਸ਼ ਆਂ!",
                 "en": "Quiet? No, I'm happy!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "chupp? nahin, main khush haan!"
+                  "Phonetic": "chupp? nahin, main khush aan!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਪੈਰੀਂ ਪੈਨਾ ਜੀ!",
+                "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
                 "en": "My respects!",
                 "feedback": "That is for elders, not a friend.",
                 "next": "n1",
@@ -561,13 +576,13 @@
             ],
             "visual": "🤫",
             "alt": {
-              "Phonetic": "toon bahut chupp hain! ki haal hai?"
+              "Phonetic": "toon bahut chupp aan! ki haal aa?"
             }
           },
           {
             "id": "n2",
             "speaker": "👨",
-            "line": "ਚੱਲ, ਕੱਲ੍ਹ ਸਮੇਂ ਤੇ ਆਓ! ਮੀਟਿੰਗ ਜ਼ਰੂਰੀ ਹੈ।",
+            "line": "ਚੱਲ, ਕੱਲ੍ਹ ਸਮੇਂ ਤੇ ਆਓ! ਮੀਟਿੰਗ ਜ਼ਰੂਰੀ ਆ।",
             "en": "OK, come on time tomorrow! The meeting is important.",
             "choices": [
               {
@@ -590,18 +605,18 @@
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਬੱਸ ਥੱਕ ਗਿਆ।",
+                "text": "ਮੈਂ ਠੀਕ ਆਂ, ਬੱਸ ਥੱਕ ਗਿਆ।",
                 "en": "I'm fine, just tired.",
                 "feedback": "That answers \"You're very quiet! How's it going?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main theek haan, bass thakk giaa."
+                  "Phonetic": "main theek aan, bass thakk giaa."
                 }
               }
             ],
             "visual": "⏰",
             "alt": {
-              "Phonetic": "chall, kallh samen te aao! meeting zaroori hai."
+              "Phonetic": "chall, kallh samen te aao! meeting zaroori aa."
             }
           }
         ],
@@ -649,10 +664,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ …",
+          "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ …",
           "en": "I think that … (lit. it seems to me)",
           "alt": {
-            "Phonetic": "mainu laggdaa hai ki …"
+            "Phonetic": "mainu laggdaa aa ki …"
           }
         }
       ],
@@ -694,11 +709,11 @@
         }
       ],
       "also": [
-        "ਹੈਂ",
+        "ਆਂ",
         "ਤੇਰਾ",
         "ਤੇਰੀ"
       ],
-      "note": "With ਤੂੰ the verb is ਹੈਂ: ਤੂੰ ਕਿਵੇਂ ਹੈਂ?"
+      "note": "With ਤੂੰ the verb is ਆਂ: ਤੂੰ ਕਿੱਦਾਂ ਆਂ? (books: ਤੂੰ ਕਿਵੇਂ ਹੈਂ?)"
     },
     {
       "id": "pa19_pairi",
@@ -707,7 +722,7 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਪੈਰੀਂ ਪੈਨਾ ਜੀ!",
+          "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
           "en": "My respects! (to an elder; lit. I touch your feet)",
           "alt": {
             "Phonetic": "pairin painaa ji!"
@@ -716,7 +731,7 @@
       ],
       "also": [
         "ਪੈਰੀਂ",
-        "ਪੈਨਾ"
+        "ਪੈਣਾ"
       ]
     },
     {

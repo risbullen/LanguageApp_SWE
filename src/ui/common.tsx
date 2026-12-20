@@ -171,7 +171,20 @@ export function tenseChip(tag: string): string | null {
  * plus ⏪/⏩ for tense. Letters are cued by their sound instead (never by the letter itself).
  * With "Show English" off, the old picture-only cue is used.
  */
-export function Cue({ lex, tag, size = 'lg', pictureOnly }: { lex: Lexeme; tag?: string; size?: 'xl' | 'lg' | 'md'; pictureOnly?: boolean }) {
+export function Cue({
+  lex,
+  tag,
+  size = 'lg',
+  pictureOnly,
+  enFirst,
+}: {
+  lex: Lexeme;
+  tag?: string;
+  size?: 'xl' | 'lg' | 'md';
+  pictureOnly?: boolean;
+  /** answer cards: the English is the answer, the picture a small reminder beside it */
+  enFirst?: boolean;
+}) {
   const { pack, settings } = useApp();
   const f = (tag && lex.forms.find((x) => x.tag === tag)) || lex.forms[0];
   if (lex.pos === 'letter')
@@ -189,7 +202,7 @@ export function Cue({ lex, tag, size = 'lg', pictureOnly }: { lex: Lexeme; tag?:
   const pic = singlePicture(lex);
   const tense = tenseChip(f.tag);
   return (
-    <div className={`cue cue-${size}`}>
+    <div className={`cue cue-${size} ${enFirst ? 'cue-enfirst' : ''}`}>
       {pic && (
         <span className="cue-pic" aria-hidden="true">
           <VisualContent v={pic} />

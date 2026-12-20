@@ -31,9 +31,9 @@
           "ma"
         ],
         [
-          "ਕਮ",
-          "kam (less)",
-          "kam"
+          "ਦਸ",
+          "das (ten)",
+          "das"
         ]
       ]
     },
@@ -88,8 +88,8 @@
       "tip_examples": [
         [
           "ਘਰ",
-          "ghar → kàr (low tone)",
-          "ghar · low tone"
+          "kàr (written gh, said k with a low tone)",
+          "kàr · low tone"
         ],
         [
           "ਕੰਮ",
@@ -425,7 +425,7 @@
           "tag": "direct_sg",
           "text": "ਘਰ",
           "alt": {
-            "Phonetic": "ghar · low tone"
+            "Phonetic": "kàr · low tone"
           },
           "en": "house / home"
         }

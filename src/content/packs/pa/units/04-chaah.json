@@ -106,10 +106,10 @@
         }
       },
       {
-        "text": "ਚਾਹ ਬਹੁਤ ਗਰਮ ਹੈ!",
+        "text": "ਚਾਹ ਬਹੁਤ ਗਰਮ ਆ!",
         "en": "The tea is very hot!",
         "alt": {
-          "Phonetic": "chaah bahut garam hai!"
+          "Phonetic": "chaah bahut garam aa!"
         },
         "gloss": {
           "pairs": [
@@ -126,7 +126,7 @@
               "hot"
             ],
             [
-              "ਹੈ",
+              "ਆ",
               "is"
             ]
           ],
@@ -160,10 +160,10 @@
         }
       },
       {
-        "text": "ਸਮੋਸਾ ਬਹੁਤ ਵਧੀਆ ਹੈ!",
+        "text": "ਸਮੋਸਾ ਬਹੁਤ ਵਧੀਆ ਆ!",
         "en": "The samosa is very good!",
         "alt": {
-          "Phonetic": "samosaa bahut vadhiaa hai!"
+          "Phonetic": "samosaa bahut vadhiaa aa!"
         }
       },
       {
@@ -203,16 +203,19 @@
               "next": "n2",
               "alt": {
                 "Phonetic": "chaah."
+              },
+              "recast_alt": {
+                "Phonetic": "ikk chaah de dio ji."
               }
             },
             {
               "fit": "no",
-              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
               "en": "I'm tired.",
               "feedback": "He asked if you want tea.",
               "next": "n1",
               "alt": {
-                "Phonetic": "main thakk giaa haan."
+                "Phonetic": "main thakk giaa aan."
               }
             }
           ],
@@ -246,6 +249,9 @@
               "next": "n3",
               "alt": {
                 "Phonetic": "ikk samose."
+              },
+              "recast_alt": {
+                "Phonetic": "ikk samosaa, haan ji!"
               }
             },
             {
@@ -427,12 +433,12 @@
               },
               {
                 "fit": "no",
-                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ?",
                 "en": "Where are you from?",
                 "feedback": "He asked if you want anything else.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "tusin kitthon ho?"
+                  "Phonetic": "tusi kitthon o?"
                 }
               }
             ],
@@ -466,6 +472,9 @@
                 "next": null,
                 "alt": {
                   "Phonetic": "chaah garam nahin."
+                },
+                "recast_alt": {
+                  "Phonetic": "garam chaah! shukriaa!"
                 }
               },
               {

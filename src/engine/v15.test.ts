@@ -123,6 +123,8 @@ describe('v0.15 Punjabi: phonetics first, on the same path as Swedish', () => {
   it('every Punjabi text on the path has an easy spelling, and the rules spell names with a capital', () => {
     for (const u of pathUnits(pa)) for (const c of u.combos) expect(c.alt?.Phonetic, c.text).toBeTruthy();
     expect(toPhonetic('ਸਿਮਰਨ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।')).toBe('Simran Amritsar vich rehndi hai.');
-    expect(phoneticOf(pa, 'ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?')).toBe('tusin kiven ho?');
+    // v0.18: one spelling per word (tusi, not tusin), and the textbook greeting still spells by rule
+    expect(phoneticOf(pa, 'ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?')).toBe('tusi kiven ho?');
+    expect(toPhonetic('ਤੁਸੀਂ ਕਿੱਦਾਂ?')).toBe('tusi kiddaan?');
   });
 });

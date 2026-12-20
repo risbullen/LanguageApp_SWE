@@ -23,9 +23,9 @@
         "kallh main do samose khaade."
       ],
       [
-        "ਉਸ ਨੇ ਚਾਹ ਪੀਤੀ।",
+        "ਉਹਨੇ ਚਾਹ ਪੀਤੀ।",
         "She drank tea.",
-        "us ne chaah peeti."
+        "ohne chaah peeti."
       ]
     ],
     "grammar_focus": {
@@ -47,7 +47,7 @@
         "text": "ਫਿਰ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
         "en": "Then what did you do?",
         "alt": {
-          "Phonetic": "phir tusin ki keetaa?"
+          "Phonetic": "phir tusi ki keetaa?"
         }
       },
       {
@@ -93,17 +93,17 @@
         }
       },
       {
-        "text": "ਉਸ ਨੇ ਰੋਟੀ ਖਾਧੀ, ਫਿਰ ਚਾਹ ਪੀਤੀ।",
+        "text": "ਉਹਨੇ ਰੋਟੀ ਖਾਧੀ, ਫਿਰ ਚਾਹ ਪੀਤੀ।",
         "en": "She ate roti, then drank tea.",
         "alt": {
-          "Phonetic": "us ne roti khaadi, phir chaah peeti."
+          "Phonetic": "ohne roti khaadi, phir chaah peeti."
         }
       },
       {
         "text": "ਤੁਸੀਂ ਕੱਲ੍ਹ ਕੀ ਖਾਧਾ?",
         "en": "What did you eat yesterday?",
         "alt": {
-          "Phonetic": "tusin kallh ki khaadaa?"
+          "Phonetic": "tusi kallh ki khaadaa?"
         }
       },
       {
@@ -114,10 +114,10 @@
         }
       },
       {
-        "text": "ਉਹ ਅੰਮ੍ਰਿਤਸਰ ਗਈ, ਪਰ ਮੈਂ ਘਰ ਸੀ।",
-        "en": "She went to Amritsar, but I was home.",
+        "text": "ਉਹ ਜਲੰਧਰ ਗਈ, ਪਰ ਮੈਂ ਘਰ ਸੀ।",
+        "en": "She went to Jalandhar, but I was home.",
         "alt": {
-          "Phonetic": "oh Amritsar gai, par main kàr si."
+          "Phonetic": "oh Jalandhar gayi, par main kàr si."
         }
       },
       {
@@ -131,14 +131,14 @@
         "text": "ਕੱਲ੍ਹ ਤੁਸੀਂ ਕੀ ਕੀਤਾ?",
         "en": "What did you do yesterday?",
         "alt": {
-          "Phonetic": "kallh tusin ki keetaa?"
+          "Phonetic": "kallh tusi ki keetaa?"
         }
       },
       {
-        "text": "ਅੱਜ ਮੈਂ ਰੋਟੀ ਖਾਂਦਾ ਹਾਂ।",
+        "text": "ਅੱਜ ਮੈਂ ਰੋਟੀ ਖਾਂਦਾ ਆਂ।",
         "en": "Today I eat roti.",
         "alt": {
-          "Phonetic": "ajj main roti khaandaa haan."
+          "Phonetic": "ajj main roti khaandaa aan."
         }
       }
     ],
@@ -163,14 +163,17 @@
             },
             {
               "fit": "meh",
-              "text": "ਮੈਂ ਬਾਜ਼ਾਰ ਜਾਂਦਾ ਹਾਂ।",
+              "text": "ਮੈਂ ਬਾਜ਼ਾਰ ਜਾਂਦਾ ਆਂ।",
               "en": "I go to the market.",
               "feedback": "That is now. Yesterday: ਗਿਆ (went).",
               "recast": "ਤੁਸੀਂ ਕੱਲ੍ਹ ਬਾਜ਼ਾਰ ਗਏ? ਵਧੀਆ!",
               "recast_en": "You went to the market yesterday? Nice!",
               "next": "n2",
               "alt": {
-                "Phonetic": "main baazaar jaandaa haan."
+                "Phonetic": "main baazaar jaandaa aan."
+              },
+              "recast_alt": {
+                "Phonetic": "tusi kallh baazaar gae? vadhiaa!"
               }
             },
             {
@@ -185,7 +188,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "kallh tusin ki keetaa?"
+            "Phonetic": "kallh tusi ki keetaa?"
           }
         },
         {
@@ -213,6 +216,9 @@
               "next": "n3",
               "alt": {
                 "Phonetic": "main do samose khaadaa."
+              },
+              "recast_alt": {
+                "Phonetic": "do samose khaade? bahut vadhiaa!"
               }
             },
             {
@@ -256,6 +262,9 @@
               "next": "n4",
               "alt": {
                 "Phonetic": "haan, main chaah peetaa."
+              },
+              "recast_alt": {
+                "Phonetic": "chaah peeti! vadhiaa."
               }
             },
             {
@@ -310,7 +319,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "phir tusin Gurpreet nu mile?"
+            "Phonetic": "phir tusi Gurpreet nu mile?"
           }
         },
         {
@@ -330,14 +339,17 @@
             },
             {
               "fit": "meh",
-              "text": "ਹਾਂ, ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "text": "ਹਾਂ, ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
               "en": "Yes, I'm tired.",
-              "feedback": "She asked about yesterday: ਸੀ (was), not ਹਾਂ.",
+              "feedback": "She asked about yesterday: ਸੀ (was), not ਆਂ.",
               "recast": "ਥੱਕ ਗਏ ਸੀ? ਫਿਰ ਸੁੱਤੇ?",
               "recast_en": "You were tired? Then you slept?",
               "next": "n6",
               "alt": {
-                "Phonetic": "haan, main thakk giaa haan."
+                "Phonetic": "haan, main thakk giaa aan."
+              },
+              "recast_alt": {
+                "Phonetic": "thakk gae si? phir sutte?"
               }
             },
             {
@@ -352,7 +364,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "tusin thakk gae si?"
+            "Phonetic": "tusi thakk gae si?"
           }
         },
         {
@@ -372,11 +384,11 @@
             },
             {
               "fit": "ok",
-              "text": "ਚੱਲ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+              "text": "ਚੱਲ, ਫਿਰ ਮਿਲਦੇ ਆਂ!",
               "en": "OK, see you!",
               "next": null,
               "alt": {
-                "Phonetic": "chall, phir milde haan!"
+                "Phonetic": "chall, phir milde aan!"
               }
             },
             {
@@ -386,12 +398,12 @@
               "feedback": "She is saying goodbye.",
               "next": "n6",
               "alt": {
-                "Phonetic": "kallh tusin ki keetaa?"
+                "Phonetic": "kallh tusi ki keetaa?"
               }
             }
           ],
           "alt": {
-            "Phonetic": "main vi thakk gai si. phir milaange!"
+            "Phonetic": "main vi thakk gayi si. phir milaange!"
           }
         }
       ]
@@ -438,7 +450,7 @@
             ],
             "visual": "🥟",
             "alt": {
-              "Phonetic": "kallh tusin samosaa khaadaa?"
+              "Phonetic": "kallh tusi samosaa khaadaa?"
             }
           },
           {
@@ -500,11 +512,11 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਗਿਆ।",
-                "en": "I went to Amritsar.",
+                "text": "ਮੈਂ ਜਲੰਧਰ ਗਿਆ।",
+                "en": "I went to Jalandhar.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main Amritsar giaa."
+                  "Phonetic": "main Jalandhar giaa."
                 }
               },
               {
@@ -528,7 +540,7 @@
               }
             ],
             "alt": {
-              "Phonetic": "kallh tusin kitthe gae?"
+              "Phonetic": "kallh tusi kitthe gae?"
             }
           },
           {
@@ -557,12 +569,12 @@
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਗਿਆ।",
-                "en": "I went to Amritsar.",
+                "text": "ਮੈਂ ਜਲੰਧਰ ਗਿਆ।",
+                "en": "I went to Jalandhar.",
                 "feedback": "That answers \"Where did you go yesterday?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main Amritsar giaa."
+                  "Phonetic": "main Jalandhar giaa."
                 }
               }
             ],
@@ -594,18 +606,18 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਖਾਂਦਾ ਹੈ",
+          "text": "ਉਹ ਖਾਂਦਾ ਆ",
           "en": "he eats (now)",
           "alt": {
-            "Phonetic": "oh khaandaa hai"
+            "Phonetic": "oh khaandaa aa"
           }
         },
         {
           "tag": "past",
-          "text": "ਉਸ ਨੇ ਖਾਧਾ",
+          "text": "ਉਹਨੇ ਖਾਧਾ",
           "en": "he ate (before)",
           "alt": {
-            "Phonetic": "us ne khaadaa"
+            "Phonetic": "ohne khaadaa"
           }
         }
       ],
@@ -617,7 +629,11 @@
         "ਖਾਧੇ",
         "ਖਾਧੀਆਂ",
         "ਖਾ",
-        "ਖਾਈਏ"
+        "ਖਾਈਏ",
+        "ਉਹਦਾ",
+        "ਉਹਦੀ",
+        "ਉਹਦੇ",
+        "ਉਹਨੂੰ"
       ]
     },
     {
@@ -628,18 +644,18 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਪੀਂਦਾ ਹੈ",
+          "text": "ਉਹ ਪੀਂਦਾ ਆ",
           "en": "he drinks (now)",
           "alt": {
-            "Phonetic": "oh peendaa hai"
+            "Phonetic": "oh peendaa aa"
           }
         },
         {
           "tag": "past",
-          "text": "ਉਸ ਨੇ ਪੀਤਾ",
+          "text": "ਉਹਨੇ ਪੀਤਾ",
           "en": "he drank (before)",
           "alt": {
-            "Phonetic": "us ne peetaa"
+            "Phonetic": "ohne peetaa"
           }
         }
       ],
@@ -651,7 +667,8 @@
         "ਪੀਤੇ",
         "ਪੀ",
         "ਪੀਓ",
-        "ਪੀਏ"
+        "ਪੀਏ",
+        "ਪੀਈਏ"
       ]
     },
     {
@@ -662,10 +679,10 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਸੌਂਦਾ ਹੈ",
+          "text": "ਉਹ ਸੌਂਦਾ ਆ",
           "en": "he sleeps (now)",
           "alt": {
-            "Phonetic": "oh saundaa hai"
+            "Phonetic": "oh saundaa aa"
           }
         },
         {
@@ -683,7 +700,8 @@
         "ਸੁੱਤੇ",
         "ਸੌਂ",
         "ਸੌਂਵਾਂਗਾ",
-        "ਸੌਂਵਾਂਗੇ"
+        "ਸੌਂਵਾਂਗੇ",
+        "ਜਾਵਾਂਗੇ"
       ],
       "note": "ਸੌਂ ਗਿਆ = fell asleep, went to sleep."
     },
@@ -695,18 +713,18 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਕਰਦਾ ਹੈ",
+          "text": "ਉਹ ਕਰਦਾ ਆ",
           "en": "he does (now)",
           "alt": {
-            "Phonetic": "oh kardaa hai"
+            "Phonetic": "oh kardaa aa"
           }
         },
         {
           "tag": "past",
-          "text": "ਉਸ ਨੇ ਕੀਤਾ",
+          "text": "ਉਹਨੇ ਕੀਤਾ",
           "en": "he did (before)",
           "alt": {
-            "Phonetic": "us ne keetaa"
+            "Phonetic": "ohne keetaa"
           }
         }
       ],
@@ -730,10 +748,10 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਜਾਂਦਾ ਹੈ",
+          "text": "ਉਹ ਜਾਂਦਾ ਆ",
           "en": "he goes (now)",
           "alt": {
-            "Phonetic": "oh jaandaa hai"
+            "Phonetic": "oh jaandaa aa"
           }
         },
         {
@@ -763,10 +781,10 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਮਿਲਦਾ ਹੈ",
+          "text": "ਉਹ ਮਿਲਦਾ ਆ",
           "en": "he meets (now)",
           "alt": {
-            "Phonetic": "oh mildaa hai"
+            "Phonetic": "oh mildaa aa"
           }
         },
         {

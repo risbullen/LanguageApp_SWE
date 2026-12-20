@@ -145,7 +145,7 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
     u.combos.forEach((c, i) => add({ id: `combo:${u.id}:${i}`, item_type: 'combination', target: c.text, english: c.en, context: 'words of the unit used together' }, c.alt));
     if (u.story) {
       const kind = u.story.kind === 'news' ? 'easy news' : 'story';
-      add({ id: `storytitle:${u.id}`, item_type: 'story title', target: u.story.title, context: kind });
+      add({ id: `storytitle:${u.id}`, item_type: 'story title', target: u.story.title, context: kind }, u.story.title_alt);
       u.story.sentences.forEach((x, i) =>
         add({ id: `story:${u.id}:${i}`, item_type: 'story sentence', target: x.text, english: x.en, context: `${kind}, sentence ${i + 1} ${x.visual}` }, x.alt),
       );
@@ -180,7 +180,7 @@ export function reviewRows(pack: Pack, flags: Flag[] = []): ReviewRow[] {
             },
             c.alt,
           );
-          if (c.recast) add({ id: `dlg:${u.id}:${d.id}:${n.id}:${i}:recast`, item_type: 'recast', target: c.recast, english: c.recast_en ?? '', context: 'the partner repeats it correctly' });
+          if (c.recast) add({ id: `dlg:${u.id}:${d.id}:${n.id}:${i}:recast`, item_type: 'recast', target: c.recast, english: c.recast_en ?? '', context: 'the partner repeats it correctly' }, c.recast_alt);
         });
       }
     }

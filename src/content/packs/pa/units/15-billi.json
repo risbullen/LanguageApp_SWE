@@ -38,35 +38,35 @@
       "title": "ਜਸਲੀਨ ਦੀ ਬਿੱਲੀ",
       "sentences": [
         {
-          "text": "ਜਸਲੀਨ ਦੀ ਇੱਕ ਛੋਟੀ ਬਿੱਲੀ ਹੈ।",
+          "text": "ਜਸਲੀਨ ਦੀ ਇੱਕ ਛੋਟੀ ਬਿੱਲੀ ਆ।",
           "en": "Jasleen has a small cat.",
           "visual": "👧🐈",
           "alt": {
-            "Phonetic": "Jasleen di ikk chhoti billi hai."
+            "Phonetic": "Jasleen di ikk chhoti billi aa."
           }
         },
         {
-          "text": "ਬਿੱਲੀ ਦਾ ਨਾਮ ਮੋਤੀ ਹੈ।",
-          "en": "The cat's name is Moti.",
+          "text": "ਬਿੱਲੀ ਦਾ ਨਾਮ ਮਾਨੋ ਆ।",
+          "en": "The cat's name is Maano.",
           "visual": "🐈",
           "alt": {
-            "Phonetic": "billi daa naam Moti hai."
+            "Phonetic": "billi daa naam Maano aa."
           }
         },
         {
-          "text": "ਮੋਤੀ ਬਹੁਤ ਸੋਹਣੀ ਹੈ।",
-          "en": "Moti is very pretty.",
+          "text": "ਮਾਨੋ ਬਹੁਤ ਸੋਹਣੀ ਆ।",
+          "en": "Maano is very pretty.",
           "visual": "😍",
           "alt": {
-            "Phonetic": "Moti bahut sohni hai."
+            "Phonetic": "Maano bahut sohni aa."
           }
         },
         {
-          "text": "ਕੱਲ੍ਹ ਮੋਤੀ ਗੁਆਚ ਗਈ!",
-          "en": "Yesterday Moti was lost!",
+          "text": "ਕੱਲ੍ਹ ਮਾਨੋ ਗੁਆਚ ਗਈ!",
+          "en": "Yesterday Maano was lost!",
           "visual": "❓",
           "alt": {
-            "Phonetic": "kallh Moti guaach gai!"
+            "Phonetic": "kallh Maano guaach gayi!"
           }
         },
         {
@@ -78,43 +78,43 @@
           }
         },
         {
-          "text": "ਉਸ ਨੇ ਮੰਜੇ ਹੇਠਾਂ ਲੱਭਿਆ।",
+          "text": "ਉਹਨੇ ਮੰਜੇ ਹੇਠਾਂ ਲੱਭਿਆ।",
           "en": "She looked under the bed.",
           "visual": "🛏️",
           "alt": {
-            "Phonetic": "us ne manje hethaan labbiaa."
+            "Phonetic": "ohne manje hethaan labbiaa."
           }
         },
         {
-          "text": "ਉਸ ਨੇ ਮੰਜੇ ਦੇ ਪਿੱਛੇ ਵੀ ਲੱਭਿਆ।",
+          "text": "ਉਹਨੇ ਮੰਜੇ ਦੇ ਪਿੱਛੇ ਵੀ ਲੱਭਿਆ।",
           "en": "She looked behind the bed too.",
           "visual": "🛏️🔍",
           "alt": {
-            "Phonetic": "us ne manje de pichhe vi labbiaa."
+            "Phonetic": "ohne manje de pichhe vi labbiaa."
           }
         },
         {
-          "text": "ਮੋਤੀ ਉੱਥੇ ਨਹੀਂ ਸੀ।",
-          "en": "Moti was not there.",
+          "text": "ਮਾਨੋ ਉੱਥੇ ਨਹੀਂ ਸੀ।",
+          "en": "Maano was not there.",
           "visual": "🚫",
           "alt": {
-            "Phonetic": "Moti utthe nahin si."
+            "Phonetic": "Maano utthe nahin si."
           }
         },
         {
-          "text": "ਫਿਰ ਉਸ ਨੇ ਬਗ਼ੀਚੇ ਵਿੱਚ ਲੱਭਿਆ।",
+          "text": "ਫਿਰ ਉਹਨੇ ਬਗ਼ੀਚੇ ਵਿੱਚ ਲੱਭਿਆ।",
           "en": "Then she looked in the garden.",
           "visual": "🌳",
           "alt": {
-            "Phonetic": "phir us ne bagheeche vich labbiaa."
+            "Phonetic": "phir ohne bagheeche vich labbiaa."
           }
         },
         {
-          "text": "ਮੋਤੀ ਬਗ਼ੀਚੇ ਵਿੱਚ ਵੀ ਨਹੀਂ ਸੀ।",
-          "en": "Moti was not in the garden either.",
+          "text": "ਮਾਨੋ ਬਗ਼ੀਚੇ ਵਿੱਚ ਵੀ ਨਹੀਂ ਸੀ।",
+          "en": "Maano was not in the garden either.",
           "visual": "🚫",
           "alt": {
-            "Phonetic": "Moti bagheeche vich vi nahin si."
+            "Phonetic": "Maano bagheeche vich vi nahin si."
           }
         },
         {
@@ -126,27 +126,27 @@
           }
         },
         {
-          "text": "ਉਸ ਨੇ ਦਾਦਾ ਜੀ ਨੂੰ ਫ਼ੋਨ ਕੀਤਾ।",
+          "text": "ਉਹਨੇ ਦਾਦਾ ਜੀ ਨੂੰ ਫ਼ੋਨ ਕੀਤਾ।",
           "en": "She called Dadaji.",
           "visual": "📞",
           "alt": {
-            "Phonetic": "us ne daadaa ji nu phone keetaa."
+            "Phonetic": "ohne daadaa ji nu phone keetaa."
           }
         },
         {
-          "text": "– ਦਾਦਾ ਜੀ, ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+          "text": "– ਦਾਦਾ ਜੀ, ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਆ!",
           "en": "– Dadaji, my cat is lost!",
           "visual": "👧",
           "alt": {
-            "Phonetic": "– daadaa ji, meri billi guaach gai hai!"
+            "Phonetic": "– daadaa ji, meri billi guaach gayi aa!"
           }
         },
         {
-          "text": "– ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ, ਪਰ ਮੈਂ ਆਉਂਦਾ ਹਾਂ!",
+          "text": "– ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ, ਪਰ ਮੈਂ ਆਉਂਦਾ ਆਂ!",
           "en": "– I don't know, but I'm coming!",
           "visual": "👴",
           "alt": {
-            "Phonetic": "– mainu nahin pataa, par main aaundaa haan!"
+            "Phonetic": "– mainu nahin pataa, par main aaundaa aan!"
           }
         },
         {
@@ -166,27 +166,27 @@
           }
         },
         {
-          "text": "ਫਿਰ ਮੋਤੀ ਆਈ!",
-          "en": "Then Moti came!",
+          "text": "ਫਿਰ ਮਾਨੋ ਆਈ!",
+          "en": "Then Maano came!",
           "visual": "🐈",
           "alt": {
-            "Phonetic": "phir Moti aai!"
+            "Phonetic": "phir Maano aayi!"
           }
         },
         {
-          "text": "ਮੋਤੀ ਦਾਦਾ ਜੀ ਦੇ ਪਿੱਛੇ ਆਈ ਸੀ!",
-          "en": "Moti had come behind Dadaji!",
+          "text": "ਮਾਨੋ ਦਾਦਾ ਜੀ ਦੇ ਪਿੱਛੇ ਆਈ ਸੀ!",
+          "en": "Maano had come behind Dadaji!",
           "visual": "👴🐈",
           "alt": {
-            "Phonetic": "Moti daadaa ji de pichhe aai si!"
+            "Phonetic": "Maano daadaa ji de pichhe aayi si!"
           }
         },
         {
-          "text": "ਮੋਤੀ ਨੇ ਥੋੜ੍ਹਾ ਪਾਣੀ ਪੀਤਾ।",
-          "en": "Moti drank a little water.",
+          "text": "ਮਾਨੋ ਨੇ ਥੋੜ੍ਹਾ ਪਾਣੀ ਪੀਤਾ।",
+          "en": "Maano drank a little water.",
           "visual": "🐈💧",
           "alt": {
-            "Phonetic": "Moti ne thorhaa paani peetaa."
+            "Phonetic": "Maano ne thorhaa paani peetaa."
           }
         },
         {
@@ -200,26 +200,26 @@
       ],
       "questions": [
         {
-          "text": "ਬਿੱਲੀ ਦਾ ਨਾਮ ਕੀ ਹੈ?",
+          "text": "ਬਿੱਲੀ ਦਾ ਨਾਮ ਕੀ ਆ?",
           "en": "What is the cat's name?",
           "answers": [
-            "ਮੋਤੀ",
-            "ਉਸ ਦਾ ਨਾਮ ਮੋਤੀ ਹੈ"
+            "ਮਾਨੋ",
+            "ਉਹਦਾ ਨਾਮ ਮਾਨੋ ਆ"
           ],
           "alt": {
-            "Phonetic": "billi daa naam ki hai?"
+            "Phonetic": "billi daa naam ki aa?"
           }
         },
         {
-          "text": "ਮੋਤੀ ਮੰਜੇ ਹੇਠਾਂ ਸੀ?",
-          "en": "Was Moti under the bed?",
+          "text": "ਮਾਨੋ ਮੰਜੇ ਹੇਠਾਂ ਸੀ?",
+          "en": "Was Maano under the bed?",
           "answers": [
             "ਨਹੀਂ",
             "ਨਹੀਂ ਜੀ",
             "ਨਹੀਂ, ਉੱਥੇ ਨਹੀਂ ਸੀ"
           ],
           "alt": {
-            "Phonetic": "Moti manje hethaan si?"
+            "Phonetic": "Maano manje hethaan si?"
           }
         },
         {
@@ -238,7 +238,7 @@
           "en": "What did Dadaji make?",
           "answers": [
             "ਚਾਹ",
-            "ਉਸ ਨੇ ਚਾਹ ਬਣਾਈ"
+            "ਉਹਨੇ ਚਾਹ ਬਣਾਈ"
           ],
           "alt": {
             "Phonetic": "daadaa ji ne ki banaaiaa?"
@@ -256,14 +256,17 @@
             "Phonetic": "Jasleen khush si?"
           }
         }
-      ]
+      ],
+      "title_alt": {
+        "Phonetic": "Jasleen di billi"
+      }
     },
     "combos": [
       {
-        "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+        "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਆ!",
         "en": "My cat is lost!",
         "alt": {
-          "Phonetic": "meri billi guaach gai hai!"
+          "Phonetic": "meri billi guaach gayi aa!"
         }
       },
       {
@@ -274,24 +277,24 @@
         }
       },
       {
-        "text": "ਮੇਰੀਆਂ ਚਾਬੀਆਂ ਕਿੱਥੇ ਹਨ? ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ।",
+        "text": "ਮੇਰੀਆਂ ਚਾਬੀਆਂ ਕਿੱਥੇ ਨੇ? ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ।",
         "en": "Where are my keys? I don't know.",
         "alt": {
-          "Phonetic": "meriaan chaabiaan kitthe han? mainu nahin pataa."
+          "Phonetic": "meriaan chaabiaan kitthe ne? mainu nahin pataa."
         }
       },
       {
-        "text": "ਕੁੱਤਾ ਬਗ਼ੀਚੇ ਵਿੱਚ ਹੈ।",
+        "text": "ਕੁੱਤਾ ਬਗ਼ੀਚੇ ਵਿੱਚ ਆ।",
         "en": "The dog is in the garden.",
         "alt": {
-          "Phonetic": "kuttaa bagheeche vich hai."
+          "Phonetic": "kuttaa bagheeche vich aa."
         }
       },
       {
-        "text": "ਬਿੱਲੀ ਮੰਜੇ ਦੇ ਪਿੱਛੇ ਹੈ।",
+        "text": "ਬਿੱਲੀ ਮੰਜੇ ਦੇ ਪਿੱਛੇ ਆ।",
         "en": "The cat is behind the bed.",
         "alt": {
-          "Phonetic": "billi manje de pichhe hai."
+          "Phonetic": "billi manje de pichhe aa."
         }
       },
       {
@@ -309,10 +312,10 @@
         }
       },
       {
-        "text": "ਬਗ਼ੀਚਾ ਬਹੁਤ ਵੱਡਾ ਹੈ।",
+        "text": "ਬਗ਼ੀਚਾ ਬਹੁਤ ਵੱਡਾ ਆ।",
         "en": "The garden is very big.",
         "alt": {
-          "Phonetic": "bagheechaa bahut vaddaa hai."
+          "Phonetic": "bagheechaa bahut vaddaa aa."
         }
       },
       {
@@ -323,17 +326,17 @@
         }
       },
       {
-        "text": "ਨਵਾਂ ਮੰਜਾ ਬਹੁਤ ਸੋਹਣਾ ਹੈ।",
+        "text": "ਨਵਾਂ ਮੰਜਾ ਬਹੁਤ ਸੋਹਣਾ ਆ।",
         "en": "The new bed is very nice.",
         "alt": {
-          "Phonetic": "navaan manjaa bahut sohnaa hai."
+          "Phonetic": "navaan manjaa bahut sohnaa aa."
         }
       },
       {
-        "text": "ਘਰ ਦੇ ਪਿੱਛੇ ਇੱਕ ਬਗ਼ੀਚਾ ਹੈ।",
+        "text": "ਘਰ ਦੇ ਪਿੱਛੇ ਇੱਕ ਬਗ਼ੀਚਾ ਆ।",
         "en": "There's a garden behind the house.",
         "alt": {
-          "Phonetic": "kàr de pichhe ikk bagheechaa hai."
+          "Phonetic": "kàr de pichhe ikk bagheechaa aa."
         }
       },
       {
@@ -351,7 +354,7 @@
         {
           "id": "n1",
           "speaker": "👧",
-          "line": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+          "line": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਆ!",
           "en": "My cat is lost!",
           "choices": [
             {
@@ -368,27 +371,30 @@
               "text": "ਬਹੁਤ ਵਧੀਆ!",
               "en": "Great!",
               "feedback": "A lost cat is not great!",
-              "recast": "ਵਧੀਆ ਨਹੀਂ! ਮੋਤੀ ਕਿੱਥੇ ਹੈ?",
-              "recast_en": "Not great! Where is Moti?",
+              "recast": "ਵਧੀਆ ਨਹੀਂ! ਮਾਨੋ ਕਿੱਥੇ ਆ?",
+              "recast_en": "Not great! Where is Maano?",
               "next": "n2",
               "alt": {
                 "Phonetic": "bahut vadhiaa!"
+              },
+              "recast_alt": {
+                "Phonetic": "vadhiaa nahin! Maano kitthe aa?"
               }
             },
             {
               "fit": "no",
-              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਆ?",
               "en": "How much is this?",
               "feedback": "She is worried about her cat.",
               "next": "n1",
               "alt": {
-                "Phonetic": "eh kinne daa hai?"
+                "Phonetic": "eh kinne daa aa?"
               }
             }
           ],
           "visual": "🐈❓",
           "alt": {
-            "Phonetic": "meri billi guaach gai hai!"
+            "Phonetic": "meri billi guaach gayi aa!"
           }
         },
         {
@@ -416,16 +422,19 @@
               "next": "n3",
               "alt": {
                 "Phonetic": "manjaa hethaan?"
+              },
+              "recast_alt": {
+                "Phonetic": "manje hethaan? haan, labbiaa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+              "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
               "en": "I'm tired.",
               "feedback": "Help her look!",
               "next": "n2",
               "alt": {
-                "Phonetic": "main thakk giaa haan."
+                "Phonetic": "main thakk giaa aan."
               }
             }
           ],
@@ -437,7 +446,7 @@
         {
           "id": "n3",
           "speaker": "👧",
-          "line": "ਹਾਂ, ਮੰਜੇ ਹੇਠਾਂ ਵੀ ਨਹੀਂ ਹੈ।",
+          "line": "ਹਾਂ, ਮੰਜੇ ਹੇਠਾਂ ਵੀ ਨਹੀਂ ਆ।",
           "en": "Yes, she isn't under the bed either.",
           "choices": [
             {
@@ -460,18 +469,18 @@
             },
             {
               "fit": "no",
-              "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+              "text": "ਸਟੇਸ਼ਨ ਕਿੱਦਾਂ ਜਾਈਏ?",
               "en": "How do we get to the station?",
               "feedback": "You are looking for the cat.",
               "next": "n3",
               "alt": {
-                "Phonetic": "station kiven jaaiye?"
+                "Phonetic": "station kiddaan jaaiye?"
               }
             }
           ],
           "visual": "🛏️🚫",
           "alt": {
-            "Phonetic": "haan, manje hethaan vi nahin hai."
+            "Phonetic": "haan, manje hethaan vi nahin aa."
           }
         },
         {
@@ -499,6 +508,9 @@
               "next": "n5",
               "alt": {
                 "Phonetic": "pataa nahin."
+              },
+              "recast_alt": {
+                "Phonetic": "pataa nahin? daadaa ji nu phone kariye?"
               }
             },
             {
@@ -520,8 +532,8 @@
         {
           "id": "n5",
           "speaker": "👧",
-          "line": "ਦਾਦਾ ਜੀ! … ਮੋਤੀ ਦਾਦਾ ਜੀ ਦੇ ਘਰ ਵਿੱਚ ਹੈ!",
-          "en": "Dadaji! … Moti is at Dadaji's house!",
+          "line": "ਦਾਦਾ ਜੀ! … ਮਾਨੋ ਦਾਦਾ ਜੀ ਦੇ ਘਰ ਵਿੱਚ ਆ!",
+          "en": "Dadaji! … Maano is at Dadaji's house!",
           "choices": [
             {
               "fit": "ok",
@@ -529,32 +541,32 @@
               "en": "Great! The cat is found!",
               "next": "n6",
               "alt": {
-                "Phonetic": "bahut vadhiaa! billi labb gai!"
+                "Phonetic": "bahut vadhiaa! billi labb gayi!"
               }
             },
             {
               "fit": "ok",
-              "text": "ਹੁਣ ਤੁਸੀਂ ਖ਼ੁਸ਼ ਹੋ!",
+              "text": "ਹੁਣ ਤੁਸੀਂ ਖ਼ੁਸ਼ ਓ!",
               "en": "Now you are happy!",
               "next": "n6",
               "alt": {
-                "Phonetic": "hun tusin khush ho!"
+                "Phonetic": "hun tusi khush o!"
               }
             },
             {
               "fit": "no",
-              "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+              "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਆ!",
               "en": "My cat is lost!",
               "feedback": "The cat is found!",
               "next": "n5",
               "alt": {
-                "Phonetic": "meri billi guaach gai hai!"
+                "Phonetic": "meri billi guaach gayi aa!"
               }
             }
           ],
           "visual": "👴🐈",
           "alt": {
-            "Phonetic": "daadaa ji! … Moti daadaa ji de kàr vich hai!"
+            "Phonetic": "daadaa ji! … Maano daadaa ji de kàr vich aa!"
           }
         },
         {
@@ -585,7 +597,7 @@
               "fit": "no",
               "text": "ਬਗ਼ੀਚੇ ਵਿੱਚ ਲੱਭੋ!",
               "en": "Look in the garden!",
-              "feedback": "Moti is found already.",
+              "feedback": "Maano is found already.",
               "next": "n6",
               "alt": {
                 "Phonetic": "bagheeche vich labbo!"
@@ -620,11 +632,11 @@
               },
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਲੱਭਦਾ ਹਾਂ, ਮੇਰੀ ਜਾਨ!",
+                "text": "ਮੈਂ ਲੱਭਦਾ ਆਂ, ਮੇਰੀ ਜਾਨ!",
                 "en": "I'll look, darling!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main labbdaa haan, meri jaan!"
+                  "Phonetic": "main labbdaa aan, meri jaan!"
                 }
               },
               {
@@ -698,7 +710,7 @@
           {
             "id": "n1",
             "speaker": "👵",
-            "line": "ਮੇਰੀ ਚਾਬੀ ਕਿੱਥੇ ਹੈ?",
+            "line": "ਮੇਰੀ ਚਾਬੀ ਕਿੱਥੇ ਆ?",
             "en": "Where is my key?",
             "choices": [
               {
@@ -732,13 +744,13 @@
             ],
             "visual": "🔑",
             "alt": {
-              "Phonetic": "meri chaabi kitthe hai?"
+              "Phonetic": "meri chaabi kitthe aa?"
             }
           },
           {
             "id": "n2",
             "speaker": "👵",
-            "line": "ਪਿੱਛੇ ਨਹੀਂ… ਹੇਠਾਂ ਹੈ!",
+            "line": "ਪਿੱਛੇ ਨਹੀਂ… ਹੇਠਾਂ ਆ!",
             "en": "Not behind… it is under!",
             "choices": [
               {
@@ -747,7 +759,7 @@
                 "en": "Found it! Great!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "labb gai! bahut vadhiaa!"
+                  "Phonetic": "labb gayi! bahut vadhiaa!"
                 }
               },
               {
@@ -772,7 +784,7 @@
             ],
             "visual": "⬇️🔑",
             "alt": {
-              "Phonetic": "pichhe nahin… hethaan hai!"
+              "Phonetic": "pichhe nahin… hethaan aa!"
             }
           }
         ],
@@ -797,10 +809,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+          "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਆ!",
           "en": "My cat is lost!",
           "alt": {
-            "Phonetic": "meri billi guaach gai hai!"
+            "Phonetic": "meri billi guaach gayi aa!"
           }
         }
       ],
@@ -817,18 +829,18 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਲੱਭਦਾ ਹੈ",
+          "text": "ਉਹ ਲੱਭਦਾ ਆ",
           "en": "he looks for (now)",
           "alt": {
-            "Phonetic": "oh labbdaa hai"
+            "Phonetic": "oh labbdaa aa"
           }
         },
         {
           "tag": "past",
-          "text": "ਉਸ ਨੇ ਲੱਭਿਆ",
+          "text": "ਉਹਨੇ ਲੱਭਿਆ",
           "en": "he looked for (before)",
           "alt": {
-            "Phonetic": "us ne labbiaa"
+            "Phonetic": "ohne labbiaa"
           }
         }
       ],

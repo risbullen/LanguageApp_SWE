@@ -2666,3 +2666,29 @@ button.primary:active, .option:active, .tile:active { transform: scale(0.97); }
 @media (prefers-reduced-motion: reduce) { .memory-hook { animation: none; } }
 /* drawings leave air inside their 64×64 frame: show them a little larger than an emoji next to them */
 .cue-pic .pic, .intro-pic .pic { width: 1.5em; height: 1.5em; }
+
+/* v0.18 answer cards: English first, picture small */
+.cue-enfirst { flex-direction: column-reverse; gap: 4px; }
+.cue-enfirst .cue-en { font-size: 1.2rem; font-weight: 700; line-height: 1.25; }
+.cue.cue-enfirst .cue-pic { font-size: 1.35rem; opacity: 0.85; }
+
+/* v0.18 build by voice */
+.say-instead { display: flex; flex-direction: column; align-items: center; gap: 4px; margin: 14px 0 4px; }
+.say-instead p { margin: 0; text-align: center; }
+
+/* v0.18 match pairs drag and drop */
+.match-item { touch-action: none; user-select: none; -webkit-user-select: none; }
+.match-ghost {
+  position: fixed;
+  z-index: 60;
+  transform: translate(-50%, -60%) rotate(-3deg);
+  pointer-events: none;
+  background: var(--surface);
+  border: 2px solid var(--accent);
+  border-radius: 14px;
+  padding: 8px 12px;
+  box-shadow: var(--shadow);
+  opacity: 0.95;
+  max-width: 60vw;
+}
+@media (prefers-reduced-motion: reduce) { .match-ghost { transform: translate(-50%, -60%); } }

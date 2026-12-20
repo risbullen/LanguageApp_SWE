@@ -16,17 +16,17 @@
       "pa03_vi",
       "pa03_bolda"
     ],
-    "tip": "Questions start with a question word: ਕੀ (what), ਕਿੱਥੋਂ (from where), ਕਿਵੇਂ (how). \"Not\" is ਨਹੀਂ and goes before the verb: ਮੈਂ ਪੰਜਾਬੀ ਨਹੀਂ ਬੋਲਦਾ.",
+    "tip": "Questions start with a question word: ਕੀ (what), ਕਿੱਥੋਂ (from where), ਕਿੱਦਾਂ (how; books write ਕਿਵੇਂ). \"Not\" is ਨਹੀਂ and goes before the verb: ਮੈਂ ਪੰਜਾਬੀ ਨਹੀਂ ਬੋਲਦਾ. Doaba sounds: ਵਿੱਚ is often just 'ch (ਘਰ'ਚ, kàr'ch), and a soft v can come out as b (ਵੀ → bi).",
     "tip_examples": [
       [
-        "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+        "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
         "What's your name?",
-        "tuhaadaa naam ki hai?"
+        "tuhaadaa naam ki aa?"
       ],
       [
-        "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+        "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
         "I'm from Sweden.",
-        "main Sweden ton haan."
+        "main Sweden ton aan."
       ],
       [
         "ਮੈਂ ਪੰਜਾਬੀ ਨਹੀਂ ਬੋਲਦਾ।",
@@ -36,17 +36,17 @@
     ],
     "combos": [
       {
-        "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+        "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
         "en": "Hello! What's your name?",
         "alt": {
-          "Phonetic": "sat sri akaal! tuhaadaa naam ki hai?"
+          "Phonetic": "sat sri akaal! tuhaadaa naam ki aa?"
         }
       },
       {
-        "text": "ਮੇਰਾ ਨਾਮ ਗੁਰਪ੍ਰੀਤ ਹੈ।",
+        "text": "ਮੇਰਾ ਨਾਮ ਗੁਰਪ੍ਰੀਤ ਆ।",
         "en": "My name is Gurpreet.",
         "alt": {
-          "Phonetic": "meraa naam Gurpreet hai."
+          "Phonetic": "meraa naam Gurpreet aa."
         }
       },
       {
@@ -57,17 +57,17 @@
         }
       },
       {
-        "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ, ਜੀ?",
+        "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ, ਜੀ?",
         "en": "Where are you from?",
         "alt": {
-          "Phonetic": "tusin kitthon ho, ji?"
+          "Phonetic": "tusi kitthon o, ji?"
         }
       },
       {
-        "text": "ਮੈਂ ਪੰਜਾਬ ਤੋਂ ਹਾਂ।",
+        "text": "ਮੈਂ ਪੰਜਾਬ ਤੋਂ ਆਂ।",
         "en": "I'm from Punjab.",
         "alt": {
-          "Phonetic": "main Punjab ton haan."
+          "Phonetic": "main Punjab ton aan."
         },
         "gloss": {
           "pairs": [
@@ -84,7 +84,7 @@
               "from"
             ],
             [
-              "ਹਾਂ",
+              "ਆਂ",
               "am"
             ]
           ],
@@ -97,10 +97,10 @@
         }
       },
       {
-        "text": "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।",
-        "en": "I live in Amritsar.",
+        "text": "ਮੈਂ ਜਲੰਧਰ ਵਿੱਚ ਰਹਿੰਦਾ ਆਂ।",
+        "en": "I live in Jalandhar.",
         "alt": {
-          "Phonetic": "main Amritsar vich rehndaa haan."
+          "Phonetic": "main Jalandhar vich rehndaa aan."
         },
         "gloss": {
           "pairs": [
@@ -109,15 +109,15 @@
               "I"
             ],
             [
-              "ਅੰਮ੍ਰਿਤਸਰ",
-              "Amritsar"
+              "ਜਲੰਧਰ",
+              "Jalandhar"
             ],
             [
               "ਵਿੱਚ",
               "in"
             ],
             [
-              "ਰਹਿੰਦਾ ਹਾਂ",
+              "ਰਹਿੰਦਾ ਆਂ",
               "live"
             ]
           ],
@@ -130,10 +130,10 @@
         }
       },
       {
-        "text": "ਤੁਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹੋ?",
+        "text": "ਤੁਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਓ?",
         "en": "Do you speak Punjabi?",
         "alt": {
-          "Phonetic": "tusin Punjabi bolde ho?"
+          "Phonetic": "tusi Punjabi bolde o?"
         }
       },
       {
@@ -177,38 +177,38 @@
         }
       },
       {
-        "text": "ਤੁਸੀਂ ਸਵੀਡਨ ਵਿੱਚ ਰਹਿੰਦੇ ਹੋ?",
+        "text": "ਤੁਸੀਂ ਸਵੀਡਨ ਵਿੱਚ ਰਹਿੰਦੇ ਓ?",
         "en": "Do you live in Sweden?",
         "alt": {
-          "Phonetic": "tusin Sweden vich rehnde ho?"
+          "Phonetic": "tusi Sweden vich rehnde o?"
         }
       },
       {
-        "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ, ਤੇ ਤੁਸੀਂ?",
+        "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ, ਤੇ ਤੁਸੀਂ?",
         "en": "I'm from Sweden, and you?",
         "alt": {
-          "Phonetic": "main Sweden ton haan, te tusin?"
+          "Phonetic": "main Sweden ton aan, te tusi?"
         }
       },
       {
-        "text": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ। ਸ਼ੁਕਰੀਆ!",
+        "text": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਆ। ਸ਼ੁਕਰੀਆ!",
         "en": "My name is Simran. Thanks!",
         "alt": {
-          "Phonetic": "meraa naam Simran hai. shukriaa!"
+          "Phonetic": "meraa naam Simran aa. shukriaa!"
         }
       },
       {
-        "text": "ਮੈਂ ਵੀ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+        "text": "ਮੈਂ ਵੀ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
         "en": "I'm from Sweden too.",
         "alt": {
-          "Phonetic": "main vi Sweden ton haan."
+          "Phonetic": "main vi Sweden ton aan."
         }
       },
       {
-        "text": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ, ਜੀ।",
+        "text": "ਮੈਂ ਵੀ ਠੀਕ ਆਂ, ਜੀ।",
         "en": "I'm fine too.",
         "alt": {
-          "Phonetic": "main vi theek haan, ji."
+          "Phonetic": "main vi theek aan, ji."
         }
       },
       {
@@ -226,70 +226,76 @@
         {
           "id": "n1",
           "speaker": "👵",
-          "line": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+          "line": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
           "en": "What's your name?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਆ।",
               "en": "My name is Arjun.",
               "next": "n2",
               "alt": {
-                "Phonetic": "meraa naam Arjun hai."
+                "Phonetic": "meraa naam Arjun aa."
               }
             },
             {
               "fit": "meh",
               "text": "ਅਰਜੁਨ।",
               "en": "Arjun.",
-              "feedback": "Use the whole sentence: ਮੇਰਾ ਨਾਮ … ਹੈ.",
-              "recast": "ਤੁਹਾਡਾ ਨਾਮ ਅਰਜੁਨ ਹੈ?",
+              "feedback": "Use the whole sentence: ਮੇਰਾ ਨਾਮ … ਆ.",
+              "recast": "ਤੁਹਾਡਾ ਨਾਮ ਅਰਜੁਨ ਆ?",
               "recast_en": "Your name is Arjun?",
               "next": "n2",
               "alt": {
                 "Phonetic": "Arjun."
+              },
+              "recast_alt": {
+                "Phonetic": "tuhaadaa naam Arjun aa?"
               }
             },
             {
               "fit": "no",
-              "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+              "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ?",
               "en": "Where are you from?",
               "feedback": "She asked your name.",
               "next": "n1",
               "alt": {
-                "Phonetic": "tusin kitthon ho?"
+                "Phonetic": "tusi kitthon o?"
               }
             }
           ],
           "alt": {
-            "Phonetic": "tuhaadaa naam ki hai?"
+            "Phonetic": "tuhaadaa naam ki aa?"
           }
         },
         {
           "id": "n2",
           "speaker": "👵",
-          "line": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+          "line": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ?",
           "en": "Where are you from?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
               "en": "I'm from Sweden.",
               "next": "n3",
               "alt": {
-                "Phonetic": "main Sweden ton haan."
+                "Phonetic": "main Sweden ton aan."
               }
             },
             {
               "fit": "meh",
-              "text": "ਮੈਂ ਸਵੀਡਨ ਵਿੱਚ ਹਾਂ।",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਵਿੱਚ ਆਂ।",
               "en": "I am in Sweden.",
               "feedback": "From = ਤੋਂ (ton).",
               "recast": "ਸਵੀਡਨ ਤੋਂ? ਵਧੀਆ!",
               "recast_en": "From Sweden? Nice!",
               "next": "n3",
               "alt": {
-                "Phonetic": "main Sweden vich haan."
+                "Phonetic": "main Sweden vich aan."
+              },
+              "recast_alt": {
+                "Phonetic": "Sweden ton? vadhiaa!"
               }
             },
             {
@@ -304,7 +310,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "tusin kitthon ho?"
+            "Phonetic": "tusi kitthon o?"
           }
         },
         {
@@ -324,21 +330,21 @@
             },
             {
               "fit": "ok",
-              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ, ਬੀਜੀ!",
+              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਆ, ਬੀਜੀ!",
               "en": "My name is Arjun, Biji!",
               "next": null,
               "alt": {
-                "Phonetic": "meraa naam Arjun hai, Biji!"
+                "Phonetic": "meraa naam Arjun aa, Biji!"
               }
             },
             {
               "fit": "no",
-              "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+              "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
               "en": "What's your name?",
               "feedback": "You already know her name.",
               "next": "n3",
               "alt": {
-                "Phonetic": "tuhaadaa naam ki hai?"
+                "Phonetic": "tuhaadaa naam ki aa?"
               }
             }
           ],
@@ -356,26 +362,26 @@
           {
             "id": "n1",
             "speaker": "👩",
-            "line": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+            "line": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
             "en": "What's your name?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+                "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਆ।",
                 "en": "My name is Arjun.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "meraa naam Arjun hai."
+                  "Phonetic": "meraa naam Arjun aa."
                 }
               },
               {
                 "fit": "no",
-                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
                 "en": "What's your name?",
                 "feedback": "Say your name first.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "tuhaadaa naam ki hai?"
+                  "Phonetic": "tuhaadaa naam ki aa?"
                 }
               },
               {
@@ -390,13 +396,13 @@
               }
             ],
             "alt": {
-              "Phonetic": "tuhaadaa naam ki hai?"
+              "Phonetic": "tuhaadaa naam ki aa?"
             }
           },
           {
             "id": "n2",
             "speaker": "👩",
-            "line": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ।",
+            "line": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਆ।",
             "en": "My name is Simran.",
             "choices": [
               {
@@ -419,17 +425,17 @@
               },
               {
                 "fit": "no",
-                "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+                "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਆ।",
                 "en": "My name is Arjun.",
                 "feedback": "That answers \"What's your name?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "meraa naam Arjun hai."
+                  "Phonetic": "meraa naam Arjun aa."
                 }
               }
             ],
             "alt": {
-              "Phonetic": "meraa naam Simran hai."
+              "Phonetic": "meraa naam Simran aa."
             }
           }
         ],
@@ -447,49 +453,52 @@
           {
             "id": "n1",
             "speaker": "👴",
-            "line": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+            "line": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ?",
             "en": "Where are you from?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+                "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
                 "en": "I'm from Sweden.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main Sweden ton haan."
+                  "Phonetic": "main Sweden ton aan."
                 }
               },
               {
                 "fit": "meh",
-                "text": "ਮੈਂ ਸਵੀਡਨ ਹਾਂ।",
+                "text": "ਮੈਂ ਸਵੀਡਨ ਆਂ।",
                 "en": "I am Sweden.",
                 "feedback": "From = ਤੋਂ (ton), after the place.",
                 "recast": "ਸਵੀਡਨ ਤੋਂ? ਬਹੁਤ ਵਧੀਆ!",
                 "recast_en": "From Sweden? Great!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main Sweden haan."
+                  "Phonetic": "main Sweden aan."
+                },
+                "recast_alt": {
+                  "Phonetic": "Sweden ton? bahut vadhiaa!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਠੀਕ ਹਾਂ।",
+                "text": "ਮੈਂ ਠੀਕ ਆਂ।",
                 "en": "I'm fine.",
                 "feedback": "He asked where you are from.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "main theek haan."
+                  "Phonetic": "main theek aan."
                 }
               }
             ],
             "alt": {
-              "Phonetic": "tusin kitthon ho?"
+              "Phonetic": "tusi kitthon o?"
             }
           },
           {
             "id": "n2",
             "speaker": "👴",
-            "line": "ਤੁਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹੋ?",
+            "line": "ਤੁਸੀਂ ਪੰਜਾਬੀ ਬੋਲਦੇ ਓ?",
             "en": "Do you speak Punjabi?",
             "choices": [
               {
@@ -503,26 +512,26 @@
               },
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।",
+                "text": "ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਆਂ।",
                 "en": "I speak a little Punjabi.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "main thorhi Punjabi boldaa haan."
+                  "Phonetic": "main thorhi Punjabi boldaa aan."
                 }
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+                "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
                 "en": "I'm from Sweden.",
                 "feedback": "That answers \"Where are you from?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main Sweden ton haan."
+                  "Phonetic": "main Sweden ton aan."
                 }
               }
             ],
             "alt": {
-              "Phonetic": "tusin Punjabi bolde ho?"
+              "Phonetic": "tusi Punjabi bolde o?"
             }
           }
         ],
@@ -547,10 +556,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+          "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
           "en": "What's your name?",
           "alt": {
-            "Phonetic": "tuhaadaa naam ki hai?"
+            "Phonetic": "tuhaadaa naam ki aa?"
           }
         }
       ],
@@ -566,10 +575,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਹੈ।",
+          "text": "ਮੇਰਾ ਨਾਮ ਸਿਮਰਨ ਆ।",
           "en": "My name is Simran.",
           "alt": {
-            "Phonetic": "meraa naam Simran hai."
+            "Phonetic": "meraa naam Simran aa."
           }
         }
       ],
@@ -602,10 +611,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+          "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ?",
           "en": "Where are you from?",
           "alt": {
-            "Phonetic": "tusin kitthon ho?"
+            "Phonetic": "tusi kitthon o?"
           }
         }
       ]
@@ -617,14 +626,14 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+          "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
           "en": "I'm from Sweden.",
           "alt": {
-            "Phonetic": "main Sweden ton haan."
+            "Phonetic": "main Sweden ton aan."
           }
         }
       ],
-      "note": "ਤੋਂ (ton) = from. ਮੈਂ ਪੰਜਾਬ ਤੋਂ ਹਾਂ = I'm from Punjab."
+      "note": "ਤੋਂ (ton) = from. ਮੈਂ ਪੰਜਾਬ ਤੋਂ ਆਂ = I'm from Punjab."
     },
     {
       "id": "pa03_rehnda",
@@ -633,10 +642,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਂ ਸਵੀਡਨ ਵਿੱਚ ਰਹਿੰਦਾ ਹਾਂ।",
+          "text": "ਮੈਂ ਸਵੀਡਨ ਵਿੱਚ ਰਹਿੰਦਾ ਆਂ।",
           "en": "I live in Sweden. (a man)",
           "alt": {
-            "Phonetic": "main Sweden vich rehndaa haan."
+            "Phonetic": "main Sweden vich rehndaa aan."
           }
         }
       ],
@@ -649,7 +658,7 @@
         "ਰਹਾਂਗਾ",
         "ਰਹਾਂਗੀ"
       ],
-      "note": "A woman says ਰਹਿੰਦੀ ਹਾਂ (rehndi haan). ਵਿੱਚ = in."
+      "note": "A woman says ਰਹਿੰਦੀ ਆਂ (rehndi aan). ਵਿੱਚ = in, often said 'ch."
     },
     {
       "id": "pa03_vi",
@@ -675,10 +684,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।",
+          "text": "ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਆਂ।",
           "en": "I speak a little Punjabi. (a man)",
           "alt": {
-            "Phonetic": "main thorhi Punjabi boldaa haan."
+            "Phonetic": "main thorhi Punjabi boldaa aan."
           }
         }
       ],
@@ -687,7 +696,7 @@
         "ਬੋਲਦੇ",
         "ਪੰਜਾਬੀ"
       ],
-      "note": "A woman says ਬੋਲਦੀ ਹਾਂ (boldi haan)."
+      "note": "A woman says ਬੋਲਦੀ ਆਂ (boldi aan)."
     }
   ]
 }

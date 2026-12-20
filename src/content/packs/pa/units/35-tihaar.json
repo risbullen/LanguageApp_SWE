@@ -21,7 +21,7 @@
       [
         "ਦੀਵਾਲੀ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
         "Happy Diwali!",
-        "divaali diaan lakkh lakkh vadaaiaan!"
+        "divaali diaan lakkh lakkh vadhaaiaan!"
       ],
       [
         "ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਸਿਰ ਢੱਕ ਲਓ ਜੀ।",
@@ -34,14 +34,14 @@
         "text": "ਦੀਵਾਲੀ ਦੀਆਂ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
         "en": "Happy Diwali!",
         "alt": {
-          "Phonetic": "divaali diaan lakkh lakkh vadaaiaan!"
+          "Phonetic": "divaali diaan lakkh lakkh vadhaaiaan!"
         }
       },
       {
         "text": "ਲੋਹੜੀ ਦੀਆਂ ਵਧਾਈਆਂ, ਪਾਪਾ ਜੀ!",
         "en": "Happy Lohri, Papa ji!",
         "alt": {
-          "Phonetic": "lohri diaan vadaaiaan, Papa ji!"
+          "Phonetic": "lohri diaan vadhaaiaan, Papa ji!"
         }
       },
       {
@@ -108,52 +108,52 @@
         }
       },
       {
-        "text": "ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+        "text": "ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਆ!",
         "en": "The langar is delicious!",
         "alt": {
-          "Phonetic": "langar bahut suaad hai!"
+          "Phonetic": "langar bahut suaad aa!"
         }
       },
       {
-        "text": "ਮਠਿਆਈ ਲਓ ਜੀ, ਦੀਵਾਲੀ ਹੈ!",
+        "text": "ਮਠਿਆਈ ਲਓ ਜੀ, ਦੀਵਾਲੀ ਆ!",
         "en": "Have some sweets, it's Diwali!",
         "alt": {
-          "Phonetic": "mathiaai lao ji, divaali hai!"
+          "Phonetic": "mathiaai lao ji, divaali aa!"
         }
       },
       {
-        "text": "ਮਠਿਆਈ ਬਹੁਤ ਮਿੱਠੀ ਹੈ!",
+        "text": "ਮਠਿਆਈ ਬਹੁਤ ਮਿੱਠੀ ਆ!",
         "en": "The sweets are very sweet!",
         "alt": {
-          "Phonetic": "mathiaai bahut mitthi hai!"
+          "Phonetic": "mathiaai bahut mitthi aa!"
         }
       },
       {
-        "text": "ਅੱਜ ਲੋਹੜੀ ਹੈ!",
+        "text": "ਅੱਜ ਲੋਹੜੀ ਆ!",
         "en": "Today is Lohri!",
         "alt": {
-          "Phonetic": "ajj lohri hai!"
+          "Phonetic": "ajj lohri aa!"
         }
       },
       {
-        "text": "ਲੰਗਰ ਵਿੱਚ ਰੋਟੀ ਤੇ ਦਾਲ ਹੈ।",
+        "text": "ਲੰਗਰ ਵਿੱਚ ਰੋਟੀ ਤੇ ਦਾਲ ਆ।",
         "en": "There's roti and daal at the langar.",
         "alt": {
-          "Phonetic": "langar vich roti te daal hai."
+          "Phonetic": "langar vich roti te daal aa."
         }
       },
       {
         "text": "ਤੁਹਾਨੂੰ ਵੀ ਵਧਾਈਆਂ!",
         "en": "Happy festival to you too!",
         "alt": {
-          "Phonetic": "tuhaanu vi vadaaiaan!"
+          "Phonetic": "tuhaanu vi vadhaaiaan!"
         }
       },
       {
-        "text": "ਲੋਹੜੀ ਤੇ ਬਹੁਤ ਠੰਢ ਹੈ!",
+        "text": "ਲੋਹੜੀ ਤੇ ਬਹੁਤ ਠੰਢ ਆ!",
         "en": "It's very cold at Lohri!",
         "alt": {
-          "Phonetic": "lohri te bahut thandh hai!"
+          "Phonetic": "lohri te bahut thand aa!"
         }
       },
       {
@@ -193,7 +193,7 @@
               "en": "Happy Diwali to you too, Papa ji!",
               "next": "n2",
               "alt": {
-                "Phonetic": "tuhaanu vi vadaaiaan, Papa ji!"
+                "Phonetic": "tuhaanu vi vadhaaiaan, Papa ji!"
               }
             },
             {
@@ -206,6 +206,9 @@
               "recast_en": "And to you too, dear!",
               "alt": {
                 "Phonetic": "tànnvaad."
+              },
+              "recast_alt": {
+                "Phonetic": "tuhaanu vi vadhaaiaan, putt!"
               }
             },
             {
@@ -221,7 +224,7 @@
           ],
           "visual": "🪔",
           "alt": {
-            "Phonetic": "divaali diaan lakkh lakkh vadaaiaan, putt!"
+            "Phonetic": "divaali diaan lakkh lakkh vadhaaiaan, putt!"
           }
         },
         {
@@ -232,20 +235,20 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਬਹੁਤ ਸੁਆਦ ਆ!",
               "en": "Thank you, Mummy ji! Delicious!",
               "next": "n3",
               "alt": {
-                "Phonetic": "tànnvaad Mummy ji! bahut suaad hai!"
+                "Phonetic": "tànnvaad Mummy ji! bahut suaad aa!"
               }
             },
             {
               "fit": "ok",
-              "text": "ਥੋੜ੍ਹੀ ਜੀ, ਧੰਨਵਾਦ।",
-              "en": "Just a little, thank you.",
+              "text": "ਬੱਸ ਥੋੜ੍ਹੀ ਜੀ।",
+              "en": "Just a little, please.",
               "next": "n3",
               "alt": {
-                "Phonetic": "thorhi ji, tànnvaad."
+                "Phonetic": "bass thorhi ji."
               }
             },
             {
@@ -289,6 +292,9 @@
               "recast_en": "Yes? Let's go, then!",
               "alt": {
                 "Phonetic": "haan."
+              },
+              "recast_alt": {
+                "Phonetic": "haan ji? challo, challo!"
               }
             },
             {
@@ -331,17 +337,20 @@
               "recast_en": "Yes, please cover your head.",
               "alt": {
                 "Phonetic": "sir?"
+              },
+              "recast_alt": {
+                "Phonetic": "haan, sir tàkk lao ji."
               }
             },
             {
               "fit": "no",
-              "text": "ਤੂੰ ਠੀਕ ਹੈਂ?",
+              "text": "ਤੂੰ ਠੀਕ ਆਂ?",
               "en": "You OK?",
               "next": "n4",
               "feedback": "ਤੂੰ is for children. She gave you advice: say yes, thank you.",
               "register": "intimate",
               "alt": {
-                "Phonetic": "toon theek hain?"
+                "Phonetic": "toon theek aan?"
               }
             }
           ],
@@ -353,16 +362,16 @@
         {
           "id": "n5",
           "speaker": "👩",
-          "line": "ਲੰਗਰ ਕਿਵੇਂ ਹੈ?",
+          "line": "ਲੰਗਰ ਕਿੱਦਾਂ ਆ?",
           "en": "How's the langar?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਬਹੁਤ ਸੁਆਦ ਹੈ! ਦਾਲ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+              "text": "ਬਹੁਤ ਸੁਆਦ ਆ! ਦਾਲ ਬਹੁਤ ਵਧੀਆ ਆ।",
               "en": "Delicious! The daal is very good.",
               "next": "n6",
               "alt": {
-                "Phonetic": "bahut suaad hai! daal bahut vadhiaa hai."
+                "Phonetic": "bahut suaad aa! daal bahut vadhiaa aa."
               }
             },
             {
@@ -370,11 +379,14 @@
               "text": "ਲੰਗਰ ਸੁਆਦ।",
               "en": "Langar tasty.",
               "next": "n6",
-              "feedback": "Make it a sentence: ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਹੈ.",
-              "recast": "ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਹੈ? ਹਾਂ!",
+              "feedback": "Make it a sentence: ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਆ.",
+              "recast": "ਲੰਗਰ ਬਹੁਤ ਸੁਆਦ ਆ? ਹਾਂ!",
               "recast_en": "The langar is delicious? Yes!",
               "alt": {
                 "Phonetic": "langar suaad."
+              },
+              "recast_alt": {
+                "Phonetic": "langar bahut suaad aa? haan!"
               }
             },
             {
@@ -390,22 +402,22 @@
           ],
           "visual": "🍛",
           "alt": {
-            "Phonetic": "langar kiven hai?"
+            "Phonetic": "langar kiddaan aa?"
           }
         },
         {
           "id": "n6",
           "speaker": "👨‍🦳",
-          "line": "ਦੀਵਾਲੀ ਬਹੁਤ ਵਧੀਆ ਹੈ, ਪੁੱਤ!",
+          "line": "ਦੀਵਾਲੀ ਬਹੁਤ ਵਧੀਆ ਆ, ਪੁੱਤ!",
           "en": "Diwali is wonderful, dear!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ! ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਹਾਂ।",
+              "text": "ਹਾਂ ਜੀ! ਮੈਂ ਬਹੁਤ ਖ਼ੁਸ਼ ਆਂ।",
               "en": "Yes! I'm very happy.",
               "next": null,
               "alt": {
-                "Phonetic": "haan ji! main bahut khush haan."
+                "Phonetic": "haan ji! main bahut khush aan."
               }
             },
             {
@@ -414,7 +426,7 @@
               "en": "Yes, a very happy Diwali!",
               "next": null,
               "alt": {
-                "Phonetic": "haan ji, lakkh lakkh vadaaiaan!"
+                "Phonetic": "haan ji, lakkh lakkh vadhaaiaan!"
               }
             },
             {
@@ -424,12 +436,12 @@
               "next": "n6",
               "feedback": "Enjoy the festival!",
               "alt": {
-                "Phonetic": "mainu neend nahin aai."
+                "Phonetic": "mainu neend nahin aayi."
               }
             }
           ],
           "alt": {
-            "Phonetic": "divaali bahut vadhiaa hai, putt!"
+            "Phonetic": "divaali bahut vadhiaa aa, putt!"
           }
         }
       ]
@@ -442,7 +454,7 @@
           {
             "id": "n1",
             "speaker": "👵",
-            "line": "ਅੱਜ ਦੀਵਾਲੀ ਹੈ, ਪੁੱਤ!",
+            "line": "ਅੱਜ ਦੀਵਾਲੀ ਆ, ਪੁੱਤ!",
             "en": "Today is Diwali, dear!",
             "choices": [
               {
@@ -451,7 +463,7 @@
                 "en": "Happy Diwali, Biji!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "divaali diaan vadaaiaan, Biji!"
+                  "Phonetic": "divaali diaan vadhaaiaan, Biji!"
                 }
               },
               {
@@ -464,6 +476,9 @@
                 "recast_en": "Yes, happy Diwali!",
                 "alt": {
                   "Phonetic": "divaali!"
+                },
+                "recast_alt": {
+                  "Phonetic": "haan, divaali diaan vadhaaiaan!"
                 }
               },
               {
@@ -473,13 +488,13 @@
                 "next": "n1",
                 "feedback": "Wish her a happy Diwali!",
                 "alt": {
-                  "Phonetic": "mainu neend nahin aai."
+                  "Phonetic": "mainu neend nahin aayi."
                 }
               }
             ],
             "visual": "🪔",
             "alt": {
-              "Phonetic": "ajj divaali hai, putt!"
+              "Phonetic": "ajj divaali aa, putt!"
             }
           },
           {
@@ -506,7 +521,10 @@
                 "recast": "ਹਾਂ, ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
                 "recast_en": "Yes, many happy wishes!",
                 "alt": {
-                  "Phonetic": "vadaaiaan."
+                  "Phonetic": "vadhaaiaan."
+                },
+                "recast_alt": {
+                  "Phonetic": "haan, lakkh lakkh vadhaaiaan!"
                 }
               },
               {
@@ -521,22 +539,22 @@
               }
             ],
             "alt": {
-              "Phonetic": "tuhaanu vi vadaaiaan! jeonde raho."
+              "Phonetic": "tuhaanu vi vadhaaiaan! jeonde raho."
             }
           },
           {
             "id": "n3",
             "speaker": "👵",
-            "line": "ਬੱਚੇ ਖ਼ੁਸ਼ ਹਨ?",
+            "line": "ਬੱਚੇ ਖ਼ੁਸ਼ ਨੇ?",
             "en": "Are the children happy?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ!",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਖ਼ੁਸ਼ ਨੇ!",
                 "en": "Yes, very happy!",
                 "next": "n4",
                 "alt": {
-                  "Phonetic": "haan ji, bahut khush han!"
+                  "Phonetic": "haan ji, bahut khush ne!"
                 }
               },
               {
@@ -544,11 +562,14 @@
                 "text": "ਖ਼ੁਸ਼।",
                 "en": "Happy.",
                 "next": "n4",
-                "feedback": "Make it a sentence: ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ.",
-                "recast": "ਬਹੁਤ ਖ਼ੁਸ਼ ਹਨ? ਬਹੁਤ ਵਧੀਆ!",
+                "feedback": "Make it a sentence: ਬਹੁਤ ਖ਼ੁਸ਼ ਨੇ.",
+                "recast": "ਬਹੁਤ ਖ਼ੁਸ਼ ਨੇ? ਬਹੁਤ ਵਧੀਆ!",
                 "recast_en": "Very happy? Wonderful!",
                 "alt": {
                   "Phonetic": "khush."
+                },
+                "recast_alt": {
+                  "Phonetic": "bahut khush ne? bahut vadhiaa!"
                 }
               },
               {
@@ -563,13 +584,13 @@
               }
             ],
             "alt": {
-              "Phonetic": "bachche khush han?"
+              "Phonetic": "bachche khush ne?"
             }
           },
           {
             "id": "n4",
             "speaker": "👵",
-            "line": "ਬਹੁਤ ਵਧੀਆ! ਦੀਵਾਲੀ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+            "line": "ਬਹੁਤ ਵਧੀਆ! ਦੀਵਾਲੀ ਬਹੁਤ ਵਧੀਆ ਆ।",
             "en": "Wonderful! Diwali is lovely.",
             "choices": [
               {
@@ -587,7 +608,7 @@
                 "en": "Many happy wishes, Biji!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "lakkh lakkh vadaaiaan, Biji!"
+                  "Phonetic": "lakkh lakkh vadhaaiaan, Biji!"
                 }
               },
               {
@@ -602,7 +623,7 @@
               }
             ],
             "alt": {
-              "Phonetic": "bahut vadhiaa! divaali bahut vadhiaa hai."
+              "Phonetic": "bahut vadhiaa! divaali bahut vadhiaa aa."
             }
           }
         ],
@@ -641,6 +662,9 @@
                 "recast_en": "Yes, sweets! Have some.",
                 "alt": {
                   "Phonetic": "mathiaai."
+                },
+                "recast_alt": {
+                  "Phonetic": "haan, mathiaai! lao ji."
                 }
               },
               {
@@ -662,7 +686,7 @@
           {
             "id": "n2",
             "speaker": "👩‍🦳",
-            "line": "ਹੋਰ ਲਓ ਜੀ! ਦੀਵਾਲੀ ਹੈ!",
+            "line": "ਹੋਰ ਲਓ ਜੀ! ਦੀਵਾਲੀ ਆ!",
             "en": "Have more! It's Diwali!",
             "choices": [
               {
@@ -676,11 +700,11 @@
               },
               {
                 "fit": "ok",
-                "text": "ਥੋੜ੍ਹੀ ਹੋਰ, ਧੰਨਵਾਦ!",
-                "en": "A little more, thank you!",
+                "text": "ਥੋੜ੍ਹੀ ਹੋਰ ਜੀ!",
+                "en": "A little more, please!",
                 "next": "n3",
                 "alt": {
-                  "Phonetic": "thorhi hor, tànnvaad!"
+                  "Phonetic": "thorhi hor ji!"
                 }
               },
               {
@@ -695,22 +719,22 @@
               }
             ],
             "alt": {
-              "Phonetic": "hor lao ji! divaali hai!"
+              "Phonetic": "hor lao ji! divaali aa!"
             }
           },
           {
             "id": "n3",
             "speaker": "👩‍🦳",
-            "line": "ਮਠਿਆਈ ਮਿੱਠੀ ਹੈ?",
+            "line": "ਮਠਿਆਈ ਮਿੱਠੀ ਆ?",
             "en": "Are the sweets sweet?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਮਿੱਠੀ ਹੈ!",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਮਿੱਠੀ ਆ!",
                 "en": "Yes, very sweet!",
                 "next": "n4",
                 "alt": {
-                  "Phonetic": "haan ji, bahut mitthi hai!"
+                  "Phonetic": "haan ji, bahut mitthi aa!"
                 }
               },
               {
@@ -718,26 +742,29 @@
                 "text": "ਮਿੱਠੀ।",
                 "en": "Sweet.",
                 "next": "n4",
-                "feedback": "Make it a sentence: ਬਹੁਤ ਮਿੱਠੀ ਹੈ.",
-                "recast": "ਬਹੁਤ ਮਿੱਠੀ ਹੈ? ਹਾਂ!",
+                "feedback": "Make it a sentence: ਬਹੁਤ ਮਿੱਠੀ ਆ.",
+                "recast": "ਬਹੁਤ ਮਿੱਠੀ ਆ? ਹਾਂ!",
                 "recast_en": "Very sweet? Yes!",
                 "alt": {
                   "Phonetic": "mitthi."
+                },
+                "recast_alt": {
+                  "Phonetic": "bahut mitthi aa? haan!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+                "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
                 "en": "I'm tired.",
                 "next": "n3",
                 "feedback": "She asked about the sweets.",
                 "alt": {
-                  "Phonetic": "main thakk giaa haan."
+                  "Phonetic": "main thakk giaa aan."
                 }
               }
             ],
             "alt": {
-              "Phonetic": "mathiaai mitthi hai?"
+              "Phonetic": "mathiaai mitthi aa?"
             }
           },
           {
@@ -757,11 +784,11 @@
               },
               {
                 "fit": "ok",
-                "text": "ਧੰਨਵਾਦ ਜੀ! ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
-                "en": "Thank you! Happy Diwali!",
+                "text": "ਤੁਹਾਨੂੰ ਵੀ ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
+                "en": "Happy Diwali to you too!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tànnvaad ji! lakkh lakkh vadaaiaan!"
+                  "Phonetic": "tuhaanu vi lakkh lakkh vadhaaiaan!"
                 }
               },
               {
@@ -776,7 +803,7 @@
               }
             ],
             "alt": {
-              "Phonetic": "divaali diaan vadaaiaan, putt!"
+              "Phonetic": "divaali diaan vadhaaiaan, putt!"
             }
           }
         ],
@@ -800,7 +827,7 @@
           "text": "ਲੱਖ ਲੱਖ ਵਧਾਈਆਂ!",
           "en": "Many congratulations! / Happy festival!",
           "alt": {
-            "Phonetic": "lakkh lakkh vadaaiaan!"
+            "Phonetic": "lakkh lakkh vadhaaiaan!"
           }
         }
       ],

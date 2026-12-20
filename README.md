@@ -28,11 +28,11 @@ English-style spelling (ਘਰ → *kàr*, the grave accent marks the low tone),
 
 | Phase | Course | Units |
 |---|---|---|
-| 1 · Survival | 🌱 Pehle kadam | Sat sri akaal! · Ki haal hai? · Meraa naam · Chaah · Samajh nahin aayi |
+| 1 · Survival | 🌱 Pehle kadam | Sat sri akaal! · Ki haal aa? · Meraa naam · Chaah · Samajh nahin aayi |
 | 2 · Daily life | 🏡 Rozaana zindagi | Ghar vich · Plan · Raah · Bazaar · Mummy ji de ghar · Roop badlo (say the forms: gender and number) |
 | 3 · Stories | 📖 Kahaaniaan | Kallh (the past with ਨੇ) · Simran da din · Gurpreet di bas · Jasleen di billi (100-word stories) |
-| 4 · News & talk | 📰 Khabraan te gall-baat | Khabraan (fog in Punjab) · Daftar vich · Mazedaar shabad · Tameez (good manners) · Tuhaadaa ki khiaal hai? (open talk) |
-| Family (after Phase 1) | 👨‍👩‍👧 Ghar di gall-baat | Pairin painaa · Roti vele · Sehat kiven hai? · Parivaar di khabar · Phone te · Tihaar te gurduaaraa |
+| 4 · News & talk | 📰 Khabraan te gall-baat | Khabraan (fog in Punjab) · Daftar vich · Mazedaar shabad · Tameez (good manners) · Tuhaadaa ki khiaal aa? (open talk) |
+| Family (after Phase 1) | 👨‍👩‍👧 Ghar di gall-baat | Pairin painaa · Roti vele · Sehat kiddaan aa? · Parivaar di khabar · Phone te · Tihaar te gurduaaraa |
 | Bonus | ✍️ Read Gurmukhi | the script course: 10 letters, the vowel signs, first words to read |
 | Shop | 🎵 Bachchiaan de geet | two children's songs |
 
@@ -59,13 +59,25 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | **No hearts, no streaks** | Mistakes never lock you out. Light XP/levels; activity shown as active days in the last 30, not a streak |
 | **Script-aware typography** | Gurmukhi with its own line height from the research |
 
+## What's new in v0.18: spoken Doabi
+- **Punjabi now sounds like Doaba** (Jalandhar, Hoshiarpur and the diaspora) instead of textbook Punjabi, after a native speaker's review. What you read, hear and say is the same:
+  - ਹੈ → ਆ, ਹਨ → ਨੇ, ਮੈਂ … ਹਾਂ → ਆਂ, ਤੁਸੀਂ … ਹੋ → ਓ, ਕਿਵੇਂ → ਕਿੱਦਾਂ, ਇਸ ਦਾ → ਇਹਦਾ, ਉਸ ਨੇ → ਉਹਨੇ, ਹੋਵੇਗਾ → ਹੋਊਗਾ (*tusi kiddaan?*, *ki haal aa?*).
+  - Done by `scripts/doabi.ts` (rules and counts in the file; it can be re-run safely). Songs, sound pairs, the script course and the unit 16 news keep the formal forms; the news tip explains the difference.
+  - Speaking the textbook form still counts as right (`textbookPunjabi()` in `src/engine/match.ts`).
+  - Tests (`src/engine/v18.test.ts`) block Malwai forms (ਥੋਡਾ, ਬਾਈ…), the old spellings and textbook copulas outside the news.
+- **The review fixes**: stories move to Jalandhar; the cat is ਮਾਨੋ; ਬੱਸ ਤੇ (by bus), ਚਾਹ ਪੀਈਏ?, ਪੈਰੀਂ ਪੈਣਾ, ਤੁਸੀਂ ਦਿਸ ਨਹੀਂ ਰਹੇ, ਬਿਲਕੁਲ ਠੀਕ ਆ (I agree), ਘਰਵਾਲੀ (wife); fewer ਧੰਨਵਾਦ with family; your partner gets ਤੂੰ / ਤੈਨੂੰ in unit 6; fairer answer choices in units 1–2; notes on ਨਿਆਣੇ, ਕੁੰਜੀ, *'ch* for ਵਿੱਚ and v said as b.
+- **Phonetics everywhere**: partner recasts and story titles have their own spelling now (`recast_alt`, `title_alt`), so the review sheet has no empty phonetic cells. One spelling per word (*tusi*, *thand*, *gayi*, *aayi*), and low tone marked with a grave accent on the first letter (*kàr* for ਘਰ, *tùpp* for ਧੁੱਪ).
+- **Listen & choose** shows the English big with a small picture (pictures only if *Show English* is off).
+- **Build the sentence: say it instead.** Tap the tiles, or press the mic and say the whole sentence; a pass fills the tiles in order. Shown only where the phone can recognise speech.
+- **Match pairs: drag and drop.** Drag a word onto its meaning (or the other way), or tap one then the other as before.
+
 ## What's new in v0.17: playful, personal
 - **Practice tab** (Learn · Practice · Shop · Settings), only words you have met:
   - *Today's review*: up to 8 due words in a 3-minute mixed session that updates the memory schedule.
   - *Your mistakes*: words missed in the last 30 days; a word leaves the list once you get it right.
   - *Games*: **Match pairs** (word ↔ meaning boards), **Word rush** (45 s: hear a word, tap its picture; best score kept), **Sound pairs**, **Word bank** (every word met, by unit, tap to hear, filter new / shaky / solid).
   - *Talk again*: replay any conversation you have finished.
-- **New lesson steps**: *Match pairs* after the review words, and *Word order* right after a grammar tip: English on top, the target sentence below, lines showing how the words move (*main Punjabi boldaa haan*: the verb goes last). Unit pages can show those pictures again (*How the words move*).
+- **New lesson steps**: *Match pairs* after the review words, and *Word order* right after a grammar tip: English on top, the target sentence below, lines showing how the words move (*main Punjabi boldaa aan*: the verb goes last). Unit pages can show those pictures again (*How the words move*).
 - **Ghar di gall-baat** (Punjabi, after Phase 1): 6 units for talking with the in-laws: greeting elders (*pairin painaa ji*, *jeonde raho*), at the table (*hor lao ji*, *bass ji, main rajj giaa*), health, family news, the video call (*aavaaz nahin aa rahi*), festivals and the gurdwara. Closed loop: only Phase 1 words plus the track's own (tested). **Not checked by a native speaker yet.**
 - **Drawn pictures**: 41 simple SVG drawings (`src/ui/pics.tsx`, `"visual": "pic:<name>"`) replace emojis that didn't carry the meaning (*touch an elder's feet*, *I can't hear you*, *maybe*, *fika*…). They use theme colours, so they work in dark mode. `npm run audit:visuals` lists the words whose emoji is still weak; a test keeps every unit free of two words with the same picture.
 - **Memory hooks** (Settings, off by default, English or Swedish): an optional "sounds like…" link on the new-word card and unit page, e.g. *chaah is chai*. About 30 Punjabi and 15 Swedish words have one.

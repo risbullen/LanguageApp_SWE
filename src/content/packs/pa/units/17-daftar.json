@@ -16,46 +16,46 @@
       "pa17_kammkarna",
       "pa17_maza"
     ],
-    "tip": "\"On Friday\" is ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ, with ਨੂੰ after the day. To work is ਕੰਮ ਕਰਨਾ (to do work): ਮੈਂ ਕੰਮ ਕਰਦਾ ਹਾਂ.",
+    "tip": "\"On Friday\" is ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ, with ਨੂੰ after the day. To work is ਕੰਮ ਕਰਨਾ (to do work): ਮੈਂ ਕੰਮ ਕਰਦਾ ਆਂ.",
     "tip_examples": [
       [
-        "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਹੈ!",
+        "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਆ!",
         "Friday is a day off!",
-        "shukkarvaar nu chhutti hai!"
+        "shukkarvaar nu chhutti aa!"
       ],
       [
-        "ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਹਾਂ।",
+        "ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਆਂ।",
         "See you on Monday.",
-        "somvaar nu milde haan."
+        "somvaar nu milde aan."
       ]
     ],
     "combos": [
       {
-        "text": "ਮੈਂ ਦਫ਼ਤਰ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹਾਂ।",
+        "text": "ਮੈਂ ਦਫ਼ਤਰ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਆਂ।",
         "en": "I work in an office.",
         "alt": {
-          "Phonetic": "main daftar vich kamm kardaa haan."
+          "Phonetic": "main daftar vich kamm kardaa aan."
         }
       },
       {
-        "text": "ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਹੈ।",
+        "text": "ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਆ।",
         "en": "There's a meeting at three.",
         "alt": {
-          "Phonetic": "tinn vaje meeting hai."
+          "Phonetic": "tinn vaje meeting aa."
         }
       },
       {
-        "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਹੈ!",
+        "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਆ!",
         "en": "Friday is a day off!",
         "alt": {
-          "Phonetic": "shukkarvaar nu chhutti hai!"
+          "Phonetic": "shukkarvaar nu chhutti aa!"
         }
       },
       {
-        "text": "ਸੋਮਵਾਰ ਨੂੰ ਫਿਰ ਮਿਲਦੇ ਹਾਂ।",
+        "text": "ਸੋਮਵਾਰ ਨੂੰ ਫਿਰ ਮਿਲਦੇ ਆਂ।",
         "en": "See you again on Monday.",
         "alt": {
-          "Phonetic": "somvaar nu phir milde haan."
+          "Phonetic": "somvaar nu phir milde aan."
         }
       },
       {
@@ -66,17 +66,17 @@
         }
       },
       {
-        "text": "ਮੇਰਾ ਸਾਥੀ ਗੁਰਪ੍ਰੀਤ ਹੈ।",
+        "text": "ਮੇਰਾ ਸਾਥੀ ਗੁਰਪ੍ਰੀਤ ਆ।",
         "en": "My colleague is Gurpreet.",
         "alt": {
-          "Phonetic": "meraa saathi Gurpreet hai."
+          "Phonetic": "meraa saathi Gurpreet aa."
         }
       },
       {
-        "text": "ਅੱਜ ਬਹੁਤ ਮੀਟਿੰਗਾਂ ਹਨ!",
+        "text": "ਅੱਜ ਬਹੁਤ ਮੀਟਿੰਗਾਂ ਨੇ!",
         "en": "So many meetings today!",
         "alt": {
-          "Phonetic": "ajj bahut meetingaan han!"
+          "Phonetic": "ajj bahut meetingaan ne!"
         }
       },
       {
@@ -87,17 +87,17 @@
         }
       },
       {
-        "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+        "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
         "en": "What are you doing on Friday?",
         "alt": {
-          "Phonetic": "shukkarvaar nu tusin ki kar rahe ho?"
+          "Phonetic": "shukkarvaar nu tusi ki kar rahe o?"
         }
       },
       {
-        "text": "ਸੋਮਵਾਰ ਨੂੰ ਦਫ਼ਤਰ ਬੰਦ ਹੈ।",
+        "text": "ਸੋਮਵਾਰ ਨੂੰ ਦਫ਼ਤਰ ਬੰਦ ਆ।",
         "en": "The office is closed on Monday.",
         "alt": {
-          "Phonetic": "somvaar nu daftar band hai."
+          "Phonetic": "somvaar nu daftar band aa."
         }
       },
       {
@@ -115,10 +115,10 @@
         }
       },
       {
-        "text": "ਦਫ਼ਤਰ ਵਿੱਚ ਮੇਰਾ ਨਵਾਂ ਸਾਥੀ ਹੈ।",
+        "text": "ਦਫ਼ਤਰ ਵਿੱਚ ਮੇਰਾ ਨਵਾਂ ਸਾਥੀ ਆ।",
         "en": "I have a new colleague at the office.",
         "alt": {
-          "Phonetic": "daftar vich meraa navaan saathi hai."
+          "Phonetic": "daftar vich meraa navaan saathi aa."
         }
       }
     ],
@@ -129,50 +129,53 @@
         {
           "id": "n1",
           "speaker": "👨",
-          "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਅੱਜ ਬਹੁਤ ਕੰਮ ਹੈ?",
+          "line": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ! ਅੱਜ ਬਹੁਤ ਕੰਮ ਆ?",
           "en": "Hello! Lots of work today?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਹੈ।",
+              "text": "ਹਾਂ ਜੀ, ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਆ।",
               "en": "Yes, there's a meeting at three.",
               "next": "n2",
               "alt": {
-                "Phonetic": "haan ji, tinn vaje meeting hai."
+                "Phonetic": "haan ji, tinn vaje meeting aa."
               }
             },
             {
               "fit": "meh",
               "text": "ਹਾਂ, ਮੈਂ ਕੰਮ ਕੀਤਾ।",
               "en": "Yes, I worked.",
-              "feedback": "He asked about today: ਹੈ, not the past.",
-              "recast": "ਅੱਜ ਵੀ ਬਹੁਤ ਕੰਮ ਹੈ?",
+              "feedback": "He asked about today: ਆ, not the past.",
+              "recast": "ਅੱਜ ਵੀ ਬਹੁਤ ਕੰਮ ਆ?",
               "recast_en": "Lots of work today too?",
               "next": "n2",
               "alt": {
                 "Phonetic": "haan, main kamm keetaa."
+              },
+              "recast_alt": {
+                "Phonetic": "ajj vi bahut kamm aa?"
               }
             },
             {
               "fit": "no",
-              "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਹੈ!",
+              "text": "ਮੇਰੀ ਬਿੱਲੀ ਗੁਆਚ ਗਈ ਆ!",
               "en": "My cat is lost!",
               "feedback": "He asked about work.",
               "next": "n1",
               "alt": {
-                "Phonetic": "meri billi guaach gai hai!"
+                "Phonetic": "meri billi guaach gayi aa!"
               }
             }
           ],
           "visual": "🏢",
           "alt": {
-            "Phonetic": "sat sri akaal! ajj bahut kamm hai?"
+            "Phonetic": "sat sri akaal! ajj bahut kamm aa?"
           }
         },
         {
           "id": "n2",
           "speaker": "👨",
-          "line": "ਮੇਰੀ ਵੀ। ਦੋ ਵਜੇ ਚਾਹ ਪੀਏ?",
+          "line": "ਮੇਰੀ ਵੀ। ਦੋ ਵਜੇ ਚਾਹ ਪੀਈਏ?",
           "en": "Me too. Shall we have tea at two?",
           "choices": [
             {
@@ -189,11 +192,14 @@
               "text": "ਹਾਂ, ਤਿੰਨ ਵਜੇ।",
               "en": "Yes, at three.",
               "feedback": "At three you have a meeting!",
-              "recast": "ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਹੈ! ਦੋ ਵਜੇ।",
+              "recast": "ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਆ! ਦੋ ਵਜੇ।",
               "recast_en": "You have a meeting at three! At two.",
               "next": "n3",
               "alt": {
                 "Phonetic": "haan, tinn vaje."
+              },
+              "recast_alt": {
+                "Phonetic": "tinn vaje meeting aa! do vaje."
               }
             },
             {
@@ -209,13 +215,13 @@
           ],
           "visual": "🍵",
           "alt": {
-            "Phonetic": "meri vi. do vaje chaah piye?"
+            "Phonetic": "meri vi. do vaje chaah pee-iye?"
           }
         },
         {
           "id": "n3",
           "speaker": "👨",
-          "line": "ਅੱਜ ਸ਼ੁੱਕਰਵਾਰ ਹੈ! ਕੱਲ੍ਹ ਛੁੱਟੀ ਹੈ।",
+          "line": "ਅੱਜ ਸ਼ੁੱਕਰਵਾਰ ਆ! ਕੱਲ੍ਹ ਛੁੱਟੀ ਆ।",
           "en": "Today is Friday! Tomorrow is a day off.",
           "choices": [
             {
@@ -229,72 +235,78 @@
             },
             {
               "fit": "meh",
-              "text": "ਹਾਂ, ਅੱਜ ਸੋਮਵਾਰ ਹੈ।",
+              "text": "ਹਾਂ, ਅੱਜ ਸੋਮਵਾਰ ਆ।",
               "en": "Yes, today is Monday.",
               "feedback": "Today is Friday (ਸ਼ੁੱਕਰਵਾਰ).",
               "recast": "ਸੋਮਵਾਰ ਨਹੀਂ, ਸ਼ੁੱਕਰਵਾਰ!",
               "recast_en": "Not Monday, Friday!",
               "next": "n4",
               "alt": {
-                "Phonetic": "haan, ajj somvaar hai."
+                "Phonetic": "haan, ajj somvaar aa."
+              },
+              "recast_alt": {
+                "Phonetic": "somvaar nahin, shukkarvaar!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸਕੂਲ ਬੰਦ ਹਨ।",
+              "text": "ਸਕੂਲ ਬੰਦ ਨੇ।",
               "en": "The schools are closed.",
               "feedback": "He is talking about the weekend.",
               "next": "n3",
               "alt": {
-                "Phonetic": "school band han."
+                "Phonetic": "school band ne."
               }
             }
           ],
           "visual": "🎉",
           "alt": {
-            "Phonetic": "ajj shukkarvaar hai! kallh chhutti hai."
+            "Phonetic": "ajj shukkarvaar aa! kallh chhutti aa."
           }
         },
         {
           "id": "n4",
           "speaker": "👨",
-          "line": "ਛੁੱਟੀ ਵਿੱਚ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+          "line": "ਛੁੱਟੀ ਵਿੱਚ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
           "en": "What are you doing on your day off?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਅਸੀਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾਵਾਂਗੇ, ਮੰਮੀ ਜੀ ਦੇ ਘਰ।",
-              "en": "We'll go to Amritsar, to Mummy ji's.",
+              "text": "ਅਸੀਂ ਜਲੰਧਰ ਜਾਵਾਂਗੇ, ਮੰਮੀ ਜੀ ਦੇ ਘਰ।",
+              "en": "We'll go to Jalandhar, to Mummy ji's.",
               "next": "n5",
               "alt": {
-                "Phonetic": "asin Amritsar jaavaange, Mummy ji de kàr."
+                "Phonetic": "asin Jalandhar jaavaange, Mummy ji de kàr."
               }
             },
             {
               "fit": "meh",
-              "text": "ਮੈਂ ਅੰਮ੍ਰਿਤਸਰ ਗਿਆ।",
-              "en": "I went to Amritsar.",
+              "text": "ਮੈਂ ਜਲੰਧਰ ਗਿਆ।",
+              "en": "I went to Jalandhar.",
               "feedback": "That is the past: say ਜਾਵਾਂਗਾ (will go).",
-              "recast": "ਅੰਮ੍ਰਿਤਸਰ? ਬਹੁਤ ਵਧੀਆ!",
-              "recast_en": "Amritsar? Great!",
+              "recast": "ਜਲੰਧਰ? ਬਹੁਤ ਵਧੀਆ!",
+              "recast_en": "Jalandhar? Great!",
               "next": "n5",
               "alt": {
-                "Phonetic": "main Amritsar giaa."
+                "Phonetic": "main Jalandhar giaa."
+              },
+              "recast_alt": {
+                "Phonetic": "Jalandhar? bahut vadhiaa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਹੈ।",
+              "text": "ਤਿੰਨ ਵਜੇ ਮੀਟਿੰਗ ਆ।",
               "en": "There's a meeting at three.",
               "feedback": "He asked about the weekend.",
               "next": "n4",
               "alt": {
-                "Phonetic": "tinn vaje meeting hai."
+                "Phonetic": "tinn vaje meeting aa."
               }
             }
           ],
           "alt": {
-            "Phonetic": "chhutti vich tusin ki kar rahe ho?"
+            "Phonetic": "chhutti vich tusi ki kar rahe o?"
           }
         },
         {
@@ -305,30 +317,30 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਘਰ ਵਿੱਚ ਵੀ ਮਜ਼ਾ ਹੈ!",
+              "text": "ਘਰ ਵਿੱਚ ਵੀ ਮਜ਼ਾ ਆ!",
               "en": "Home is fun too!",
               "next": "n6",
               "alt": {
-                "Phonetic": "kàr vich vi mazaa hai!"
+                "Phonetic": "kàr vich vi mazaa aa!"
               }
             },
             {
               "fit": "ok",
-              "text": "ਠੀਕ ਹੈ, ਤੁਸੀਂ ਵੀ ਮਜ਼ਾ ਕਰੋ!",
+              "text": "ਠੀਕ ਆ, ਤੁਸੀਂ ਵੀ ਮਜ਼ਾ ਕਰੋ!",
               "en": "OK, you have fun too!",
               "next": "n6",
               "alt": {
-                "Phonetic": "theek hai, tusin vi mazaa karo!"
+                "Phonetic": "theek aa, tusi vi mazaa karo!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+              "text": "ਸਟੇਸ਼ਨ ਕਿੱਦਾਂ ਜਾਈਏ?",
               "en": "How do we get to the station?",
               "feedback": "He is staying home.",
               "next": "n5",
               "alt": {
-                "Phonetic": "station kiven jaaiye?"
+                "Phonetic": "station kiddaan jaaiye?"
               }
             }
           ],
@@ -340,59 +352,62 @@
         {
           "id": "n6",
           "speaker": "👨",
-          "line": "ਤੁਹਾਡਾ ਨਵਾਂ ਸਾਥੀ ਕਿਵੇਂ ਹੈ?",
+          "line": "ਤੁਹਾਡਾ ਨਵਾਂ ਸਾਥੀ ਕਿੱਦਾਂ ਆ?",
           "en": "How is your new colleague?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਬਹੁਤ ਵਧੀਆ ਹੈ, ਪਰ ਬਹੁਤ ਮੀਟਿੰਗਾਂ!",
+              "text": "ਬਹੁਤ ਵਧੀਆ ਆ, ਪਰ ਬਹੁਤ ਮੀਟਿੰਗਾਂ!",
               "en": "Very nice, but so many meetings!",
               "next": "n7",
               "alt": {
-                "Phonetic": "bahut vadhiaa hai, par bahut meetingaan!"
+                "Phonetic": "bahut vadhiaa aa, par bahut meetingaan!"
               }
             },
             {
               "fit": "meh",
-              "text": "ਮੈਂ ਠੀਕ ਹਾਂ।",
+              "text": "ਮੈਂ ਠੀਕ ਆਂ।",
               "en": "I'm fine.",
               "feedback": "He asked about your colleague, not you.",
               "recast": "ਤੁਸੀਂ ਨਹੀਂ, ਨਵਾਂ ਸਾਥੀ!",
               "recast_en": "Not you, the new colleague!",
               "next": "n7",
               "alt": {
-                "Phonetic": "main theek haan."
+                "Phonetic": "main theek aan."
+              },
+              "recast_alt": {
+                "Phonetic": "tusi nahin, navaan saathi!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਹੈ!",
+              "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਆ!",
               "en": "Friday is a day off!",
               "feedback": "He asked about your colleague.",
               "next": "n6",
               "alt": {
-                "Phonetic": "shukkarvaar nu chhutti hai!"
+                "Phonetic": "shukkarvaar nu chhutti aa!"
               }
             }
           ],
           "visual": "🧑‍🤝‍🧑",
           "alt": {
-            "Phonetic": "tuhaadaa navaan saathi kiven hai?"
+            "Phonetic": "tuhaadaa navaan saathi kiddaan aa?"
           }
         },
         {
           "id": "n7",
           "speaker": "👨",
-          "line": "ਠੀਕ ਹੈ! ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਹਾਂ!",
+          "line": "ਠੀਕ ਆ! ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਆਂ!",
           "en": "OK! See you on Monday!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਮਜ਼ਾ ਕਰੋ! ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਹਾਂ।",
+              "text": "ਹਾਂ ਜੀ, ਮਜ਼ਾ ਕਰੋ! ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਆਂ।",
               "en": "Yes, have fun! See you on Monday.",
               "next": null,
               "alt": {
-                "Phonetic": "haan ji, mazaa karo! somvaar nu milde haan."
+                "Phonetic": "haan ji, mazaa karo! somvaar nu milde aan."
               }
             },
             {
@@ -406,17 +421,17 @@
             },
             {
               "fit": "no",
-              "text": "ਦੋ ਵਜੇ ਚਾਹ ਪੀਏ?",
+              "text": "ਦੋ ਵਜੇ ਚਾਹ ਪੀਈਏ?",
               "en": "Shall we have tea at two?",
               "feedback": "He is saying goodbye for the weekend.",
               "next": "n7",
               "alt": {
-                "Phonetic": "do vaje chaah piye?"
+                "Phonetic": "do vaje chaah pee-iye?"
               }
             }
           ],
           "alt": {
-            "Phonetic": "theek hai! somvaar nu milde haan!"
+            "Phonetic": "theek aa! somvaar nu milde aan!"
           }
         }
       ]
@@ -429,16 +444,16 @@
           {
             "id": "n1",
             "speaker": "👩",
-            "line": "ਤੁਸੀਂ ਦਫ਼ਤਰ ਵਿੱਚ ਹੋ?",
+            "line": "ਤੁਸੀਂ ਦਫ਼ਤਰ ਵਿੱਚ ਓ?",
             "en": "Are you at the office?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ, ਮੇਰੀ ਮੀਟਿੰਗ ਹੈ।",
+                "text": "ਹਾਂ, ਮੇਰੀ ਮੀਟਿੰਗ ਆ।",
                 "en": "Yes, I have a meeting.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "haan, meri meeting hai."
+                  "Phonetic": "haan, meri meeting aa."
                 }
               },
               {
@@ -452,57 +467,57 @@
               },
               {
                 "fit": "no",
-                "text": "ਸਕੂਲ ਬੰਦ ਹਨ।",
+                "text": "ਸਕੂਲ ਬੰਦ ਨੇ।",
                 "en": "The schools are closed.",
                 "feedback": "She asked where you are.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "school band han."
+                  "Phonetic": "school band ne."
                 }
               }
             ],
             "visual": "📞🏢",
             "alt": {
-              "Phonetic": "tusin daftar vich ho?"
+              "Phonetic": "tusi daftar vich o?"
             }
           },
           {
             "id": "n2",
             "speaker": "👩",
-            "line": "ਠੀਕ ਹੈ, ਫਿਰ ਫ਼ੋਨ ਕਰੋ।",
+            "line": "ਠੀਕ ਆ, ਫਿਰ ਫ਼ੋਨ ਕਰੋ।",
             "en": "OK, call later then.",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਜ਼ਰੂਰ, ਮੈਂ ਫ਼ੋਨ ਕਰਦਾ ਹਾਂ।",
+                "text": "ਜ਼ਰੂਰ, ਮੈਂ ਫ਼ੋਨ ਕਰਦਾ ਆਂ।",
                 "en": "Sure, I'll call.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "zaroor, main phone kardaa haan."
+                  "Phonetic": "zaroor, main phone kardaa aan."
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+                "text": "ਹਾਂ ਜੀ, ਫਿਰ ਮਿਲਦੇ ਆਂ!",
                 "en": "Yes, see you!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "haan ji, phir milde haan!"
+                  "Phonetic": "haan ji, phir milde aan!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਹਾਂ, ਮੇਰੀ ਮੀਟਿੰਗ ਹੈ।",
+                "text": "ਹਾਂ, ਮੇਰੀ ਮੀਟਿੰਗ ਆ।",
                 "en": "Yes, I have a meeting.",
                 "feedback": "That answers \"Are you at the office?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "haan, meri meeting hai."
+                  "Phonetic": "haan, meri meeting aa."
                 }
               }
             ],
             "alt": {
-              "Phonetic": "theek hai, phir phone karo."
+              "Phonetic": "theek aa, phir phone karo."
             }
           }
         ],
@@ -520,16 +535,16 @@
           {
             "id": "n1",
             "speaker": "👦",
-            "line": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਕੰਮ ਹੈ?",
+            "line": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਕੰਮ ਆ?",
             "en": "Is there work on Friday?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਨਹੀਂ, ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਹੈ!",
+                "text": "ਨਹੀਂ, ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਆ!",
                 "en": "No, Friday is a day off!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "nahin, shukkarvaar nu chhutti hai!"
+                  "Phonetic": "nahin, shukkarvaar nu chhutti aa!"
                 }
               },
               {
@@ -554,7 +569,7 @@
             ],
             "visual": "📆",
             "alt": {
-              "Phonetic": "shukkarvaar nu kamm hai?"
+              "Phonetic": "shukkarvaar nu kamm aa?"
             }
           },
           {
@@ -569,26 +584,26 @@
                 "en": "Thanks! You have fun too!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tànnvaad! tusin vi mazaa karo!"
+                  "Phonetic": "tànnvaad! tusi vi mazaa karo!"
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਸ਼ੁਕਰੀਆ, ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਹਾਂ!",
+                "text": "ਸ਼ੁਕਰੀਆ, ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਆਂ!",
                 "en": "Thanks, see you on Monday!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "shukriaa, somvaar nu milde haan!"
+                  "Phonetic": "shukriaa, somvaar nu milde aan!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਨਹੀਂ, ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਹੈ!",
+                "text": "ਨਹੀਂ, ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਆ!",
                 "en": "No, Friday is a day off!",
                 "feedback": "That answers \"Is there work on Friday?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "nahin, shukkarvaar nu chhutti hai!"
+                  "Phonetic": "nahin, shukkarvaar nu chhutti aa!"
                 }
               }
             ],
@@ -745,18 +760,18 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਕੰਮ ਕਰਦਾ ਹੈ",
+          "text": "ਉਹ ਕੰਮ ਕਰਦਾ ਆ",
           "en": "he works (now)",
           "alt": {
-            "Phonetic": "oh kamm kardaa hai"
+            "Phonetic": "oh kamm kardaa aa"
           }
         },
         {
           "tag": "past",
-          "text": "ਉਸ ਨੇ ਕੰਮ ਕੀਤਾ",
+          "text": "ਉਹਨੇ ਕੰਮ ਕੀਤਾ",
           "en": "he worked (before)",
           "alt": {
-            "Phonetic": "us ne kamm keetaa"
+            "Phonetic": "ohne kamm keetaa"
           }
         }
       ],

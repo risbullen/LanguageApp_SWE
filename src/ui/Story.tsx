@@ -6,7 +6,7 @@ import { tokens } from '../engine/vocab';
 import { sfx } from '../audio/sfx';
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
-import { Continue, DontKnow, English, FlagButton, PushToTalk, ScriptText, SpeakerButton, TapWords, useHeardText, usePlayer, Visual } from './common';
+import { Continue, DontKnow, English, FlagButton, PushToTalk, ScriptText, SpeakerButton, TapWords, useHeardText, usePlayer, useText, Visual } from './common';
 import { HeardLine } from './Speak';
 import type { Done } from './exercises';
 
@@ -15,6 +15,7 @@ type P<K extends Step['kind']> = { step: Extract<Step, { kind: K }>; onDone: Don
 /* ───────────── Story / easy news: sentence by sentence, picture + voice, text on request ───────────── */
 export function Story({ step, onDone }: P<'story'>) {
   const { pack, script, settings } = useApp();
+  const t = useText();
   const unit = pack.units.find((u) => u.id === step.unitId)!;
   const story = unit.story!;
   const [i, setI] = useState(0);
@@ -26,7 +27,7 @@ export function Story({ step, onDone }: P<'story'>) {
     <div className="exercise story">
       <p className="instruction">
         {story.kind === 'news' ? '📰 ' : '📖 '}
-        {story.title} · {i + 1}/{story.sentences.length}
+        {t({ text: story.title, alt: story.title_alt })} · {i + 1}/{story.sentences.length}
       </p>
       <p className="hint small">Just listen. You don’t need every word.</p>
       <div className="card prime" key={i}>

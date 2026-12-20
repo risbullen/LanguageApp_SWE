@@ -75,6 +75,7 @@ const DialogueChoice = z.object({
   fit: z.enum(['ok', 'meh', 'no']),
   feedback: z.string().optional(), // English UI explanation, shown after choice
   recast: z.string().optional(), // interlocutor's corrective recast in target language
+  recast_alt: Form.shape.alt, // its spelling in other scripts (Punjabi: the easy phonetic spelling)
   en: z.string().optional(),
   spoken: z.string().optional(),
   recast_en: z.string().optional(),
@@ -157,6 +158,7 @@ const Unit = z.object({
     .object({
       kind: z.enum(['story', 'news']),
       title: z.string(),
+      title_alt: Form.shape.alt,
       sentences: z.array(z.object({ text: z.string(), en: z.string(), visual: z.string(), alt: Form.shape.alt })).min(1),
       questions: z.array(z.object({ text: z.string(), en: z.string(), answers: z.array(z.string()).min(1), alt: Form.shape.alt })).default([]),
     })

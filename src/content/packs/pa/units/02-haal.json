@@ -1,7 +1,7 @@
 {
   "unit": {
     "id": "pa02_haal",
-    "title": "Ki haal hai?",
+    "title": "Ki haal aa?",
     "visual": "🙂",
     "phase": 1,
     "about": "Ask how someone is, and answer",
@@ -16,32 +16,32 @@
       "pa_r_thakk",
       "pa02_thora"
     ],
-    "tip": "Two ways to ask: \"Ki haal hai?\" (how's it going, easy) and \"Tusin kiven ho?\" (how are you, polite). A man says \"thakk giaa\", a woman \"thakk gayi\" (tired).",
+    "tip": "Two ways to ask: ਕੀ ਹਾਲ ਆ? (ki haal aa, how's it going, easy) and ਤੁਸੀਂ ਕਿੱਦਾਂ? (tusi kiddaan, how are you, polite). Books write ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ? (tusi kiven ho?); at home you hear kiddaan. A man says \"thakk giaa\", a woman \"thakk gayi\" (tired).",
     "tip_examples": [
       [
-        "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+        "ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
         "I'm tired. (a man)",
-        "main thakk giaa haan."
+        "main thakk giaa aan."
       ],
       [
-        "ਮੈਂ ਥੱਕ ਗਈ ਹਾਂ।",
+        "ਮੈਂ ਥੱਕ ਗਈ ਆਂ।",
         "I'm tired. (a woman)",
-        "main thakk gai haan."
+        "main thakk gayi aan."
       ]
     ],
     "combos": [
       {
-        "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ! ਕੀ ਹਾਲ ਹੈ?",
+        "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ! ਕੀ ਹਾਲ ਆ?",
         "en": "Hello! How's it going?",
         "alt": {
-          "Phonetic": "sat sri akaal ji! ki haal hai?"
+          "Phonetic": "sat sri akaal ji! ki haal aa?"
         }
       },
       {
-        "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ।",
+        "text": "ਮੈਂ ਠੀਕ ਆਂ, ਧੰਨਵਾਦ।",
         "en": "I'm fine, thanks.",
         "alt": {
-          "Phonetic": "main theek haan, tànnvaad."
+          "Phonetic": "main theek aan, tànnvaad."
         },
         "gloss": {
           "pairs": [
@@ -54,7 +54,7 @@
               "fine"
             ],
             [
-              "ਹਾਂ",
+              "ਆਂ",
               "am"
             ],
             [
@@ -74,7 +74,7 @@
         "text": "ਬਹੁਤ ਵਧੀਆ! ਤੇ ਤੁਸੀਂ?",
         "en": "Very good! And you?",
         "alt": {
-          "Phonetic": "bahut vadhiaa! te tusin?"
+          "Phonetic": "bahut vadhiaa! te tusi?"
         }
       },
       {
@@ -85,10 +85,10 @@
         }
       },
       {
-        "text": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ ਹਾਂ।",
+        "text": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ ਆਂ।",
         "en": "I'm a little tired.",
         "alt": {
-          "Phonetic": "main thorhaa thakk giaa haan."
+          "Phonetic": "main thorhaa thakk giaa aan."
         },
         "gloss": {
           "pairs": [
@@ -105,7 +105,7 @@
               "tired"
             ],
             [
-              "ਹਾਂ",
+              "ਆਂ",
               "am"
             ]
           ],
@@ -118,10 +118,10 @@
         }
       },
       {
-        "text": "ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+        "text": "ਤੁਸੀਂ ਥੱਕ ਗਏ ਓ?",
         "en": "Are you tired?",
         "alt": {
-          "Phonetic": "tusin thakk gae ho?"
+          "Phonetic": "tusi thakk gae o?"
         }
       },
       {
@@ -132,24 +132,24 @@
         }
       },
       {
-        "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਠੀਕ ਹਾਂ।",
+        "text": "ਨਹੀਂ ਜੀ, ਮੈਂ ਠੀਕ ਆਂ।",
         "en": "No, I'm fine.",
         "alt": {
-          "Phonetic": "nahin ji, main theek haan."
+          "Phonetic": "nahin ji, main theek aan."
         }
       },
       {
-        "text": "ਮੈਂ ਬਹੁਤ ਥੱਕ ਗਿਆ ਹਾਂ।",
+        "text": "ਮੈਂ ਬਹੁਤ ਥੱਕ ਗਿਆ ਆਂ।",
         "en": "I'm very tired.",
         "alt": {
-          "Phonetic": "main bahut thakk giaa haan."
+          "Phonetic": "main bahut thakk giaa aan."
         }
       },
       {
-        "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ, ਜੀ?",
+        "text": "ਤੁਸੀਂ ਕਿੱਦਾਂ ਓ, ਜੀ?",
         "en": "How are you?",
         "alt": {
-          "Phonetic": "tusin kiven ho, ji?"
+          "Phonetic": "tusi kiddaan o, ji?"
         }
       },
       {
@@ -160,10 +160,10 @@
         }
       },
       {
-        "text": "ਥੋੜ੍ਹਾ ਠੀਕ, ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ।",
-        "en": "A bit fine, a bit tired.",
+        "text": "ਠੀਕ ਆਂ, ਬੱਸ ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ।",
+        "en": "I'm fine, just a bit tired.",
         "alt": {
-          "Phonetic": "thorhaa theek, thorhaa thakk giaa."
+          "Phonetic": "theek aan, bass thorhaa thakk giaa."
         }
       }
     ],
@@ -174,28 +174,31 @@
         {
           "id": "n1",
           "speaker": "👩",
-          "line": "ਕੀ ਹਾਲ ਹੈ ਜੀ?",
+          "line": "ਕੀ ਹਾਲ ਆ ਜੀ?",
           "en": "How's it going?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਠੀਕ ਹਾਂ, ਤੇ ਤੁਸੀਂ?",
+              "text": "ਠੀਕ ਆਂ, ਤੇ ਤੁਸੀਂ?",
               "en": "Fine, and you?",
               "next": "n2",
               "alt": {
-                "Phonetic": "theek haan, te tusin?"
+                "Phonetic": "theek aan, te tusi?"
               }
             },
             {
               "fit": "meh",
-              "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "text": "ਤੁਸੀਂ ਕਿੱਦਾਂ?",
               "en": "How are you?",
               "feedback": "Answer first, then ask back.",
-              "recast": "ਮੈਂ ਠੀਕ ਹਾਂ, ਧੰਨਵਾਦ।",
+              "recast": "ਮੈਂ ਠੀਕ ਆਂ, ਧੰਨਵਾਦ।",
               "recast_en": "I'm fine, thanks.",
               "next": "n2",
               "alt": {
-                "Phonetic": "tusin kiven ho?"
+                "Phonetic": "tusi kiddaan?"
+              },
+              "recast_alt": {
+                "Phonetic": "main theek aan, tànnvaad."
               }
             },
             {
@@ -210,22 +213,22 @@
             }
           ],
           "alt": {
-            "Phonetic": "ki haal hai ji?"
+            "Phonetic": "ki haal aa ji?"
           }
         },
         {
           "id": "n2",
           "speaker": "👩",
-          "line": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਈ ਹਾਂ।",
+          "line": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਈ ਆਂ।",
           "en": "I'm a little tired.",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਤੁਸੀਂ ਬਹੁਤ ਥੱਕ ਗਏ ਹੋ?",
+              "text": "ਤੁਸੀਂ ਬਹੁਤ ਥੱਕ ਗਏ ਓ?",
               "en": "Are you very tired?",
               "next": "n3",
               "alt": {
-                "Phonetic": "tusin bahut thakk gae ho?"
+                "Phonetic": "tusi bahut thakk gae o?"
               }
             },
             {
@@ -233,11 +236,14 @@
               "text": "ਬਹੁਤ ਵਧੀਆ!",
               "en": "Great!",
               "feedback": "She is tired: that is not great news.",
-              "recast": "ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+              "recast": "ਤੁਸੀਂ ਥੱਕ ਗਏ ਓ?",
               "recast_en": "Are you tired?",
               "next": "n3",
               "alt": {
                 "Phonetic": "bahut vadhiaa!"
+              },
+              "recast_alt": {
+                "Phonetic": "tusi thakk gae o?"
               }
             },
             {
@@ -252,7 +258,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "main thorhaa thakk gai haan."
+            "Phonetic": "main thorhaa thakk gayi aan."
           }
         },
         {
@@ -281,12 +287,12 @@
             },
             {
               "fit": "no",
-              "text": "ਕੀ ਹਾਲ ਹੈ?",
+              "text": "ਕੀ ਹਾਲ ਆ?",
               "en": "How's it going?",
               "feedback": "She is saying goodbye.",
               "next": "n3",
               "alt": {
-                "Phonetic": "ki haal hai?"
+                "Phonetic": "ki haal aa?"
               }
             }
           ],
@@ -304,26 +310,26 @@
           {
             "id": "n1",
             "speaker": "🧑‍🍳",
-            "line": "ਕੀ ਹਾਲ ਹੈ?",
+            "line": "ਕੀ ਹਾਲ ਆ?",
             "en": "How's it going?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਠੀਕ ਹਾਂ। ਤੇ ਤੁਸੀਂ?",
+                "text": "ਮੈਂ ਠੀਕ ਆਂ। ਤੇ ਤੁਸੀਂ?",
                 "en": "I'm fine. And you?",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main theek haan. te tusin?"
+                  "Phonetic": "main theek aan. te tusi?"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਕੀ ਹਾਲ ਹੈ?",
+                "text": "ਕੀ ਹਾਲ ਆ?",
                 "en": "How's it going?",
                 "feedback": "Answer first, then ask back.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "ki haal hai?"
+                  "Phonetic": "ki haal aa?"
                 }
               },
               {
@@ -338,13 +344,13 @@
               }
             ],
             "alt": {
-              "Phonetic": "ki haal hai?"
+              "Phonetic": "ki haal aa?"
             }
           },
           {
             "id": "n2",
             "speaker": "🧑‍🍳",
-            "line": "ਮੈਂ ਠੀਕ ਹਾਂ ਜੀ!",
+            "line": "ਮੈਂ ਠੀਕ ਆਂ ਜੀ!",
             "en": "I'm fine!",
             "choices": [
               {
@@ -358,26 +364,26 @@
               },
               {
                 "fit": "ok",
-                "text": "ਧੰਨਵਾਦ ਜੀ!",
-                "en": "Thank you!",
+                "text": "ਬਹੁਤ ਵਧੀਆ! ਫਿਰ ਮਿਲਾਂਗੇ!",
+                "en": "Great! See you!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tànnvaad ji!"
+                  "Phonetic": "bahut vadhiaa! phir milaange!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਠੀਕ ਹਾਂ। ਤੇ ਤੁਸੀਂ?",
+                "text": "ਮੈਂ ਠੀਕ ਆਂ। ਤੇ ਤੁਸੀਂ?",
                 "en": "I'm fine. And you?",
                 "feedback": "That answers \"How's it going?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main theek haan. te tusin?"
+                  "Phonetic": "main theek aan. te tusi?"
                 }
               }
             ],
             "alt": {
-              "Phonetic": "main theek haan ji!"
+              "Phonetic": "main theek aan ji!"
             }
           }
         ],
@@ -395,7 +401,7 @@
           {
             "id": "n1",
             "speaker": "👨",
-            "line": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+            "line": "ਤੁਸੀਂ ਕਿੱਦਾਂ?",
             "en": "How are you?",
             "choices": [
               {
@@ -404,16 +410,16 @@
                 "en": "Very good, and you?",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "bahut vadhiaa, te tusin?"
+                  "Phonetic": "bahut vadhiaa, te tusi?"
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਠੀਕ ਹਾਂ, ਤੇ ਤੁਸੀਂ?",
+                "text": "ਠੀਕ ਆਂ, ਤੇ ਤੁਸੀਂ?",
                 "en": "Fine, and you?",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "theek haan, te tusin?"
+                  "Phonetic": "theek aan, te tusi?"
                 }
               },
               {
@@ -428,22 +434,22 @@
               }
             ],
             "alt": {
-              "Phonetic": "tusin kiven ho?"
+              "Phonetic": "tusi kiddaan?"
             }
           },
           {
             "id": "n2",
             "speaker": "👨",
-            "line": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+            "line": "ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
             "en": "I'm tired.",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ ਹਾਂ।",
+                "text": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ ਆਂ।",
                 "en": "I'm a little tired.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "main thorhaa thakk giaa haan."
+                  "Phonetic": "main thorhaa thakk giaa aan."
                 }
               },
               {
@@ -451,11 +457,14 @@
                 "text": "ਬਹੁਤ ਵਧੀਆ!",
                 "en": "Great!",
                 "feedback": "He is tired: that is not great news.",
-                "recast": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ ਹਾਂ।",
+                "recast": "ਮੈਂ ਥੋੜ੍ਹਾ ਥੱਕ ਗਿਆ ਆਂ।",
                 "recast_en": "I'm a little tired.",
                 "next": null,
                 "alt": {
                   "Phonetic": "bahut vadhiaa!"
+                },
+                "recast_alt": {
+                  "Phonetic": "main thorhaa thakk giaa aan."
                 }
               },
               {
@@ -465,12 +474,12 @@
                 "feedback": "That answers \"How are you?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "bahut vadhiaa, te tusin?"
+                  "Phonetic": "bahut vadhiaa, te tusi?"
                 }
               }
             ],
             "alt": {
-              "Phonetic": "main thakk giaa haan."
+              "Phonetic": "main thakk giaa aan."
             }
           }
         ],
@@ -496,10 +505,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਕੀ ਹਾਲ ਹੈ?",
+          "text": "ਕੀ ਹਾਲ ਆ?",
           "en": "How's it going?",
           "alt": {
-            "Phonetic": "ki haal hai?"
+            "Phonetic": "ki haal aa?"
           }
         }
       ]
@@ -511,15 +520,17 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਂ ਠੀਕ ਹਾਂ।",
+          "text": "ਮੈਂ ਠੀਕ ਆਂ।",
           "en": "I'm fine.",
           "alt": {
-            "Phonetic": "main theek haan."
+            "Phonetic": "main theek aan."
           }
         }
       ],
       "also": [
-        "ਠੀਕ"
+        "ਠੀਕ",
+        "ਬਹੁਤ",
+        "ਵਧੀਆ"
       ]
     },
     {
@@ -532,7 +543,7 @@
           "text": "ਤੇ ਤੁਸੀਂ?",
           "en": "And you?",
           "alt": {
-            "Phonetic": "te tusin?"
+            "Phonetic": "te tusi?"
           }
         }
       ]
@@ -544,12 +555,15 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+          "text": "ਤੁਸੀਂ ਕਿੱਦਾਂ?",
           "en": "How are you? (polite)",
           "alt": {
-            "Phonetic": "tusin kiven ho?"
+            "Phonetic": "tusi kiddaan?"
           }
         }
+      ],
+      "also": [
+        "ਓ"
       ]
     },
     {
@@ -593,10 +607,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+          "text": "ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
           "en": "I'm tired. (a man)",
           "alt": {
-            "Phonetic": "main thakk giaa haan."
+            "Phonetic": "main thakk giaa aan."
           }
         }
       ],
@@ -605,7 +619,7 @@
         "ਗਏ",
         "ਥੱਕ"
       ],
-      "note": "A woman says ਮੈਂ ਥੱਕ ਗਈ ਹਾਂ (thakk gayi). Asking politely: ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ? (are you tired?)"
+      "note": "A woman says ਮੈਂ ਥੱਕ ਗਈ ਆਂ (thakk gayi aan). Asking politely: ਤੁਸੀਂ ਥੱਕ ਗਏ ਓ? (are you tired?)"
     },
     {
       "id": "pa02_thora",
@@ -624,8 +638,10 @@
       ],
       "also": [
         "ਥੋੜ੍ਹੀ",
-        "ਥੋੜ੍ਹੇ"
-      ]
+        "ਥੋੜ੍ਹੇ",
+        "ਬੱਸ"
+      ],
+      "note": "ਬੱਸ ਥੋੜ੍ਹਾ (bass thorhaa) = just a little."
     }
   ]
 }

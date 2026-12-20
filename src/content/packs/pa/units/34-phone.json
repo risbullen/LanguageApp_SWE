@@ -16,7 +16,7 @@
       "pa34_dikh",
       "pa34_net"
     ],
-    "tip": "On a bad line Punjabi says what isn't arriving: ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ ('the voice isn't coming'), ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ ('you aren't showing'). Goodbye in the family: ਰੱਬ ਰਾਖਾ, 'God keep you'.",
+    "tip": "On a bad line Punjabi says what isn't arriving: ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ ('the voice isn't coming'), ਤੁਸੀਂ ਦਿਸ ਨਹੀਂ ਰਹੇ ('you aren't showing up'). Goodbye in the family: ਰੱਬ ਰਾਖਾ, 'God keep you'.",
     "tip_examples": [
       [
         "ਆਵਾਜ਼ ਨਹੀਂ ਆ ਰਹੀ।",
@@ -31,10 +31,10 @@
     ],
     "combos": [
       {
-        "text": "ਹੈਲੋ ਮੰਮੀ ਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+        "text": "ਹੈਲੋ ਮੰਮੀ ਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਆਂ।",
         "en": "Hello Mummy ji! It's me.",
         "alt": {
-          "Phonetic": "hello Mummy ji! main bol rehaa haan."
+          "Phonetic": "hello Mummy ji! main bol rehaa aan."
         }
       },
       {
@@ -45,24 +45,24 @@
         }
       },
       {
-        "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+        "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ?",
         "en": "Can you hear me now?",
         "alt": {
-          "Phonetic": "hun aavaaz aa rahi hai?"
+          "Phonetic": "hun aavaaz aa rahi aa?"
         }
       },
       {
-        "text": "ਪਾਪਾ ਜੀ, ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
+        "text": "ਪਾਪਾ ਜੀ, ਤੁਸੀਂ ਦਿਸ ਨਹੀਂ ਰਹੇ।",
         "en": "Papa ji, I can't see you.",
         "alt": {
-          "Phonetic": "Papa ji, tusin disde nahin."
+          "Phonetic": "Papa ji, tusi dis nahin rahe."
         }
       },
       {
-        "text": "ਨੈੱਟ ਠੀਕ ਨਹੀਂ ਹੈ।",
+        "text": "ਨੈੱਟ ਠੀਕ ਨਹੀਂ ਆ।",
         "en": "The connection isn't good.",
         "alt": {
-          "Phonetic": "net theek nahin hai."
+          "Phonetic": "net theek nahin aa."
         }
       },
       {
@@ -120,17 +120,17 @@
         }
       },
       {
-        "text": "ਨੈੱਟ ਹੌਲੀ ਹੈ।",
+        "text": "ਨੈੱਟ ਹੌਲੀ ਆ।",
         "en": "The connection is slow.",
         "alt": {
-          "Phonetic": "net hauli hai."
+          "Phonetic": "net hauli aa."
         }
       },
       {
-        "text": "ਹੈਲੋ? ਸੁਣੋ ਜੀ, ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+        "text": "ਹੈਲੋ? ਸੁਣੋ ਜੀ, ਆਵਾਜ਼ ਆ ਰਹੀ ਆ?",
         "en": "Hello? Listen, can you hear me?",
         "alt": {
-          "Phonetic": "hello? suno ji, aavaaz aa rahi hai?"
+          "Phonetic": "hello? suno ji, aavaaz aa rahi aa?"
         }
       }
     ],
@@ -143,7 +143,7 @@
           "ਮੈਂ ਫਿਰ ਫ਼ੋਨ ਕਰਾਂਗਾ, ਮੰਮੀ ਜੀ!"
         ],
         "alt": {
-          "Phonetic": "tusin kadon phone karoge?"
+          "Phonetic": "tusi kadon phone karoge?"
         }
       }
     ],
@@ -159,11 +159,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹੈਲੋ ਮੰਮੀ ਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+              "text": "ਹੈਲੋ ਮੰਮੀ ਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਆਂ।",
               "en": "Hello Mummy ji! It's me.",
               "next": "n2",
               "alt": {
-                "Phonetic": "hello Mummy ji! main bol rehaa haan."
+                "Phonetic": "hello Mummy ji! main bol rehaa aan."
               }
             },
             {
@@ -171,11 +171,14 @@
               "text": "ਹੈਲੋ।",
               "en": "Hello.",
               "next": "n2",
-              "feedback": "Say who's calling: ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ.",
+              "feedback": "Say who's calling: ਮੈਂ ਬੋਲ ਰਿਹਾ ਆਂ.",
               "recast": "ਹੈਲੋ ਪੁੱਤ! ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ!",
               "recast_en": "Hello, dear! Hello!",
               "alt": {
                 "Phonetic": "hello."
+              },
+              "recast_alt": {
+                "Phonetic": "hello putt! sat sri akaal!"
               }
             },
             {
@@ -202,11 +205,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ? ਮੰਮੀ ਜੀ?",
+              "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ? ਮੰਮੀ ਜੀ?",
               "en": "Can you hear me now? Mummy ji?",
               "next": "n3",
               "alt": {
-                "Phonetic": "hun aavaaz aa rahi hai? Mummy ji?"
+                "Phonetic": "hun aavaaz aa rahi aa? Mummy ji?"
               }
             },
             {
@@ -214,21 +217,24 @@
               "text": "ਹੈਲੋ!",
               "en": "Hello!",
               "next": "n3",
-              "feedback": "Check whether she can hear you now: ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
-              "recast": "ਹਾਂ, ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ!",
+              "feedback": "Check whether she can hear you now: ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ?",
+              "recast": "ਹਾਂ, ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ!",
               "recast_en": "Yes, now I can hear you!",
               "alt": {
                 "Phonetic": "hello!"
+              },
+              "recast_alt": {
+                "Phonetic": "haan, hun aavaaz aa rahi aa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "text": "ਬਹੁਤ ਸੁਆਦ ਆ!",
               "en": "It's delicious!",
               "next": "n2",
               "feedback": "You're on a call, not at the table.",
               "alt": {
-                "Phonetic": "bahut suaad hai!"
+                "Phonetic": "bahut suaad aa!"
               }
             }
           ],
@@ -240,16 +246,16 @@
         {
           "id": "n3",
           "speaker": "👩‍🦳",
-          "line": "ਹਾਂ, ਹੁਣ ਠੀਕ ਹੈ! ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
+          "line": "ਹਾਂ, ਹੁਣ ਠੀਕ ਆ! ਤੁਸੀਂ ਦਿਸ ਨਹੀਂ ਰਹੇ।",
           "en": "Yes, now it's fine! But I can't see you.",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਨੈੱਟ ਠੀਕ ਨਹੀਂ ਹੈ, ਮੰਮੀ ਜੀ।",
+              "text": "ਨੈੱਟ ਠੀਕ ਨਹੀਂ ਆ, ਮੰਮੀ ਜੀ।",
               "en": "The connection isn't good, Mummy ji.",
               "next": "n4",
               "alt": {
-                "Phonetic": "net theek nahin hai, Mummy ji."
+                "Phonetic": "net theek nahin aa, Mummy ji."
               }
             },
             {
@@ -258,26 +264,29 @@
               "en": "Speak louder, please.",
               "next": "n4",
               "feedback": "She can hear you now; it's the picture that's gone.",
-              "recast": "ਮੈਂ ਉੱਚੀ ਬੋਲ ਰਹੀ ਹਾਂ! ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
+              "recast": "ਮੈਂ ਉੱਚੀ ਬੋਲ ਰਹੀ ਆਂ! ਤੁਸੀਂ ਦਿਸ ਨਹੀਂ ਰਹੇ।",
               "recast_en": "I am speaking loudly! I just can't see you.",
               "alt": {
                 "Phonetic": "uchchi bolo ji."
+              },
+              "recast_alt": {
+                "Phonetic": "main uchchi bol rahi aan! tusi dis nahin rahe."
               }
             },
             {
               "fit": "no",
-              "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+              "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
               "en": "What's your name?",
               "next": "n3",
               "feedback": "It's Mummy ji!",
               "alt": {
-                "Phonetic": "tuhaadaa naam ki hai?"
+                "Phonetic": "tuhaadaa naam ki aa?"
               }
             }
           ],
           "visual": "📶",
           "alt": {
-            "Phonetic": "haan, hun theek hai! tusin disde nahin."
+            "Phonetic": "haan, hun theek aa! tusi dis nahin rahe."
           }
         },
         {
@@ -305,6 +314,9 @@
               "recast_en": "All well? Very good!",
               "alt": {
                 "Phonetic": "theek."
+              },
+              "recast_alt": {
+                "Phonetic": "sabh theek? bahut vadhiaa!"
               }
             },
             {
@@ -325,7 +337,7 @@
         {
           "id": "n5",
           "speaker": "👨‍🦳",
-          "line": "ਆਵਾਜ਼ ਥੋੜ੍ਹੀ ਆ ਰਹੀ ਹੈ। ਨੈੱਟ ਹੌਲੀ ਹੈ।",
+          "line": "ਆਵਾਜ਼ ਥੋੜ੍ਹੀ ਆ ਰਹੀ ਆ। ਨੈੱਟ ਹੌਲੀ ਆ।",
           "en": "I can only just hear you. The connection is slow.",
           "choices": [
             {
@@ -358,7 +370,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "aavaaz thorhi aa rahi hai. net hauli hai."
+            "Phonetic": "aavaaz thorhi aa rahi aa. net hauli aa."
           }
         },
         {
@@ -382,7 +394,7 @@
               "en": "You too, Mummy ji! God keep you!",
               "next": null,
               "alt": {
-                "Phonetic": "tusin vi, Mummy ji! rabb raakhaa!"
+                "Phonetic": "tusi vi, Mummy ji! rabb raakhaa!"
               }
             },
             {
@@ -410,16 +422,16 @@
           {
             "id": "n1",
             "speaker": "👨‍🦳",
-            "line": "ਪੁੱਤ? ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+            "line": "ਪੁੱਤ? ਆਵਾਜ਼ ਆ ਰਹੀ ਆ?",
             "en": "Dear? Can you hear me?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਥੋੜ੍ਹੀ ਆ ਰਹੀ ਹੈ। ਉੱਚੀ ਬੋਲੋ ਜੀ!",
+                "text": "ਥੋੜ੍ਹੀ ਆ ਰਹੀ ਆ। ਉੱਚੀ ਬੋਲੋ ਜੀ!",
                 "en": "A little. Please speak louder!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "thorhi aa rahi hai. uchchi bolo ji!"
+                  "Phonetic": "thorhi aa rahi aa. uchchi bolo ji!"
                 }
               },
               {
@@ -428,10 +440,13 @@
                 "en": "Louder!",
                 "next": "n2",
                 "feedback": "Ask politely: ਉੱਚੀ ਬੋਲੋ ਜੀ.",
-                "recast": "ਉੱਚੀ? ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+                "recast": "ਉੱਚੀ? ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ?",
                 "recast_en": "Louder? Can you hear me now?",
                 "alt": {
                   "Phonetic": "uchchi!"
+                },
+                "recast_alt": {
+                  "Phonetic": "uchchi? hun aavaaz aa rahi aa?"
                 }
               },
               {
@@ -447,22 +462,22 @@
             ],
             "visual": "📱",
             "alt": {
-              "Phonetic": "putt? aavaaz aa rahi hai?"
+              "Phonetic": "putt? aavaaz aa rahi aa?"
             }
           },
           {
             "id": "n2",
             "speaker": "👨‍🦳",
-            "line": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
+            "line": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ?",
             "en": "Can you hear me now?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਹੁਣ ਠੀਕ ਹੈ!",
+                "text": "ਹਾਂ ਜੀ, ਹੁਣ ਠੀਕ ਆ!",
                 "en": "Yes, now it's fine!",
                 "next": "n3",
                 "alt": {
-                  "Phonetic": "haan ji, hun theek hai!"
+                  "Phonetic": "haan ji, hun theek aa!"
                 }
               },
               {
@@ -476,17 +491,17 @@
               },
               {
                 "fit": "no",
-                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਹੋ?",
+                "text": "ਤੁਸੀਂ ਕਿੱਥੋਂ ਓ?",
                 "en": "Where are you from?",
                 "next": "n2",
                 "feedback": "He asked if you can hear him now.",
                 "alt": {
-                  "Phonetic": "tusin kitthon ho?"
+                  "Phonetic": "tusi kitthon o?"
                 }
               }
             ],
             "alt": {
-              "Phonetic": "hun aavaaz aa rahi hai?"
+              "Phonetic": "hun aavaaz aa rahi aa?"
             }
           },
           {
@@ -501,7 +516,7 @@
                 "en": "Yes, all well. And you?",
                 "next": "n4",
                 "alt": {
-                  "Phonetic": "haan ji, sabh theek. te tusin?"
+                  "Phonetic": "haan ji, sabh theek. te tusi?"
                 }
               },
               {
@@ -514,6 +529,9 @@
                 "recast_en": "All well? Very good!",
                 "alt": {
                   "Phonetic": "theek."
+                },
+                "recast_alt": {
+                  "Phonetic": "sabh theek? bahut vadhiaa!"
                 }
               },
               {
@@ -534,7 +552,7 @@
           {
             "id": "n4",
             "speaker": "👨‍🦳",
-            "line": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ, ਪੁੱਤ।",
+            "line": "ਮੈਂ ਵੀ ਠੀਕ ਆਂ, ਪੁੱਤ।",
             "en": "I'm fine too, dear.",
             "choices": [
               {
@@ -548,11 +566,11 @@
               },
               {
                 "fit": "ok",
-                "text": "ਧੰਨਵਾਦ ਜੀ! ਫਿਰ ਮਿਲਾਂਗੇ।",
-                "en": "Thank you! See you again.",
+                "text": "ਠੀਕ ਆ ਜੀ! ਫਿਰ ਮਿਲਾਂਗੇ।",
+                "en": "OK! See you again.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tànnvaad ji! phir milaange."
+                  "Phonetic": "theek aa ji! phir milaange."
                 }
               },
               {
@@ -567,7 +585,7 @@
               }
             ],
             "alt": {
-              "Phonetic": "main vi theek haan, putt."
+              "Phonetic": "main vi theek aan, putt."
             }
           }
         ],
@@ -589,11 +607,11 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹੈਲੋ ਬੀਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+                "text": "ਹੈਲੋ ਬੀਜੀ! ਮੈਂ ਬੋਲ ਰਿਹਾ ਆਂ।",
                 "en": "Hello Biji! It's me.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "hello Biji! main bol rehaa haan."
+                  "Phonetic": "hello Biji! main bol rehaa aan."
                 }
               },
               {
@@ -601,11 +619,14 @@
                 "text": "ਹੈਲੋ।",
                 "en": "Hello.",
                 "next": "n2",
-                "feedback": "Say who it is: ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ.",
+                "feedback": "Say who it is: ਮੈਂ ਬੋਲ ਰਿਹਾ ਆਂ.",
                 "recast": "ਹੈਲੋ? ਪੁੱਤ, ਤੁਸੀਂ?",
                 "recast_en": "Hello? Dear, is that you?",
                 "alt": {
                   "Phonetic": "hello."
+                },
+                "recast_alt": {
+                  "Phonetic": "hello? putt, tusi?"
                 }
               },
               {
@@ -632,11 +653,11 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ, ਬੀਜੀ?",
+                "text": "ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ, ਬੀਜੀ?",
                 "en": "Can you hear me now, Biji?",
                 "next": "n3",
                 "alt": {
-                  "Phonetic": "hun aavaaz aa rahi hai, Biji?"
+                  "Phonetic": "hun aavaaz aa rahi aa, Biji?"
                 }
               },
               {
@@ -644,11 +665,14 @@
                 "text": "ਹੈਲੋ!",
                 "en": "Hello!",
                 "next": "n3",
-                "feedback": "Check: ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ?",
-                "recast": "ਹਾਂ, ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਹੈ!",
+                "feedback": "Check: ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ?",
+                "recast": "ਹਾਂ, ਹੁਣ ਆਵਾਜ਼ ਆ ਰਹੀ ਆ!",
                 "recast_en": "Yes, now I can hear you!",
                 "alt": {
                   "Phonetic": "hello!"
+                },
+                "recast_alt": {
+                  "Phonetic": "haan, hun aavaaz aa rahi aa!"
                 }
               },
               {
@@ -669,16 +693,16 @@
           {
             "id": "n3",
             "speaker": "👵",
-            "line": "ਹਾਂ, ਹੁਣ ਆ ਰਹੀ ਹੈ! ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+            "line": "ਹਾਂ, ਹੁਣ ਆ ਰਹੀ ਆ! ਤੁਸੀਂ ਕਿੱਦਾਂ?",
             "en": "Yes, now I can! How are you?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਠੀਕ ਹਾਂ, ਬੀਜੀ। ਤੇ ਤੁਸੀਂ?",
+                "text": "ਮੈਂ ਠੀਕ ਆਂ, ਬੀਜੀ। ਤੇ ਤੁਸੀਂ?",
                 "en": "I'm fine, Biji. And you?",
                 "next": "n4",
                 "alt": {
-                  "Phonetic": "main theek haan, Biji. te tusin?"
+                  "Phonetic": "main theek aan, Biji. te tusi?"
                 }
               },
               {
@@ -686,11 +710,14 @@
                 "text": "ਠੀਕ।",
                 "en": "Fine.",
                 "next": "n4",
-                "feedback": "A whole sentence is warmer: ਮੈਂ ਠੀਕ ਹਾਂ ਜੀ.",
-                "recast": "ਠੀਕ ਹੋ? ਬਹੁਤ ਵਧੀਆ!",
+                "feedback": "A whole sentence is warmer: ਮੈਂ ਠੀਕ ਆਂ ਜੀ.",
+                "recast": "ਠੀਕ ਓ? ਬਹੁਤ ਵਧੀਆ!",
                 "recast_en": "You're fine? Very good!",
                 "alt": {
                   "Phonetic": "theek."
+                },
+                "recast_alt": {
+                  "Phonetic": "theek o? bahut vadhiaa!"
                 }
               },
               {
@@ -705,13 +732,13 @@
               }
             ],
             "alt": {
-              "Phonetic": "haan, hun aa rahi hai! tusin kiven ho?"
+              "Phonetic": "haan, hun aa rahi aa! tusi kiddaan?"
             }
           },
           {
             "id": "n4",
             "speaker": "👵",
-            "line": "ਮੈਂ ਵੀ ਠੀਕ ਹਾਂ। ਜਿਊਂਦੇ ਰਹੋ!",
+            "line": "ਮੈਂ ਵੀ ਠੀਕ ਆਂ। ਜਿਊਂਦੇ ਰਹੋ!",
             "en": "I'm fine too. Live long!",
             "choices": [
               {
@@ -725,11 +752,11 @@
               },
               {
                 "fit": "ok",
-                "text": "ਧੰਨਵਾਦ ਜੀ, ਬਹੁਤ ਵਧੀਆ!",
-                "en": "Thank you, lovely!",
+                "text": "ਬਹੁਤ ਵਧੀਆ ਜੀ!",
+                "en": "Lovely!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tànnvaad ji, bahut vadhiaa!"
+                  "Phonetic": "bahut vadhiaa ji!"
                 }
               },
               {
@@ -744,7 +771,7 @@
               }
             ],
             "alt": {
-              "Phonetic": "main vi theek haan. jeonde raho!"
+              "Phonetic": "main vi theek aan. jeonde raho!"
             }
           }
         ],
@@ -764,10 +791,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਹੈਲੋ ਜੀ, ਮੈਂ ਬੋਲ ਰਿਹਾ ਹਾਂ।",
+          "text": "ਹੈਲੋ ਜੀ, ਮੈਂ ਬੋਲ ਰਿਹਾ ਆਂ।",
           "en": "Hello, it's me speaking. (a man)",
           "alt": {
-            "Phonetic": "hello ji, main bol rehaa haan."
+            "Phonetic": "hello ji, main bol rehaa aan."
           }
         }
       ],
@@ -775,7 +802,7 @@
         "ਹੈਲੋ",
         "ਬੋਲ"
       ],
-      "note": "A woman says ਬੋਲ ਰਹੀ ਹਾਂ."
+      "note": "A woman says ਬੋਲ ਰਹੀ ਆਂ."
     },
     {
       "id": "pa34_awaaz",
@@ -882,18 +909,21 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਤੁਸੀਂ ਦਿਸਦੇ ਨਹੀਂ।",
-          "en": "I can't see you. (lit. you aren't showing)",
+          "text": "ਤੁਸੀਂ ਦਿਸ ਨਹੀਂ ਰਹੇ।",
+          "en": "I can't see you. (lit. you aren't showing up)",
           "alt": {
-            "Phonetic": "tusin disde nahin."
+            "Phonetic": "tusi dis nahin rahe."
           }
         }
       ],
       "also": [
         "ਦਿਸਦੇ",
         "ਦਿਸਦਾ",
-        "ਦਿਸਦੀ"
-      ]
+        "ਦਿਸਦੀ",
+        "ਦਿਸ",
+        "ਦਿਖ"
+      ],
+      "note": "Also said ਤੁਸੀਂ ਦਿਖ ਨਹੀਂ ਰਹੇ (dikh). Both mean the picture isn't coming through."
     },
     {
       "id": "pa34_net",

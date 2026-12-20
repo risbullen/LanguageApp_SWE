@@ -4,9 +4,11 @@ import { audioId, graphemes, languageName, lexMap, sayOf, singlePicture } from '
 import type { Step } from '../engine/session';
 import { useApp } from '../ctx';
 import { sfx } from '../audio/sfx';
-import { buildTiles, spells } from '../engine/tiles';
+import { buildTiles, spells, tilesInOrder } from '../engine/tiles';
+import { matchSpeech, passes } from '../engine/match';
+import { recognitionSupported, type ListenResult } from '../audio/listen';
 import { VisualContent } from './pics';
-import { Continue, Cue, Details, DontKnow, English, FaintText, FlagButton, Inflected, MemoryHook, Mixed, Phonetic, ScriptText, SpeakerButton, usePlayer, useText } from './common';
+import { Continue, Cue, Details, DontKnow, English, FaintText, FlagButton, Inflected, MemoryHook, Mixed, Phonetic, PushToTalk, ScriptText, SpeakerButton, useHeardText, usePlayer, useText } from './common';
 
 const IDK = '__idk__';
 
@@ -106,7 +108,7 @@ export function Prime({ step, onDone }: P<'prime'>) {
 /* ───────────── 2 · Referential: hear → pick the picture ───────────── */
 export function ListenPick({ step, onDone }: P<'listen_pick'>) {
   const lex = useLex();
-  const { script } = useApp();
+  const { script, settings } = useApp();
   const t = useText();
   const target = lex.get(step.lexId)!;
   const f = formOf(target, step.tag);
@@ -132,16 +134,19 @@ export function ListenPick({ step, onDone }: P<'listen_pick'>) {
                 </ScriptText>
               ) : (
                 <>
-                  {/* pictures only: the sound has to carry the meaning (English comes after answering) */}
-                  <Cue lex={l} size="md" pictureOnly />
+                  {/* the English is the answer (pictures alone got mixed up); the picture is a small reminder.
+                      With "Show English" off it stays pictures only. */}
+                  <Cue lex={l} size="md" enFirst />
                   {/* after answering: what each picture is called */}
                   {picked && (
                     <span className="option-word">
                       <ScriptText script={script}>{t(l.forms[0])}</ScriptText>
                       <Phonetic form={l.forms[0]} />
-                      <span className="option-en" lang="en">
-                        {l.forms[0].en ?? l.gloss}
-                      </span>
+                      {settings.english === false && (
+                        <span className="option-en" lang="en">
+                          {l.forms[0].en ?? l.gloss}
+                        </span>
+                      )}
                     </span>
                   )}
                 </>
@@ -343,6 +348,10 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
     if (next.length === target.length) setResult(spells(tiles, next, target, wordMode));
   };
   const unplace = (k: number) => result === null && setPlaced(placed.filter((_, idx) => idx !== k));
+  const said = () => {
+    setPlaced(tilesInOrder(tiles, target, wordMode));
+    setResult(true);
+  };
 
   return (
     <div className="exercise">
@@ -372,6 +381,7 @@ export function Tiles({ step, onDone }: P<'tiles'>) {
           </button>
         ))}
       </div>
+      {result === null && <SayInstead target={f.spoken ? [f.text, f.spoken] : f.text} onPass={said} />}
       {result === null && <DontKnow onClick={() => setResult(false)} />}
       {result !== null && <Reveal lex={l} tag={step.tag} correct={result} onDone={onDone} />}
     </div>
@@ -580,6 +590,10 @@ export function ComboBuild({ step, onDone }: P<'combo_build'>) {
     setPlaced(next);
     if (next.length === target.length) setResult(spells(tiles, next, target, true));
   };
+  const said = () => {
+    setPlaced(tilesInOrder(tiles, target, true));
+    setResult(true);
+  };
   return (
     <div className="exercise">
       <p className="instruction">Say it in {languageName(pack, script)}: build the sentence.</p>
@@ -615,8 +629,38 @@ export function ComboBuild({ step, onDone }: P<'combo_build'>) {
           </button>
         ))}
       </div>
+      {result === null && <SayInstead target={c.text} onPass={said} />}
       {result === null && <DontKnow onClick={() => setResult(false)} />}
       {result !== null && <ComboReveal unitId={unit.id} combo={step.combo} correct={result} onDone={onDone} />}
+    </div>
+  );
+}
+
+/**
+ * Building a word or sentence can also be done out loud: a pass fills the slots and counts as right;
+ * a miss says what was heard and leaves the tiles to tap. Hidden where the phone can't recognise speech.
+ */
+function SayInstead({ target, onPass }: { target: string | string[]; onPass: () => void }) {
+  const shown = useHeardText();
+  const [heard, setHeard] = useState<string | null>(null);
+  if (!recognitionSupported()) return null;
+  const onResult = (r: ListenResult) => {
+    if (r.error || !r.transcripts.length) return setHeard('');
+    const m = matchSpeech(target, r.transcripts);
+    if (passes(m)) {
+      sfx.correct();
+      onPass();
+    } else setHeard(m.heard);
+  };
+  return (
+    <div className="say-instead">
+      <span className="muted small">or say it</span>
+      <PushToTalk onResult={onResult} compact label="Say it" />
+      {heard !== null && (
+        <p className="muted small" role="status">
+          {heard ? <>Heard “{shown(heard)}”. Try again, or tap the tiles.</> : 'Didn’t catch that. Try again, or tap the tiles.'}
+        </p>
+      )}
     </div>
   );
 }

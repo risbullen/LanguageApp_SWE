@@ -31,10 +31,10 @@
     ],
     "combos": [
       {
-        "text": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+        "text": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
         "en": "What are you doing today?",
         "alt": {
-          "Phonetic": "ajj tusin ki kar rahe ho?"
+          "Phonetic": "ajj tusi ki kar rahe o?"
         },
         "gloss": {
           "pairs": [
@@ -55,7 +55,7 @@
               "doing"
             ],
             [
-              "ਹੋ",
+              "ਓ",
               "are"
             ]
           ],
@@ -90,17 +90,17 @@
         }
       },
       {
-        "text": "ਅੱਜ ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।",
+        "text": "ਅੱਜ ਮੈਂ ਘਰ ਵਿੱਚ ਆਂ।",
         "en": "Today I'm at home.",
         "alt": {
-          "Phonetic": "ajj main kàr vich haan."
+          "Phonetic": "ajj main kàr vich aan."
         }
       },
       {
-        "text": "ਕੱਲ੍ਹ ਅਸੀਂ ਅੰਮ੍ਰਿਤਸਰ ਜਾਵਾਂਗੇ।",
-        "en": "Tomorrow we'll go to Amritsar.",
+        "text": "ਕੱਲ੍ਹ ਅਸੀਂ ਜਲੰਧਰ ਜਾਵਾਂਗੇ।",
+        "en": "Tomorrow we'll go to Jalandhar.",
         "alt": {
-          "Phonetic": "kallh asin Amritsar jaavaange."
+          "Phonetic": "kallh asin Jalandhar jaavaange."
         },
         "gloss": {
           "pairs": [
@@ -113,8 +113,8 @@
               "we"
             ],
             [
-              "ਅੰਮ੍ਰਿਤਸਰ",
-              "(to) Amritsar"
+              "ਜਲੰਧਰ",
+              "(to) Jalandhar"
             ],
             [
               "ਜਾਵਾਂਗੇ",
@@ -130,10 +130,10 @@
         }
       },
       {
-        "text": "ਚੱਲ, ਫਿਰ ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਹਾਂ!",
+        "text": "ਚੱਲ, ਫਿਰ ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਆਂ!",
         "en": "OK, see you at three then!",
         "alt": {
-          "Phonetic": "chall, phir tinn vaje milde haan!"
+          "Phonetic": "chall, phir tinn vaje milde aan!"
         }
       },
       {
@@ -179,28 +179,31 @@
         {
           "id": "n1",
           "speaker": "👨",
-          "line": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+          "line": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
           "en": "What are you doing today?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਅੱਜ ਮੈਂ ਘਰ ਵਿੱਚ ਹਾਂ।",
+              "text": "ਅੱਜ ਮੈਂ ਘਰ ਵਿੱਚ ਆਂ।",
               "en": "Today I'm at home.",
               "next": "n2",
               "alt": {
-                "Phonetic": "ajj main kàr vich haan."
+                "Phonetic": "ajj main kàr vich aan."
               }
             },
             {
               "fit": "meh",
-              "text": "ਮੈਂ ਠੀਕ ਹਾਂ।",
+              "text": "ਮੈਂ ਠੀਕ ਆਂ।",
               "en": "I'm fine.",
               "feedback": "He asked what you are doing, not how you are.",
-              "recast": "ਅੱਜ? ਤੁਸੀਂ ਘਰ ਵਿੱਚ ਹੋ?",
+              "recast": "ਅੱਜ? ਤੁਸੀਂ ਘਰ ਵਿੱਚ ਓ?",
               "recast_en": "Today? You are at home?",
               "next": "n2",
               "alt": {
-                "Phonetic": "main theek haan."
+                "Phonetic": "main theek aan."
+              },
+              "recast_alt": {
+                "Phonetic": "ajj? tusi kàr vich o?"
               }
             },
             {
@@ -215,7 +218,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "ajj tusin ki kar rahe ho?"
+            "Phonetic": "ajj tusi ki kar rahe o?"
           }
         },
         {
@@ -238,21 +241,24 @@
               "text": "ਹਾਂ, ਅੱਜ!",
               "en": "Yes, today!",
               "feedback": "He said tomorrow (ਕੱਲ੍ਹ), not today.",
-              "recast": "ਕੱਲ੍ਹ, ਅੱਜ ਨਹੀਂ! ਠੀਕ ਹੈ?",
+              "recast": "ਕੱਲ੍ਹ, ਅੱਜ ਨਹੀਂ! ਠੀਕ ਆ?",
               "recast_en": "Tomorrow, not today! OK?",
               "next": "n3",
               "alt": {
                 "Phonetic": "haan, ajj!"
+              },
+              "recast_alt": {
+                "Phonetic": "kallh, ajj nahin! theek aa?"
               }
             },
             {
               "fit": "no",
-              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਹੈ।",
+              "text": "ਮੇਰਾ ਨਾਮ ਅਰਜੁਨ ਆ।",
               "en": "My name is Arjun.",
               "feedback": "He asked about tomorrow.",
               "next": "n2",
               "alt": {
-                "Phonetic": "meraa naam Arjun hai."
+                "Phonetic": "meraa naam Arjun aa."
               }
             }
           ],
@@ -269,11 +275,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਤਿੰਨ ਵਜੇ ਠੀਕ ਹੈ।",
+              "text": "ਤਿੰਨ ਵਜੇ ਠੀਕ ਆ।",
               "en": "Three is fine.",
               "next": "n4",
               "alt": {
-                "Phonetic": "tinn vaje theek hai."
+                "Phonetic": "tinn vaje theek aa."
               }
             },
             {
@@ -281,21 +287,24 @@
               "text": "ਦੋ ਤੇ ਤਿੰਨ।",
               "en": "Two and three.",
               "feedback": "Pick one: two OR three.",
-              "recast": "ਤਿੰਨ ਵਜੇ? ਠੀਕ ਹੈ!",
+              "recast": "ਤਿੰਨ ਵਜੇ? ਠੀਕ ਆ!",
               "recast_en": "At three? OK!",
               "next": "n4",
               "alt": {
                 "Phonetic": "do te tinn."
+              },
+              "recast_alt": {
+                "Phonetic": "tinn vaje? theek aa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ?",
+              "text": "ਤੁਸੀਂ ਕਿੱਦਾਂ?",
               "en": "How are you?",
               "feedback": "He asked about the time.",
               "next": "n3",
               "alt": {
-                "Phonetic": "tusin kiven ho?"
+                "Phonetic": "tusi kiddaan?"
               }
             }
           ],
@@ -307,7 +316,7 @@
         {
           "id": "n4",
           "speaker": "👨",
-          "line": "ਚੱਲ, ਫਿਰ ਕੱਲ੍ਹ ਮਿਲਦੇ ਹਾਂ!",
+          "line": "ਚੱਲ, ਫਿਰ ਕੱਲ੍ਹ ਮਿਲਦੇ ਆਂ!",
           "en": "OK, see you tomorrow then!",
           "choices": [
             {
@@ -321,26 +330,26 @@
             },
             {
               "fit": "ok",
-              "text": "ਜ਼ਰੂਰ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+              "text": "ਜ਼ਰੂਰ, ਫਿਰ ਮਿਲਦੇ ਆਂ!",
               "en": "Sure, see you then!",
               "next": null,
               "alt": {
-                "Phonetic": "zaroor, phir milde haan!"
+                "Phonetic": "zaroor, phir milde aan!"
               }
             },
             {
               "fit": "no",
-              "text": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+              "text": "ਅੱਜ ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
               "en": "What are you doing today?",
               "feedback": "He is saying goodbye.",
               "next": "n4",
               "alt": {
-                "Phonetic": "ajj tusin ki kar rahe ho?"
+                "Phonetic": "ajj tusi ki kar rahe o?"
               }
             }
           ],
           "alt": {
-            "Phonetic": "chall, phir kallh milde haan!"
+            "Phonetic": "chall, phir kallh milde aan!"
           }
         }
       ]
@@ -367,12 +376,12 @@
               },
               {
                 "fit": "no",
-                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
                 "en": "What's your name?",
                 "feedback": "She asked about going to the market.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "tuhaadaa naam ki hai?"
+                  "Phonetic": "tuhaadaa naam ki aa?"
                 }
               },
               {
@@ -394,7 +403,7 @@
           {
             "id": "n2",
             "speaker": "👩",
-            "line": "ਠੀਕ ਹੈ, ਕੱਲ੍ਹ!",
+            "line": "ਠੀਕ ਆ, ਕੱਲ੍ਹ!",
             "en": "OK, tomorrow!",
             "choices": [
               {
@@ -427,7 +436,7 @@
               }
             ],
             "alt": {
-              "Phonetic": "theek hai, kallh!"
+              "Phonetic": "theek aa, kallh!"
             }
           }
         ],
@@ -445,7 +454,7 @@
           {
             "id": "n1",
             "speaker": "👦",
-            "line": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+            "line": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
             "en": "What are you doing?",
             "choices": [
               {
@@ -478,7 +487,7 @@
               }
             ],
             "alt": {
-              "Phonetic": "tusin ki kar rahe ho?"
+              "Phonetic": "tusi ki kar rahe o?"
             }
           },
           {
@@ -489,11 +498,11 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਜ਼ਰੂਰ! ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਹਾਂ।",
+                "text": "ਜ਼ਰੂਰ! ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਆਂ।",
                 "en": "Sure! See you at three.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "zaroor! tinn vaje milde haan."
+                  "Phonetic": "zaroor! tinn vaje milde aan."
                 }
               },
               {
@@ -605,10 +614,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+          "text": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
           "en": "What are you doing?",
           "alt": {
-            "Phonetic": "tusin ki kar rahe ho?"
+            "Phonetic": "tusi ki kar rahe o?"
           }
         }
       ],
@@ -618,7 +627,7 @@
         "ਰਿਹਾ",
         "ਰਹੀ"
       ],
-      "note": "I am doing: ਮੈਂ … ਕਰ ਰਿਹਾ ਹਾਂ (a man), ਕਰ ਰਹੀ ਹਾਂ (a woman)."
+      "note": "I am doing: ਮੈਂ … ਕਰ ਰਿਹਾ ਆਂ (a man), ਕਰ ਰਹੀ ਆਂ (a woman)."
     },
     {
       "id": "pa07_do",
@@ -677,10 +686,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਚੱਲ, ਫਿਰ ਮਿਲਦੇ ਹਾਂ।",
+          "text": "ਚੱਲ, ਫਿਰ ਮਿਲਦੇ ਆਂ।",
           "en": "OK, see you then.",
           "alt": {
-            "Phonetic": "chall, phir milde haan."
+            "Phonetic": "chall, phir milde aan."
           }
         }
       ],

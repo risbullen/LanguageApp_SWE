@@ -49,17 +49,17 @@
         }
       },
       {
-        "text": "ਬਿੱਲੀ ਬਹੁਤ ਸੋਹਣੀ ਹੈ!",
+        "text": "ਬਿੱਲੀ ਬਹੁਤ ਸੋਹਣੀ ਆ!",
         "en": "The cat is very pretty!",
         "alt": {
-          "Phonetic": "billi bahut sohni hai!"
+          "Phonetic": "billi bahut sohni aa!"
         }
       },
       {
-        "text": "ਮੁੰਡਾ ਵੱਡਾ ਹੈ, ਕੁੜੀ ਛੋਟੀ ਹੈ।",
+        "text": "ਮੁੰਡਾ ਵੱਡਾ ਆ, ਕੁੜੀ ਛੋਟੀ ਆ।",
         "en": "The boy is big, the girl is small.",
         "alt": {
-          "Phonetic": "mundaa vaddaa hai, kuri chhoti hai."
+          "Phonetic": "mundaa vaddaa aa, kuri chhoti aa."
         }
       },
       {
@@ -70,24 +70,24 @@
         }
       },
       {
-        "text": "ਇਹ ਨਵਾਂ ਘਰ ਬਹੁਤ ਸੋਹਣਾ ਹੈ!",
+        "text": "ਇਹ ਨਵਾਂ ਘਰ ਬਹੁਤ ਸੋਹਣਾ ਆ!",
         "en": "This new house is very beautiful!",
         "alt": {
-          "Phonetic": "eh navaan kàr bahut sohnaa hai!"
+          "Phonetic": "eh navaan kàr bahut sohnaa aa!"
         }
       },
       {
-        "text": "ਮੇਰੀ ਨਵੀਂ ਚਾਬੀ ਕਿੱਥੇ ਹੈ?",
+        "text": "ਮੇਰੀ ਨਵੀਂ ਚਾਬੀ ਕਿੱਥੇ ਆ?",
         "en": "Where is my new key?",
         "alt": {
-          "Phonetic": "meri naveen chaabi kitthe hai?"
+          "Phonetic": "meri naveen chaabi kitthe aa?"
         }
       },
       {
-        "text": "ਕੁੱਤੇ ਵੱਡੇ ਹਨ, ਬਿੱਲੀਆਂ ਛੋਟੀਆਂ।",
+        "text": "ਕੁੱਤੇ ਵੱਡੇ ਨੇ, ਬਿੱਲੀਆਂ ਛੋਟੀਆਂ।",
         "en": "The dogs are big, the cats small.",
         "alt": {
-          "Phonetic": "kutte vadde han, billiaan chhotiaan."
+          "Phonetic": "kutte vadde ne, billiaan chhotiaan."
         }
       },
       {
@@ -112,17 +112,17 @@
         }
       },
       {
-        "text": "ਤੁਹਾਡਾ ਕੁੱਤਾ ਬਹੁਤ ਵੱਡਾ ਹੈ!",
+        "text": "ਤੁਹਾਡਾ ਕੁੱਤਾ ਬਹੁਤ ਵੱਡਾ ਆ!",
         "en": "Your dog is very big!",
         "alt": {
-          "Phonetic": "tuhaadaa kuttaa bahut vaddaa hai!"
+          "Phonetic": "tuhaadaa kuttaa bahut vaddaa aa!"
         }
       },
       {
-        "text": "ਦੋ ਛੋਟੀਆਂ ਬਿੱਲੀਆਂ ਉੱਥੇ ਹਨ।",
+        "text": "ਦੋ ਛੋਟੀਆਂ ਬਿੱਲੀਆਂ ਉੱਥੇ ਨੇ।",
         "en": "Two little cats are there.",
         "alt": {
-          "Phonetic": "do chhotiaan billiaan utthe han."
+          "Phonetic": "do chhotiaan billiaan utthe ne."
         }
       }
     ],
@@ -133,16 +133,16 @@
         {
           "id": "n1",
           "speaker": "👧",
-          "line": "ਇਹ ਮੇਰਾ ਨਵਾਂ ਕੁੱਤਾ ਹੈ!",
+          "line": "ਇਹ ਮੇਰਾ ਨਵਾਂ ਕੁੱਤਾ ਆ!",
           "en": "This is my new dog!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਬਹੁਤ ਸੋਹਣਾ ਕੁੱਤਾ ਹੈ!",
+              "text": "ਬਹੁਤ ਸੋਹਣਾ ਕੁੱਤਾ ਆ!",
               "en": "It is a very handsome dog!",
               "next": "n2",
               "alt": {
-                "Phonetic": "bahut sohnaa kuttaa hai!"
+                "Phonetic": "bahut sohnaa kuttaa aa!"
               }
             },
             {
@@ -155,6 +155,9 @@
               "next": "n2",
               "alt": {
                 "Phonetic": "bahut sohni kuttaa!"
+              },
+              "recast_alt": {
+                "Phonetic": "haan, bahut sohnaa kuttaa!"
               }
             },
             {
@@ -170,22 +173,22 @@
           ],
           "visual": "🐕",
           "alt": {
-            "Phonetic": "eh meraa navaan kuttaa hai!"
+            "Phonetic": "eh meraa navaan kuttaa aa!"
           }
         },
         {
           "id": "n2",
           "speaker": "👧",
-          "line": "ਤੇ ਇਹ ਮੇਰੀਆਂ ਦੋ ਬਿੱਲੀਆਂ ਹਨ!",
+          "line": "ਤੇ ਇਹ ਮੇਰੀਆਂ ਦੋ ਬਿੱਲੀਆਂ ਨੇ!",
           "en": "And these are my two cats!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਦੋ ਬਿੱਲੀਆਂ! ਬਹੁਤ ਸੋਹਣੀਆਂ ਹਨ!",
+              "text": "ਦੋ ਬਿੱਲੀਆਂ! ਬਹੁਤ ਸੋਹਣੀਆਂ ਨੇ!",
               "en": "Two cats! They are very pretty!",
               "next": "n3",
               "alt": {
-                "Phonetic": "do billiaan! bahut sohniaan han!"
+                "Phonetic": "do billiaan! bahut sohniaan ne!"
               }
             },
             {
@@ -198,49 +201,55 @@
               "next": "n3",
               "alt": {
                 "Phonetic": "do billi!"
+              },
+              "recast_alt": {
+                "Phonetic": "haan, do billiaan!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸਟੇਸ਼ਨ ਸੱਜੇ ਹੈ।",
+              "text": "ਸਟੇਸ਼ਨ ਸੱਜੇ ਆ।",
               "en": "The station is on the right.",
               "feedback": "She is showing you her cats.",
               "next": "n2",
               "alt": {
-                "Phonetic": "station sajje hai."
+                "Phonetic": "station sajje aa."
               }
             }
           ],
           "visual": "🐈🐈",
           "alt": {
-            "Phonetic": "te eh meriaan do billiaan han!"
+            "Phonetic": "te eh meriaan do billiaan ne!"
           }
         },
         {
           "id": "n3",
           "speaker": "👧",
-          "line": "ਇੱਕ ਬਿੱਲੀ ਵੱਡੀ ਹੈ, ਇੱਕ ਛੋਟੀ।",
+          "line": "ਇੱਕ ਬਿੱਲੀ ਵੱਡੀ ਆ, ਇੱਕ ਛੋਟੀ।",
           "en": "One cat is big, one small.",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਛੋਟੀ ਬਿੱਲੀ ਬਹੁਤ ਸੋਹਣੀ ਹੈ!",
+              "text": "ਛੋਟੀ ਬਿੱਲੀ ਬਹੁਤ ਸੋਹਣੀ ਆ!",
               "en": "The little cat is very pretty!",
               "next": "n4",
               "alt": {
-                "Phonetic": "chhoti billi bahut sohni hai!"
+                "Phonetic": "chhoti billi bahut sohni aa!"
               }
             },
             {
               "fit": "meh",
-              "text": "ਵੱਡਾ ਬਿੱਲੀ ਕਿੱਥੇ ਹੈ?",
+              "text": "ਵੱਡਾ ਬਿੱਲੀ ਕਿੱਥੇ ਆ?",
               "en": "Where is the big cat?",
               "feedback": "ਬਿੱਲੀ is feminine: ਵੱਡੀ.",
-              "recast": "ਵੱਡੀ ਬਿੱਲੀ? ਉੱਥੇ ਹੈ!",
+              "recast": "ਵੱਡੀ ਬਿੱਲੀ? ਉੱਥੇ ਆ!",
               "recast_en": "The big cat? It is there!",
               "next": "n4",
               "alt": {
-                "Phonetic": "vaddaa billi kitthe hai?"
+                "Phonetic": "vaddaa billi kitthe aa?"
+              },
+              "recast_alt": {
+                "Phonetic": "vaddi billi? utthe aa!"
               }
             },
             {
@@ -255,13 +264,13 @@
             }
           ],
           "alt": {
-            "Phonetic": "ikk billi vaddi hai, ikk chhoti."
+            "Phonetic": "ikk billi vaddi aa, ikk chhoti."
           }
         },
         {
           "id": "n4",
           "speaker": "👧",
-          "line": "ਤੁਹਾਡੇ ਘਰ ਵਿੱਚ ਕੁੱਤਾ ਹੈ?",
+          "line": "ਤੁਹਾਡੇ ਘਰ ਵਿੱਚ ਕੁੱਤਾ ਆ?",
           "en": "Is there a dog in your house?",
           "choices": [
             {
@@ -275,26 +284,26 @@
             },
             {
               "fit": "ok",
-              "text": "ਨਹੀਂ, ਇੱਕ ਛੋਟੀ ਬਿੱਲੀ ਹੈ।",
+              "text": "ਨਹੀਂ, ਇੱਕ ਛੋਟੀ ਬਿੱਲੀ ਆ।",
               "en": "No, there is a little cat.",
               "next": "n5",
               "alt": {
-                "Phonetic": "nahin, ikk chhoti billi hai."
+                "Phonetic": "nahin, ikk chhoti billi aa."
               }
             },
             {
               "fit": "no",
-              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਆ?",
               "en": "How much is this?",
               "feedback": "She asked about your pets.",
               "next": "n4",
               "alt": {
-                "Phonetic": "eh kinne daa hai?"
+                "Phonetic": "eh kinne daa aa?"
               }
             }
           ],
           "alt": {
-            "Phonetic": "tuhaade kàr vich kuttaa hai?"
+            "Phonetic": "tuhaade kàr vich kuttaa aa?"
           }
         },
         {
@@ -314,11 +323,11 @@
             },
             {
               "fit": "ok",
-              "text": "ਧੰਨਵਾਦ! ਤੁਹਾਡਾ ਕੁੱਤਾ ਬਹੁਤ ਸੋਹਣਾ ਹੈ!",
+              "text": "ਧੰਨਵਾਦ! ਤੁਹਾਡਾ ਕੁੱਤਾ ਬਹੁਤ ਸੋਹਣਾ ਆ!",
               "en": "Thanks! Your dog is very handsome!",
               "next": null,
               "alt": {
-                "Phonetic": "tànnvaad! tuhaadaa kuttaa bahut sohnaa hai!"
+                "Phonetic": "tànnvaad! tuhaadaa kuttaa bahut sohnaa aa!"
               }
             },
             {
@@ -346,7 +355,7 @@
           {
             "id": "n1",
             "speaker": "👦",
-            "line": "ਇਹ ਮੇਰਾ ਕੁੱਤਾ ਹੈ।",
+            "line": "ਇਹ ਮੇਰਾ ਕੁੱਤਾ ਆ।",
             "en": "This is my dog.",
             "choices": [
               {
@@ -380,13 +389,13 @@
             ],
             "visual": "🐕",
             "alt": {
-              "Phonetic": "eh meraa kuttaa hai."
+              "Phonetic": "eh meraa kuttaa aa."
             }
           },
           {
             "id": "n2",
             "speaker": "👦",
-            "line": "ਬਿੱਲੀ ਨਹੀਂ। ਦੋ ਕੁੱਤੇ ਹਨ!",
+            "line": "ਬਿੱਲੀ ਨਹੀਂ। ਦੋ ਕੁੱਤੇ ਨੇ!",
             "en": "No cat. There are two dogs!",
             "choices": [
               {
@@ -420,7 +429,7 @@
             ],
             "visual": "🐕🐕",
             "alt": {
-              "Phonetic": "billi nahin. do kutte han!"
+              "Phonetic": "billi nahin. do kutte ne!"
             }
           }
         ],
@@ -438,28 +447,31 @@
           {
             "id": "n1",
             "speaker": "👵",
-            "line": "ਮੁੰਡਾ ਵੱਡਾ ਹੈ ਜਾਂ ਛੋਟਾ?",
+            "line": "ਮੁੰਡਾ ਵੱਡਾ ਆ ਜਾਂ ਛੋਟਾ?",
             "en": "Is the boy big or small?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੁੰਡਾ ਛੋਟਾ ਹੈ, ਕੁੜੀ ਵੱਡੀ।",
+                "text": "ਮੁੰਡਾ ਛੋਟਾ ਆ, ਕੁੜੀ ਵੱਡੀ।",
                 "en": "The boy is small, the girl big.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "mundaa chhotaa hai, kuri vaddi."
+                  "Phonetic": "mundaa chhotaa aa, kuri vaddi."
                 }
               },
               {
                 "fit": "meh",
-                "text": "ਮੁੰਡਾ ਛੋਟੀ ਹੈ।",
+                "text": "ਮੁੰਡਾ ਛੋਟੀ ਆ।",
                 "en": "The boy is small.",
                 "feedback": "ਮੁੰਡਾ is masculine: ਛੋਟਾ.",
                 "recast": "ਛੋਟਾ ਮੁੰਡਾ! ਹਾਂ ਜੀ।",
                 "recast_en": "A little boy! Yes.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "mundaa chhoti hai."
+                  "Phonetic": "mundaa chhoti aa."
+                },
+                "recast_alt": {
+                  "Phonetic": "chhotaa mundaa! haan ji."
                 }
               },
               {
@@ -475,22 +487,22 @@
             ],
             "visual": "👦👧",
             "alt": {
-              "Phonetic": "mundaa vaddaa hai jaan chhotaa?"
+              "Phonetic": "mundaa vaddaa aa jaan chhotaa?"
             }
           },
           {
             "id": "n2",
             "speaker": "👵",
-            "line": "ਤੇ ਕੁੜੀਆਂ ਸੋਹਣੀਆਂ ਹਨ?",
+            "line": "ਤੇ ਕੁੜੀਆਂ ਸੋਹਣੀਆਂ ਨੇ?",
             "en": "And are the girls pretty?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੋਹਣੀਆਂ ਹਨ!",
+                "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੋਹਣੀਆਂ ਨੇ!",
                 "en": "Yes, very pretty!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "haan ji, bahut sohniaan han!"
+                  "Phonetic": "haan ji, bahut sohniaan ne!"
                 }
               },
               {
@@ -504,18 +516,18 @@
               },
               {
                 "fit": "no",
-                "text": "ਮੁੰਡਾ ਛੋਟਾ ਹੈ, ਕੁੜੀ ਵੱਡੀ।",
+                "text": "ਮੁੰਡਾ ਛੋਟਾ ਆ, ਕੁੜੀ ਵੱਡੀ।",
                 "en": "The boy is small, the girl big.",
                 "feedback": "That answers \"Is the boy big or small?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "mundaa chhotaa hai, kuri vaddi."
+                  "Phonetic": "mundaa chhotaa aa, kuri vaddi."
                 }
               }
             ],
             "visual": "👧👧",
             "alt": {
-              "Phonetic": "te kuriaan sohniaan han?"
+              "Phonetic": "te kuriaan sohniaan ne?"
             }
           }
         ],

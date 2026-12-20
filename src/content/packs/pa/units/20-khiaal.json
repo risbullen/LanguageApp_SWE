@@ -1,7 +1,7 @@
 {
   "unit": {
     "id": "pa20_khiaal",
-    "title": "Tuhaadaa ki khiaal hai?",
+    "title": "Tuhaadaa ki khiaal aa?",
     "visual": "💬",
     "phase": 4,
     "about": "Give your opinion and talk freely",
@@ -16,29 +16,29 @@
       "pa20_aukha",
       "pa20_saukha"
     ],
-    "tip": "Liking is \"to me it is liked\": ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ. Give a reason with ਕਿਉਂਕਿ (because). ਪੰਜਾਬੀ (the language) is feminine: ਪੰਜਾਬੀ ਔਖੀ ਹੈ.",
+    "tip": "Liking is \"to me it is liked\": ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਆ. Give a reason with ਕਿਉਂਕਿ (because). To agree, say ਬਿਲਕੁਲ ਠੀਕ ਆ (absolutely right); ਮੈਂ ਸਹਿਮਤ ਆਂ is bookish. ਪੰਜਾਬੀ (the language) is feminine: ਪੰਜਾਬੀ ਔਖੀ ਆ.",
     "tip_examples": [
       [
-        "ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ, ਕਿਉਂਕਿ ਗਰਮ ਹੈ।",
+        "ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਆ, ਕਿਉਂਕਿ ਗਰਮ ਆ।",
         "I like tea, because it is hot.",
-        "mainu chaah pasand hai, kyonki garam hai."
+        "mainu chaah pasand aa, kyonki garam aa."
       ],
       [
-        "ਮੈਂ ਸਹਿਮਤ ਹਾਂ।",
-        "I agree.",
-        "main sehmat haan."
+        "ਬਿਲਕੁਲ ਠੀਕ ਆ।",
+        "I agree. (lit. absolutely right)",
+        "bilkul theek aa."
       ]
     ],
     "prompts": [
       {
-        "text": "ਤੁਹਾਨੂੰ ਪੰਜਾਬੀ ਖਾਣਾ ਪਸੰਦ ਹੈ?",
+        "text": "ਤੁਹਾਨੂੰ ਪੰਜਾਬੀ ਖਾਣਾ ਪਸੰਦ ਆ?",
         "en": "Do you like Punjabi food?",
         "models": [
-          "ਹਾਂ ਜੀ, ਮੈਨੂੰ ਦਾਲ ਤੇ ਰੋਟੀ ਬਹੁਤ ਪਸੰਦ ਹੈ।",
-          "ਹਾਂ, ਪਰ ਸਬਜ਼ੀ ਬਹੁਤ ਗਰਮ ਹੈ!"
+          "ਹਾਂ ਜੀ, ਮੈਨੂੰ ਦਾਲ ਤੇ ਰੋਟੀ ਬਹੁਤ ਪਸੰਦ ਆ।",
+          "ਹਾਂ, ਪਰ ਸਬਜ਼ੀ ਬਹੁਤ ਗਰਮ ਆ!"
         ],
         "alt": {
-          "Phonetic": "tuhaanu Punjabi khaanaa pasand hai?"
+          "Phonetic": "tuhaanu Punjabi khaanaa pasand aa?"
         }
       },
       {
@@ -49,41 +49,41 @@
           "ਕੱਲ੍ਹ ਮੈਂ ਸਿਮਰਨ ਨੂੰ ਮਿਲਿਆ। ਅਸੀਂ ਚਾਹ ਪੀਤੀ।"
         ],
         "alt": {
-          "Phonetic": "kallh tusin ki keetaa?"
+          "Phonetic": "kallh tusi ki keetaa?"
         }
       },
       {
-        "text": "ਪੰਜਾਬੀ ਔਖੀ ਹੈ ਜਾਂ ਸੌਖੀ?",
+        "text": "ਪੰਜਾਬੀ ਔਖੀ ਆ ਜਾਂ ਸੌਖੀ?",
         "en": "Is Punjabi difficult or easy?",
         "models": [
-          "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਪੰਜਾਬੀ ਔਖੀ ਹੈ, ਪਰ ਬਹੁਤ ਸੋਹਣੀ!",
-          "ਸ਼ਾਇਦ ਔਖੀ, ਪਰ ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ!"
+          "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ ਪੰਜਾਬੀ ਔਖੀ ਆ, ਪਰ ਬਹੁਤ ਸੋਹਣੀ!",
+          "ਸ਼ਾਇਦ ਔਖੀ, ਪਰ ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਆਂ!"
         ],
         "alt": {
-          "Phonetic": "Punjabi aukhi hai jaan saukhi?"
+          "Phonetic": "Punjabi aukhi aa jaan saukhi?"
         }
       }
     ],
     "combos": [
       {
-        "text": "ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਹੈ?",
+        "text": "ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਆ?",
         "en": "What do you think?",
         "alt": {
-          "Phonetic": "tuhaadaa ki khiaal hai?"
+          "Phonetic": "tuhaadaa ki khiaal aa?"
         }
       },
       {
-        "text": "ਮੈਂ ਸਹਿਮਤ ਹਾਂ, ਬਹੁਤ ਵਧੀਆ!",
+        "text": "ਬਿਲਕੁਲ ਠੀਕ ਆ, ਬਹੁਤ ਵਧੀਆ!",
         "en": "I agree, great!",
         "alt": {
-          "Phonetic": "main sehmat haan, bahut vadhiaa!"
+          "Phonetic": "bilkul theek aa, bahut vadhiaa!"
         }
       },
       {
-        "text": "ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ, ਕਿਉਂਕਿ ਗਰਮ ਹੈ।",
+        "text": "ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਆ, ਕਿਉਂਕਿ ਗਰਮ ਆ।",
         "en": "I like tea, because it is hot.",
         "alt": {
-          "Phonetic": "mainu chaah pasand hai, kyonki garam hai."
+          "Phonetic": "mainu chaah pasand aa, kyonki garam aa."
         }
       },
       {
@@ -94,31 +94,31 @@
         }
       },
       {
-        "text": "ਅਸਲ ਵਿੱਚ ਮੈਂ ਥੱਕ ਗਿਆ ਹਾਂ।",
+        "text": "ਅਸਲ ਵਿੱਚ ਮੈਂ ਥੱਕ ਗਿਆ ਆਂ।",
         "en": "Actually I'm tired.",
         "alt": {
-          "Phonetic": "asal vich main thakk giaa haan."
+          "Phonetic": "asal vich main thakk giaa aan."
         }
       },
       {
-        "text": "ਪੰਜਾਬੀ ਔਖੀ ਹੈ, ਪਰ ਬਹੁਤ ਸੋਹਣੀ।",
+        "text": "ਪੰਜਾਬੀ ਔਖੀ ਆ, ਪਰ ਬਹੁਤ ਸੋਹਣੀ।",
         "en": "Punjabi is difficult, but very beautiful.",
         "alt": {
-          "Phonetic": "Punjabi aukhi hai, par bahut sohni."
+          "Phonetic": "Punjabi aukhi aa, par bahut sohni."
         }
       },
       {
-        "text": "ਅੰਗਰੇਜ਼ੀ ਸੌਖੀ ਹੈ?",
+        "text": "ਅੰਗਰੇਜ਼ੀ ਸੌਖੀ ਆ?",
         "en": "Is English easy?",
         "alt": {
-          "Phonetic": "angrezi saukhi hai?"
+          "Phonetic": "angrezi saukhi aa?"
         }
       },
       {
-        "text": "ਇਹ ਬਹੁਤ ਔਖਾ ਨਹੀਂ ਹੈ।",
+        "text": "ਇਹ ਬਹੁਤ ਔਖਾ ਨਹੀਂ ਆ।",
         "en": "This isn't that hard.",
         "alt": {
-          "Phonetic": "eh bahut aukhaa nahin hai."
+          "Phonetic": "eh bahut aukhaa nahin aa."
         }
       },
       {
@@ -129,10 +129,10 @@
         }
       },
       {
-        "text": "ਤੁਹਾਨੂੰ ਕੀ ਪਸੰਦ ਹੈ?",
+        "text": "ਤੁਹਾਨੂੰ ਕੀ ਪਸੰਦ ਆ?",
         "en": "What do you like?",
         "alt": {
-          "Phonetic": "tuhaanu ki pasand hai?"
+          "Phonetic": "tuhaanu ki pasand aa?"
         }
       },
       {
@@ -143,17 +143,17 @@
         }
       },
       {
-        "text": "ਕਿਉਂ? ਕਿਉਂਕਿ ਮੌਸਮ ਠੰਢਾ ਹੈ!",
+        "text": "ਕਿਉਂ? ਕਿਉਂਕਿ ਮੌਸਮ ਠੰਢਾ ਆ!",
         "en": "Why? Because the weather is cold!",
         "alt": {
-          "Phonetic": "kyon? kyonki mausam thandaa hai!"
+          "Phonetic": "kyon? kyonki mausam thandaa aa!"
         }
       },
       {
-        "text": "ਸੌਖਾ ਨਹੀਂ, ਪਰ ਮਜ਼ਾ ਹੈ!",
+        "text": "ਸੌਖਾ ਨਹੀਂ, ਪਰ ਮਜ਼ਾ ਆ!",
         "en": "Not easy, but fun!",
         "alt": {
-          "Phonetic": "saukhaa nahin, par mazaa hai!"
+          "Phonetic": "saukhaa nahin, par mazaa aa!"
         }
       }
     ],
@@ -164,28 +164,31 @@
         {
           "id": "n1",
           "speaker": "👩",
-          "line": "ਤੁਹਾਨੂੰ ਪੰਜਾਬੀ ਖਾਣਾ ਪਸੰਦ ਹੈ?",
+          "line": "ਤੁਹਾਨੂੰ ਪੰਜਾਬੀ ਖਾਣਾ ਪਸੰਦ ਆ?",
           "en": "Do you like Punjabi food?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਮੈਨੂੰ ਦਾਲ ਬਹੁਤ ਪਸੰਦ ਹੈ!",
+              "text": "ਹਾਂ ਜੀ, ਮੈਨੂੰ ਦਾਲ ਬਹੁਤ ਪਸੰਦ ਆ!",
               "en": "Yes, I really like daal!",
               "next": "n2",
               "alt": {
-                "Phonetic": "haan ji, mainu daal bahut pasand hai!"
+                "Phonetic": "haan ji, mainu daal bahut pasand aa!"
               }
             },
             {
               "fit": "meh",
-              "text": "ਹਾਂ, ਮੈਂ ਪਸੰਦ ਹਾਂ।",
+              "text": "ਹਾਂ, ਮੈਂ ਪਸੰਦ ਆਂ।",
               "en": "Yes, I am liked.",
-              "feedback": "Say \"to me it is liked\": ਮੈਨੂੰ … ਪਸੰਦ ਹੈ.",
-              "recast": "ਤੁਹਾਨੂੰ ਪਸੰਦ ਹੈ? ਬਹੁਤ ਵਧੀਆ!",
+              "feedback": "Say \"to me it is liked\": ਮੈਨੂੰ … ਪਸੰਦ ਆ.",
+              "recast": "ਤੁਹਾਨੂੰ ਪਸੰਦ ਆ? ਬਹੁਤ ਵਧੀਆ!",
               "recast_en": "You like it? Great!",
               "next": "n2",
               "alt": {
-                "Phonetic": "haan, main pasand haan."
+                "Phonetic": "haan, main pasand aan."
+              },
+              "recast_alt": {
+                "Phonetic": "tuhaanu pasand aa? bahut vadhiaa!"
               }
             },
             {
@@ -201,7 +204,7 @@
           ],
           "visual": "🍲",
           "alt": {
-            "Phonetic": "tuhaanu Punjabi khaanaa pasand hai?"
+            "Phonetic": "tuhaanu Punjabi khaanaa pasand aa?"
           }
         },
         {
@@ -212,30 +215,30 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਅਸਲ ਵਿੱਚ ਸਵੀਡਨ ਦਾ ਖਾਣਾ ਵੀ ਸੁਆਦ ਹੈ।",
+              "text": "ਅਸਲ ਵਿੱਚ ਸਵੀਡਨ ਦਾ ਖਾਣਾ ਵੀ ਸੁਆਦ ਆ।",
               "en": "Actually Swedish food is tasty too.",
               "next": "n3",
               "alt": {
-                "Phonetic": "asal vich Sweden daa khaanaa vi suaad hai."
+                "Phonetic": "asal vich Sweden daa khaanaa vi suaad aa."
               }
             },
             {
               "fit": "ok",
-              "text": "ਸ਼ਾਇਦ ਵਧੀਆ, ਪਰ ਪੰਜਾਬੀ ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "text": "ਸ਼ਾਇਦ ਵਧੀਆ, ਪਰ ਪੰਜਾਬੀ ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਆ!",
               "en": "Maybe good, but Punjabi food is delicious!",
               "next": "n3",
               "alt": {
-                "Phonetic": "shaayad vadhiaa, par Punjabi khaanaa bahut suaad hai!"
+                "Phonetic": "shaayad vadhiaa, par Punjabi khaanaa bahut suaad aa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
               "en": "I'm from Sweden.",
               "feedback": "She knows! She asked about the food.",
               "next": "n2",
               "alt": {
-                "Phonetic": "main Sweden ton haan."
+                "Phonetic": "main Sweden ton aan."
               }
             }
           ],
@@ -247,28 +250,31 @@
         {
           "id": "n3",
           "speaker": "👩",
-          "line": "ਪੰਜਾਬੀ ਔਖੀ ਹੈ ਜਾਂ ਸੌਖੀ?",
+          "line": "ਪੰਜਾਬੀ ਔਖੀ ਆ ਜਾਂ ਸੌਖੀ?",
           "en": "Is Punjabi difficult or easy?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਥੋੜ੍ਹੀ ਔਖੀ ਹੈ।",
+              "text": "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ ਥੋੜ੍ਹੀ ਔਖੀ ਆ।",
               "en": "I think it is a bit difficult.",
               "next": "n4",
               "alt": {
-                "Phonetic": "mainu laggdaa hai ki thorhi aukhi hai."
+                "Phonetic": "mainu laggdaa aa ki thorhi aukhi aa."
               }
             },
             {
               "fit": "meh",
-              "text": "ਪੰਜਾਬੀ ਔਖਾ ਹੈ।",
+              "text": "ਪੰਜਾਬੀ ਔਖਾ ਆ।",
               "en": "Punjabi is difficult.",
               "feedback": "ਪੰਜਾਬੀ (the language) is feminine: ਔਖੀ.",
-              "recast": "ਹਾਂ, ਪੰਜਾਬੀ ਥੋੜ੍ਹੀ ਔਖੀ ਹੈ।",
+              "recast": "ਹਾਂ, ਪੰਜਾਬੀ ਥੋੜ੍ਹੀ ਔਖੀ ਆ।",
               "recast_en": "Yes, Punjabi is a bit difficult.",
               "next": "n4",
               "alt": {
-                "Phonetic": "Punjabi aukhaa hai."
+                "Phonetic": "Punjabi aukhaa aa."
+              },
+              "recast_alt": {
+                "Phonetic": "haan, Punjabi thorhi aukhi aa."
               }
             },
             {
@@ -284,13 +290,13 @@
           ],
           "visual": "🧗🛝",
           "alt": {
-            "Phonetic": "Punjabi aukhi hai jaan saukhi?"
+            "Phonetic": "Punjabi aukhi aa jaan saukhi?"
           }
         },
         {
           "id": "n4",
           "speaker": "👩",
-          "line": "ਕਿਉਂ? ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਹੈ?",
+          "line": "ਕਿਉਂ? ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਆ?",
           "en": "Why? What do you think?",
           "choices": [
             {
@@ -299,7 +305,7 @@
               "en": "Because giaa, gayi, gaye… very hard!",
               "next": "n5",
               "alt": {
-                "Phonetic": "kyonki giaa, gai, gae… bahut aukhaa!"
+                "Phonetic": "kyonki giaa, gayi, gae… bahut aukhaa!"
               }
             },
             {
@@ -312,6 +318,9 @@
               "next": "n5",
               "alt": {
                 "Phonetic": "haan."
+              },
+              "recast_alt": {
+                "Phonetic": "haan? kyonki…?"
               }
             },
             {
@@ -327,34 +336,37 @@
           ],
           "visual": "🤔",
           "alt": {
-            "Phonetic": "kyon? tuhaadaa ki khiaal hai?"
+            "Phonetic": "kyon? tuhaadaa ki khiaal aa?"
           }
         },
         {
           "id": "n5",
           "speaker": "👩",
-          "line": "ਪਰ ਤੁਸੀਂ ਬਹੁਤ ਵਧੀਆ ਪੰਜਾਬੀ ਬੋਲਦੇ ਹੋ!",
+          "line": "ਪਰ ਤੁਸੀਂ ਬਹੁਤ ਵਧੀਆ ਪੰਜਾਬੀ ਬੋਲਦੇ ਓ!",
           "en": "But you speak very good Punjabi!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਸ਼ੁਕਰੀਆ! ਅਸਲ ਵਿੱਚ ਮੈਨੂੰ ਪੰਜਾਬੀ ਬਹੁਤ ਪਸੰਦ ਹੈ।",
+              "text": "ਸ਼ੁਕਰੀਆ! ਅਸਲ ਵਿੱਚ ਮੈਨੂੰ ਪੰਜਾਬੀ ਬਹੁਤ ਪਸੰਦ ਆ।",
               "en": "Thanks! Actually I really like Punjabi.",
               "next": "n6",
               "alt": {
-                "Phonetic": "shukriaa! asal vich mainu Punjabi bahut pasand hai."
+                "Phonetic": "shukriaa! asal vich mainu Punjabi bahut pasand aa."
               }
             },
             {
               "fit": "meh",
-              "text": "ਹਾਂ, ਮੈਂ ਬਹੁਤ ਵਧੀਆ ਹਾਂ!",
+              "text": "ਹਾਂ, ਮੈਂ ਬਹੁਤ ਵਧੀਆ ਆਂ!",
               "en": "Yes, I'm very good!",
               "feedback": "Be modest: say thanks, not \"yes I'm great\"!",
-              "recast": "ਹਾਂ, ਤੁਸੀਂ ਵਧੀਆ ਬੋਲਦੇ ਹੋ!",
+              "recast": "ਹਾਂ, ਤੁਸੀਂ ਵਧੀਆ ਬੋਲਦੇ ਓ!",
               "recast_en": "Yes, you speak well!",
               "next": "n6",
               "alt": {
-                "Phonetic": "haan, main bahut vadhiaa haan!"
+                "Phonetic": "haan, main bahut vadhiaa aan!"
+              },
+              "recast_alt": {
+                "Phonetic": "haan, tusi vadhiaa bolde o!"
               }
             },
             {
@@ -364,28 +376,28 @@
               "feedback": "You did understand: she paid you a compliment.",
               "next": "n5",
               "alt": {
-                "Phonetic": "mainu samajh nahin aai."
+                "Phonetic": "mainu samajh nahin aayi."
               }
             }
           ],
           "visual": "😊",
           "alt": {
-            "Phonetic": "par tusin bahut vadhiaa Punjabi bolde ho!"
+            "Phonetic": "par tusi bahut vadhiaa Punjabi bolde o!"
           }
         },
         {
           "id": "n6",
           "speaker": "👩",
-          "line": "ਸਵੀਡਨ ਵਿੱਚ ਮੌਸਮ ਠੰਢਾ ਹੈ?",
+          "line": "ਸਵੀਡਨ ਵਿੱਚ ਮੌਸਮ ਠੰਢਾ ਆ?",
           "en": "Is the weather cold in Sweden?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ, ਬਹੁਤ ਠੰਢ ਹੈ, ਪਰ ਮੈਨੂੰ ਪਸੰਦ ਹੈ।",
+              "text": "ਹਾਂ, ਬਹੁਤ ਠੰਢ ਆ, ਪਰ ਮੈਨੂੰ ਪਸੰਦ ਆ।",
               "en": "Yes, it's very cold, but I like it.",
               "next": "n7",
               "alt": {
-                "Phonetic": "haan, bahut thand hai, par mainu pasand hai."
+                "Phonetic": "haan, bahut thand aa, par mainu pasand aa."
               }
             },
             {
@@ -410,56 +422,59 @@
           ],
           "visual": "🥶",
           "alt": {
-            "Phonetic": "Sweden vich mausam thandaa hai?"
+            "Phonetic": "Sweden vich mausam thandaa aa?"
           }
         },
         {
           "id": "n7",
           "speaker": "👩",
-          "line": "ਮੈਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਠੰਢ ਵਿੱਚ ਚਾਹ ਜ਼ਰੂਰੀ ਹੈ!",
+          "line": "ਮੈਨੂੰ ਲੱਗਦਾ ਆ ਕਿ ਠੰਢ ਵਿੱਚ ਚਾਹ ਜ਼ਰੂਰੀ ਆ!",
           "en": "I think tea is essential in the cold!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਮੈਂ ਸਹਿਮਤ ਹਾਂ!",
+              "text": "ਹਾਂ ਜੀ, ਬਿਲਕੁਲ ਠੀਕ ਆ!",
               "en": "Yes, I agree!",
               "next": "n8",
               "alt": {
-                "Phonetic": "haan ji, main sehmat haan!"
+                "Phonetic": "haan ji, bilkul theek aa!"
               }
             },
             {
               "fit": "meh",
-              "text": "ਮੈਂ ਸਹਿਮਤ ਹੈ।",
-              "en": "I agrees.",
-              "feedback": "With ਮੈਂ use ਹਾਂ: ਮੈਂ ਸਹਿਮਤ ਹਾਂ.",
-              "recast": "ਤੁਸੀਂ ਸਹਿਮਤ ਹੋ? ਵਧੀਆ!",
-              "recast_en": "You agree? Nice!",
+              "text": "ਮੈਂ ਸਹਿਮਤ।",
+              "en": "I agree. (clipped)",
+              "feedback": "Understood, but it sounds clipped. At home say: ਬਿਲਕੁਲ ਠੀਕ ਆ!",
+              "recast": "ਬਿਲਕੁਲ ਠੀਕ ਆ? ਵਧੀਆ!",
+              "recast_en": "Absolutely right? Great!",
               "next": "n8",
               "alt": {
-                "Phonetic": "main sehmat hai."
+                "Phonetic": "main sehmat."
+              },
+              "recast_alt": {
+                "Phonetic": "bilkul theek aa? vadhiaa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸਕੂਲ ਬੰਦ ਹਨ।",
+              "text": "ਸਕੂਲ ਬੰਦ ਨੇ।",
               "en": "The schools are closed.",
               "feedback": "She gave her opinion.",
               "next": "n7",
               "alt": {
-                "Phonetic": "school band han."
+                "Phonetic": "school band ne."
               }
             }
           ],
           "visual": "🍵❗",
           "alt": {
-            "Phonetic": "mainu laggdaa hai ki thand vich chaah zaroori hai!"
+            "Phonetic": "mainu laggdaa aa ki thand vich chaah zaroori aa!"
           }
         },
         {
           "id": "n8",
           "speaker": "👩",
-          "line": "ਚੱਲੋ, ਬਿੱਟੂ ਦੀ ਚਾਹ ਪੀਏ!",
+          "line": "ਚੱਲੋ, ਬਿੱਟੂ ਦੀ ਚਾਹ ਪੀਈਏ!",
           "en": "Come on, let's have Bittu's tea!",
           "choices": [
             {
@@ -473,27 +488,27 @@
             },
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਚੱਲੋ! ਬਹੁਤ ਵਧੀਆ ਖ਼ਿਆਲ ਹੈ!",
+              "text": "ਹਾਂ ਜੀ, ਚੱਲੋ! ਬਹੁਤ ਵਧੀਆ ਖ਼ਿਆਲ ਆ!",
               "en": "Yes, let's go! Great idea!",
               "next": null,
               "alt": {
-                "Phonetic": "haan ji, challo! bahut vadhiaa khiaal hai!"
+                "Phonetic": "haan ji, challo! bahut vadhiaa khiaal aa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਪੰਜਾਬੀ ਔਖੀ ਹੈ ਜਾਂ ਸੌਖੀ?",
+              "text": "ਪੰਜਾਬੀ ਔਖੀ ਆ ਜਾਂ ਸੌਖੀ?",
               "en": "Is Punjabi difficult or easy?",
               "feedback": "She invited you for tea.",
               "next": "n8",
               "alt": {
-                "Phonetic": "Punjabi aukhi hai jaan saukhi?"
+                "Phonetic": "Punjabi aukhi aa jaan saukhi?"
               }
             }
           ],
           "visual": "🧑‍🍳🍵",
           "alt": {
-            "Phonetic": "challo, Bittu di chaah piye!"
+            "Phonetic": "challo, Bittu di chaah pee-iye!"
           }
         }
       ]
@@ -506,41 +521,41 @@
           {
             "id": "n1",
             "speaker": "👦",
-            "line": "ਚਾਹ ਵਧੀਆ ਹੈ। ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਹੈ?",
+            "line": "ਚਾਹ ਵਧੀਆ ਆ। ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਆ?",
             "en": "The tea is good. What do you think?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਮੈਂ ਸਹਿਮਤ ਹਾਂ, ਕਿਉਂਕਿ ਚਾਹ ਗਰਮ ਹੈ!",
+                "text": "ਬਿਲਕੁਲ ਠੀਕ ਆ, ਕਿਉਂਕਿ ਚਾਹ ਗਰਮ ਆ!",
                 "en": "I agree, because the tea is hot!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main sehmat haan, kyonki chaah garam hai!"
+                  "Phonetic": "bilkul theek aa, kyonki chaah garam aa!"
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਮੈਂ ਸਹਿਮਤ ਹਾਂ।",
+                "text": "ਹਾਂ ਜੀ, ਬਿਲਕੁਲ ਠੀਕ ਆ।",
                 "en": "Yes, I agree.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "haan ji, main sehmat haan."
+                  "Phonetic": "haan ji, bilkul theek aa."
                 }
               },
               {
                 "fit": "no",
-                "text": "ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਹਾਂ।",
+                "text": "ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਆਂ।",
                 "en": "See you on Monday.",
                 "feedback": "He asked what you think.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "somvaar nu milde haan."
+                  "Phonetic": "somvaar nu milde aan."
                 }
               }
             ],
             "visual": "🍵",
             "alt": {
-              "Phonetic": "chaah vadhiaa hai. tuhaadaa ki khiaal hai?"
+              "Phonetic": "chaah vadhiaa aa. tuhaadaa ki khiaal aa?"
             }
           },
           {
@@ -551,30 +566,30 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਪਾਣੀ ਵੀ ਵਧੀਆ ਹੈ, ਕਿਉਂਕਿ ਠੰਢਾ ਹੈ।",
+                "text": "ਪਾਣੀ ਵੀ ਵਧੀਆ ਆ, ਕਿਉਂਕਿ ਠੰਢਾ ਆ।",
                 "en": "The water is good too, because it is cold.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "paani vi vadhiaa hai, kyonki thandaa hai."
+                  "Phonetic": "paani vi vadhiaa aa, kyonki thandaa aa."
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਪਾਣੀ ਨਹੀਂ, ਚਾਹ ਬਹੁਤ ਵਧੀਆ ਹੈ!",
+                "text": "ਪਾਣੀ ਨਹੀਂ, ਚਾਹ ਬਹੁਤ ਵਧੀਆ ਆ!",
                 "en": "Not water, the tea is great!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "paani nahin, chaah bahut vadhiaa hai!"
+                  "Phonetic": "paani nahin, chaah bahut vadhiaa aa!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਸਹਿਮਤ ਹਾਂ, ਕਿਉਂਕਿ ਚਾਹ ਗਰਮ ਹੈ!",
+                "text": "ਬਿਲਕੁਲ ਠੀਕ ਆ, ਕਿਉਂਕਿ ਚਾਹ ਗਰਮ ਆ!",
                 "en": "I agree, because the tea is hot!",
                 "feedback": "That answers \"The tea is good. What do you think?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "main sehmat haan, kyonki chaah garam hai!"
+                  "Phonetic": "bilkul theek aa, kyonki chaah garam aa!"
                 }
               }
             ],
@@ -598,30 +613,30 @@
           {
             "id": "n1",
             "speaker": "👧",
-            "line": "ਪੰਜਾਬੀ ਸੌਖੀ ਹੈ!",
+            "line": "ਪੰਜਾਬੀ ਸੌਖੀ ਆ!",
             "en": "Punjabi is easy!",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਅਸਲ ਵਿੱਚ ਮੈਨੂੰ ਥੋੜ੍ਹੀ ਔਖੀ ਲੱਗਦੀ ਹੈ।",
+                "text": "ਅਸਲ ਵਿੱਚ ਮੈਨੂੰ ਥੋੜ੍ਹੀ ਔਖੀ ਲੱਗਦੀ ਆ।",
                 "en": "Actually I find it a bit hard.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "asal vich mainu thorhi aukhi laggdi hai."
+                  "Phonetic": "asal vich mainu thorhi aukhi laggdi aa."
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਸ਼ਾਇਦ, ਪਰ ਅੰਗਰੇਜ਼ੀ ਸੌਖੀ ਹੈ!",
+                "text": "ਸ਼ਾਇਦ, ਪਰ ਅੰਗਰੇਜ਼ੀ ਸੌਖੀ ਆ!",
                 "en": "Maybe, but English is easy!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "shaayad, par angrezi saukhi hai!"
+                  "Phonetic": "shaayad, par angrezi saukhi aa!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਪੈਰੀਂ ਪੈਨਾ ਜੀ!",
+                "text": "ਪੈਰੀਂ ਪੈਣਾ ਜੀ!",
                 "en": "My respects!",
                 "feedback": "Jasleen is a child, and she gave an opinion.",
                 "next": "n1",
@@ -632,22 +647,22 @@
             ],
             "visual": "🛝",
             "alt": {
-              "Phonetic": "Punjabi saukhi hai!"
+              "Phonetic": "Punjabi saukhi aa!"
             }
           },
           {
             "id": "n2",
             "speaker": "👧",
-            "line": "ਮੈਨੂੰ ਅੰਗਰੇਜ਼ੀ ਬਹੁਤ ਔਖੀ ਲੱਗਦੀ ਹੈ!",
+            "line": "ਮੈਨੂੰ ਅੰਗਰੇਜ਼ੀ ਬਹੁਤ ਔਖੀ ਲੱਗਦੀ ਆ!",
             "en": "I find English very hard!",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਸ਼ਾਇਦ, ਪਰ ਤੁਸੀਂ ਬਹੁਤ ਵਧੀਆ ਹੋ!",
+                "text": "ਸ਼ਾਇਦ, ਪਰ ਤੁਸੀਂ ਬਹੁਤ ਵਧੀਆ ਓ!",
                 "en": "Maybe, but you're very good!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "shaayad, par tusin bahut vadhiaa ho!"
+                  "Phonetic": "shaayad, par tusi bahut vadhiaa o!"
                 }
               },
               {
@@ -661,18 +676,18 @@
               },
               {
                 "fit": "no",
-                "text": "ਅਸਲ ਵਿੱਚ ਮੈਨੂੰ ਥੋੜ੍ਹੀ ਔਖੀ ਲੱਗਦੀ ਹੈ।",
+                "text": "ਅਸਲ ਵਿੱਚ ਮੈਨੂੰ ਥੋੜ੍ਹੀ ਔਖੀ ਲੱਗਦੀ ਆ।",
                 "en": "Actually I find it a bit hard.",
                 "feedback": "That answers \"Punjabi is easy!\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "asal vich mainu thorhi aukhi laggdi hai."
+                  "Phonetic": "asal vich mainu thorhi aukhi laggdi aa."
                 }
               }
             ],
             "visual": "🇬🇧",
             "alt": {
-              "Phonetic": "mainu angrezi bahut aukhi laggdi hai!"
+              "Phonetic": "mainu angrezi bahut aukhi laggdi aa!"
             }
           }
         ],
@@ -698,10 +713,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਹੈ?",
+          "text": "ਤੁਹਾਡਾ ਕੀ ਖ਼ਿਆਲ ਆ?",
           "en": "What do you think?",
           "alt": {
-            "Phonetic": "tuhaadaa ki khiaal hai?"
+            "Phonetic": "tuhaadaa ki khiaal aa?"
           }
         }
       ],
@@ -716,16 +731,18 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਂ ਸਹਿਮਤ ਹਾਂ।",
-          "en": "I agree.",
+          "text": "ਬਿਲਕੁਲ ਠੀਕ ਆ।",
+          "en": "I agree. (lit. absolutely right)",
           "alt": {
-            "Phonetic": "main sehmat haan."
+            "Phonetic": "bilkul theek aa."
           }
         }
       ],
       "also": [
+        "ਬਿਲਕੁਲ",
         "ਸਹਿਮਤ"
-      ]
+      ],
+      "note": "Formal: ਮੈਂ ਸਹਿਮਤ ਆਂ (I agree). In the family you say ਬਿਲਕੁਲ ਠੀਕ ਆ."
     },
     {
       "id": "pa20_kyonki",
@@ -789,10 +806,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਹੈ।",
+          "text": "ਮੈਨੂੰ ਚਾਹ ਪਸੰਦ ਆ।",
           "en": "I like tea. (lit. to me tea is liked)",
           "alt": {
-            "Phonetic": "mainu chaah pasand hai."
+            "Phonetic": "mainu chaah pasand aa."
           }
         }
       ],

@@ -34,19 +34,19 @@
       "title": "ਸਿਮਰਨ ਦਾ ਦਿਨ",
       "sentences": [
         {
-          "text": "ਸਿਮਰਨ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।",
-          "en": "Simran lives in Amritsar.",
+          "text": "ਸਿਮਰਨ ਜਲੰਧਰ ਵਿੱਚ ਰਹਿੰਦੀ ਆ।",
+          "en": "Simran lives in Jalandhar.",
           "visual": "🏙️",
           "alt": {
-            "Phonetic": "Simran Amritsar vich rehndi hai."
+            "Phonetic": "Simran Jalandhar vich rehndi aa."
           }
         },
         {
-          "text": "ਉਸ ਦਾ ਨਵਾਂ ਕੰਮ ਹੈ।",
+          "text": "ਉਹਦਾ ਨਵਾਂ ਕੰਮ ਆ।",
           "en": "She has a new job.",
           "visual": "💼✨",
           "alt": {
-            "Phonetic": "us daa navaan kamm hai."
+            "Phonetic": "ohdaa navaan kamm aa."
           }
         },
         {
@@ -62,23 +62,23 @@
           "en": "She was a little tired.",
           "visual": "🥱",
           "alt": {
-            "Phonetic": "oh thorhi thakk gai si."
+            "Phonetic": "oh thorhi thakk gayi si."
           }
         },
         {
-          "text": "ਨਾਸ਼ਤੇ ਵਿੱਚ ਉਸ ਨੇ ਗਰਮ ਚਾਹ ਪੀਤੀ ਤੇ ਇੱਕ ਰੋਟੀ ਖਾਧੀ।",
+          "text": "ਨਾਸ਼ਤੇ ਵਿੱਚ ਉਹਨੇ ਗਰਮ ਚਾਹ ਪੀਤੀ ਤੇ ਇੱਕ ਰੋਟੀ ਖਾਧੀ।",
           "en": "For breakfast she drank hot tea and ate a roti.",
           "visual": "🍵🫓",
           "alt": {
-            "Phonetic": "naashte vich us ne garam chaah peeti te ikk roti khaadi."
+            "Phonetic": "naashte vich ohne garam chaah peeti te ikk roti khaadi."
           }
         },
         {
-          "text": "ਫਿਰ ਉਹ ਬੱਸ ਵਿੱਚ ਕੰਮ ਤੇ ਗਈ।",
+          "text": "ਫਿਰ ਉਹ ਬੱਸ ਤੇ ਕੰਮ ਤੇ ਗਈ।",
           "en": "Then she went to work by bus.",
           "visual": "🚌",
           "alt": {
-            "Phonetic": "phir oh bass vich kamm te gai."
+            "Phonetic": "phir oh bass te kamm te gayi."
           }
         },
         {
@@ -98,19 +98,19 @@
           }
         },
         {
-          "text": "– ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਸਿਮਰਨ! ਕੀ ਹਾਲ ਹੈ?",
+          "text": "– ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਸਿਮਰਨ! ਕੀ ਹਾਲ ਆ?",
           "en": "– Hello Simran! How's it going?",
           "visual": "👨",
           "alt": {
-            "Phonetic": "– sat sri akaal Simran! ki haal hai?"
+            "Phonetic": "– sat sri akaal Simran! ki haal aa?"
           }
         },
         {
-          "text": "– ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਹਾਂ, ਪਰ ਠੀਕ ਹਾਂ!",
+          "text": "– ਥੋੜ੍ਹੀ ਥੱਕ ਗਈ ਆਂ, ਪਰ ਠੀਕ ਆਂ!",
           "en": "– A little tired, but fine!",
           "visual": "👩",
           "alt": {
-            "Phonetic": "– thorhi thakk gai haan, par theek haan!"
+            "Phonetic": "– thorhi thakk gayi aan, par theek aan!"
           }
         },
         {
@@ -122,19 +122,19 @@
           }
         },
         {
-          "text": "ਸ਼ਾਮ ਨੂੰ ਉਹ ਬੱਸ ਵਿੱਚ ਘਰ ਆਈ।",
+          "text": "ਸ਼ਾਮ ਨੂੰ ਉਹ ਬੱਸ ਤੇ ਘਰ ਆਈ।",
           "en": "In the evening she came home by bus.",
           "visual": "🌆🚌",
           "alt": {
-            "Phonetic": "shaam nu oh bass vich kàr aai."
+            "Phonetic": "shaam nu oh bass te kàr aayi."
           }
         },
         {
-          "text": "ਘਰ ਵਿੱਚ ਉਸ ਨੇ ਦਾਲ ਤੇ ਸਬਜ਼ੀ ਬਣਾਈ।",
+          "text": "ਘਰ ਵਿੱਚ ਉਹਨੇ ਦਾਲ ਤੇ ਸਬਜ਼ੀ ਬਣਾਈ।",
           "en": "At home she made daal and curry.",
           "visual": "🍲🥘",
           "alt": {
-            "Phonetic": "kàr vich us ne daal te sabzi banaai."
+            "Phonetic": "kàr vich ohne daal te sabzi banaai."
           }
         },
         {
@@ -150,7 +150,7 @@
           "en": "Then Jasleen came.",
           "visual": "👧",
           "alt": {
-            "Phonetic": "phir Jasleen aai."
+            "Phonetic": "phir Jasleen aayi."
           }
         },
         {
@@ -166,7 +166,7 @@
           "en": "At ten Simran went to sleep.",
           "visual": "😴",
           "alt": {
-            "Phonetic": "das vaje Simran saun gai."
+            "Phonetic": "das vaje Simran saun gayi."
           }
         },
         {
@@ -180,27 +180,27 @@
       ],
       "questions": [
         {
-          "text": "ਸਿਮਰਨ ਕਿੱਥੇ ਰਹਿੰਦੀ ਹੈ?",
+          "text": "ਸਿਮਰਨ ਕਿੱਥੇ ਰਹਿੰਦੀ ਆ?",
           "en": "Where does Simran live?",
           "answers": [
-            "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ",
-            "ਅੰਮ੍ਰਿਤਸਰ",
-            "ਉਹ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ"
+            "ਜਲੰਧਰ ਵਿੱਚ",
+            "ਜਲੰਧਰ",
+            "ਉਹ ਜਲੰਧਰ ਵਿੱਚ ਰਹਿੰਦੀ ਆ"
           ],
           "alt": {
-            "Phonetic": "Simran kitthe rehndi hai?"
+            "Phonetic": "Simran kitthe rehndi aa?"
           }
         },
         {
-          "text": "ਨਾਸ਼ਤੇ ਵਿੱਚ ਉਸ ਨੇ ਕੀ ਪੀਤਾ?",
+          "text": "ਨਾਸ਼ਤੇ ਵਿੱਚ ਉਹਨੇ ਕੀ ਪੀਤਾ?",
           "en": "What did she drink for breakfast?",
           "answers": [
             "ਚਾਹ",
             "ਗਰਮ ਚਾਹ",
-            "ਉਸ ਨੇ ਚਾਹ ਪੀਤੀ"
+            "ਉਹਨੇ ਚਾਹ ਪੀਤੀ"
           ],
           "alt": {
-            "Phonetic": "naashte vich us ne ki peetaa?"
+            "Phonetic": "naashte vich ohne ki peetaa?"
           }
         },
         {
@@ -215,7 +215,7 @@
           }
         },
         {
-          "text": "ਸ਼ਾਮ ਨੂੰ ਉਸ ਨੇ ਕੀ ਬਣਾਇਆ?",
+          "text": "ਸ਼ਾਮ ਨੂੰ ਉਹਨੇ ਕੀ ਬਣਾਇਆ?",
           "en": "What did she make in the evening?",
           "answers": [
             "ਦਾਲ ਤੇ ਸਬਜ਼ੀ",
@@ -223,7 +223,7 @@
             "ਸਬਜ਼ੀ"
           ],
           "alt": {
-            "Phonetic": "shaam nu us ne ki banaaiaa?"
+            "Phonetic": "shaam nu ohne ki banaaiaa?"
           }
         },
         {
@@ -237,7 +237,10 @@
             "Phonetic": "Jasleen ne kinniaan rotiaan khaadiaan?"
           }
         }
-      ]
+      ],
+      "title_alt": {
+        "Phonetic": "Simran daa din"
+      }
     },
     "combos": [
       {
@@ -258,7 +261,7 @@
         "text": "ਉਹ ਕੰਮ ਤੇ ਗਈ।",
         "en": "She went to work.",
         "alt": {
-          "Phonetic": "oh kamm te gai."
+          "Phonetic": "oh kamm te gayi."
         }
       },
       {
@@ -276,17 +279,17 @@
         }
       },
       {
-        "text": "ਅੱਜ ਬਹੁਤ ਕੰਮ ਹੈ!",
+        "text": "ਅੱਜ ਬਹੁਤ ਕੰਮ ਆ!",
         "en": "There's a lot of work today!",
         "alt": {
-          "Phonetic": "ajj bahut kamm hai!"
+          "Phonetic": "ajj bahut kamm aa!"
         }
       },
       {
-        "text": "ਉਸ ਨੇ ਸਬਜ਼ੀ ਬਣਾਈ, ਬਹੁਤ ਸੁਆਦ!",
+        "text": "ਉਹਨੇ ਸਬਜ਼ੀ ਬਣਾਈ, ਬਹੁਤ ਸੁਆਦ!",
         "en": "She made curry, very tasty!",
         "alt": {
-          "Phonetic": "us ne sabzi banaai, bahut suaad!"
+          "Phonetic": "ohne sabzi banaai, bahut suaad!"
         }
       },
       {
@@ -300,7 +303,7 @@
         "text": "ਤੁਸੀਂ ਕਿੰਨੇ ਵਜੇ ਉੱਠੇ?",
         "en": "What time did you get up?",
         "alt": {
-          "Phonetic": "tusin kinne vaje utthe?"
+          "Phonetic": "tusi kinne vaje utthe?"
         }
       },
       {
@@ -318,10 +321,10 @@
         }
       },
       {
-        "text": "ਅੱਜ ਬਹੁਤ ਵਧੀਆ ਦਿਨ ਹੈ!",
+        "text": "ਅੱਜ ਬਹੁਤ ਵਧੀਆ ਦਿਨ ਆ!",
         "en": "Today is a very good day!",
         "alt": {
-          "Phonetic": "ajj bahut vadhiaa din hai!"
+          "Phonetic": "ajj bahut vadhiaa din aa!"
         }
       },
       {
@@ -351,11 +354,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਬਹੁਤ ਸਵੇਰੇ? ਤੁਸੀਂ ਥੱਕ ਗਏ ਹੋ?",
+              "text": "ਬਹੁਤ ਸਵੇਰੇ? ਤੁਸੀਂ ਥੱਕ ਗਏ ਓ?",
               "en": "Very early? Are you tired?",
               "next": "n2",
               "alt": {
-                "Phonetic": "bahut savere? tusin thakk gae ho?"
+                "Phonetic": "bahut savere? tusi thakk gae o?"
               }
             },
             {
@@ -368,16 +371,19 @@
               "next": "n2",
               "alt": {
                 "Phonetic": "main vi utthi."
+              },
+              "recast_alt": {
+                "Phonetic": "tusi vi utthe? vadhiaa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਆ?",
               "en": "How much is this?",
               "feedback": "She told you about her morning.",
               "next": "n1",
               "alt": {
-                "Phonetic": "eh kinne daa hai?"
+                "Phonetic": "eh kinne daa aa?"
               }
             }
           ],
@@ -403,14 +409,17 @@
             },
             {
               "fit": "meh",
-              "text": "ਹਾਂ, ਮੈਂ ਨਾਸ਼ਤਾ ਕਰਦਾ ਹਾਂ।",
+              "text": "ਹਾਂ, ਮੈਂ ਨਾਸ਼ਤਾ ਕਰਦਾ ਆਂ।",
               "en": "Yes, I have breakfast.",
               "feedback": "She asked about this morning: use the past, ਕੀਤਾ.",
               "recast": "ਨਾਸ਼ਤਾ ਕੀਤਾ? ਵਧੀਆ!",
               "recast_en": "You had breakfast? Nice!",
               "next": "n3",
               "alt": {
-                "Phonetic": "haan, main naashtaa kardaa haan."
+                "Phonetic": "haan, main naashtaa kardaa aan."
+              },
+              "recast_alt": {
+                "Phonetic": "naashtaa keetaa? vadhiaa!"
               }
             },
             {
@@ -426,31 +435,31 @@
           ],
           "visual": "🍳",
           "alt": {
-            "Phonetic": "haan, thorhi. tusin naashtaa keetaa?"
+            "Phonetic": "haan, thorhi. tusi naashtaa keetaa?"
           }
         },
         {
           "id": "n3",
           "speaker": "👩",
-          "line": "ਅੱਜ ਕੰਮ ਹੈ?",
+          "line": "ਅੱਜ ਕੰਮ ਆ?",
           "en": "Is there work today?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਕੰਮ ਹੈ!",
+              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਕੰਮ ਆ!",
               "en": "Yes, there's a lot of work!",
               "next": "n4",
               "alt": {
-                "Phonetic": "haan ji, bahut kamm hai!"
+                "Phonetic": "haan ji, bahut kamm aa!"
               }
             },
             {
               "fit": "ok",
-              "text": "ਨਹੀਂ, ਅੱਜ ਕੰਮ ਨਹੀਂ ਹੈ।",
+              "text": "ਨਹੀਂ, ਅੱਜ ਕੰਮ ਨਹੀਂ ਆ।",
               "en": "No, there is no work today.",
               "next": "n4",
               "alt": {
-                "Phonetic": "nahin, ajj kamm nahin hai."
+                "Phonetic": "nahin, ajj kamm nahin aa."
               }
             },
             {
@@ -460,13 +469,13 @@
               "feedback": "You know these words!",
               "next": "n3",
               "alt": {
-                "Phonetic": "mainu samajh nahin aai."
+                "Phonetic": "mainu samajh nahin aayi."
               }
             }
           ],
           "visual": "💼",
           "alt": {
-            "Phonetic": "ajj kamm hai?"
+            "Phonetic": "ajj kamm aa?"
           }
         },
         {
@@ -494,6 +503,9 @@
               "next": "n5",
               "alt": {
                 "Phonetic": "haan, savere!"
+              },
+              "recast_alt": {
+                "Phonetic": "shaam nu, savere nahin!"
               }
             },
             {
@@ -520,11 +532,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਬਹੁਤ ਵਧੀਆ! ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਹਾਂ।",
+              "text": "ਬਹੁਤ ਵਧੀਆ! ਤਿੰਨ ਵਜੇ ਮਿਲਦੇ ਆਂ।",
               "en": "Great! See you at three.",
               "next": "n6",
               "alt": {
-                "Phonetic": "bahut vadhiaa! tinn vaje milde haan."
+                "Phonetic": "bahut vadhiaa! tinn vaje milde aan."
               }
             },
             {
@@ -537,6 +549,9 @@
               "next": "n6",
               "alt": {
                 "Phonetic": "main daal banaai."
+              },
+              "recast_alt": {
+                "Phonetic": "tusi nahin, main banaavaangi!"
               }
             },
             {
@@ -558,16 +573,16 @@
         {
           "id": "n6",
           "speaker": "👩",
-          "line": "ਠੀਕ ਹੈ! ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+          "line": "ਠੀਕ ਆ! ਫਿਰ ਮਿਲਦੇ ਆਂ!",
           "en": "OK! See you then!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਸ਼ਾਮ ਨੂੰ ਮਿਲਦੇ ਹਾਂ!",
+              "text": "ਹਾਂ ਜੀ, ਸ਼ਾਮ ਨੂੰ ਮਿਲਦੇ ਆਂ!",
               "en": "Yes, see you in the evening!",
               "next": null,
               "alt": {
-                "Phonetic": "haan ji, shaam nu milde haan!"
+                "Phonetic": "haan ji, shaam nu milde aan!"
               }
             },
             {
@@ -581,17 +596,17 @@
             },
             {
               "fit": "no",
-              "text": "ਅੱਜ ਕੰਮ ਹੈ?",
+              "text": "ਅੱਜ ਕੰਮ ਆ?",
               "en": "Is there work today?",
               "feedback": "She is saying goodbye.",
               "next": "n6",
               "alt": {
-                "Phonetic": "ajj kamm hai?"
+                "Phonetic": "ajj kamm aa?"
               }
             }
           ],
           "alt": {
-            "Phonetic": "theek hai! phir milde haan!"
+            "Phonetic": "theek aa! phir milde aan!"
           }
         }
       ]
@@ -609,11 +624,11 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ ਜੀ, ਨਾਸ਼ਤਾ ਚਾਹੀਦਾ ਹੈ!",
+                "text": "ਹਾਂ ਜੀ, ਨਾਸ਼ਤਾ ਚਾਹੀਦਾ ਆ!",
                 "en": "Yes, I want breakfast!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "haan ji, naashtaa chaaheedaa hai!"
+                  "Phonetic": "haan ji, naashtaa chaaheedaa aa!"
                 }
               },
               {
@@ -638,22 +653,22 @@
             ],
             "visual": "🍳",
             "alt": {
-              "Phonetic": "tusin utth gae? naashtaa?"
+              "Phonetic": "tusi utth gae? naashtaa?"
             }
           },
           {
             "id": "n2",
             "speaker": "💑",
-            "line": "ਆਹ ਲਓ! ਅੱਜ ਕੰਮ ਹੈ?",
+            "line": "ਆਹ ਲਓ! ਅੱਜ ਕੰਮ ਆ?",
             "en": "Here you go! Is there work today?",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਹਾਂ, ਅੱਜ ਬਹੁਤ ਕੰਮ ਹੈ।",
+                "text": "ਹਾਂ, ਅੱਜ ਬਹੁਤ ਕੰਮ ਆ।",
                 "en": "Yes, there's a lot of work today.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "haan, ajj bahut kamm hai."
+                  "Phonetic": "haan, ajj bahut kamm aa."
                 }
               },
               {
@@ -667,17 +682,17 @@
               },
               {
                 "fit": "no",
-                "text": "ਹਾਂ ਜੀ, ਨਾਸ਼ਤਾ ਚਾਹੀਦਾ ਹੈ!",
+                "text": "ਹਾਂ ਜੀ, ਨਾਸ਼ਤਾ ਚਾਹੀਦਾ ਆ!",
                 "en": "Yes, I want breakfast!",
                 "feedback": "That answers \"Are you up? Breakfast?\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "haan ji, naashtaa chaaheedaa hai!"
+                  "Phonetic": "haan ji, naashtaa chaaheedaa aa!"
                 }
               }
             ],
             "alt": {
-              "Phonetic": "aah lao! ajj kamm hai?"
+              "Phonetic": "aah lao! ajj kamm aa?"
             }
           }
         ],
@@ -729,7 +744,7 @@
             ],
             "visual": "🌆",
             "alt": {
-              "Phonetic": "shaam nu tusin ki keetaa?"
+              "Phonetic": "shaam nu tusi ki keetaa?"
             }
           },
           {
@@ -744,16 +759,16 @@
                 "en": "You were very tired!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tusin bahut thakk gae si!"
+                  "Phonetic": "tusi bahut thakk gae si!"
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਵਧੀਆ! ਫਿਰ ਮਿਲਦੇ ਹਾਂ!",
+                "text": "ਵਧੀਆ! ਫਿਰ ਮਿਲਦੇ ਆਂ!",
                 "en": "OK! See you!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "vadhiaa! phir milde haan!"
+                  "Phonetic": "vadhiaa! phir milde aan!"
                 }
               },
               {
@@ -795,10 +810,10 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਉੱਠਦਾ ਹੈ",
+          "text": "ਉਹ ਉੱਠਦਾ ਆ",
           "en": "he gets up (now)",
           "alt": {
-            "Phonetic": "oh utthdaa hai"
+            "Phonetic": "oh utthdaa aa"
           }
         },
         {
@@ -889,18 +904,18 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਬਣਾਉਂਦਾ ਹੈ",
+          "text": "ਉਹ ਬਣਾਉਂਦਾ ਆ",
           "en": "he makes (now)",
           "alt": {
-            "Phonetic": "oh banaaundaa hai"
+            "Phonetic": "oh banaaundaa aa"
           }
         },
         {
           "tag": "past",
-          "text": "ਉਸ ਨੇ ਬਣਾਇਆ",
+          "text": "ਉਹਨੇ ਬਣਾਇਆ",
           "en": "he made (before)",
           "alt": {
-            "Phonetic": "us ne banaaiaa"
+            "Phonetic": "ohne banaaiaa"
           }
         }
       ],
@@ -940,10 +955,10 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਆਉਂਦਾ ਹੈ",
+          "text": "ਉਹ ਆਉਂਦਾ ਆ",
           "en": "he comes (now)",
           "alt": {
-            "Phonetic": "oh aaundaa hai"
+            "Phonetic": "oh aaundaa aa"
           }
         },
         {

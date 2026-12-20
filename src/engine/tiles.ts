@@ -23,3 +23,13 @@ export function spells(tiles: Tile[], tapped: number[], target: string[], wordMo
   const sep = wordMode ? ' ' : '';
   return tapped.map((k) => tiles.find((x) => x.i === k)!.g).join(sep) === target.join(sep);
 }
+
+/** The tile ids that spell the target in order (used when the learner says the answer instead of tapping). */
+export function tilesInOrder(tiles: Tile[], target: string[], wordMode: boolean): number[] {
+  const used = new Set<number>();
+  return target.map((g) => {
+    const t = tiles.find((x) => x.g === g && (!wordMode || !used.has(x.i)))!;
+    used.add(t.i);
+    return t.i;
+  });
+}

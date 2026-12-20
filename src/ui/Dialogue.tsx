@@ -94,7 +94,7 @@ export function Dialogue({ step, onDone }: { step: Extract<Step, { kind: 'dialog
       // the interlocutor reformulates correctly, as a real person would (corrective recast)
       setLog((l) => [
         ...l,
-        { who: 'them', text: c.recast!, shown: c.recast!, audio: `recast.${dlgKey}.${node!.id}.${i}`, speaker: node!.speaker, en: c.recast_en, rowId: `${rowId(node!.id, i)}:recast` },
+        { who: 'them', text: c.recast!, shown: t({ text: c.recast!, alt: c.recast_alt }), phonetic: c.recast_alt?.Phonetic, audio: `recast.${dlgKey}.${node!.id}.${i}`, speaker: node!.speaker, en: c.recast_en, rowId: `${rowId(node!.id, i)}:recast` },
       ]);
       await speak(c.recast, pack.tts_lang, { rate: settings.rate });
     }

@@ -21,7 +21,7 @@
         [
           "ਧੁੱਪ ਨਿਕਲੀ।",
           "The sun came out. (ਧੁੱਪ, sunshine, is feminine)",
-          "dhupp nikli."
+          "tùpp nikli."
         ]
       ],
       "song": {
@@ -51,7 +51,7 @@
             "visual": "☀️",
             "en": "Out came the sun and dried up all the rain.",
             "alt": {
-              "Phonetic": "dhupp nikli te saaraa meenh sukk giaa."
+              "Phonetic": "tùpp nikli te saaraa meenh sukk giaa."
             }
           },
           {
@@ -72,17 +72,17 @@
       "visual": "🐑",
       "about": "Sing Baa baa black sheep in Punjabi",
       "lexicon_ids": [],
-      "tip": "Punjabi has no verb 'to have': ਤੇਰੇ ਕੋਲ ਉੱਨ ਹੈ = near you, wool is. And 'for' comes after the word: ਮਾਲਕ ਲਈ = master for.",
+      "tip": "Punjabi has no verb 'to have': ਤੇਰੇ ਕੋਲ ਉੱਨ ਆ = near you, wool is (the song sings the book form ਹੈ). And 'for' comes after the word: ਮਾਲਕ ਲਈ = master for.",
       "tip_examples": [
         [
-          "ਤੇਰੇ ਕੋਲ ਉੱਨ ਹੈ?",
+          "ਤੇਰੇ ਕੋਲ ਉੱਨ ਆ?",
           "Have you any wool? (lit. near you wool is?)",
-          "tere kol unn hai?"
+          "tere kol unn aa?"
         ],
         [
-          "ਮੇਰੇ ਕੋਲ ਇੱਕ ਬਿੱਲੀ ਹੈ।",
+          "ਮੇਰੇ ਕੋਲ ਇੱਕ ਬਿੱਲੀ ਆ।",
           "I have a cat. (lit. near me a cat is)",
-          "mere kol ikk billi hai."
+          "mere kol ikk billi aa."
         ],
         [
           "ਬੱਚੇ ਲਈ",
@@ -99,7 +99,7 @@
             "visual": "🐑",
             "en": "Baa baa black sheep, have you any wool?",
             "alt": {
-              "Phonetic": "baa baa kaali ped, tere kol unn hai?"
+              "Phonetic": "baa baa kaali pèd, tere kol unn hai?"
             }
           },
           {
@@ -108,7 +108,7 @@
             "visual": "🧺",
             "en": "Yes sir, yes sir, three bags full.",
             "alt": {
-              "Phonetic": "haan ji, haan ji, tinn thaile pare."
+              "Phonetic": "haan ji, haan ji, tinn thaile pàre."
             }
           },
           {
@@ -126,7 +126,7 @@
             "visual": "👦",
             "en": "And one for the little boy who lives down the lane.",
             "alt": {
-              "Phonetic": "te ikk nikke bachche layi, jo gali vich rahindaa."
+              "Phonetic": "te ikk nikke bachche layi, jo gali vich rehndaa."
             }
           }
         ]

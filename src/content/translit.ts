@@ -1,6 +1,6 @@
 /**
  * Gurmukhi → easy English-style phonetic spelling (the "Phonetic" line), e.g.
- * ਤੁਸੀਂ ਕਿਵੇਂ ਹੋ? → "tusin kiven ho?", ਮੈਂ ਠੀਕ ਹਾਂ। → "main theek haan."
+ * ਤੁਸੀਂ ਕਿੱਦਾਂ? → "tusi kiddaan?", ਮੈਂ ਠੀਕ ਆਂ। → "main theek aan."
  *
  * Rules: long vowels doubled (aa, ee, oo), ੱ doubles the next sound (ਪੁੱਤ putt), ਂ/ੰ add n (m before p/b/m),
  * the short "a" after a consonant is dropped at the end of a word and between a vowel and a consonant
@@ -33,6 +33,33 @@ export const EXCEPTIONS: Record<string, string> = {
   ਸ੍ਰੀ: 'sri',
   ਹੈ: 'hai',
   ਹੈਂ: 'hain',
+  // v0.18 spoken Doabi and one spelling per word
+  ਆ: 'aa',
+  ਆਂ: 'aan',
+  ਓ: 'o',
+  ਨੇ: 'ne',
+  ਤੁਸੀਂ: 'tusi', // said with a light nasal at the end: tusi(n)
+  ਕਿੱਦਾਂ: 'kiddaan',
+  ਇਹਦਾ: 'ehdaa',
+  ਇਹਦੀ: 'ehdi',
+  ਇਹਦੇ: 'ehde',
+  ਇਹਨੂੰ: 'ehnu',
+  ਉਹਦਾ: 'ohdaa',
+  ਉਹਦੀ: 'ohdi',
+  ਉਹਦੇ: 'ohde',
+  ਉਹਨੂੰ: 'ohnu',
+  ਉਹਨੇ: 'ohne',
+  ਹੋਊਗਾ: 'hougaa',
+  ਹੋਊਗੀ: 'hougi',
+  ਪੀਈਏ: 'pee-iye',
+  ਗਈ: 'gayi',
+  ਆਈ: 'aayi',
+  ਪਈ: 'payi',
+  ਵਧਾਈਆਂ: 'vadhaaiaan',
+  ਜਲੰਧਰ: 'Jalandhar',
+  ਹੁਸ਼ਿਆਰਪੁਰ: 'Hoshiarpur',
+  ਮਾਨੋ: 'Maano',
+  ਘਰਵਾਲੀ: 'kàrvaali',
   ਕੀ: 'ki',
   ਵੀ: 'vi',
   ਜੀ: 'ji',
@@ -83,7 +110,7 @@ export const EXCEPTIONS: Record<string, string> = {
   ਰਹਿ: 'reh',
   ਸਿਹਤ: 'sehat',
   ਦਰਦ: 'dard',
-  ਠੰਢ: 'thandh',
+  ਠੰਢ: 'thand',
   ਹੈਲੋ: 'hello',
   ਨੈੱਟ: 'net',
   ਉੱਚੀ: 'uchchi',

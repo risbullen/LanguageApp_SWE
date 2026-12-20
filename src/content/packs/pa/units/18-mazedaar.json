@@ -45,17 +45,17 @@
         }
       },
       {
-        "text": "ਕੀ ਕਰ ਰਹੇ ਹੋ? ਬੱਸ ਟਾਈਮ ਪਾਸ!",
+        "text": "ਕੀ ਕਰ ਰਹੇ ਓ? ਬੱਸ ਟਾਈਮ ਪਾਸ!",
         "en": "What are you doing? Just killing time!",
         "alt": {
-          "Phonetic": "ki kar rahe ho? bass time paas!"
+          "Phonetic": "ki kar rahe o? bass time paas!"
         }
       },
       {
-        "text": "ਉਹ ਸਿਮਰਨ ਤੇ ਲਾਈਨ ਮਾਰਦਾ ਹੈ!",
+        "text": "ਉਹ ਸਿਮਰਨ ਤੇ ਲਾਈਨ ਮਾਰਦਾ ਆ!",
         "en": "He's flirting with Simran!",
         "alt": {
-          "Phonetic": "oh Simran te line maardaa hai!"
+          "Phonetic": "oh Simran te line maardaa aa!"
         }
       },
       {
@@ -73,24 +73,24 @@
         }
       },
       {
-        "text": "ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਹਾਂ, ਪਰ ਪੰਜਾਬੀ ਵੀ।",
+        "text": "ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਆਂ, ਪਰ ਪੰਜਾਬੀ ਵੀ।",
         "en": "I speak English, but Punjabi too.",
         "alt": {
-          "Phonetic": "main angrezi boldaa haan, par Punjabi vi."
+          "Phonetic": "main angrezi boldaa aan, par Punjabi vi."
         }
       },
       {
-        "text": "ਹੋਟਲ ਦਾ ਮਤਲਬ ਖਾਣਾ ਹੈ!",
+        "text": "ਹੋਟਲ ਦਾ ਮਤਲਬ ਖਾਣਾ ਆ!",
         "en": "\"Hotel\" means food!",
         "alt": {
-          "Phonetic": "hotel daa matlab khaanaa hai!"
+          "Phonetic": "hotel daa matlab khaanaa aa!"
         }
       },
       {
-        "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+        "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਆ!",
         "en": "That's a real jugaad!",
         "alt": {
-          "Phonetic": "eh taan pooraa jugaar hai!"
+          "Phonetic": "eh taan pooraa jugaar aa!"
         }
       },
       {
@@ -101,24 +101,24 @@
         }
       },
       {
-        "text": "ਉਹ ਹੱਸਦੀ ਹੈ, ਮੈਂ ਵੀ ਹੱਸਦਾ ਹਾਂ।",
+        "text": "ਉਹ ਹੱਸਦੀ ਆ, ਮੈਂ ਵੀ ਹੱਸਦਾ ਆਂ।",
         "en": "She laughs, I laugh too.",
         "alt": {
-          "Phonetic": "oh hassdi hai, main vi hassdaa haan."
+          "Phonetic": "oh hassdi aa, main vi hassdaa aan."
         }
       },
       {
-        "text": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਟੈਨਸ਼ਨ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+        "text": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਟੈਨਸ਼ਨ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
         "en": "What does \"tension\" mean in English?",
         "alt": {
-          "Phonetic": "angrezi vich tension daa ki matlab hai?"
+          "Phonetic": "angrezi vich tension daa ki matlab aa?"
         }
       },
       {
-        "text": "ਹੋਟਲ ਛੋਟਾ ਹੈ, ਪਰ ਖਾਣਾ ਵਧੀਆ!",
+        "text": "ਹੋਟਲ ਛੋਟਾ ਆ, ਪਰ ਖਾਣਾ ਵਧੀਆ!",
         "en": "The \"hotel\" is small, but the food is good!",
         "alt": {
-          "Phonetic": "hotel chhotaa hai, par khaanaa vadhiaa!"
+          "Phonetic": "hotel chhotaa aa, par khaanaa vadhiaa!"
         }
       }
     ],
@@ -134,33 +134,36 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹੋਟਲ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "text": "ਹੋਟਲ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
               "en": "What does \"hotel\" mean?",
               "next": "n2",
               "alt": {
-                "Phonetic": "hotel daa ki matlab hai?"
+                "Phonetic": "hotel daa ki matlab aa?"
               }
             },
             {
               "fit": "meh",
-              "text": "ਹੋਟਲ ਵਿੱਚ ਸੌਂਵਾਂਗੇ?",
+              "text": "ਹੋਟਲ ਵਿੱਚ ਸੌਂ ਜਾਵਾਂਗੇ?",
               "en": "Shall we sleep at the hotel?",
               "feedback": "In Punjab a \"hotel\" is mostly for eating!",
-              "recast": "ਨਹੀਂ! ਹੋਟਲ ਵਿੱਚ ਖਾਣਾ ਖਾਂਦੇ ਹਾਂ!",
+              "recast": "ਨਹੀਂ! ਹੋਟਲ ਵਿੱਚ ਖਾਣਾ ਖਾਂਦੇ ਆਂ!",
               "recast_en": "No! At a hotel we eat!",
               "next": "n2",
               "alt": {
-                "Phonetic": "hotel vich saunvaange?"
+                "Phonetic": "hotel vich saun jaavaange?"
+              },
+              "recast_alt": {
+                "Phonetic": "nahin! hotel vich khaanaa khaande aan!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸਕੂਲ ਬੰਦ ਹਨ।",
+              "text": "ਸਕੂਲ ਬੰਦ ਨੇ।",
               "en": "The schools are closed.",
               "feedback": "He invited you to eat.",
               "next": "n1",
               "alt": {
-                "Phonetic": "school band han."
+                "Phonetic": "school band ne."
               }
             }
           ],
@@ -172,7 +175,7 @@
         {
           "id": "n2",
           "speaker": "👦",
-          "line": "ਇੱਥੇ ਹੋਟਲ ਦਾ ਮਤਲਬ ਖਾਣਾ ਹੈ!",
+          "line": "ਇੱਥੇ ਹੋਟਲ ਦਾ ਮਤਲਬ ਖਾਣਾ ਆ!",
           "en": "Here \"hotel\" means food!",
           "choices": [
             {
@@ -181,7 +184,7 @@
               "en": "Now I get it! Let's go to the hotel!",
               "next": "n3",
               "alt": {
-                "Phonetic": "hun samajh aai! challo, hotel challiye!"
+                "Phonetic": "hun samajh aayi! challo, hotel challiye!"
               }
             },
             {
@@ -194,27 +197,30 @@
               "next": "n3",
               "alt": {
                 "Phonetic": "angrezi vich nahin!"
+              },
+              "recast_alt": {
+                "Phonetic": "haan, Punjabi vich hotel = khaanaa!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਹੈ।",
+              "text": "ਸ਼ੁੱਕਰਵਾਰ ਨੂੰ ਛੁੱਟੀ ਆ।",
               "en": "Friday is a day off.",
               "feedback": "He explained the word.",
               "next": "n2",
               "alt": {
-                "Phonetic": "shukkarvaar nu chhutti hai."
+                "Phonetic": "shukkarvaar nu chhutti aa."
               }
             }
           ],
           "alt": {
-            "Phonetic": "itthe hotel daa matlab khaanaa hai!"
+            "Phonetic": "itthe hotel daa matlab khaanaa aa!"
           }
         },
         {
           "id": "n3",
           "speaker": "👦",
-          "line": "ਖਾਣਾ ਲੇਟ ਹੈ। ਟੈਨਸ਼ਨ ਨਾ ਲਓ!",
+          "line": "ਖਾਣਾ ਲੇਟ ਆ। ਟੈਨਸ਼ਨ ਨਾ ਲਓ!",
           "en": "The food is late. Don't worry!",
           "choices": [
             {
@@ -236,6 +242,9 @@
               "next": "n4",
               "alt": {
                 "Phonetic": "main tension lavaangaa."
+              },
+              "recast_alt": {
+                "Phonetic": "nahin nahin, tension naa lao!"
               }
             },
             {
@@ -245,37 +254,37 @@
               "feedback": "You are at the hotel.",
               "next": "n3",
               "alt": {
-                "Phonetic": "meri bass chhutt gai!"
+                "Phonetic": "meri bass chhutt gayi!"
               }
             }
           ],
           "visual": "⏳",
           "alt": {
-            "Phonetic": "khaanaa late hai. tension naa lao!"
+            "Phonetic": "khaanaa late aa. tension naa lao!"
           }
         },
         {
           "id": "n4",
           "speaker": "👦",
-          "line": "ਉਹ ਮੁੰਡਾ ਸਿਮਰਨ ਤੇ ਲਾਈਨ ਮਾਰਦਾ ਹੈ!",
+          "line": "ਉਹ ਮੁੰਡਾ ਸਿਮਰਨ ਤੇ ਲਾਈਨ ਮਾਰਦਾ ਆ!",
           "en": "That boy is flirting with Simran!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਲਾਈਨ ਮਾਰਦਾ ਹੈ? ਇਹ ਤਾਂ ਮਜ਼ਾਕ ਹੈ!",
+              "text": "ਲਾਈਨ ਮਾਰਦਾ ਆ? ਇਹ ਤਾਂ ਮਜ਼ਾਕ ਆ!",
               "en": "He's flirting? That's a joke!",
               "next": "n5",
               "alt": {
-                "Phonetic": "line maardaa hai? eh taan mazaak hai!"
+                "Phonetic": "line maardaa aa? eh taan mazaak aa!"
               }
             },
             {
               "fit": "ok",
-              "text": "ਤੇ ਸਿਮਰਨ ਹੱਸਦੀ ਹੈ!",
+              "text": "ਤੇ ਸਿਮਰਨ ਹੱਸਦੀ ਆ!",
               "en": "And Simran is laughing!",
               "next": "n5",
               "alt": {
-                "Phonetic": "te Simran hassdi hai!"
+                "Phonetic": "te Simran hassdi aa!"
               }
             },
             {
@@ -291,7 +300,7 @@
           ],
           "visual": "😏",
           "alt": {
-            "Phonetic": "oh mundaa Simran te line maardaa hai!"
+            "Phonetic": "oh mundaa Simran te line maardaa aa!"
           }
         },
         {
@@ -302,11 +311,11 @@
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "text": "ਹਾਂ ਜੀ, ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਆ!",
               "en": "Yes, the daal is delicious!",
               "next": "n6",
               "alt": {
-                "Phonetic": "haan ji, daal bahut suaad hai!"
+                "Phonetic": "haan ji, daal bahut suaad aa!"
               }
             },
             {
@@ -320,12 +329,12 @@
             },
             {
               "fit": "no",
-              "text": "ਹੋਟਲ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "text": "ਹੋਟਲ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
               "en": "What does \"hotel\" mean?",
               "feedback": "He already told you.",
               "next": "n5",
               "alt": {
-                "Phonetic": "hotel daa ki matlab hai?"
+                "Phonetic": "hotel daa ki matlab aa?"
               }
             }
           ],
@@ -337,7 +346,7 @@
         {
           "id": "n6",
           "speaker": "👦",
-          "line": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਮਜ਼ਾਕ ਕਰਦੇ ਹੋ?",
+          "line": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਮਜ਼ਾਕ ਕਰਦੇ ਓ?",
           "en": "Do you joke in English?",
           "choices": [
             {
@@ -351,14 +360,17 @@
             },
             {
               "fit": "meh",
-              "text": "ਹਾਂ, ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਹਾਂ।",
+              "text": "ਹਾਂ, ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਆਂ।",
               "en": "Yes, I am English.",
-              "feedback": "You speak English: ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਹਾਂ.",
-              "recast": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦੇ ਹੋ, ਹਾਂ!",
+              "feedback": "You speak English: ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਆਂ.",
+              "recast": "ਤੁਸੀਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦੇ ਓ, ਹਾਂ!",
               "recast_en": "You speak English, yes!",
               "next": "n7",
               "alt": {
-                "Phonetic": "haan, main angrezi haan."
+                "Phonetic": "haan, main angrezi aan."
+              },
+              "recast_alt": {
+                "Phonetic": "tusi angrezi bolde o, haan!"
               }
             },
             {
@@ -374,7 +386,7 @@
           ],
           "visual": "🃏",
           "alt": {
-            "Phonetic": "tusin angrezi vich mazaak karde ho?"
+            "Phonetic": "tusi angrezi vich mazaak karde o?"
           }
         },
         {
@@ -427,7 +439,7 @@
           {
             "id": "n1",
             "speaker": "👩",
-            "line": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਹੋ?",
+            "line": "ਤੁਸੀਂ ਕੀ ਕਰ ਰਹੇ ਓ?",
             "en": "What are you doing?",
             "choices": [
               {
@@ -450,24 +462,24 @@
               },
               {
                 "fit": "no",
-                "text": "ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਹਾਂ।",
+                "text": "ਸੋਮਵਾਰ ਨੂੰ ਮਿਲਦੇ ਆਂ।",
                 "en": "See you on Monday.",
                 "feedback": "She asked what you are doing.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "somvaar nu milde haan."
+                  "Phonetic": "somvaar nu milde aan."
                 }
               }
             ],
             "visual": "😎",
             "alt": {
-              "Phonetic": "tusin ki kar rahe ho?"
+              "Phonetic": "tusi ki kar rahe o?"
             }
           },
           {
             "id": "n2",
             "speaker": "👩",
-            "line": "ਚੱਲੋ, ਹੋਟਲ ਵਿੱਚ ਚਾਹ ਪੀਏ!",
+            "line": "ਚੱਲੋ, ਹੋਟਲ ਵਿੱਚ ਚਾਹ ਪੀਈਏ!",
             "en": "Come on, let's have tea at the \"hotel\"!",
             "choices": [
               {
@@ -501,7 +513,7 @@
             ],
             "visual": "🍛🏠",
             "alt": {
-              "Phonetic": "challo, hotel vich chaah piye!"
+              "Phonetic": "challo, hotel vich chaah pee-iye!"
             }
           }
         ],
@@ -519,16 +531,16 @@
           {
             "id": "n1",
             "speaker": "👨",
-            "line": "ਗੱਡੀ ਬੰਦ ਸੀ, ਪਰ ਹੁਣ ਠੀਕ ਹੈ!",
+            "line": "ਗੱਡੀ ਬੰਦ ਸੀ, ਪਰ ਹੁਣ ਠੀਕ ਆ!",
             "en": "The car had stopped, but now it works!",
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+                "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਆ!",
                 "en": "That's a real jugaad!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "eh taan pooraa jugaar hai!"
+                  "Phonetic": "eh taan pooraa jugaar aa!"
                 }
               },
               {
@@ -542,24 +554,24 @@
               },
               {
                 "fit": "no",
-                "text": "ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਹਾਂ।",
+                "text": "ਮੈਂ ਅੰਗਰੇਜ਼ੀ ਬੋਲਦਾ ਆਂ।",
                 "en": "I speak English.",
                 "feedback": "He fixed his car.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "main angrezi boldaa haan."
+                  "Phonetic": "main angrezi boldaa aan."
                 }
               }
             ],
             "visual": "🚗🔧",
             "alt": {
-              "Phonetic": "gaddi band si, par hun theek hai!"
+              "Phonetic": "gaddi band si, par hun theek aa!"
             }
           },
           {
             "id": "n2",
             "speaker": "👨",
-            "line": "ਹਾਂ! ਮਜ਼ਾਕ ਨਹੀਂ, ਜੁਗਾੜ ਹੈ!",
+            "line": "ਹਾਂ! ਮਜ਼ਾਕ ਨਹੀਂ, ਜੁਗਾੜ ਆ!",
             "en": "Yes! No joke, it is jugaad!",
             "choices": [
               {
@@ -573,27 +585,27 @@
               },
               {
                 "fit": "ok",
-                "text": "ਤੁਸੀਂ ਬਹੁਤ ਹੱਸਦੇ ਹੋ!",
+                "text": "ਤੁਸੀਂ ਬਹੁਤ ਹੱਸਦੇ ਓ!",
                 "en": "You laugh a lot!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "tusin bahut hassde ho!"
+                  "Phonetic": "tusi bahut hassde o!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+                "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਆ!",
                 "en": "That's a real jugaad!",
                 "feedback": "That answers \"The car had stopped, but now it works!\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "eh taan pooraa jugaar hai!"
+                  "Phonetic": "eh taan pooraa jugaar aa!"
                 }
               }
             ],
             "visual": "😆",
             "alt": {
-              "Phonetic": "haan! mazaak nahin, jugaar hai!"
+              "Phonetic": "haan! mazaak nahin, jugaar aa!"
             }
           }
         ],
@@ -676,10 +688,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਉਹ ਲਾਈਨ ਮਾਰਦਾ ਹੈ!",
+          "text": "ਉਹ ਲਾਈਨ ਮਾਰਦਾ ਆ!",
           "en": "He's flirting! (lit. he hits a line)",
           "alt": {
-            "Phonetic": "oh line maardaa hai!"
+            "Phonetic": "oh line maardaa aa!"
           }
         }
       ],
@@ -715,10 +727,10 @@
       "forms": [
         {
           "tag": "present",
-          "text": "ਉਹ ਹੱਸਦਾ ਹੈ",
+          "text": "ਉਹ ਹੱਸਦਾ ਆ",
           "en": "he laughs (now)",
           "alt": {
-            "Phonetic": "oh hassdaa hai"
+            "Phonetic": "oh hassdaa aa"
           }
         },
         {
@@ -761,10 +773,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਹੈ!",
+          "text": "ਇਹ ਤਾਂ ਪੂਰਾ ਜੁਗਾੜ ਆ!",
           "en": "That's a real jugaad (a clever make-do fix)!",
           "alt": {
-            "Phonetic": "eh taan pooraa jugaar hai!"
+            "Phonetic": "eh taan pooraa jugaar aa!"
           }
         }
       ],

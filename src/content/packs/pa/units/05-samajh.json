@@ -26,7 +26,7 @@
       [
         "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ।",
         "I didn't understand.",
-        "mainu samajh nahin aai."
+        "mainu samajh nahin aayi."
       ]
     ],
     "combos": [
@@ -34,7 +34,7 @@
         "text": "ਮਾਫ਼ ਕਰਨਾ ਜੀ, ਸਮਝ ਨਹੀਂ ਆਈ।",
         "en": "Sorry, I didn't understand.",
         "alt": {
-          "Phonetic": "maaf karnaa ji, samajh nahin aai."
+          "Phonetic": "maaf karnaa ji, samajh nahin aayi."
         }
       },
       {
@@ -52,17 +52,17 @@
         }
       },
       {
-        "text": "ਚਾਹ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+        "text": "ਚਾਹ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
         "en": "What does \"chaah\" mean?",
         "alt": {
-          "Phonetic": "chaah daa ki matlab hai?"
+          "Phonetic": "chaah daa ki matlab aa?"
         }
       },
       {
-        "text": "ਪਾਣੀ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਵੇਂ ਕਹਿੰਦੇ ਹਨ?",
+        "text": "ਪਾਣੀ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿੱਦਾਂ ਕਹਿੰਦੇ ਨੇ?",
         "en": "How do you say \"water\" in Punjabi?",
         "alt": {
-          "Phonetic": "paani Punjabi vich kiven kehnde han?"
+          "Phonetic": "paani Punjabi vich kiddaan kehnde ne?"
         },
         "gloss": {
           "pairs": [
@@ -79,11 +79,11 @@
               "in"
             ],
             [
-              "ਕਿਵੇਂ",
+              "ਕਿੱਦਾਂ",
               "how"
             ],
             [
-              "ਕਹਿੰਦੇ ਹਨ",
+              "ਕਹਿੰਦੇ ਨੇ",
               "do you say"
             ]
           ],
@@ -104,29 +104,29 @@
         }
       },
       {
-        "text": "ਮਾਫ਼ ਕਰਨਾ, ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਹਾਂ।",
+        "text": "ਮਾਫ਼ ਕਰਨਾ, ਮੈਂ ਥੋੜ੍ਹੀ ਪੰਜਾਬੀ ਬੋਲਦਾ ਆਂ।",
         "en": "Sorry, I speak a little Punjabi.",
         "alt": {
-          "Phonetic": "maaf karnaa, main thorhi Punjabi boldaa haan."
+          "Phonetic": "maaf karnaa, main thorhi Punjabi boldaa aan."
         }
       },
       {
         "text": "ਹਾਂ ਜੀ, ਹੁਣ ਸਮਝ ਆਈ!",
         "en": "Yes, now I understand!",
         "alt": {
-          "Phonetic": "haan ji, hun samajh aai!"
+          "Phonetic": "haan ji, hun samajh aayi!"
         }
       },
       {
-        "text": "ਇਸ ਦਾ ਮਤਲਬ ਚਾਹ ਹੈ।",
+        "text": "ਇਹਦਾ ਮਤਲਬ ਚਾਹ ਆ।",
         "en": "It means tea.",
         "alt": {
-          "Phonetic": "is daa matlab chaah hai."
+          "Phonetic": "ehdaa matlab chaah aa."
         },
         "gloss": {
           "pairs": [
             [
-              "ਇਸ ਦਾ",
+              "ਇਹਦਾ",
               "its"
             ],
             [
@@ -138,7 +138,7 @@
               "tea"
             ],
             [
-              "ਹੈ",
+              "ਆ",
               "is"
             ]
           ],
@@ -154,14 +154,14 @@
         "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ। ਹੌਲੀ ਬੋਲੋ!",
         "en": "I don't understand. Speak slowly!",
         "alt": {
-          "Phonetic": "mainu samajh nahin aai. hauli bolo!"
+          "Phonetic": "mainu samajh nahin aayi. hauli bolo!"
         }
       },
       {
         "text": "ਧੰਨਵਾਦ ਜੀ, ਹੁਣ ਸਮਝ ਆਈ।",
         "en": "Thank you, now I understand.",
         "alt": {
-          "Phonetic": "tànnvaad ji, hun samajh aai."
+          "Phonetic": "tànnvaad ji, hun samajh aayi."
         }
       },
       {
@@ -179,7 +179,7 @@
         {
           "id": "n1",
           "speaker": "👴",
-          "line": "ਚਾਹ ਬਹੁਤ ਗਰਮ ਹੈ ਜੀ!",
+          "line": "ਚਾਹ ਬਹੁਤ ਗਰਮ ਆ ਜੀ!",
           "en": "The tea is very hot!",
           "choices": [
             {
@@ -188,7 +188,7 @@
               "en": "Sorry, I don't understand.",
               "next": "n2",
               "alt": {
-                "Phonetic": "maaf karnaa, samajh nahin aai."
+                "Phonetic": "maaf karnaa, samajh nahin aayi."
               }
             },
             {
@@ -201,6 +201,9 @@
               "next": "n2",
               "alt": {
                 "Phonetic": "ki?"
+              },
+              "recast_alt": {
+                "Phonetic": "ikk vaar phir bolo ji."
               }
             },
             {
@@ -216,22 +219,22 @@
           ],
           "visual": "🍵",
           "alt": {
-            "Phonetic": "chaah bahut garam hai ji!"
+            "Phonetic": "chaah bahut garam aa ji!"
           }
         },
         {
           "id": "n2",
           "speaker": "👴",
-          "line": "ਚਾਹ… ਗਰਮ… ਹੈ।",
+          "line": "ਚਾਹ… ਗਰਮ… ਆ।",
           "en": "The tea… is… hot.",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਗਰਮ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "text": "ਗਰਮ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
               "en": "What does \"garam\" mean?",
               "next": "n3",
               "alt": {
-                "Phonetic": "garam daa ki matlab hai?"
+                "Phonetic": "garam daa ki matlab aa?"
               }
             },
             {
@@ -239,26 +242,29 @@
               "text": "ਹੌਲੀ ਬੋਲੋ!",
               "en": "Speak slowly!",
               "feedback": "He already did! Ask what the word means.",
-              "recast": "ਇਸ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+              "recast": "ਇਹਦਾ ਕੀ ਮਤਲਬ ਆ?",
               "recast_en": "What does this mean?",
               "next": "n3",
               "alt": {
                 "Phonetic": "hauli bolo!"
+              },
+              "recast_alt": {
+                "Phonetic": "ehdaa ki matlab aa?"
               }
             },
             {
               "fit": "no",
-              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਹਾਂ।",
+              "text": "ਮੈਂ ਸਵੀਡਨ ਤੋਂ ਆਂ।",
               "en": "I'm from Sweden.",
               "feedback": "He told you about the tea.",
               "next": "n2",
               "alt": {
-                "Phonetic": "main Sweden ton haan."
+                "Phonetic": "main Sweden ton aan."
               }
             }
           ],
           "alt": {
-            "Phonetic": "chaah… garam… hai."
+            "Phonetic": "chaah… garam… aa."
           }
         },
         {
@@ -273,7 +279,7 @@
               "en": "Now I get it! Thanks!",
               "next": null,
               "alt": {
-                "Phonetic": "hun samajh aai! tànnvaad!"
+                "Phonetic": "hun samajh aayi! tànnvaad!"
               }
             },
             {
@@ -311,7 +317,7 @@
           {
             "id": "n1",
             "speaker": "🧑‍🍳",
-            "line": "ਚਾਹ ਗਰਮ ਹੈ, ਸਮੋਸਾ ਵੀ ਗਰਮ!",
+            "line": "ਚਾਹ ਗਰਮ ਆ, ਸਮੋਸਾ ਵੀ ਗਰਮ!",
             "en": "The tea is hot, the samosa hot too!",
             "choices": [
               {
@@ -320,7 +326,7 @@
                 "en": "I don't understand. Speak slowly, please.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "mainu samajh nahin aai. hauli bolo ji."
+                  "Phonetic": "mainu samajh nahin aayi. hauli bolo ji."
                 }
               },
               {
@@ -345,13 +351,13 @@
               }
             ],
             "alt": {
-              "Phonetic": "chaah garam hai, samosaa vi garam!"
+              "Phonetic": "chaah garam aa, samosaa vi garam!"
             }
           },
           {
             "id": "n2",
             "speaker": "🧑‍🍳",
-            "line": "ਚਾਹ… ਗਰਮ… ਹੈ।",
+            "line": "ਚਾਹ… ਗਰਮ… ਆ।",
             "en": "The tea… is… hot.",
             "choices": [
               {
@@ -379,12 +385,12 @@
                 "feedback": "That answers \"The tea is hot, the samosa hot too!\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "mainu samajh nahin aai. hauli bolo ji."
+                  "Phonetic": "mainu samajh nahin aayi. hauli bolo ji."
                 }
               }
             ],
             "alt": {
-              "Phonetic": "chaah… garam… hai."
+              "Phonetic": "chaah… garam… aa."
             }
           }
         ],
@@ -407,33 +413,36 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+                "text": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
                 "en": "What does \"paani\" mean?",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "paani daa ki matlab hai?"
+                  "Phonetic": "paani daa ki matlab aa?"
                 }
               },
               {
                 "fit": "meh",
                 "text": "ਪਾਣੀ ਕੀ?",
                 "en": "Water what?",
-                "feedback": "Ask the whole question: … ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
-                "recast": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+                "feedback": "Ask the whole question: … ਦਾ ਕੀ ਮਤਲਬ ਆ?",
+                "recast": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
                 "recast_en": "What does \"paani\" mean?",
                 "next": "n2",
                 "alt": {
                   "Phonetic": "paani ki?"
+                },
+                "recast_alt": {
+                  "Phonetic": "paani daa ki matlab aa?"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਹੈ?",
+                "text": "ਤੁਹਾਡਾ ਨਾਮ ਕੀ ਆ?",
                 "en": "What's your name?",
                 "feedback": "Ask what the word means.",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "tuhaadaa naam ki hai?"
+                  "Phonetic": "tuhaadaa naam ki aa?"
                 }
               }
             ],
@@ -454,7 +463,7 @@
                 "en": "Now I get it! Thanks!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "hun samajh aai! tànnvaad!"
+                  "Phonetic": "hun samajh aayi! tànnvaad!"
                 }
               },
               {
@@ -463,17 +472,17 @@
                 "en": "Thanks Jasleen, now I understand.",
                 "next": null,
                 "alt": {
-                  "Phonetic": "shukriaa Jasleen, hun samajh aai."
+                  "Phonetic": "shukriaa Jasleen, hun samajh aayi."
                 }
               },
               {
                 "fit": "no",
-                "text": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+                "text": "ਪਾਣੀ ਦਾ ਕੀ ਮਤਲਬ ਆ?",
                 "en": "What does \"paani\" mean?",
                 "feedback": "That answers \"Water!\", not this.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "paani daa ki matlab hai?"
+                  "Phonetic": "paani daa ki matlab aa?"
                 }
               }
             ],
@@ -508,7 +517,7 @@
           "text": "ਮੈਨੂੰ ਸਮਝ ਨਹੀਂ ਆਈ।",
           "en": "I don't understand. (lit. understanding didn't come to me)",
           "alt": {
-            "Phonetic": "mainu samajh nahin aai."
+            "Phonetic": "mainu samajh nahin aayi."
           }
         }
       ],
@@ -562,10 +571,10 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਇਸ ਦਾ ਕੀ ਮਤਲਬ ਹੈ?",
+          "text": "ਇਹਦਾ ਕੀ ਮਤਲਬ ਆ?",
           "en": "What does this mean?",
           "alt": {
-            "Phonetic": "is daa ki matlab hai?"
+            "Phonetic": "ehdaa ki matlab aa?"
           }
         }
       ],
@@ -584,16 +593,16 @@
       "forms": [
         {
           "tag": "phrase",
-          "text": "ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਵੇਂ ਕਹਿੰਦੇ ਹਨ?",
+          "text": "ਪੰਜਾਬੀ ਵਿੱਚ ਕਿੱਦਾਂ ਕਹਿੰਦੇ ਨੇ?",
           "en": "How do you say it in Punjabi?",
           "alt": {
-            "Phonetic": "Punjabi vich kiven kehnde han?"
+            "Phonetic": "Punjabi vich kiddaan kehnde ne?"
           }
         }
       ],
       "also": [
         "ਕਹਿੰਦੇ",
-        "ਹਨ",
+        "ਨੇ",
         "ਕਹੋ"
       ]
     },

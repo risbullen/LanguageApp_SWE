@@ -15,7 +15,7 @@
       "pa10_horkhao",
       "pa10_bharr"
     ],
-    "tip": "\"Was\" is ਸੀ: ਖਾਣਾ ਸੁਆਦ ਹੈ (is tasty) → ਖਾਣਾ ਸੁਆਦ ਸੀ (was tasty). Hosts will insist ਹੋਰ ਖਾਓ! (eat more!). Say ਬੱਸ ਜੀ with a smile when you are full.",
+    "tip": "\"Was\" is ਸੀ: ਖਾਣਾ ਸੁਆਦ ਆ (is tasty) → ਖਾਣਾ ਸੁਆਦ ਸੀ (was tasty). Hosts will insist ਹੋਰ ਖਾਓ! (eat more!). Say ਬੱਸ ਜੀ with a smile when you are full; with family a smile says thanks better than ਧੰਨਵਾਦ.",
     "tip_examples": [
       [
         "ਖਾਣਾ ਬਹੁਤ ਸੁਆਦ ਸੀ!",
@@ -44,10 +44,10 @@
         }
       },
       {
-        "text": "ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਹੈ।",
+        "text": "ਦਾਲ ਬਹੁਤ ਸੁਆਦ ਆ।",
         "en": "The daal is very tasty.",
         "alt": {
-          "Phonetic": "daal bahut suaad hai."
+          "Phonetic": "daal bahut suaad aa."
         }
       },
       {
@@ -65,10 +65,10 @@
         }
       },
       {
-        "text": "ਸਬਜ਼ੀ ਗਰਮ ਹੈ, ਰੋਟੀਆਂ ਵੀ।",
+        "text": "ਸਬਜ਼ੀ ਗਰਮ ਆ, ਰੋਟੀਆਂ ਵੀ।",
         "en": "The curry is hot, the rotis too.",
         "alt": {
-          "Phonetic": "sabzi garam hai, rotiaan vi."
+          "Phonetic": "sabzi garam aa, rotiaan vi."
         }
       },
       {
@@ -121,16 +121,16 @@
         {
           "id": "n1",
           "speaker": "👩‍🦳",
-          "line": "ਖਾਣਾ ਗਰਮ ਹੈ, ਖਾਓ ਜੀ!",
+          "line": "ਖਾਣਾ ਗਰਮ ਆ, ਖਾਓ ਜੀ!",
           "en": "The food is hot, eat!",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਧੰਨਵਾਦ ਮੰਮੀ ਜੀ! ਰੋਟੀ ਫੜਾਓ ਜੀ।",
-              "en": "Thank you Mummy ji! Pass the roti, please.",
+              "text": "ਬਹੁਤ ਵਧੀਆ ਮੰਮੀ ਜੀ! ਰੋਟੀ ਫੜਾਓ ਜੀ।",
+              "en": "Lovely, Mummy ji! Pass the roti, please.",
               "next": "n2",
               "alt": {
-                "Phonetic": "tànnvaad Mummy ji! roti pharaao ji."
+                "Phonetic": "bahut vadhiaa Mummy ji! roti pharaao ji."
               }
             },
             {
@@ -143,22 +143,25 @@
               "next": "n2",
               "alt": {
                 "Phonetic": "roti!"
+              },
+              "recast_alt": {
+                "Phonetic": "roti pharaao ji? aah lao!"
               }
             },
             {
               "fit": "no",
-              "text": "ਸਟੇਸ਼ਨ ਕਿਵੇਂ ਜਾਈਏ?",
+              "text": "ਸਟੇਸ਼ਨ ਕਿੱਦਾਂ ਜਾਈਏ?",
               "en": "How do we get to the station?",
               "feedback": "You are at dinner.",
               "next": "n1",
               "alt": {
-                "Phonetic": "station kiven jaaiye?"
+                "Phonetic": "station kiddaan jaaiye?"
               }
             }
           ],
           "visual": "🍛",
           "alt": {
-            "Phonetic": "khaanaa garam hai, khaao ji!"
+            "Phonetic": "khaanaa garam aa, khaao ji!"
           }
         },
         {
@@ -186,16 +189,19 @@
               "next": "n3",
               "alt": {
                 "Phonetic": "daal. bass."
+              },
+              "recast_alt": {
+                "Phonetic": "daal ji? aah lao!"
               }
             },
             {
               "fit": "no",
-              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+              "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਆ?",
               "en": "How much is this?",
               "feedback": "You don't pay at Mummy ji's!",
               "next": "n2",
               "alt": {
-                "Phonetic": "eh kinne daa hai?"
+                "Phonetic": "eh kinne daa aa?"
               }
             }
           ],
@@ -207,28 +213,31 @@
         {
           "id": "n3",
           "speaker": "👩‍🦳",
-          "line": "ਸਬਜ਼ੀ ਸੁਆਦ ਹੈ?",
+          "line": "ਸਬਜ਼ੀ ਸੁਆਦ ਆ?",
           "en": "Is the curry tasty?",
           "choices": [
             {
               "fit": "ok",
-              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੁਆਦ ਹੈ!",
+              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਸੁਆਦ ਆ!",
               "en": "Yes, very tasty!",
               "next": "n4",
               "alt": {
-                "Phonetic": "haan ji, bahut suaad hai!"
+                "Phonetic": "haan ji, bahut suaad aa!"
               }
             },
             {
               "fit": "meh",
-              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਗਰਮ ਹੈ!",
+              "text": "ਹਾਂ ਜੀ, ਬਹੁਤ ਗਰਮ ਆ!",
               "en": "Yes, very hot!",
               "feedback": "She asked if it is tasty (ਸੁਆਦ).",
               "recast": "ਗਰਮ ਤੇ ਸੁਆਦ, ਹਾਂ ਜੀ!",
               "recast_en": "Hot and tasty, yes!",
               "next": "n4",
               "alt": {
-                "Phonetic": "haan ji, bahut garam hai!"
+                "Phonetic": "haan ji, bahut garam aa!"
+              },
+              "recast_alt": {
+                "Phonetic": "garam te suaad, haan ji!"
               }
             },
             {
@@ -243,7 +252,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "sabzi suaad hai?"
+            "Phonetic": "sabzi suaad aa?"
           }
         },
         {
@@ -263,11 +272,11 @@
             },
             {
               "fit": "ok",
-              "text": "ਠੀਕ ਹੈ, ਇੱਕ ਰੋਟੀ ਹੋਰ!",
+              "text": "ਠੀਕ ਆ, ਇੱਕ ਰੋਟੀ ਹੋਰ!",
               "en": "OK, one more roti!",
               "next": "n5",
               "alt": {
-                "Phonetic": "theek hai, ikk roti hor!"
+                "Phonetic": "theek aa, ikk roti hor!"
               }
             },
             {
@@ -289,7 +298,7 @@
         {
           "id": "n5",
           "speaker": "👩‍🦳",
-          "line": "ਠੀਕ ਹੈ। ਹੋਰ ਕੁਝ ਚਾਹੀਦਾ ਹੈ?",
+          "line": "ਠੀਕ ਆ। ਹੋਰ ਕੁਝ ਚਾਹੀਦਾ ਆ?",
           "en": "OK. Do you want anything else?",
           "choices": [
             {
@@ -322,7 +331,7 @@
             }
           ],
           "alt": {
-            "Phonetic": "theek hai. hor kujh chaaheedaa hai?"
+            "Phonetic": "theek aa. hor kujh chaaheedaa aa?"
           }
         }
       ]
@@ -349,21 +358,21 @@
               },
               {
                 "fit": "ok",
-                "text": "ਬਹੁਤ ਵਧੀਆ! ਧੰਨਵਾਦ ਜੀ!",
-                "en": "Great! Thank you!",
+                "text": "ਬਹੁਤ ਵਧੀਆ ਜੀ!",
+                "en": "Lovely!",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "bahut vadhiaa! tànnvaad ji!"
+                  "Phonetic": "bahut vadhiaa ji!"
                 }
               },
               {
                 "fit": "no",
-                "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਹੈ?",
+                "text": "ਇਹ ਕਿੰਨੇ ਦਾ ਆ?",
                 "en": "How much is this?",
                 "feedback": "You don't pay at Mummy ji's!",
                 "next": "n1",
                 "alt": {
-                  "Phonetic": "eh kinne daa hai?"
+                  "Phonetic": "eh kinne daa aa?"
                 }
               }
             ],
@@ -440,11 +449,11 @@
               },
               {
                 "fit": "ok",
-                "text": "ਥੋੜ੍ਹੀ ਸਬਜ਼ੀ, ਧੰਨਵਾਦ।",
-                "en": "A little curry, thanks.",
+                "text": "ਥੋੜ੍ਹੀ ਸਬਜ਼ੀ ਜੀ।",
+                "en": "A little curry, please.",
                 "next": "n2",
                 "alt": {
-                  "Phonetic": "thorhi sabzi, tànnvaad."
+                  "Phonetic": "thorhi sabzi ji."
                 }
               },
               {
@@ -471,20 +480,20 @@
             "choices": [
               {
                 "fit": "ok",
-                "text": "ਨਹੀਂ ਜੀ, ਧੰਨਵਾਦ ਬੀਜੀ!",
-                "en": "No, thank you Biji!",
+                "text": "ਨਹੀਂ ਜੀ ਬੀਜੀ, ਬੱਸ!",
+                "en": "No, Biji, that's enough!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "nahin ji, tànnvaad Biji!"
+                  "Phonetic": "nahin ji Biji, bass!"
                 }
               },
               {
                 "fit": "ok",
-                "text": "ਠੀਕ ਹੈ ਬੀਜੀ, ਇੱਕ ਹੋਰ!",
+                "text": "ਠੀਕ ਆ ਬੀਜੀ, ਇੱਕ ਹੋਰ!",
                 "en": "OK Biji, one more!",
                 "next": null,
                 "alt": {
-                  "Phonetic": "theek hai Biji, ikk hor!"
+                  "Phonetic": "theek aa Biji, ikk hor!"
                 }
               },
               {
