@@ -30,7 +30,7 @@ const buzz = (ms: number) => {
 export function celebrate() {
   const reduce = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;
-  confetti({ particleCount: 90, spread: 75, origin: { y: 0.7 }, colors: ['#005293', '#fecb00', '#10b981', '#ffffff'] });
+  confetti({ particleCount: 90, spread: 75, origin: { y: 0.7 }, colors: ['#ffd23f', '#ffde66', '#e0ae00', '#fff8db', '#161616'] });
 }
 
 export function Session({

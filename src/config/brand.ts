@@ -8,5 +8,5 @@ export const BRAND = {
   tagline: 'Learn Punjabi and Swedish with pictures, sound and real conversations.',
   supportEmail: 'support@example.com', // placeholder
   domain: 'example.com', // placeholder
-  themeColor: '#020617',
+  themeColor: '#f7f7f5',
 } as const;

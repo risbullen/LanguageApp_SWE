@@ -59,6 +59,13 @@ Home is one scrolling list, a section per track. Each lesson says each new word 
 | **No hearts, no streaks** | Mistakes never lock you out. Light XP/levels; activity shown as active days in the last 30, not a streak |
 | **Script-aware typography** | Gurmukhi with its own line height from the research |
 
+## What's new in v0.20: a calmer, happier look
+- **One color.** Neutral grays and black plus a single sunny gold, in a few shades (`--gold-50` … `--gold-800` at the top of `src/styles.css`). Gold only means something: the next lesson, the main button, progress, XP and coins, celebrations.
+- **Light by day, dark by night:** the app follows the phone's setting.
+- **Quieter shapes:** no glows, 1px borders, smaller corners, lighter type weights.
+- **Feedback:** "right" is the one calm green. A mistake is neutral gray, never red: information, not punishment.
+- **Contrast:** text pairs are at least 4.5:1 (WCAG AA) in both modes.
+
 ## What's new in v0.19: ready for accounts and payments (still off)
 Nothing changes for learners: everything is unlocked, with no login, and no keys or env vars are needed. The new pieces stay dormant until real sign-in and payments are added.
 - **Name:** the app is installed as **LanguageApp** (a neutral placeholder; set it in `src/config/brand.ts` or `VITE_APP_NAME`). Already-installed icons keep the old name until reinstalled. `src/config/app.ts` holds the support email, domain, enabled packs (`VITE_PACKS=pa` gives a Punjabi-only build) and the subscription copy.
